@@ -1,0 +1,24 @@
+# NeoRO
+
+NeoRO is a copy of the [Radiation Oncology](https://en.wikibooks.org/wiki/Radiation_Oncology) wikibook, published as a website with GitHub Pages.
+
+At this stage it is an **unmodified copy**. Updates to bring chapters in line with current evidence will come later, and each change will be marked.
+
+## What is in this repository
+
+- `original/` – the copy, made through the Wikibooks API:
+  - `wikitext/` – each page's source text exactly as stored on Wikibooks
+  - `html/` – each page's body as rendered by Wikibooks
+  - `pages.json` – every page with its page id, revision id, revision date and size
+  - `redirects.json`, `images.json`, `contributors.json`, `FETCH_INFO.json`
+- `scripts/fetch_book.py` – downloads the copy (run by GitHub Actions)
+- `scripts/build_site.py` – turns the copy into the website in `site/`
+- `.github/workflows/publish.yml` – copies the book if no copy is saved yet, then builds and publishes the site. Run it by hand with **refetch** ticked to take a fresh copy.
+
+## License and credit
+
+The text comes from the Radiation Oncology wikibook by its contributors on Wikibooks and is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). This copy, including any changes made to it, is shared under the same license. Every page on the site links to the exact Wikibooks revision it was copied from and to that page's history. The site's credits page lists the contributors to each page.
+
+Pictures are not copied into this repository. They are shown from Wikimedia Commons and Wikibooks, each under its own license.
+
+NeoRO is for education. It is not medical advice.
