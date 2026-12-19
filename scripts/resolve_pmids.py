@@ -60,7 +60,7 @@ def main():
         sums = summary(ids)
         best = None
         for pmid, s in sums.items():
-            score = sim(title, s.get("title", "")) if title and title != "RALU" else 1.0
+            score = sim(title, s.get("title", "")) if title and title != "RALU" and not key.startswith("G_") else 1.0
             if best is None or score > best[1]:
                 best = (pmid, score, s)
         if best:
