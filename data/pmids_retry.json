@@ -6,49 +6,5 @@
  "SB68": {
   "pmid": null,
   "how": "author+words"
- },
- "SB84": {
-  "pmid": "27016171",
-  "how": "term",
-  "score": 0.945,
-  "pubmed_title": "A dosimetric comparison of real-time adaptive and non-adaptive radiotherapy: A multi-institutional study encompassing robotic, gimbaled, multileaf collimator and couch tracking.",
-  "source": "Radiother Oncol",
-  "pubdate": "2016 Apr",
-  "first_author": "Colvill E",
-  "n_hits": 1
- },
- "SB86": {
-  "pmid": "37875222",
-  "how": "term",
-  "score": 1.0,
-  "pubmed_title": "Monitoring Intrafraction Motion of the Prostate During Radiation Therapy: Suggested Practice Points From a Focused Review.",
-  "source": "Pract Radiat Oncol",
-  "pubdate": "2024 Mar-Apr",
-  "first_author": "Shimomura A",
-  "n_hits": 1
- },
- "SB94": {
-  "pmid": "41966278",
-  "how": "term",
-  "score": 1.0,
-  "pubmed_title": "Identifying high-risk components in online adaptive RT through a multi-centre FMEA to inform clinical trial QA needs.",
-  "source": "Radiother Oncol",
-  "pubdate": "2026 Jun",
-  "first_author": "Osman SO",
-  "n_hits": 1
- },
- "SB97": {
-  "pmid": null,
-  "how": "author+words"
- },
- "FB77": {
-  "pmid": "19515507",
-  "how": "term",
-  "score": 1.0,
-  "pubmed_title": "Inferences about prostate intrafraction motion from pre- and posttreatment volumetric imaging.",
-  "source": "Int J Radiat Oncol Biol Phys",
-  "pubdate": "2009 Sep 1",
-  "first_author": "Adamson J",
-  "n_hits": 1
  }
 }
