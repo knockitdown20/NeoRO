@@ -1478,5 +1478,15 @@
   "pubdate": "2026 Jul",
   "first_author": "Eastham JA",
   "n_hits": 1
+ },
+ "Xd7763100": {
+  "pmid": "28146658",
+  "how": "term",
+  "score": 0.993,
+  "pubmed_title": "Radiation with or without Antiandrogen Therapy in Recurrent Prostate Cancer.",
+  "source": "N Engl J Med",
+  "pubdate": "2017 Feb 2",
+  "first_author": "Shipley WU",
+  "n_hits": 1
  }
 }
