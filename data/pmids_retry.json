@@ -1,12 +1,598 @@
 {
- "Xd7763100": {
-  "pmid": "28146658",
-  "how": "term",
-  "score": 0.993,
-  "pubmed_title": "Radiation with or without Antiandrogen Therapy in Recurrent Prostate Cancer.",
+ "SB21": {
+  "pmid": null,
+  "how": "author+words"
+ },
+ "SB22": {
+  "pmid": "25398516",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Stereotactic body radiation therapy (SBRT) for prostate cancer in men with large prostates (≥50 cm(3)).",
+  "source": "Radiat Oncol",
+  "pubdate": "2014 Nov 15",
+  "first_author": "Janowski E",
+  "n_hits": 1
+ },
+ "SB23": {
+  "pmid": "31540791",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Intensity-modulated fractionated radiotherapy versus stereotactic body radiotherapy for prostate cancer (PACE-B): acute toxicity findings from an international, randomised, open-label, phase 3, non-inferiority trial.",
+  "source": "Lancet Oncol",
+  "pubdate": "2019 Nov",
+  "first_author": "Brand DH",
+  "n_hits": 1
+ },
+ "SB24": {
+  "pmid": null,
+  "how": "author+words"
+ },
+ "SB27": {
+  "pmid": "32432033",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Urinary Morbidity in Men Treated With Stereotactic Body Radiation Therapy (SBRT) for Localized Prostate Cancer Following Transurethral Resection of the Prostate (TURP).",
+  "source": "Front Oncol",
+  "pubdate": "2020",
+  "first_author": "Pepin A",
+  "n_hits": 1
+ },
+ "SB49": {
+  "pmid": "38179576",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Stereotactic body radiation therapy for prostate cancer after surgical treatment of prostatic obstruction: Impact on urinary morbidity and mitigation strategies.",
+  "source": "Clin Transl Radiat Oncol",
+  "pubdate": "2024 Mar",
+  "first_author": "Huck C",
+  "n_hits": 1
+ },
+ "SB34": {
+  "pmid": "32416376",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Accelerating prostate stereotactic ablative body radiotherapy: Efficacy and toxicity of a randomized phase II study of 11 versus 29 days overall treatment time (PATRIOT).",
+  "source": "Radiother Oncol",
+  "pubdate": "2020 Aug",
+  "first_author": "Alayed Y",
+  "n_hits": 1
+ },
+ "SB66": {
+  "pmid": "25680601",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Continuous monitoring and intrafraction target position correction during treatment improves target coverage for patients undergoing SBRT prostate therapy.",
+  "source": "Int J Radiat Oncol Biol Phys",
+  "pubdate": "2015 Mar 1",
+  "first_author": "Lovelock DM",
+  "n_hits": 1
+ },
+ "SB67": {
+  "pmid": "38201441",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Treatment Optimization in Linac-Based SBRT for Localized Prostate Cancer: A Single-Arc versus Dual-Arc Plan Comparison.",
+  "source": "Cancers (Basel)",
+  "pubdate": "2023 Dec 19",
+  "first_author": "Panizza D",
+  "n_hits": 1
+ },
+ "SB68": {
+  "pmid": null,
+  "how": "author+words"
+ },
+ "SB69": {
+  "pmid": "38561122",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Photon vs proton hypofractionation in prostate cancer: A systematic review and meta-analysis.",
+  "source": "Radiother Oncol",
+  "pubdate": "2024 Jun",
+  "first_author": "Corrao G",
+  "n_hits": 1
+ },
+ "SB70": {
+  "pmid": "28209443",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Continued Benefit to Rectal Separation for Prostate Radiation Therapy: Final Results of a Phase III Trial.",
+  "source": "Int J Radiat Oncol Biol Phys",
+  "pubdate": "2017 Apr 1",
+  "first_author": "Hamstra DA",
+  "n_hits": 1
+ },
+ "SB71": {
+  "pmid": "31375119",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Stereotactic body radiotherapy with periprostatic hydrogel spacer for localized prostate cancer: toxicity profile and early oncologic outcomes.",
+  "source": "Radiat Oncol",
+  "pubdate": "2019 Aug 2",
+  "first_author": "Hwang ME",
+  "n_hits": 1
+ },
+ "SB72": {
+  "pmid": "33753140",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "A Multi-Institutional Phase 2 Trial of High-Dose SAbR for Prostate Cancer Using Rectal Spacer.",
+  "source": "Int J Radiat Oncol Biol Phys",
+  "pubdate": "2021 Sep 1",
+  "first_author": "Folkert MR",
+  "n_hits": 1
+ },
+ "SB73": {
+  "pmid": "36757690",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Hyaluronic Acid Spacer for Hypofractionated Prostate Radiation Therapy: A Randomized Clinical Trial.",
+  "source": "JAMA Oncol",
+  "pubdate": "2023 Apr 1",
+  "first_author": "Mariados NF",
+  "n_hits": 1
+ },
+ "SB74": {
+  "pmid": null,
+  "how": "author+words"
+ },
+ "SB75": {
+  "pmid": "40071780",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "AAPM-RSS Medical Physics Practice Guideline 9.b: SRS-SBRT.",
+  "source": "J Appl Clin Med Phys",
+  "pubdate": "2025 Apr",
+  "first_author": "Cirino E",
+  "n_hits": 1
+ },
+ "SB76": {
+  "pmid": "9608475",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "A technique for the quantitative evaluation of dose distributions.",
+  "source": "Med Phys",
+  "pubdate": "1998 May",
+  "first_author": "Low DA",
+  "n_hits": 1
+ },
+ "SB77": {
+  "pmid": "29443390",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Tolerance limits and methodologies for IMRT measurement-based verification QA: Recommendations of AAPM Task Group No. 218.",
+  "source": "Med Phys",
+  "pubdate": "2018 Apr",
+  "first_author": "Miften M",
+  "n_hits": 1
+ },
+ "SB78": {
+  "pmid": "31668515",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "ESTRO ACROP consensus guideline on the use of image guided radiation therapy for localized prostate cancer.",
+  "source": "Radiother Oncol",
+  "pubdate": "2019 Dec",
+  "first_author": "Ghadjar P",
+  "n_hits": 1
+ },
+ "SB79": {
+  "pmid": "30071296",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Daily Versus Weekly Prostate Cancer Image Guided Radiation Therapy: Phase 3 Multicenter Randomized Trial.",
+  "source": "Int J Radiat Oncol Biol Phys",
+  "pubdate": "2018 Dec 1",
+  "first_author": "de Crevoisier R",
+  "n_hits": 1
+ },
+ "SB80": {
+  "pmid": "24953244",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Assessment of cone beam CT registration for prostate radiation therapy: fiducial marker and soft tissue methods.",
+  "source": "J Med Imaging Radiat Oncol",
+  "pubdate": "2015 Feb",
+  "first_author": "Deegan T",
+  "n_hits": 1
+ },
+ "SB81": {
+  "pmid": "32373529",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Clinical Assessment of Prostate Displacement and Planning Target Volume Margins for Stereotactic Body Radiotherapy of Prostate Cancer.",
+  "source": "Front Oncol",
+  "pubdate": "2020",
+  "first_author": "Levin-Epstein R",
+  "n_hits": 1
+ },
+ "SB82": {
+  "pmid": "40802285",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Real-time monitoring and appropriate margin selection in linac-based prostate SBRT: Analysis of two different intrafraction motion monitoring systems.",
+  "source": "Med Phys",
+  "pubdate": "2025 Aug",
+  "first_author": "Panizza D",
+  "n_hits": 1
+ },
+ "SB83": {
+  "pmid": "36633877",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Magnetic Resonance Imaging-Guided vs Computed Tomography-Guided Stereotactic Body Radiotherapy for Prostate Cancer: The MIRAGE Randomized Clinical Trial.",
+  "source": "JAMA Oncol",
+  "pubdate": "2023 Mar 1",
+  "first_author": "Kishan AU",
+  "n_hits": 1
+ },
+ "SB84": {
+  "pmid": null,
+  "how": "author+words"
+ },
+ "SB85": {
+  "pmid": "29621319",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Dosimetric impact of intra-fraction prostate motion under a tumour-tracking system in hypofractionated robotic radiosurgery.",
+  "source": "PLoS One",
+  "pubdate": "2018",
+  "first_author": "Koike Y",
+  "n_hits": 1
+ },
+ "SB86": {
+  "pmid": null,
+  "how": "author+words"
+ },
+ "SB87": {
+  "pmid": "29398152",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Radiotherapy for prostate cancer - Does daily image guidance with tighter margins improve patient reported outcomes compared to weekly orthogonal verified irradiation? Results from a randomized controlled trial.",
+  "source": "Radiother Oncol",
+  "pubdate": "2018 Feb",
+  "first_author": "Tøndel H",
+  "n_hits": 2
+ },
+ "SB90": {
+  "pmid": "33470210",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Adaptive Radiation Therapy (ART) Strategies and Technical Considerations: A State of the ART Review From NRG Oncology.",
+  "source": "Int J Radiat Oncol Biol Phys",
+  "pubdate": "2021 Mar 15",
+  "first_author": "Glide-Hurst CK",
+  "n_hits": 1
+ },
+ "SB91": {
+  "pmid": "31419510",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "A Prospective Single-Arm Phase 2 Study of Stereotactic Magnetic Resonance Guided Adaptive Radiation Therapy for Prostate Cancer: Early Toxicity Results.",
+  "source": "Int J Radiat Oncol Biol Phys",
+  "pubdate": "2019 Dec 1",
+  "first_author": "Bruynzeel AME",
+  "n_hits": 1
+ },
+ "SB92": {
+  "pmid": "41314554",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Primary Endpoint Analysis of the Phase 2 DESTINATION-MRL Trial for Patients With Intermediate-Risk Prostate Cancer.",
+  "source": "Int J Radiat Oncol Biol Phys",
+  "pubdate": "2026 May 1",
+  "first_author": "Dassen MG",
+  "n_hits": 1
+ },
+ "SB93": {
+  "pmid": "41362750",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "A cone-beam computed tomography based workflow for online adaptive ultra-hypofractionated radiotherapy of prostate cancer.",
+  "source": "Phys Imaging Radiat Oncol",
+  "pubdate": "2025 Oct",
+  "first_author": "Eckl M",
+  "n_hits": 1
+ },
+ "SB94": {
+  "pmid": null,
+  "how": "author+words"
+ },
+ "SB95": {
+  "pmid": "34007012",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "PSA bounce, prognosis, and clues to the radiation response.",
+  "source": "Prostate Cancer Prostatic Dis",
+  "pubdate": "2021 Dec",
+  "first_author": "Kishan AU",
+  "n_hits": 1
+ },
+ "SB96": {
+  "pmid": "19428077",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Prostate-specific antigen bounce after prostate brachytherapy: review of a confusing phenomenon.",
+  "source": "Urology",
+  "pubdate": "2009 Dec",
+  "first_author": "Caloglu M",
+  "n_hits": 1
+ },
+ "SB97": {
+  "pmid": null,
+  "how": "author+words"
+ },
+ "SB98": {
+  "pmid": "32764448",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Characteristics of PSA Bounce after Radiotherapy for Prostate Cancer: A Meta-Analysis.",
+  "source": "Cancers (Basel)",
+  "pubdate": "2020 Aug 5",
+  "first_author": "Darwis NDM",
+  "n_hits": 1
+ },
+ "SB100": {
+  "pmid": "31276989",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Stereotactic body radiation therapy with optional focal lesion ablative microboost in prostate cancer: Topical review and multicenter consensus.",
+  "source": "Radiother Oncol",
+  "pubdate": "2019 Nov",
+  "first_author": "Draulans C",
+  "n_hits": 1
+ },
+ "SB53": {
+  "pmid": "38160915",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Urethra-Sparing Prostate Cancer Stereotactic Body Radiation Therapy: Sexual Function and Radiation Dose to the Penile Bulb, the Crura, and the Internal Pudendal Arteries From a Randomized Phase 2 Trial.",
+  "source": "Int J Radiat Oncol Biol Phys",
+  "pubdate": "2024 Jul 15",
+  "first_author": "Achard V",
+  "n_hits": 1
+ },
+ "FB32": {
+  "pmid": "19748692",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Comparison of three radiotherapy modalities on biochemical control and overall survival for the treatment of prostate cancer: a systematic review.",
+  "source": "Radiother Oncol",
+  "pubdate": "2009 Nov",
+  "first_author": "Pieters BR",
+  "n_hits": 1
+ },
+ "FB33": {
+  "pmid": "22239226",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Comparative analysis of prostate-specific antigen free survival outcomes for patients with low, intermediate and high risk prostate cancer treatment by radical therapy. Results from the Prostate Cancer Results Study Group.",
+  "source": "BJU Int",
+  "pubdate": "2012 Feb",
+  "first_author": "Grimm P",
+  "n_hits": 1
+ },
+ "FB34": {
+  "pmid": "20685176",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Comparison of PSA relapse-free survival in patients treated with ultra-high-dose IMRT versus combination HDR brachytherapy and IMRT.",
+  "source": "Brachytherapy",
+  "pubdate": "2010 Oct-Dec",
+  "first_author": "Deutsch I",
+  "n_hits": 1
+ },
+ "FB35": {
+  "pmid": "26489921",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Significant association of brachytherapy boost with reduced prostate cancer-specific mortality in contemporary patients with localized, unfavorable-risk prostate cancer.",
+  "source": "Brachytherapy",
+  "pubdate": "2015 Nov-Dec",
+  "first_author": "Xiang M",
+  "n_hits": 1
+ },
+ "FB36": {
+  "pmid": "28688613",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Brachytherapy Boost Utilization and Survival in Unfavorable-risk Prostate Cancer.",
+  "source": "Eur Urol",
+  "pubdate": "2017 Nov",
+  "first_author": "Johnson SB",
+  "n_hits": 1
+ },
+ "FB37": {
+  "pmid": "25596107",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Brachytherapy improves biochemical failure-free survival in low- and intermediate-risk prostate cancer compared with conventionally fractionated external beam radiation therapy: a propensity score matched analysis.",
+  "source": "Int J Radiat Oncol Biol Phys",
+  "pubdate": "2015 Mar 1",
+  "first_author": "Smith GD",
+  "n_hits": 1
+ },
+ "FB38": {
+  "pmid": "36414526",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Acute toxicity and health-related quality of life outcomes of localized prostate cancer patients treated with magnetic resonance imaging-guided high-dose-rate brachytherapy: A prospective phase II trial.",
+  "source": "Brachytherapy",
+  "pubdate": "2023 Jan-Feb",
+  "first_author": "Sanmamed N",
+  "n_hits": 1
+ },
+ "FB39": {
+  "pmid": "26900090",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Dose escalation to dominant intraprostatic lesions with MRI-transrectal ultrasound fusion High-Dose-Rate prostate brachytherapy. Prospective phase II trial.",
+  "source": "Radiother Oncol",
+  "pubdate": "2016 Apr",
+  "first_author": "Gomez-Iturriaga A",
+  "n_hits": 1
+ },
+ "FB40": {
+  "pmid": "24268487",
+  "how": "author+words",
+  "score": 0.995,
+  "pubmed_title": "Multi-parametric MRI-guided focal tumor boost using HDR prostate brachytherapy: a feasibility study.",
+  "source": "Brachytherapy",
+  "pubdate": "2014 Mar-Apr",
+  "first_author": "Mason J",
+  "n_hits": 1
+ },
+ "FB47": {
+  "pmid": "39413377",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Phase 3 Trial of Stereotactic Body Radiotherapy in Localized Prostate Cancer.",
   "source": "N Engl J Med",
-  "pubdate": "2017 Feb 2",
-  "first_author": "Shipley WU",
+  "pubdate": "2024 Oct 17",
+  "first_author": "van As N",
+  "n_hits": 1
+ },
+ "FB48": {
+  "pmid": "41429687",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Magnetic Resonance Imaging-guided Focal Boost to Intraprostatic Lesions Using External Beam Radiotherapy for Localized Prostate Cancer: A Systematic Review and Meta-analysis.",
+  "source": "Eur Urol Oncol",
+  "pubdate": "2023 Apr",
+  "first_author": "Poon DMC",
+  "n_hits": 1
+ },
+ "FB49": {
+  "pmid": "37725026",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Risk Modeling for Individualization of the FLAME Focal Boost Approach in External Beam Radiation Therapy for Patients With Localized Prostate Cancer.",
+  "source": "Int J Radiat Oncol Biol Phys",
+  "pubdate": "2024 Jan 1",
+  "first_author": "Menne Guricová K",
+  "n_hits": 1
+ },
+ "FB50": {
+  "pmid": "35803364",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "\"Who needs a mean dose if you can FLAME?\".",
+  "source": "Radiother Oncol",
+  "pubdate": "2022 Sep",
+  "first_author": "Guricová K",
+  "n_hits": 1
+ },
+ "FB54": {
+  "pmid": "26427566",
+  "how": "author+words",
+  "score": 0.992,
+  "pubmed_title": "PI-RADS Prostate Imaging - Reporting and Data System: 2015, Version 2.",
+  "source": "Eur Urol",
+  "pubdate": "2016 Jan",
+  "first_author": "Weinreb JC",
+  "n_hits": 1
+ },
+ "FB55": {
+  "pmid": "31588646",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Histopathological Features of MRI-Invisible Regions of Prostate Cancer Lesions.",
+  "source": "J Magn Reson Imaging",
+  "pubdate": "2020 Apr",
+  "first_author": "van Houdt PJ",
+  "n_hits": 1
+ },
+ "FB56": {
+  "pmid": "35469897",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "PSMA-PET- and MRI-Based Focal Dose Escalated Radiation Therapy of Primary Prostate Cancer: Planned Safety Analysis of a Nonrandomized 2-Armed Phase 2 Trial (ARO2020-01).",
+  "source": "Int J Radiat Oncol Biol Phys",
+  "pubdate": "2022 Aug 1",
+  "first_author": "Zamboglou C",
+  "n_hits": 1
+ },
+ "FB57": {
+  "pmid": "35301240",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "The PRIMARY Score: Using Intraprostatic (68)Ga-PSMA PET/CT Patterns to Optimize Prostate Cancer Diagnosis.",
+  "source": "J Nucl Med",
+  "pubdate": "2022 Nov",
+  "first_author": "Emmett L",
+  "n_hits": 1
+ },
+ "FB58": {
+  "pmid": "15590193",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Magnetic resonance assessment of prostate localization variability in intensity-modulated radiotherapy for prostate cancer.",
+  "source": "Int J Radiat Oncol Biol Phys",
+  "pubdate": "2004 Dec 1",
+  "first_author": "Villeirs GM",
+  "n_hits": 1
+ },
+ "FB77": {
+  "pmid": null,
+  "how": "author+words"
+ },
+ "FB78": {
+  "pmid": "31668515",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "ESTRO ACROP consensus guideline on the use of image guided radiation therapy for localized prostate cancer.",
+  "source": "Radiother Oncol",
+  "pubdate": "2019 Dec",
+  "first_author": "Ghadjar P",
+  "n_hits": 1
+ },
+ "FB80": {
+  "pmid": "25680601",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Continuous monitoring and intrafraction target position correction during treatment improves target coverage for patients undergoing SBRT prostate therapy.",
+  "source": "Int J Radiat Oncol Biol Phys",
+  "pubdate": "2015 Mar 1",
+  "first_author": "Lovelock DM",
+  "n_hits": 1
+ },
+ "FB83": {
+  "pmid": "35073158",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "MR-guided radiotherapy for prostate cancer: state of the art and future perspectives.",
+  "source": "Br J Radiol",
+  "pubdate": "2022 Mar 1",
+  "first_author": "Sritharan K",
+  "n_hits": 1
+ },
+ "FB84": {
+  "pmid": "29353654",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Magnetic Resonance Imaging-Guided Adaptive Radiation Therapy: A \"Game Changer\" for Prostate Treatment?",
+  "source": "Int J Radiat Oncol Biol Phys",
+  "pubdate": "2018 Feb 1",
+  "first_author": "Pathmanathan AU",
+  "n_hits": 1
+ },
+ "FB85": {
+  "pmid": "32234553",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Real-Time Image Guided Ablative Prostate Cancer Radiation Therapy: Results From the TROG 15.01 SPARK Trial.",
+  "source": "Int J Radiat Oncol Biol Phys",
+  "pubdate": "2020 Jul 1",
+  "first_author": "Keall P",
+  "n_hits": 1
+ },
+ "FB28": {
+  "pmid": "34830950",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "PSMA-PET/MRI-Based Focal Dose Escalation in Patients with Primary Prostate Cancer Treated with Stereotactic Body Radiation Therapy (HypoFocal-SBRT): Study Protocol of a Randomized, Multicentric Phase III Trial.",
+  "source": "Cancers (Basel)",
+  "pubdate": "2021 Nov 18",
+  "first_author": "Zamboglou C",
   "n_hits": 1
  }
 }
