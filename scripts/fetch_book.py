@@ -17,6 +17,7 @@ import json
 import os
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
@@ -25,15 +26,15 @@ API = "https://en.wikibooks.org/w/api.php"
 BOOK = "Radiation Oncology"
 OUT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "original")
 UA = "NeoRO-static-mirror/1.0 (non-commercial CC BY-SA mirror built with GitHub Actions)"
-PAUSE = 0.2  # seconds between requests, to be gentle on Wikimedia servers
+PAUSE = 1.0  # seconds between requests, to stay well inside Wikimedia rate limits
 
 
-def api(params, retries=5):
+def api(params, retries=10):
     params = dict(params, format="json", formatversion="2", maxlag="5")
     url = API + "?" + urllib.parse.urlencode(params)
     for attempt in range(retries):
         try:
-            req = urllib.request.Request(url, headers={"User-Agent": UA})
+            req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Encoding": "identity"})
             with urllib.request.urlopen(req, timeout=60) as r:
                 data = json.load(r)
             if "error" in data:
@@ -43,11 +44,17 @@ def api(params, retries=5):
                 raise RuntimeError(json.dumps(data["error"]))
             time.sleep(PAUSE)
             return data
-        except (OSError, ValueError) as e:  # network trouble: wait and retry
-            wait = 2 ** attempt
+        except urllib.error.HTTPError as e:
+            # 429 (too many requests) or a server error: wait as long as the server asks, or back off.
+            retry_after = e.headers.get("Retry-After") if e.headers else None
+            wait = int(retry_after) if retry_after and retry_after.isdigit() else min(15 * 2 ** attempt, 300)
+            print(f"  HTTP {e.code}; waiting {wait}s before retrying", file=sys.stderr)
+            time.sleep(wait)
+        except (OSError, ValueError) as e:  # other network trouble: wait and retry
+            wait = min(5 * 2 ** attempt, 300)
             print(f"  retry in {wait}s after: {e}", file=sys.stderr)
             time.sleep(wait)
-    raise RuntimeError(f"giving up on {url}")
+    raise RuntimeError(f"giving up on {url[:200]}")
 
 
 def query_all(params, key):
@@ -99,8 +106,8 @@ def main():
     # 2. Source text, revision ids and dates, 50 titles per request.
     print("Downloading page source...")
     pages = []
-    for i in range(0, len(titles), 50):
-        batch = titles[i:i + 50]
+    for i in range(0, len(titles), 20):
+        batch = titles[i:i + 20]
         data = api({"action": "query", "prop": "revisions|info", "titles": "|".join(batch),
                     "rvprop": "ids|timestamp|content|size", "rvslots": "main"})
         for p in data["query"]["pages"]:
