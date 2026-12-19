@@ -1,0 +1,18 @@
+{{Radiation_Oncology:TOC}}
+
+
+<big>'''Nijmegen Breakage Syndrome'''</big>
+
+
+*[http://www.ncbi.nlm.nih.gov/bookshelf/br.fcgi?book=gene&part=nijmegen Gene Reviews link]
+*[http://www.ncbi.nlm.nih.gov/entrez/dispomim.cgi?id=251260 Online Mendelian Inheritance in Man]
+*[[Radiation_Oncology/Radiobiology/DNA_Repair|DNA Repair chapter]]
+
+
+*Absence of nibrin protein (NBS1 gene), part of MRN complex involved in DNA double-strand break recognition and repair
+*Short stature, progressive microcephaly with loss of cognitive skills, premature ovarian failure in females, recurrent sinopulmonary infections, and an increased risk for cancer
+*Historically considered a variant of A-T, until separate genes demonstrated
+*70 individuals reported to-date
+*Cancer risk: 35% malignancy (25/70)
+**Lymphoma 90% (22/25)
+*Sensitivity to ionizing radiation

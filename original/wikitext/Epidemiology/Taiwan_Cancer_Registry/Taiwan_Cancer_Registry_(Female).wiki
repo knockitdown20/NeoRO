@@ -1,0 +1,14 @@
+'''Cancer Incidence (2016) by Taiwan Cancer Registry for Female Cancer:'''
+
+# Breast cancer
+# Colon cancer
+# Lung cancer
+# Thyroid cancer
+# Liver cancer
+# Endometrial cancer
+# Ovarian cancer
+# Cervical cancer
+# Skin cancer
+# Gastric cancer
+
+{{BookCat}}

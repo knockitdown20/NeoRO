@@ -1,0 +1,27 @@
+*[http://www.rtog.org/ RTOG Website]  
+*Wikibooks list of [[Radiation_Oncology/RTOG_Trials|RTOG trials]]
+
+{|border=1 width=100%
+|+'''Pancreatic Cancer: RTOG OPEN TRIALS''' 
+|''Number''||''Title''
+|-
+| &nbsp; || &nbsp;
+|}
+
+
+
+{|border=1 width=100%
+|+'''Pancreatic Cancer: RTOG CLOSED TRIALS'''
+|''Number''||''Title'' || ''Publication''
+|-
+|[https://silver1.phila.acr.org/Clinical_RTOG/RTOGSecureLink.html?file=\\Testsite\TestSite\members/protocols/0411/0411.pdf 04-11] <br>[http://clinicaltrials.gov/ct2/show/NCT00114179 Clinicaltrials.gov] || Phase II Study of Capecitabine, Bevacizumab, and Radiotherapy Followed By Maintenance Therapy Comprising Gemcitabine and Bevacizumab in Patients With Unresectable Locally Advanced Pancreatic Cancer || {{PMID|19636002}}
+|-
+|[https://silver1.phila.acr.org/Clinical_RTOG/RTOGSecureLink.html?file=\\Testsite\TestSite\members/protocols/0020/0020.pdf 00-20] <br>[http://clinicaltrials.gov/ct2/show/NCT00026104 Clinicaltrials.gov] || Combination Chemotherapy Plus Radiation Therapy With or Without Tipifarnib in Treating Patients With Locally Advanced Pancreatic Cancer || [http://www.asco.org/ASCOv2/Meetings/Abstracts?&vmview=abst_detail_view&confID=41&abstractID=43 ASCO GI 2006]
+|-
+|[http://rtog.org/members/protocols/98-12/pdf.html 98-12] <br>[http://clinicaltrials.gov/ct2/show/NCT00003591 Clinicaltrials.gov] || A Phase II Study of External Irradiation (50.4 Gy) and Weekly Paclitaxel (Taxol) for Non-Metastatic, Unresectable Pancreatic Cancer  || {{PMID|14758134}}
+|-
+|[[Radiation Oncology/RTOG Trials/9704|97-04]] <br>[http://rtog.org/members/protocols/97-04/97-04.pdf 97-04] <br>[http://clinicaltrials.gov/ct2/show/NCT00003216 Clinicaltrials.gov] || A Phase III Study of Pre and Post Chemoradiation 5-FU vs. Pre and Post Chemoradiation Gemcitabine for Postoperative Adjuvant Treatment of Resected Pancreatic Adenocarcinoma || {{PMID|18319412}} <br>More..
+|}
+
+
+{{BookCat}}

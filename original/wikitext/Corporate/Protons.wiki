@@ -1,0 +1,278 @@
+{{:Radiation_Oncology:TOC}}
+
+
+<big>'''Proton Therapy'''</big>
+
+
+*''Please see the [[Radiation_Oncology/Protons|Protons]] page for links to clinical information''
+
+
+==Associations==
+*[http://ptcog.web.psi.ch/ Particle Therapy Cooperative Group (PTCOG)]
+**"An organization for those interested in proton, light ion, and heavy charged particle radiotherapy"
+
+*[http://www.proton-therapy.org/ National Association for Proton Therapy (NAPT)]
+**U.S. based, independent, non-profit, public benefit corporation
+**Promotes the clinical benefits of proton beam radiation therapy for cancer patients and their families
+
+
+==Existing Proton Facilities==
+'''North America'''
+*Canada
+**[http://www.triumf.ca/welcome/proton_thrpy.html TRIUMF] - ocular diseases only
+*United States
+**[http://www.protons.com/ Loma Linda]
+**[http://www.massgeneral.org/cancer/about/providers/radiation/proton/index.asp Harvard University (Massachusetts General Hospital)]
+**[http://www.mpri.org/ Midwest Proton Radiotherapy Institute]
+**[http://www.mdanderson.org/care_centers/radiationonco/ptc/ MD Anderson Cancer Center]
+**[http://www.ucsf.edu/radonc/treatment_programs/proton_occular.html University of California San Francisco]/[http://media.cnl.ucdavis.edu/Crocker/WebSite/default.php University of California Davis] - ocular diseases only
+**[http://www.floridaproton.org/ University of Florida]
+**[http://procure.com/ok ProCure Oklahoma]
+**[http://www.pennmedicine.org/perelman/proton/ University of Pennsylvania]
+**[http://www.hamptonu.edu/proton-therapy-institute/ Hampton University, VA]
+**[http://procure.com/il CDH Proton Center ProCure, IL]
+
+
+'''Europe'''
+*Belgium
+**[http://web.archive.org/web/20050505144924/http://www.cyc.ucl.ac.be/Papers/hif/RD49_dec99.pdf Louvain]
+*France
+**[http://www.centreantoinelacassagne.org/cal/departement/radiotherapie/rt_f.htm Centre Antoine Lacassagne (Nice)]
+**[http://protontherapie.curie.info/en/ Institut Curie (Orsay)]
+*Germany
+**[http://www.hmi.de/pt/ Hahn-Meitner Institut (HMI/Charite)] - ocular diseases only
+**[http://www.rptc.de/en.html Rinecker PTC]
+**Heidelberg HIT
+*Italy
+**[http://www.lns.infn.it/CATANA/CATANA/ Catana] - ocular diseases only
+**[http://www.cnao.it/ CNAO]
+*Russia
+**[http://www.protontherapy.itep.ru/ Institute of Theoretical and Experimental Physics (ITEP, Moscow)]
+**[http://www.jinr.ru/ Joint Institute for Nuclear Research (JINR, Dubna)], [http://www.youtube.com/watch?v=r7UgEJajaZQ YouTube link]
+**[http://hepd.pnpi.spb.ru/hepd/activities/protontherapy.html Petersburg Nuclear Physics Institute (PNPI)]
+*Sweden
+**[http://www.tsl.uu.se/tsl_proton_broad.html Uppsala Universitet]
+*Switzerland
+**[http://p-therapie.web.psi.ch/e/ Paul Scherrer Institut (PSI)]
+*United Kingdom
+**[http://www.ccotrust.nhs.uk/about/intro.asp Clatterbridge Center for Oncology] - ocular diseases only
+
+
+'''Asia'''
+*China
+**[http://www.wanjiehospital.com/proton/about.htm Wanjie Proton Therapy Center]
+*Japan
+**[http://www.ncc.go.jp/en/ncce/about/hospital_e.html National Cancer Center Hospital East]
+**[http://www.hibmc.shingu.hyogo.jp/english/aisatu-e_top.htm Kobe University (Hyogo Medical Center)]
+**[http://www.nirs.go.jp/ENG/research/charged_particle/index.shtml National Institute of Radiological Sciences, Chiba]
+**[http://www.scchr.jp/ Shizuoka Cancer Center]
+**[http://www.pmrc.tsukuba.ac.jp/engindex.html University of Tsukuba]
+**[http://www.southerntohoku-proton.com/english/therapy.html Southern Tohoku Proton Therapy Cancer Center, Fukushima]
+**[http://www.werc.or.jp/english/reseadeve/activities/therapy/protontherapy/index.htm Wakasa Bay]
+*Korea
+**[http://ncc.re.kr/center_home/proton/index.jsp Korea National Cancer Center]
+
+
+'''Africa'''
+*South Africa
+**[http://www.nac.ac.za/public/default.htm IThemba LABS], South Africa
+
+
+'''Chronologic List Overview'''
+{| class="wikitable"
+! Facility !! Country !! Start !! Particle !! Comments
+|-
+| Lawrence Berkeley Laboratory || USA || 1955 || Proton, Heavy Ion
+|-
+| Svedberg Laboratory || Sweden || 1957 || Proton || New facility Uppsala, 1988
+|-
+| Harvard Cyclotron || USA || 1961 || Proton || New facility in 2001
+|-
+| JINR || Russia || 1964 || Proton || New facility 1989
+|-
+| ITEP || Russia || 1969 || Proton
+|-
+| PNPI || Russia || 1975 || Proton
+|-
+| Chiba || Japan || 1979 || Proton
+|-
+| Tsukuba || Japan || 1983 || Proton
+|-
+| PSI || Switzerland || 1984 || Proton
+|-
+| JINR || Russia || 1989 || Proton
+|-
+| Uppsala || Sweden || 1989 || Proton
+|-
+| Clatterbridge || UK || 1989 || Proton || ocular only
+|-
+| Loma Linda || USA || 1990 || Proton || first hospital-based
+|-
+| Nice || France || 1991 || Proton 
+|- 
+| Orsay || France || 1991 || Proton
+|-
+| LOuvain || Belgium || 1991 || Proton || low energy only
+|-
+| iTHEMBA || South Africa || 1993 || Proton
+|-
+| MPRI || USA || 1993 || Proton
+|-
+| UCSF / UC Davis || USA || 1994 || Proton || ocular only
+|-
+| Chiba || Japan || 1994 || Carbon || first ion 
+|-
+| TRIUMF || Canada || 1995 || Proton || ocular only
+|-
+| GSI || Germany || 1997 || Carbon
+|-
+| HMI || Germany || 1998 || Proton || ocular only
+|-
+| NCC || Japan || 1998 || Proton
+|-
+| Hyogo || Japan || 2001 || Proton, Carbon
+|-
+| Harvard || USA || 2001 || Proton || 
+|-
+| Catana || Italy || 2002 || Proton || ocular only
+|-
+| Shizuoka || Japan || 2002 || Proton
+|-
+| Wakasa || Japan || 2002 || Proton
+|-
+| Wanjie || China || 2004 || Proton
+|-
+| MD Anderson || USA || 2006 || Proton
+|-
+| University of Florida || USA || 2006 || Proton
+|-
+| Southern Tohoku PTC || Japan || 2008 || Proton
+|-
+| Rinecker PTC || Germany || 2009 || Proton
+|-
+| Oklahoma ProCure || USA || 2009 || Proton
+|-
+| Heidelberg HIT || Germany || 2009 || Proton/Carbon
+|-
+| University of Pennsylvania || USA || 2010 || Proton
+|-
+| [http://www.hamptonu.edu/proton-therapy-institute/ Hampton University] || USA || 2010 || Proton
+|-
+| [http://procure.com/il CDH ProCure Chicago] || USA || 2010 || Proton
+|-
+| [http://www.cnao.it/ CNAO] || Italy || 2011 || Proton/(Carbon)
+|}
+
+==Proposed Proton Facilities==
+'''United States'''
+*[http://www.niu.edu/protontherapy/ Northern Illinois University, IL]
+*ProCure
+**[http://procure.com/nj ProCure: CentraState Health, NJ] - IBA - target 2012
+**[http://procure.com/mi ProCure: Beaumont Hospital, MI] 
+**[http://procure.com/fl ProCure: Boca Raton, FL]
+**[http://procure.com/wa ProCure: Seattle Cancer Care Alliance: Seattle, WA]
+*American Shared Hospital Services
+**[http://www.ashs.com/pr11-8-06.htm American Shared Hospital Services: Tufts University, MA]
+**[http://www.allbusiness.com/services/business-services/3940775-1.html American Shared Hospital Services: MD Andersen Orlando, FL]
+**[http://www.tradingmarkets.com/.site/news/Stock%20News/1946947/ American Shared Hospital Services: Long Beach Memorial, CA]
+**[http://southflorida.bizjournals.com/sanfrancisco/stories/2009/02/09/daily78.html American Shared Hospital Services: San Francisco Bay area, CA]
+**[http://www.marketwatch.com/story/american-shared-hospital-services-and-kettering-medical-center-to-develop-proton-therapy-center-in-dayton-2010-05-13?reflink=MW_news_stmp American Shared Hospital Services: Kettering Medical Center, Dayton, OH]
+*[http://www.bizjournals.com/philadelphia/stories/2008/09/08/story5.html Lehigh Valley Hospital, PA]
+*[http://www.southfloridaprotoncenter.com/?pageid=1304 South Florida Proton Center, FL]
+*[http://www.browardhealth.org/body.cfm?id=3040 Broward Medical Center, FL]
+*[http://www.siteman.wustl.edu/internal.aspx?id=2844 Washington University, MO]
+*[http://jacksonville.bizjournals.com/jacksonville/stories/2010/02/01/story9.html First Coast Oncology, FL]
+*[http://www.detnews.com/article/20090924/BIZ/909240361/1001 McLaren Health Care, MI] - ProTom
+*[http://www.daytondailynews.com/news/dayton-news/cancer-treatment-center-to-complement-hospitals-373148.html Dayton, OH] - Optivus
+*[http://www.press-citizen.com/article/20100609/NEWS01/100609006/Regents-to-consider-Iowa-s-first-proton-beam-radiation-therapy-system University of Iowa, IA]
+*[http://www.google.com/hostednews/ap/article/ALeqM5iBX1Wpqo8PYxC9yAbhbBVQnutRFQD9GG5VJ80 Scripps Health, CA] - [http://www.dotmed.com/news/story/17060/ Varian]
+*[http://newstalkradiowhio.com/localnews/2010/08/wsu-pairs-with-californiabased.html Wright State University, OH]
+*[http://www.knoxnews.com/news/2010/sep/12/one-stop-health-care/ Knoxville, TN]
+*[http://www.oea.umaryland.edu/communications/news/?ViewStatus=FullArticle&articleDetail=10815 University of Maryland, MD]
+*[http://asunews.asu.edu/20101118_cancerfacility Mayo Clinics, MN and AZ]
+*[http://www.emorywheel.com/detail.php?n=29576 Emory University, GA]
+*[http://www.bizjournals.com/dallas/news/2011/05/13/protom-wins-proton-project.html Atlantic Health System, NJ] - ProTom
+*[http://www.star-telegram.com/2011/06/17/3161181/proton-therapy-facility-for-cancer.html Texas Oncology, Dallas, TX]
+*[http://www.wkhs.com/Cancer/Cancer-Treatment-Services/Proton-Therapy Willis-Knighton, Shreveport, LA (Summer 2014)]
+
+
+'''Europe'''
+*[http://www.medaustron.at/ MedAustron, Austria] - proton and carbon ion
+**[http://adsabs.harvard.edu/abs/2007NIMPB.258..134G Abstract 2007]
+*[http://www.uk-essen.de/wpe/ WPE Essen, Germany]
+*[http://www.ptc.cz/en/news/a347.htm Prague, Czech Republic]
+*[http://en.rian.ru/science/20100406/158454426.html Rozumberok, Slovakia]
+*[http://www.healthimaging.com/index.php?option=com_articles&view=portal&id=publication:10:article:23490:iba-supplies-new-proton-therapy-center-in-poland&division=hiit Krakow, Poland]
+*[http://www.prnewswire.co.uk/cgi/news/release?id=295981 Caen, France] - carbon ion
+*[http://www.healthimaging.com/index.php?option=com_articles&view=portal&id=publication:10:article:24563:iba-installs-proton-therapy-system-in-russia&division=hiit Dimitrovgrad, Russia]
+
+
+'''Middle East'''
+*[http://www.pressreleasenetwork.com/newsroom/news_view.phtml?news_id=3094 Qatar]
+
+
+'''Asia'''
+*[http://www.taipeitimes.com/News/taiwan/archives/2011/06/05/2003505025 National Taiwan University Hospital, Taiwan]
+*[http://www.taipeitimes.com/News/taiwan/archives/2011/06/05/2003505025 Linkou Chang Gung Hospital, Taiwan]
+*[http://www.medical.siemens.com/webapp/wcs/stores/servlet/CategoryDisplay~q_catalogId~e_-11~a_categoryId~e_1033671~a_catTree~e_100010,1008643,1033666,1033668,1033671~a_langId~e_-11~a_storeId~e_10001.htm Shanghai Proton and Heavy Ion Hospital]
+
+==Vendors==
+*[http://www.pi.hitachi.co.jp/rd-eng/product/industrial-sys/accelerator-sys/proton-therapy-sys/index.html Hitachi] and [http://www.hitachiprotonbeam.com/ Hitachi North America]
+**Proton facilities: Tsukuba, MD Anderson
+*[http://www.iba-worldwide.com/healthcare/radiotherapy/particle-therapy/index.php IBA]
+**Proton facilities: Massachusetts General Hospital, National Cancer Center Japan, National Cancer Center Korea, Wanjie Proton Therapy Center, Midwest Proton Radiotherapy Institute
+*[http://www.optivus.com/ Optivus Proton Therapy]
+**Proton facilities: Loma Linda
+*[http://www.varian.com/rsch/proton_therapy.html Varian Medical Systems] ([http://www.accel.de/_struktur/proton_ion_therapy_systems.htm ACCEL] subsidiary)
+**Proton facilities: Paul Scherrer Institute
+*[http://www.medical.siemens.com/webapp/wcs/stores/servlet/CategoryDisplay~q_catalogId~e_-11~a_categoryId~e_1011214~a_catTree~e_100010,1008643,1009404,1011214~a_langId~e_-11~a_storeId~e_10001.htm#pt Siemens AG]
+*[http://www.stillriversystems.com/ Still River Systems]
+*[http://www.protominternational.com/ ProTom International]
+*[http://www.tomotherapy.com/news/view/18092008_cpac_estro/ Compact Particle Acceleration Corporation & TomoTherapy]
+
+==Treatment Planning==
+*[http://www.permedics.com/ PerMedics Medical Systems] - Odyssey
+*[http://www.cms-euro.com/ Elekta via CMS software] - XiO and Focal
+
+==Patient Positioning==
+*'''Brindisi, Italy; 2010''' {{PMID|20465816}} -- "Patient positioning in the proton radiotherapy era." (Devicienti S, J Exp Clin Cancer Res. 2010 May 13;29(1):47. [Epub ahead of print])
+**Review of various robotic couch applications
+
+==Overview by Institution==
+*'''Heidelberg, Germany; 2010''' {{PMID|20831505}} -- "Heidelberg Ion Therapy Center (HIT): Initial clinical experience in the first 80 patients." (Combs SE, Acta Oncol. 2010 Oct;49(7):1132-40.)
+
+*'''CNAO Italy; 2009''' {{PMID|19579862}} -- "The National Center for Oncological Hadron Therapy: status of the project and future clinical use of the facility." (Orecchia R, Tumori. 2009 Mar-Apr;95(2):169-76.)
+**Overview of plans for the facility
+
+*'''Hyogo Japan; 2009''' {{PMID|19920379}} -- "[Current status and future of particle radiotherapy at the Hyogo Ion Beam Medical Center]" [Article in Japanese] (Murakami M, Gan To Kagaku Ryoho. 2009 Nov;36(11):1791-4.)
+**Overview. 2,639 patients treated with prostate, H&N, liver, lung and sarcomas (total 87%). Proton beam 2,122 (80%), carbon ion 517 (20%)
+
+*'''European ENLIGHT network''' 
+**'''2008''' {{PMID|18208851}} -- "COST-ENLIGHT strategic workshop on hadron (particle) therapy, CERN, Geneva, 3-4 May 2007." (Taylor RE, Br J Radiol. 2008 Mar;81(963):169-71. Epub 2008 Jan 21.)
+***Overview of meeting to review current status of hadron therapy in Europe
+**''' 2007''' {{PMID|17513898}} -- "European developments in radiotherapy with beams of large radiobiological effectiveness." (Amaldi U, J Radiat Res (Tokyo). 2007;48 Suppl A:A27-41.)
+***Overview of European experience, including development of facilities in Heidelberg (HIT) and Pavia (CNAO). Also review of Marburg, Wiener Neustadt, Lyon and Uppsala and the development of ENLIGHT network
+
+*'''Paul Scherrer Institut; 2007''' {{PMID|17878101}} -- "[Proton beam therapy: clinical indications and summary of the Swiss experience] - [Article in French]" (Weber DC, Bull Cancer. 2007 Sep 1;94(9):807-15.)
+
+*'''Harvard''' 
+**'''2007''' {{PMID|17668954}} -- "Clinical proton radiation therapy research at the Francis H. Burr Proton Therapy Center." (DeLaney TF, Technol Cancer Res Treat. 2007 Aug;6(4 Suppl):61-6.)
+***Review of MGH current clinical research goals
+**'''1980''' {{PMID|6245096}} -- "Clinical experience with proton beam radiation therapy." (Suit HD, J Can Assoc Radiol. 1980 Mar;31(1):35-9.)
+***Cannot yet assess efficacy, but results warrant further investigation
+
+*'''Loma Linda; 2007''' 
+**'''2007''' {{PMID|17668955}} -- "Development and operation of the Loma Linda University Medical Center proton facility." (Slater JD, Technol Cancer Res Treat. 2007 Aug;6(4 Suppl):67-72.)
+***Overview of a hospital-based center development
+**'''2006''' {{PMID|16551128}} -- "Clinical applications of proton radiation treatment at Loma Linda University: review of a fifteen-year experience." (Slater JD, Technol Cancer Res Treat. 2006 Apr;5(2):81-9.)
+***Review of 15 year experience using protons
+
+==Other Entities==
+*[http://www.gsi.de/portrait/Broschueren/ionenstrahlen_e.html GSI], Germany
+*[http://www.probeamoncology.com/ ProBeam Oncology], USA
+**Partnership between [http://www.mdanderson.org/care_centers/radiationonco/ptc/ MD Anderson Cancer Center], [http://www.smhgroup.com/master/index.html Sanders Morris Harris], and [http://www.stylesco.com/protontherapy.htm The Styles Company] to manage the Proton Therapy Center at MD Anderson
+*[http://www.protonbob.com/proton-treatment-homepage.asp Proton Brotherhood of the Balloon], USA
+*[http://www.procurecenters.com/ ProCure Treatment Centers], USA
+*[http://www.tera.it/ise.cgi?oid=204 TERA Foundation], Italy
+*[http://www.marketwatch.com/story/proton-therapy-global-management-formed-to-establish-global-network-of-centers-offering-proton-therapy-to-cancer-patients-2010-06-30-7010?reflink=MW_news_stmp Proton Therapy Global Management]
+*[http://www.sahglobal.com/our-projects/healthcare/proton-therapy/ SAH Global]

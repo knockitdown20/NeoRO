@@ -1,0 +1,55 @@
+{{Radiation Oncology:TOC}}
+
+*Also please see [[Radiation Oncology/Toxicity/Pelvis| Toxicity/Pelvis]]
+''See also:'' [[Radiation Oncology/IMRT/Pelvis]]
+
+
+==Bone marrow distribution==
+{{Radiation Oncology:TOC}}
+
+'''Distribution of Bone Marrow'''
+
+*'''1961:''' (London) - {{PMID|13726497}} &mdash; "The distribution of active bone marrow in the adult." Ellis RE et al.  Phys Med Biol. 1961 Jan;5:255-8.
+**By weighing cadaveric bones.
+{| class="wikitable" style="background-color:#FFFDD0;{{Text default color}};  text-align:left;"
+
+|-
+|'''Site''' || '''% Total red marrow'''
+|-
+|Pelvis <br><small>(made up of)</small>|| align=right| 40.0
+|-
+| <div STYLE="text-indent: 3em"> ''Pelvic bones'' </div> || align=center|''22.3''
+|- 
+| <div STYLE="text-indent: 3em"> ''Sacrum'' </div> || align=center|''13.9''
+|- 
+| <div STYLE="text-indent: 3em"> ''Femoral head/neck'' </div> || align=center|''3.8''
+|-
+|Thoracic spine || align=right|14.1
+|-
+|Lumbar spine || align=right|10.9
+|-
+|Head || align=right|13.1
+|-
+|Upper Limb Girdle <br><small>(made up of)</small> || align=right|8.3
+|- 
+| <div STYLE="text-indent: 3em"> ''Scapulae'' </div> || align=center|''4.8''
+|-
+| <div STYLE="text-indent: 3em"> ''Humeri'' </div> || align=center|''1.9''
+|-
+| <div STYLE="text-indent: 3em"> ''Clavicles'' </div> || align=center|''1.5''
+|-
+|Ribs || align=right|7.9
+|-
+|Cervical spine || align=right|3.4
+|-
+|Sternum || align=right|2.3
+|-
+|}
+
+
+==Cervical Cancer==
+*'''UC San Diego'''
+**'''2011''' {{PMID|20400238}} -- "Normal tissue complication probability modeling of acute hematologic toxicity in cervical cancer patients treated with chemoradiotherapy." (Rose BS, Int J Radiat Oncol Biol Phys. 2011 Mar 1;79(3):800-7. Epub 2010 Apr 17.)
+***Retrospective. 81 patients treated with concurrent chemo-RT for cervical cancer. DVHs of bone marrow in pelvic field evaluated
+***Outcome: V10 <95% and V20 <76% correlated with lower acute G3+ hematologic toxicity. V10 (25% vs 69%, SS) and V20 (22% vs 58%, SS)
+***Conclusion: Acute hematologic toxicity increases with increasing pelvic bone marrow volume irradiated

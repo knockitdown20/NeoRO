@@ -1,0 +1,28 @@
+{{Radiation Oncology:TOC}}
+
+*[http://www.rtog.org/ RTOG Website]  
+*Wikibooks list of [[Radiation_Oncology/RTOG_Trials|RTOG trials]]
+
+{|border=1 width=100%
+|+'''Anal Cancer: RTOG OPEN TRIALS''' 
+|''Number''||''Title''
+|-
+| &nbsp; || &nbsp;
+|}
+
+
+
+{|border=1 width=100%
+|+'''Anal Cancer: RTOG CLOSED TRIALS'''
+|''Number''||''Title'' || ''Publication''
+|-
+| [http://www.rtog.org/ClinicalTrials/ProtocolTable/StudyDetails.aspx?action=openFile&FileID=4641 05-29] || A Phase II Evaluation of Dose-Painted IMRT in Combination with 5-Fluorouracil and Mitomycin-C for Reduction of Acute Morbidity in Carcinoma of the Anal Canal || {{PMID|23154075}} 
+|-
+| [http://www.rtog.org/members/protocols/98-11/9811.pdf 98-11] || A Phase III Randomized Study of 5-Fluorouracil, Mitomycin, and Radiotherapy Versus 5-Fluorouracil, Cisplatin and Radiotherapy in Carcinoma of The Anal Canal || {{PMID|18430910}}
+|-
+| 92-08 || Phase II Dose Escalation in Chemoradiation for Anal Cancer || {{PMID|18472363}}
+|-
+| 87-04 || Role of Mitomycin in Combination with Fluorouracil and Radiotherapy, and of Salvage Chemoradiation in the Definitive Nonsurgical Treatment of Epidermoid Carcinoma of the Anal Canal || {{PMID|8823332}}
+|-
+| 83-14 || Definitive Irradiation and Chemotherapy for Radiosensitization in Management of Anal Carcinoma || {{PMID|2724350}} 
+|}

@@ -1,0 +1,21 @@
+<big>'''Reirradiation'''</big>
+
+==General==
+*'''Review (2000)''' {{PMID|11034632}} -- "Clinical experience with retreatment for palliation." (Morris DE, Semin Radiat Oncol. 2000 Jul;10(3):210-21.)
+
+*'''Review (2000)''' {{PMID|11034631}} -- "Tissue tolerance to reirradiation." (Nieder C, Semin Radiat Oncol. 2000 Jul;10(3):200-9.)
+
+*'''Review (1994)''' {{PMID|10717096}} -- "Retreatment Tolerance of Normal Tissues." (Stewart FA, Semin Radiat Oncol. 1994 Apr;4(2):103-111.)
+
+'''''Practice Patterns:'''''
+*'''2008, Canada''' {{PMID|18501531}} -- "Reirradiation after radical radiation therapy: a survey of patterns of practice among Canadian radiation oncologists." (Joseph KJ, Int J Radiat Oncol Biol Phys. 2008 Dec 1;72(5):1523-9.)
+
+==Abdominal Reirradiation==
+See page: [[Radiation Oncology/Reirradiation/Abdomen|Abdominal Reirradiation]]
+
+==Lung Reirradiation==
+See page: [[Radiation Oncology/Reirradiation/Lung|Lung Reirradiation]]
+
+==Pelvic Reirradiation==
+See page: [[Radiation Oncology/Reirradiation/Pelvis|Pelvic Reirradiation]]
+{{BookCat}}

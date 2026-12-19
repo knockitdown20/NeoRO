@@ -1,0 +1,29 @@
+* Acute Radiation Syndrome (ARS) (sometimes known as radiation toxicity or radiation sickness) is an acute illness caused by irradiation of the entire body (or most of the body) by a high dose of penetrating radiation in a very short period of time (usually a matter of minutes)
+* The major cause of this syndrome is depletion of immature parenchymal stem cells in specific tissues
+* Examples of people who suffered from ARS are the survivors of the Hiroshima and Nagasaki atomic bombs, the firefighters that first responded after the Chernobyl Nuclear Power Plant event in 1986, and some unintentional exposures to sterilization irradiators
+
+'''The three classic ARS Syndromes:'''
+
+# Bone marrow syndrome
+# Gastrointestinal (GI) syndrome
+# Cardiovascular (CV) / Central Nervous System (CNS) syndrome
+
+'''The four stages of ARS:'''
+
+# Prodromal stage (N-V-D stage)
+# Latent stage
+# Manifest illness stage
+# Recovery or death
+
+'''After consultation, begin the following (as indicated):'''
+
+# Supportive care in a clean environment (if available, the use of a burn unit may be quite effective)
+# Prevention and treatment of infections
+# Stimulation of hematopoiesis by use of growth factors
+# Stem cell transfusions or platelet transfusions (if platelet count is too low)
+# Psychological support
+# Careful observation for erythema (document locations), hair loss, skin injury, mucositis, parotitis, weight loss, or fever
+# Confirmation of initial dose estimate using chromosome aberration cytogenetic bioassay when possible (although resource intensive, this is the best method of dose assessment following acute exposures)
+# Consultation with experts in radiation accident management
+
+{{BookCat}}

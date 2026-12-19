@@ -1,0 +1,18 @@
+{{Radiation Oncology:TOC}}
+This page is for the toxicities of head & neck radiotherapy. In contrast to the supportive care page, which discusses the ''treatment'' of symptoms during RT, this page is for the pathogenesis and risk of developing symptoms.
+
+
+*[[Radiation_Oncology/Toxicity/General_H%26N|General Head & Neck]]
+*[[Radiation_Oncology/Toxicity/Lacrimal|Lacrimal gland]]
+*[[Radiation_Oncology/Toxicity/Mucositis|Mucositis]]
+*[[Radiation_Oncology/Toxicity/Parotid|Parotid gland]]
+*[[Radiation_Oncology/Toxicity/Pharyngeal_constrictors|Pharyngeal constrictors]]
+*[[Radiation_Oncology/Toxicity/Larynx|Larynx]]
+*[[Radiation_Oncology/Toxicity/Carotid_artery|Carotid artery]]
+*[[Radiation_Oncology/Toxicity/Osteoradionecrosis|Osteoradionecrosis]]
+*[[Radiation_Oncology/Toxicity/Inner_Ear | Inner Ear]]
+*[[Radiation_Oncology/Toxicity/Thyroid| Hypothyroidism]]
+*[[Radiation_Oncology/Toxicity/Brachial_Plexus | Brachial Plexus]]
+
+
+*[[Radiation_Oncology/HN-supportive_care|Head & Neck Supportive Care]]

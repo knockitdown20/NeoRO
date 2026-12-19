@@ -1,0 +1,22 @@
+<big>'''Pancreatic Cancer Official Guidelines'''</big>
+
+'''''Tumor Markers'''''
+*'''ASCO:''' Use of Tumor Markers in GI Malignancies
+**'''2006''' [http://jco.ascopubs.org/cgi/reprint/24/33/5313 Guideline link] {{PMID|17060676}} -- "ASCO 2006 update of recommendations for the use of tumor markers in gastrointestinal cancer." (Locker GY, J Clin Oncol. 2006 Nov 20;24(33):5313-27.)
+
+'''''Resectable and Borderline Resectable'''''
+*'''American Hepato-Pancreato-Biliary Association''' 
+**'''2009''' {{PMID|19390900}} [http://www.surgonc.org/uploadedFiles/Educational/Combined_Modality_Treatment_of_Resectable_and_Borderline_Resectable_Pancreas_Cancer_Expert_Consensus_Statement_2009.pdf PDF] -- "Combined modality treatment of resectable and borderline resectable pancreas cancer: expert consensus statement." (Abrams RA, Ann Surg Oncol. 2009 Jul;16(7):1751-6.)
+
+'''''Locally Advanced'''''
+*'''American-French Consensus''' (RTOG and GERCOR)
+**'''2012''' {{PMID|22768988}}  -- "Radiotherapy technical considerations in the management of locally advanced pancreatic cancer: American-French consensus recommendations." (Huguet F, Int J Radiat Oncol Biol Phys. 2012 Aug 1;83(5):1355-64.)
+
+'''''Contouring'''''
+*'''RTOG'''
+**'''2012''' {{PMID|22483737}} "Radiation therapy oncology group consensus panel guidelines for the delineation of the clinical target volume in the postoperative treatment of pancreatic head cancer." (Goodman KA, Int J Radiat Oncol Biol Phys 2012 Jul 1;83(3):901-8.)
+*'''American-French Consensus'''
+**See above at "Locally Advanced"
+
+
+{{BookCat}}

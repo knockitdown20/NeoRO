@@ -1,0 +1,44 @@
+{{:Radiation_Oncology:TOC}}
+
+
+<big>'''Germ Cell Tumors'''</big>
+
+
+===Overview===
+*Germ cells originate in the yolk sac endoderm
+*During embryonal development, they migrate around the hindgut to the urogenital ridge
+*Germ cell tumors arise either after normal migration (in testes or ovaries) or after abnormal migration in midline structures (e.g. CNS, mediastinum, retroperitoneum)
+*Degree of differentiation determines the histologic type
+**Suppressed differentiation: Germinoma (germinoma/seminoma/dysgerminoma)
+**Differentiation: Non-Germinomatous Germ Cell Tumors (NGGCT/NSGCT/Nondysgerminoma)
+***Embryonic differentiation: 
+****Embryonal Carcinoma
+****Teratoma: Mature or Immature
+***Extra-embryonic differentiation
+****Choriocarcinoma
+****Yolk Sac Tumor (Endodermal Sinus Tumor)
+***Mixed Germ Cell tumors
+*Germ cell tumors have the same morphologic and histologic appearance regardless of whether they originate in the gonads or in extra-gonadal sites
+*Serum half-life:
+**bHCG: 1-1.5 days
+**AFP: 5-7 days
+
+
+===Chapters===
+*[[Radiation_Oncology/Testis|Testicular Germ Cell Tumors]]
+**[[Radiation_Oncology/Testis/Seminoma|Seminoma]]
+**[[Radiation_Oncology/Testis/NSGCT|Non-Seminomatous Germ Cell Tumors]]
+*Ovarian GCTs
+**Dysgerminoma
+**Nondysgerminomas
+*[[Radiation Oncology/Peds/Germ cell|CNS Germ Cell Tumors]]
+**[[Radiation_Oncology/CNS/Germinoma|CNS Germinoma]]
+**CNS Nongerminomatous Germ Cell Tumors
+*[[Sacrococcygeal Germ Cell Tumors]]
+*Mediastinum
+**''See:'' [[Radiation Oncology/Germ cell/Extragonadal|Extragonadal germ cell tumors]]
+**Seminomas
+**Non-Seminomatous Germ Cell Tumors
+
+===Official Guidelines===
+*[[Radiation Oncology/Germ cell/Guidelines|Germ Cell Tumors: Official Guidelines]]

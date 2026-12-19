@@ -1,0 +1,8 @@
+{{{{BOOKTEMPLATE}}/TOC}}
+
+*IGRT is a step forward of IMRT in which various biological and anatomical imaging techniques are integrated into the radiation therapy process. The overall goal of IGRT is to target tumors more accurately while better sparing the normal tissues. The definition of target volume is undergoing a change on account of advancements in imaging modalities.
+
+*{{PMID|15606303}}
+*Magnetic Resonance-guided radiotherapy (MRgRT) ({{PMID|31167658}}): MRL systems overcome the limitations of conventional image-guided radiotherapy, especially in soft tissue, where target and organs at risk need accurate definition
+
+{{BookCat}}

@@ -1,0 +1,164 @@
+{{:Radiation_Oncology:TOC}}
+
+
+<big>'''Quantitative Analyses of Normal Tissue Effects in the Clinic (QUANTEC)'''</big>
+
+
+*'''2010''' [http://www.redjournal.org/issues?issue_key=S0360-3016%2810%29X0002-5 Red Journal Issue] or [http://www.sciencedirect.com/science?_ob=PublicationURL&_tockey=%23TOC%235070%232010%23999239996.8998%231717090%23FLA%23&_cdi=5070&_pubType=J&view=c&_auth=y&_acct=C000059598&_version=1&_urlVersion=0&_userid=10493362&md5=f4fda248051cbdf22fb51c3586e5f56e ScienceDirect]
+*'''2010''' {{PMID|20171502}} -- "Use of normal tissue complication probability models in the clinic." (Marks LB, Int J Radiat Oncol Biol Phys. 2010 Mar 1;76(3 Suppl):S10-9.)
+
+
+'''Conventional fractionated 3D-CRT'''
+{| border="1" 
+|-
+! Critical Structure !! align="center" | Volume !! width="70" | Dose/Volume !! width="70" |  Max Dose !! Toxicity Rate !! Toxicity Endpoint
+|-
+| Brain || &nbsp; || &nbsp; || align="center" | <60 Gy || align="center" | <3% || Symptomatic necrosis
+|-
+| Brain || &nbsp; || &nbsp; || align="center" | 72 Gy || align="center" | 5% || Symptomatic necrosis
+|-
+| Brain || &nbsp; || &nbsp; || align="center" | 90 Gy || align="center" | 10% || Symptomatic necrosis
+|-
+| Brain stem || &nbsp; || &nbsp; || align="center" | <54 Gy || align="center" | <5% || Neuropathy or necrosis
+|-
+| Brain stem || align="center" | D1-10 cc || align="center" | <= 59 Gy || align="center" | &nbsp; || align="center" | <5% || Neuropathy or necrosis
+|-
+| Brain stem || &nbsp; || &nbsp; || align="center" | <64 Gy || align="center" | <5% || Neuropathy or necrosis
+|-
+| Optic nerve/chiasm || &nbsp; || &nbsp; || align="center" | <55 Gy || align="center" | <3% || Optic neuropathy
+|-
+| Optic nerve/chiasm || &nbsp; || &nbsp; || align="center" | 55-60 Gy || align="center" | 3-7% || Optic neuropathy
+|-
+| Optic nerve/chiasm || &nbsp; || &nbsp; || align="center" | >60 Gy || align="center" | >7-20% || Optic neuropathy
+|-
+| Spinal cord || &nbsp; || &nbsp; || align="center" | 50 Gy || align="center" | 0.2% || Myelopathy
+|-
+| Spinal cord || &nbsp; || &nbsp; || align="center" | 60 Gy || align="center" | 6% || Myelopathy
+|-
+| Spinal cord || &nbsp; || &nbsp; || align="center" | 69 Gy || align="center" | 50% || Myelopathy
+|-
+| Cochlea || align="center" | Mean || align="center" | <=45 Gy || align="center" | &nbsp; || align="center" | <30% || Sensory-neural hearing loss
+|-
+| Parotid, bilateral || align="center" | Mean || align="center" | <=25 Gy || align="center" | &nbsp; || align="center" | <20% || Long-term salivary function <25% 
+|-
+| Parotid, bilateral || align="center" | Mean || align="center" | <=39 Gy || align="center" | &nbsp; || align="center" | <50% || Long-term salivary function <25%
+|-
+| Parotid, unilateral || align="center" | Mean || align="center" | <=20 Gy || align="center" | &nbsp; || align="center" | <20% || Long-term salivary function <25%
+|-
+| Pharyngeal constrictors || align="center" | Mean || align="center" | <=50 Gy || align="center" | &nbsp; || align="center" | <20% || Symptomatic dysphagia and aspiration
+|-
+| Larynx || &nbsp; || &nbsp; || align="center" | <66 Gy || align="center" | <20% || Vocal dysfunction
+|-
+| Larynx || align="center" | Mean || align="center" | <50 Gy || align="center" | &nbsp; || align="center" | <30% || Aspiration
+|-
+| Larynx || align="center" | Mean || align="center" | <44 Gy || align="center" | &nbsp; || align="center" | <20% || Edema
+|-
+| Larynx || align="center" | V50 || align="center" | <27% || align="center" | &nbsp; || align="center" | <20% || Edema
+|-
+| Lung || align="center" | V20 || align="center" | <=30% || align="center" | &nbsp; || align="center" | <20% || Symptomatic pneumonitis
+|-
+| Lung || align="center" | Mean || align="center" | 7 Gy || align="center" | &nbsp; || align="center" | 5% || Symptomatic pneumonitis
+|-
+| Lung || align="center" | Mean || align="center" | 13 Gy || align="center" | &nbsp; || align="center" | 10% || Symptomatic pneumonitis
+|-
+| Lung || align="center" | Mean || align="center" | 20 Gy || align="center" | &nbsp; || align="center" | 20% || Symptomatic pneumonitis
+|-
+| Lung || align="center" | Mean || align="center" | 24 Gy || align="center" | &nbsp; || align="center" | 30% || Symptomatic pneumonitis
+|-
+| Lung || align="center" | Mean || align="center" | 27 Gy || align="center" | &nbsp; || align="center" | 40% || Symptomatic pneumonitis
+|-
+| Esophagus || align="center" | Mean || align="center" | <34 Gy || align="center" | &nbsp; || align="center" | 5-20% || Grade 3+ esophagitis
+|-
+| Esophagus || align="center" | V35 || align="center" | <50% || align="center" | &nbsp; || align="center" | <30% || Grade 2+ esophagitis
+|-
+| Esophagus || align="center" | V50 || align="center" | <40% || align="center" | &nbsp; || align="center" | <30% || Grade 2+ esophagitis
+|-
+| Esophagus || align="center" | V70 || align="center" | <20% || align="center" | &nbsp; || align="center" | <30% || Grade 2+ esophagitis
+|-
+| Heart (Pericardium) || align="center" | Mean || align="center" | <26 Gy || align="center" | &nbsp; || align="center" | <15% || Pericarditis
+|-
+| Heart (Pericardium) || align="center" | V30 || align="center" | <46% || align="center" | &nbsp; || align="center" | <15% || Pericarditis
+|-
+| Heart || align="center" | V25 || align="center" | <10% || align="center" | &nbsp; || align="center" | <1% || Long term cardiac mortality
+|-
+| Liver || align="center" | Mean || align="center" | <30-32 Gy || align="center" | &nbsp; || align="center" | <5% || RILD (in normal liver function)
+|-
+| Liver || align="center" | Mean || align="center" | <42 Gy || align="center" | &nbsp; || align="center" | <50% || RILD (in normal liver function)
+|-
+| Liver || align="center" | Mean || align="center" | <28 Gy || align="center" | &nbsp; || align="center" | <5% || RILD (in Child-Pugh A or HCC)
+|-
+| Liver || align="center" | Mean || align="center" | <36 Gy || align="center" | &nbsp; || align="center" | <50% || RILD (in Child-Pugh A or HCC)
+|-
+| Kidney, bilateral || align="center" | Mean || align="center" | <15-18 Gy || align="center" | &nbsp; || align="center" | <5% || Clinical dysfunction
+|-
+| Kidney, bilateral || align="center" | Mean || align="center" | <28 Gy || align="center" | &nbsp; || align="center" | <50% || Clinical dysfunction
+|-
+| Kidney, bilateral || align="center" | V12 || align="center" | <55% || align="center" | &nbsp; || align="center" | <5% || Clinical dysfunction
+|-
+| Kidney, bilateral || align="center" | V20 || align="center" | <32% || align="center" | &nbsp; || align="center" | <5% || Clinical dysfunction
+|-
+| Kidney, bilateral || align="center" | V23 || align="center" | <30% || align="center" | &nbsp; || align="center" | <5% || Clinical dysfunction
+|-
+| Kidney, bilateral || align="center" | V28 || align="center" | <20% || align="center" | &nbsp; || align="center" | <5% || Clinical dysfunction
+|-
+| Stomach || align="center" | D100 || align="center" | <45 Gy || align="center" | &nbsp; || align="center" | <7% || Ulceration
+|-
+| Small bowel (individual loops) || align="center" | V15 || align="center" | <120 cc || align="center" | &nbsp; || align="center" | <10% || Grade 3+ toxicity
+|-
+| Small bowel (peritoneal cavity) || align="center" | V45 || align="center" | <195 cc || align="center" | &nbsp; || align="center" | <10% || Grade 3+ toxicity
+|-
+| Rectum || align="center" | V50 || align="center" | <50% || align="center" | &nbsp; || align="center" | <10% || Grade 3+ toxicity
+|-
+| Rectum || align="center" | V60 || align="center" | <35% || align="center" | &nbsp; || align="center" | <10% || Grade 3+ toxicity
+|-
+| Rectum || align="center" | V65 || align="center" | <25% || align="center" | &nbsp; || align="center" | <10% || Grade 3+ toxicity
+|-
+| Rectum || align="center" | V70 || align="center" | <20% || align="center" | &nbsp; || align="center" | <10% || Grade 3+ toxicity
+|-
+| Rectum || align="center" | V75 || align="center" | <15% || align="center" | &nbsp; || align="center" | <10% || Grade 3+ toxicity
+|-
+| Bladder (bladder cancer) || align="center" | &nbsp; || align="center" | &nbsp; || align="center" | <65 || align="center" | <6% || Grade 3+ toxicity 
+|-
+| Bladder (prostate cancer) || align="center" | V65 || align="center" | <50% || align="center" | &nbsp; || align="center" | &nbsp; || Grade 3+ toxicity 
+|-
+| Bladder (prostate cancer) || align="center" | V70 || align="center" | <35% || align="center" | &nbsp; || align="center" | &nbsp; || Grade 3+ toxicity 
+|-
+| Bladder (prostate cancer) || align="center" | V75 || align="center" | <25% || align="center" | &nbsp; || align="center" | &nbsp; || Grade 3+ toxicity 
+|-
+| Bladder (prostate cancer) || align="center" | V80 || align="center" | <15% || align="center" | &nbsp; || align="center" | &nbsp; || Grade 3+ toxicity 
+|-
+| Penile bulb || align="center" | Mean dose to 95% gland || align="center" | <50 Gy || align="center" | &nbsp; || align="center" | <35% || Severe erectile dysfunction
+|-
+| Penile bulb || align="center" | D90 || align="center" | <50 Gy || align="center" | &nbsp; || align="center" | <35% || Severe erectile dysfunction
+|-
+| Penile bulb || align="center" | D60-70 || align="center" | <70 Gy || align="center" | &nbsp; || align="center" | <55% || Severe erectile dysfunction
+|}
+
+
+Note:
+The “pericardium volume” was defined as a “rind” within the previously contoured heart volumes. The manually contoured heart volumes served as the outer border, and the inner border was automatically contoured 1 cm within these same contours using the planning. The heart pericardium contours on successive axial CT slices were meshed into a 3D structure ({{PMID|9422572}}).
+
+
+'''Stereotactic Radiosurgery (single fraction)'''
+{| border="1" 
+|-
+! Critical Structure !! align="center" | Volume !! width="70" | Dose/Volume !! width="70" |  Max Dose !! Toxicity Rate !! Toxicity Endpoint
+|-
+| Brain || align="center" | || align="center" | V12 <5-10 cc || align="center" | &nbsp; || align="center" | <20% || Symptomatic necrosis
+|-
+| Brain stem (acoustic tumors) || align="center" | &nbsp; || align="center" | &nbsp; || align="center" | <12.5 Gy || align="center" | <5% || Neuropathy or necrosis
+|-
+| Optic nerve/chiasm || &nbsp; || &nbsp; || align="center" | <12 Gy || align="center" | <10% || Optic neuropathy
+|-
+| Spinal cord (single-fx) || &nbsp; || &nbsp; || align="center" | 13 Gy || align="center" | 1% || Myelopathy
+|-
+| Spinal cord (hypo-fx) || &nbsp; || &nbsp; || align="center" | 20 Gy || align="center" | 1% || Myelopathy
+|-
+| Cochlea || align="center" | Prescription dose || align="center" | <=14 Gy || align="center" | &nbsp; || align="center" | <25% || Sensory-neural hearing loss
+|-
+| Liver/HCC (3 fractions) || align="center" | Mean || align="center" | <13 Gy || align="center" | &nbsp; || align="center" | <5% || RILD
+|-
+| Liver/Mets (3 fractions) || align="center" | Mean || align="center" | <15 Gy || align="center" | &nbsp; || align="center" | <5% || RILD
+|-
+| Liver (3 fractions) || align="center" | >700 cc || align="center" | <15 Gy || align="center" | &nbsp; || align="center" | <5% || RILD
+|}

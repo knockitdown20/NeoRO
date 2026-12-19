@@ -1,0 +1,18 @@
+{{:Radiation Oncology/Hodgkin/TOC}}
+<!-- Changes here should be reflected at Template:Radiation Oncology/Hodgkin/TOC -->
+{{:Radiation Oncology:Template Edit|Template:Radiation Oncology/Hodgkin/TOC|the Hodgkin's table of contents bar}}
+
+
+*[[Radiation_Oncology/Hodgkin/Guidelines|Official Guidelines]]
+*[[Radiation_Oncology/Hodgkin/Staging|Staging]]
+*[[Radiation Oncology/Hodgkin/Overview|Overview]]
+*Adult early stage
+**[[Radiation Oncology/Hodgkin/Lymphocyte predominant|Lymphocyte predominant]]
+**[[Radiation Oncology/Hodgkin/Early stage|Early stage general]]
+**[[Radiation_Oncology/Hodgkin/Early_stage_favorable|Early stage favorable]]
+*[[Radiation Oncology/Hodgkin/Advanced stage|Adult advanced stage]]
+*[[Radiation_Oncology/Pediatric_Hodgkin%27s|Pediatric]]
+*[[Radiation_Oncology/Hodgkin/Randomized|Randomized Evidence]]
+*[[Radiation_Oncology/Hodgkin/EORTC|EORTC HD Trials]] ("H" trials)
+*[[Radiation_Oncology/Hodgkin/German|German HD Trials]] ("HD" trials)
+*[[Radiation_Oncology/Hodgkin/Review|Review]]

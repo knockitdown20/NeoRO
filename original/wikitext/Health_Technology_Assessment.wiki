@@ -1,0 +1,13 @@
+{{:Radiation_Oncology:TOC}}
+
+
+<big>'''Health Technology Assessment'''</big>
+
+
+*Subpage: [[Radiation_Oncology/Cost-Effectiveness|Cost-Effectiveness]]
+*Subpage: [[Radiation_Oncology/Protons/Economics|Proton HTA]]
+
+
+*'''Wisconsin; 2008''' {{PMID|18237799}} -- "Randomized controlled trials in health technology assessment: overkill or overdue?" (Bentzen SM, Radiother Oncol. 2008 Feb;86(2):142-7. Epub 2008 Jan 30.)
+
+*'''Mt Vernon Hospital; 2004''' (UK) {{PMID|14751499}} -- "High-tech in radiation oncology: should there be a ceiling?" (Bentzen SM, Int J Radiat Oncol Biol Phys. 2004 Feb 1;58(2):320-30.)

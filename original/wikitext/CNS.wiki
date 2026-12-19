@@ -1,0 +1,224 @@
+{{:Radiation_Oncology:TOC}}
+
+
+==Clinical Sections==
+[[Radiation Oncology/CNS/Introduction|Introduction]]
+
+
+Adult:
+*[[Radiation_Oncology/CNS/Glioma|Glioma]]
+*[[Radiation Oncology/CNS/Meningioma|Meningioma]]
+*[[Radiation Oncology/Primary CNS Lymphoma|Primary CNS Lymphoma]]
+*[[Radiation_Oncology/CNS/Pineal|Pineal Gland Tumors]]
+*[[Radiation Oncology/Palliation/Brain Metastases|Metastatic to brain]]
+*[[Radiation Oncology/CNS/CSF involvement|CSF involvement]]
+*[[Radiation_Oncology/Spine|Spine]]
+*[[Radiation_Oncology/CNS/Cerebral Cavernous Malformation|Cerebral cavernous malformation]]
+*[[Radiation Oncology/CNS/Miscellaneous CNS|Miscellaneous CNS Tumors]]
+
+
+[[Radiation_Oncology/Peds/Brain_tumors|Pediatric]]:
+*[[Radiation Oncology/Craniopharyngioma|Craniopharyngioma]]
+*Glioma:
+**[[Radiation_Oncology/Optic_Pathway_Glioma|Optic Pathway Glioma]]
+**[[Radiation_Oncology/Brainstem_Glioma|Brainstem Glioma]]
+**[[Radiation Oncology/Pilocytic Astrocytoma|Pilocytic Astrocytoma]]
+*[[Radiation_Oncology/CNS/Germinoma|Germinoma]]
+*[[Radiation Oncology/CNS/Ependymoma|Ependymoma]]
+*[[Radiation Oncology/CNS/Choroid_Plexus|Choroid Plexus Tumor]]
+*[[Radiation Oncology/Medulloblastoma|Medulloblastoma]]
+*[[Radiation Oncology/Peds/CNS PNET|CNS PNET]]
+*[[Radiation_Oncology/CNS/Pineal|Pineal Gland tumors]]
+*[[Radiation_Oncology/Peds/ATRT|Atypical Teratoid Rhabdoid Tumor (AT/RT)]]
+*[[Radiation_Oncology/Retinoblastoma|Retinoblastoma]]
+
+
+Benign:
+*[[Radiation Oncology/CNS/Acoustic neuroma|Acoustic Neuroma (Vestibular Schwannoma)]]
+*[[Radiation_Oncology/CNS/Pituitary_adenoma|Pituitary Adenoma]]
+*[[Radiation Oncology/CNS/Trigeminal neuralgia|Trigeminal Neuralgia]]
+*[[Radiation_Oncology/CNS/Sphenopalatine_neuralgia|Sphenopalatine Neuralgia]]
+*[[Radiation_Oncology/CNS/Cluster_Headaches|Chronic Cluster Headaches]]
+*[[Radiation Oncology/CNS/Arteriovenous malformation|Arteriovenous Malformation (AVM)]]
+*[[Radiation Oncology/CNS/Cavernous malformation|Cavernous Malformation]]
+*[[Hypothalamic Harmatoma|Hypothalamic Hamartoma]]
+*[[Radiation_Oncology/Paraganglioma#Glomus_Jugulare|Glomus Jugulare (Paraganglioma)]]
+*[[Radiation_Oncology/Epilepsy|Epilepsy]]
+*[[Radiation_Oncology/CNS/Cancer_pain|Cancer pain]]
+
+
+See also:
+*[[Radiation Oncology/Sarcoma/Hemangiopericytoma|Hemangiopericytoma]]
+
+
+[[Radiation_Oncology/CNS/Protons|Proton therapy]]
+
+CNS Toxicity:
+*[[Radiation Oncology/Toxicity/Brain|Brain toxicity]]
+*[[Radiation Oncology/Toxicity/Brainstem|Brainstem toxicity]]
+
+[[Radiation Oncology/CNS/RTOG Brain|RTOG Brain Trials]]
+
+==2007 WHO Classification==
+'''Neuroepithelial Tumors'''
+*'''Astrocytic Tumors'''
+**[[Radiation_Oncology/Pilocytic_Astrocytoma|Pilocytic astrocytoma]] 9421/1
+***Pilomyxoid astrocytoma 9425/3
+**Subependymal giant cell astrocytoma 9384/1
+**Pleomorphic xanthoastrocytoma 9424/3
+**[[Radiation_Oncology/CNS/Low_grade_glioma|Diffuse astrocytoma]] 9400/3
+***Fibrillary astrocytoma 9420/3
+***Protoplasmic astrocytoma 9410/3
+***Gemistocytic astrocytoma 9411/3
+**[[Radiation_Oncology/CNS/High_grade_glioma|Anaplastic astrocytoma]] 9401/3
+**[[Radiation_Oncology/CNS/High_grade_glioma|Glioblastoma]] 9440/3
+***Giant cell glioblastoma 9441/3
+***Gliosarcoma 9442/3
+**Gliomatosis cerebri 9381/3
+
+*'''Oligodendroglial tumours'''
+**[[Radiation_Oncology/CNS/Low_grade_glioma|Oligodendroglioma]] 9450/3
+**[[Radiation_Oncology/CNS/High_grade_glioma|Anaplastic oligodendroglioma]] 9451/3
+
+*'''Oligoastrocytic tumours'''
+**[[Radiation_Oncology/CNS/Low_grade_glioma|Oligoastrocytoma]] 9382/3
+**[[Radiation_Oncology/CNS/High_grade_glioma|Anaplastic oligoastrocytoma]] 9382/3
+
+*'''Ependymal tumours'''
+**[[Radiation_Oncology/CNS/Ependymoma|Subependymoma]] (WHO Grade 1) 9383/1
+**[[Radiation_Oncology/CNS/Ependymoma|Myxopapillary ependymoma]] (WHO Grade 1) 9394/1
+**[[Radiation_Oncology/CNS/Ependymoma|Ependymoma]] (WHO Grade 2) 9391/3
+***Cellular 9391/3
+***Papillary 9393/3
+***Clear cell 9391/3
+***Tanycytic 9391/3
+**[[Radiation_Oncology/CNS/Ependymoma|Anaplastic ependymoma]] (WHO Grade 3) 9392/3
+
+*'''Choroid plexus tumours'''
+**[[Radiation Oncology/CNS/Choroid_Plexus|Choroid plexus papilloma]] 9390/0
+**Atypical choroid plexus papilloma 9390/1*
+**[[Radiation Oncology/CNS/Choroid_Plexus|Choroid plexus carcinoma]] 9390/3
+
+*'''Other neuroepithelial tumours'''
+**Astroblastoma 9430/3
+**Chordoid glioma of the third ventricle 9444/1
+**Angiocentric glioma 9431/1*
+
+*'''Neuronal and mixed neuronal-glial tumours'''
+**Dysplastic gangliocytoma of cerebellum (Lhermitte-Duclos) 9493/0
+**Desmoplastic infantile astrocytoma/ganglioglioma 9412/1
+**Dysembryoplastic neuroepithelial tumour 9413/0
+**Gangliocytoma 9492/0
+**Ganglioglioma 9505/1
+**Anaplastic ganglioglioma 9505/3
+**Papillary glioneuronal tumor 9509/1*
+**Rosette-forming glioneuronal tumour of the fourth ventricle 9509/1*
+**Central neurocytoma 9506/1
+**Extraventricular neurocytoma 9506/1*
+**Cerebellar liponeurocytoma 9506/1*
+**Paraganglioma of the filum terminale 8680/1
+
+
+'''Tumours of the pineal region'''
+**[[Radiation_Oncology/CNS/Pineal|Pineocytoma]] 9361/1
+**[[Radiation_Oncology/CNS/Pineal|Pineal parenchymal tumour of intermediate differentiation]] 9362/3
+**[[Radiation_Oncology/CNS/Pineal|Pineoblastoma]] 9362/3
+**[[Radiation_Oncology/CNS/Pineal|Papillary tumour of the pineal region]] 9395/3*
+
+
+'''Embryonal tumours'''
+*[[Radiation_Oncology/Medulloblastoma|Medulloblastoma]] 9470/3
+**Desmoplastic/nodular medulloblastoma 9471/3
+**Medulloblastoma with extensive nodularity 9471/3*
+**Anaplastic medulloblastoma 9474/3*
+**Large cell medulloblastoma 9474/3
+*[[Radiation_Oncology/Peds/CNS_PNET|CNS primitive neuroectodermal tumours (PNETs)]]
+**CNS PNET, NOS 9473/3
+**CNS neuroblastoma 9500/3
+**CNS ganglioneuroblastoma 9490/3
+**Medulloepithelioma 9501/3
+**Ependymoblastoma 9392/3
+*[[Radiation_Oncology/Peds/ATRT|Atypical teratoid / rhabdoid tumour]] 9508/3
+
+
+'''Tumors of the Cranial and Paraspinal Nerves'''
+*Schwannoma (Neurilemoma, neurinoma) 9560/0
+**Cellular 9560/0
+**Plexiform 9560/0
+**Melanotic 9560/0
+*Neurofibroma 9540/0
+**Plexiform 9550/0
+*Perineurioma 9571/0
+**Intraneural perineurioma 9571/0
+**Soft tissue perineurioma 9571/0
+*Malignant peripheral nerve sheath tumour (MPNST) 9540/3
+**Epithelioid 9540/3
+**MPNST with divergent mesenchymal and / or epithelial differentiation 9540/3
+**Melanotic 9540/3
+
+
+'''Tumors of the Meninges'''
+*'''Tumours of meningothelial cells'''
+**[[Radiation_Oncology/CNS/Meningioma|Meningioma]] 9530/0
+
+*'''Mesenchymal tumours'''
+**Lipoma 8850/0
+**Angiolipoma 8861/0
+**Hibernoma 8880/0
+**Liposarcoma (intracranial) 8850/3
+**Solitary fibrous tumour 8815/0
+**Fibrosarcoma 8810/3
+**Malignant fibrous histiocytoma 8830/3
+**Leiomyoma 8890/0
+**Leiomyosarcoma 8890/3
+**Rhabdomyoma 8900/0
+**Rhabdomyosarcoma 8900/3
+**Chondroma 9220/0
+**[[Radiation_Oncology/Sarcoma/Chondrosarcoma|Chondrosarcoma]] 9220/3
+**Osteoma 9180/0
+**Osteosarcoma 9180/3
+**Osteochondroma 9210/0
+**Haemangioma 9120/0
+**Epithelioid haemangioendothelioma 9133/1
+**Haemangiopericytoma 9150/1
+**Angiosarcoma 9120/3
+**Kaposi sarcoma 9140/3
+
+*'''Primary melanocytic lesions'''
+**Diffuse melanocytosis 8728/0
+**Melanocytoma 8728/1
+**Malignant melanoma 8720/3
+**Meningeal melanomatosis 8728/3
+
+*'''Other neoplasms related to the meninges'''
+**Haemangioblastoma 9161/1
+
+
+'''Lymphomas and Hematopoietic Neoplasms'''
+*Malignant lymphomas 9590/3
+*Plasmacytoma 9731/3
+*Granulocytic sarcoma 9930/3
+
+
+'''Germ Cell Tumors'''
+*[[Radiation_Oncology/CNS/Germinoma|Germinoma]] 9064/3
+*[[Radiation_Oncology/CNS/NGGCT|Embryonal carcinoma]] 9070/3
+*[[Radiation_Oncology/CNS/NGGCT|Yolk sac tumour]] 9071/3
+*[[Radiation_Oncology/CNS/NGGCT|Choriocarcinoma]] 9100/3
+*[[Radiation_Oncology/CNS/NGGCT|Teratoma]] 9080/1
+**Mature 9080/0
+**Immature 9080/3
+**Teratoma with malignant transformation 9084/3
+*[[Radiation_Oncology/CNS/NGGCT|Mixed germ cell tumours]] 9085/3
+
+
+'''Tumors of the Sellar Region'''
+*[[Radiation_Oncology/Craniopharyngioma|Craniopharyngioma]] 9350/1
+**Adamantinomatous 9351/1
+**Papillary 9352/1
+*Granular cell tumour 9582/0
+*Pituicytoma 9432/1*
+*Spindle cell oncocytoma of the adenohypophysis 8291/0*
+
+
+'''[[Radiation_Oncology/Palliation/Brain_Metastases|Metastatic Tumors]]'''

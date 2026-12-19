@@ -1,0 +1,42 @@
+==Geriatric Oncology==
+*Arya Amini et al. Radiation Therapy in Older Adults With Cancer: A Critical Modality in Geriatric Oncology. J Clin Oncol. 2022 Jun 1;40(16):1806-1811. ([[PMID: 35417248]])
+*Falk Roeder et al. Geriatric Radiation Oncology: What We Know and What Can We Do Better? Clin Interv Aging. 2023 May 4;18:689-711. ([[PMID: 37168037]])
+==Transfusion Medicine==
+* [[/Transfusion-Associated Graft-versus-Host Disease/|Transfusion-associated graft-versus-host disease (TA-GvHD)]]
+
+==Regenerative Medicine==
+*[[Stem Cell Therapy]]
+*[[Organ Transplantation]]
+*[[Anti-Aging Medicine]]
+
+==Natural Medicine==
+*[[Energy Medicine]]
+*[[Quantum Medicine]]
+*[[Orthomolecular Medicine]]
+
+==Traditional Medicine==
+'''<big>Traditional alternative medicine may include:</big>'''
+*[[Acupuncture]]
+*[[Ayurveda]]
+*[[Homeopathy]]
+*[[Naturopathy]]
+*[[Chinese or Oriental medicine]]
+
+==Telemedicine==
+*Gary D Lewis et al. Adv Radiat Oncol. 2020. Long-Term Institutional Experience With Telemedicine Services for Radiation Oncology: A Potential Model for Long-Term Utilization ([[PMID: 32391444]])
+
+==Health Informatics==
+*[[DICOM-RT]]
+*[[Artificial Intelligence in Medicine]]
+
+==Precision Medicine==
+*[[Next Generation Sequencing]]
+*Michael Baumann et al. Nat Rev Cancer. 2016 Apr. Radiation oncology in the era of precision medicine ([[PMID: 27009394]])
+
+==Translational Medicine==
+*C N Coleman et al. Int J Radiat Oncol Biol Phys. 2001. Translational research in radiation oncology ([[PMID: 11172972]])
+
+==Evidence-based Medicine==
+*S M Bentzen. Radiother Oncol. 1998 Jan. Towards evidence based radiation oncology: improving the design, analysis, and reporting of clinical outcome studies in radiotherapy ([[PMID: 9488121]])
+
+{{BookCat}}

@@ -1,0 +1,12 @@
+<big>'''Pelvic Reirradiation'''</big>
+
+==General==
+*'''Review (2009)''': [http://scielo.isciii.es/pdf/onco/v29n10/04.pdf PDF] [http://scielo.isciii.es/scielo.php?pid=S0378-48352006001000004&script=sci_arttext Link to journal] -- "The usefulness of reirradiation in the treatment of pelvic recurrence of rectal and gynaecological tumours" (Martinez FJ, Oncología (Barc.) v.29 n.10 Madrid dic. 2006)
+
+==Rectal cancer==
+See [[Radiation Oncology/Rectum/RT Salvage | Reirradiation for rectal cancer]]
+
+==Gynecologic cancer==
+*'''1987''' {{PMID|3570061}} -- "Radical reirradiation for recurrent or second primary carcinoma of the female reproductive tract." (Russell AH, Gynecol Oncol. 1987 Jun;27(2):226-32.)
+**25 pts. 14 pts (56%) were cancer free with follow-up of 10 to 61 mos. 7 of these 14 (50%) had major complications.
+{{BookCat}}

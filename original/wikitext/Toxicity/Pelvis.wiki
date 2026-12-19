@@ -1,0 +1,17 @@
+== Pelvic Organ Toxicity ==
+
+This page contains papers dealing with pelvic radiotherapy toxicity in general.
+<p>Please also see more specific topics:</p>
+*[[Radiation Oncology/Toxicity/Rectum | Rectum]]
+*[[Radiation Oncology/Toxicity/Bladder | Bladder]]
+*[[Radiation Oncology/Toxicity/Small bowel | Small bowel]]
+*[[Radiation Oncology/Toxicity/Erectile dysfunction | Erectile dysfunction]]
+*[[Radiation Oncology/Toxicity/Fertility | Fertility]] - [[Radiation Oncology/Toxicity/Ovary | Ovary]], [[Radiation Oncology/Toxicity/Testis | Testis]]
+*[[Radiation Oncology/Toxicity/Bone | Bone (Femoral heads)]]
+*[[Radiation Oncology/Toxicity/Bone marrow | Bone marrow]]
+
+==Reviews==
+*'''2009''' {{PMID|19765845}} -- "Dose-volume effects for normal tissues in external radiotherapy: pelvis." (Fiorino C, Radiother Oncol. 2009 Nov;93(2):153-67.)
+**Literature review: Rectum, Bladder, Bowel, Sexual function (erectile dysfunction, fertility, ovary, testis), Femoral heads (and pelvic bones), Bone marrow.
+
+{{BookCat}}

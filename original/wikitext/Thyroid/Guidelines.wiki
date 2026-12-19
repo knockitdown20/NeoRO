@@ -1,0 +1,48 @@
+<big>'''Thyroid Official Guidelines'''</big>
+
+'''''Thyroid Nodules:'''''
+*'''Society of Radiologists in Ultrasound''': Management of thyroid nodules detected at US
+**'''2005''' {{PMID|16304103}} [http://radiology.rsna.org/content/237/3/794.long Full text] "Management of thyroid nodules detected at US: Society of Radiologists in Ultrasound consensus conference statement."
+
+*'''AACE/AME''' (American Association of Clinical Endocrinologists and Associazione Medici Endocrinologi): diagnosis and management of thyroid nodules
+**'''2006''' [http://www.aace.com/pub/guidelines/ Website] [http://web.archive.org/web/20051230182714/http://www.aace.com/pub/pdf/guidelines/thyroid_nodules.pdf PDF] "American Association of Clinical Endocrinologists and Associazione Medici Endocrinologi medical guidelines for clinical practice for the diagnosis and management of thyroid nodules."
+
+*'''ATA''' (American Thyroid Association) [http://www.thyroid.org/professionals/index.html Website] [http://www.thyroidguidelines.net/ Guidelines index] -- thyroid nodules and differentiated thyroid cancer
+**'''2015''' {{PMID|26462967}} [http://online.liebertpub.com/doi/pdf/10.1089/thy.2015.0020 PDF] "2015 American Thyroid Association Management Guidelines for Adult Patients with Thyroid Nodules and Differentiated Thyroid Cancer."
+**'''2009''' {{PMID|19860577}} [http://web.archive.org/web/20100331221507/http://www.thyroid.org/professionals/publications/documents/ATA_Guidelines_DTC_2009.pdf PDF] "Revised American Thyroid Association management guidelines for patients with thyroid nodules and differentiated thyroid cancer."
+**'''2006''' {{PMID|16420177}} [http://web.archive.org/web/20060925075023/http://www.thyroid.org/professionals/publications/documents/Guidelinesthy2006.pdf PDF] "Management Guidelines for Patients with Thyroid Nodules and Differentiated Thyroid Cancer"
+**'''1996''' {{PMID|8885814}} "Treatment guidelines for patients with thyroid nodules and well-differentiated thyroid cancer."
+
+
+<br>
+'''''Thyroid Cancer:'''''
+*'''ATA''' (American Thyroid Association) [http://www.thyroid.org/professionals/index.html Website]
+**thyroid nodules and differentiated thyroid cancer
+***'''2015''' {{PMID|26462967}} [http://online.liebertpub.com/doi/pdf/10.1089/thy.2015.0020 PDF] "2015 American Thyroid Association Management Guidelines for Adult Patients with Thyroid Nodules and Differentiated Thyroid Cancer."
+***'''2009''' {{PMID|19860577}} [http://web.archive.org/web/20100331221507/http://www.thyroid.org/professionals/publications/documents/ATA_Guidelines_DTC_2009.pdf PDF] "Revised American Thyroid Association management guidelines for patients with thyroid nodules and differentiated thyroid cancer."
+***'''2006''' {{PMID|16420177}} [http://web.archive.org/web/20060925075023/http://www.thyroid.org/professionals/publications/documents/Guidelinesthy2006.pdf PDF] "Management Guidelines for Patients with Thyroid Nodules and Differentiated Thyroid Cancer"
+***'''1996''' {{PMID|8885814}} "Treatment guidelines for patients with thyroid nodules and well-differentiated thyroid cancer."
+**neck dissection
+***'''2009''' {{PMID|19860578}} [http://web.archive.org/web/20120306004151/http://www.thyroid.org/professionals/publications/documents/Consensus_Statement_Neck_Dissection_2009.pdf PDF] "Consensus statement on the terminology and classification of central neck dissection for thyroid cancer"
+
+*'''AACE/AAES''' (American Association of Clinical Endocrinologists, American College of Endocrinology) [https://www.aace.com/pub/guidelines/ Website]
+**'''2001''' {{PMID|11430305}} [https://www.aace.com/sites/default/files/thyroid_carcinoma.pdf PDF] "AACE/AAES medical/surgical guidelines for clinical practice: management of thyroid carcinoma. American Association of Clinical Endocrinologists. American College of Endocrinology."
+
+*'''British Thyroid Association''' [http://www.british-thyroid-association.org/Guidelines/ Website]
+**'''2007''' [http://www.british-thyroid-association.org/news/Docs/Thyroid_cancer_guidelines_2007.pdf] "Guidelines for the management of thyroid cancer (2nd edition)"
+
+*'''European Thyroid Association''' 
+**'''2006''' {{PMID|16728537}} [http://eje-online.org/content/154/6/787.long Full text] "European consensus for the management of patients with differentiated thyroid carcinoma of the follicular epithelium."
+
+<br>
+'''''Radioiodine Therapy:'''''
+*'''ATA''' (American Thyroid Association) [http://www.thyroid.org/professionals/index.html Website]
+**'''2011''' [http://thyroidguidelines.net/sites/thyroidguidelines.net/files/file/thy.2010.0403.pdf PDF] "Radiation Safety in the Treatment of Patients with Thyroid Diseases by Radioiodine 131I: Practice Recommendations of the American Thyroid Association"
+*'''EANM''' (European Association of Nuclear Medicine)
+**'''2008''' {{PMID|18670773}} [http://www.isotopterapi.se/Rekom/gl_radio_ther_259_883.pdf PDF] "Guidelines for radioiodine therapy of differentiated thyroid cancer."
+
+<br>
+'''''Medullary Thyroid Cancer:'''''
+*'''ATA''' (American Thyroid Association)
+**'''2009''' {{PMID|19469690}} [http://web.archive.org/web/20100331221715/http://www.thyroid.org/professionals/publications/documents/MTC_Guidelines.pdf PDF] "Medullary Thyroid Cancer: Management Guidelines of the American Thyroid Association"
+{{BookCat}}

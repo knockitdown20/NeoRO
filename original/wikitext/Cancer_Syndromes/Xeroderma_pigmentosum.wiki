@@ -1,0 +1,19 @@
+{{Radiation_Oncology:TOC}}
+
+
+<big>'''Xeroderma Pigmentosum'''</big>
+
+
+*[http://www.ncbi.nlm.nih.gov/bookshelf/br.fcgi?book=gene&part=xp Gene Review entry]
+*[[w:Xeroderma_pigmentosum|Wikipedia entry]]
+*[[Radiation_Oncology/Radiobiology/DNA_Repair|DNA Repair chapter]]
+
+
+*Defect in nucleotide excision repair (NER) pathway
+*Compromised ability to repair UV damage
+*Multiple skin malignancies at a young age; most common causes of death are melanoma and skin squamous cell carcinoma
+*Autosomal recessive
+
+
+
+*'''Brighton, UK; 2008''' {{PMID|18079351}} -- "Minimal ionizing radiation sensitivity in a large cohort of xeroderma pigmentosum fibroblasts." (Arlett CF, Br J Radiol. 2008 Jan;81(961):51-8.)

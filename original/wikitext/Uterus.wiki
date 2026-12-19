@@ -1,0 +1,16 @@
+{{Radiation Oncology:TOC}}
+
+<!-- This page is made obsolete by the [[Radiation Oncology/GYN]] directory structure, but will preserve this page for now-->
+*[[Radiation_Oncology/Endometrium|Endometrial carcinoma]] (contains more subchapters than shown below)
+**[[Radiation_Oncology/Endometrium/Staging|Staging]]
+**[[Radiation_Oncology/Endometrium/Overview|Overview]]
+**[[Radiation_Oncology/Endometrium/Early_Stage|Early Stage]]
+**[[Radiation_Oncology/Endometrium/Locally_Advanced_Stage|Locally Advanced Stage]]
+**[[Radiation_Oncology/Endometrium/Brachytherapy|Brachytherapy]]
+**[[Radiation Oncology/Endometrium/Recurrence|Recurrence]]
+
+
+*[[Radiation Oncology/Uterine Sarcoma|Uterine Sarcomas]]
+**[[Radiation Oncology/Uterine Sarcoma/Staging|Staging]]
+**[[Radiation Oncology/Uterine Sarcoma/Overview|Overview]]
+**[[Radiation_Oncology/Uterine Sarcoma/Leiomyosarcoma|Uterine leiomyosarcoma]]

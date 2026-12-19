@@ -1,0 +1,15 @@
+* Radiochemistry is the chemistry of radioactive materials, where radioactive isotopes of elements are used to study the properties and chemical reactions of non-radioactive isotopes (often within radiochemistry the absence of radioactivity leads to a substance being described as being inactive as the isotopes are stable
+* Radiochemistry includes the study of both natural and man-made radioisotopes
+* Verena Pichler et al. J Nucl Med. 2018 Sep. An Overview of PET Radiochemistry, Part 1: The Covalent Labels 18 F, 11 C, and 13 N ([[PMID: 30042159]])
+==Radioactive Equilibrium==
+*[[/Transient Equilibrium|Transient Equilibrium]]
+*[[/Secular Equilibrium|Secular Equilibrium]]
+==Radioactive Series==
+*[[/Thorium Series (4n Series)|Thorium Series]]
+*[[/Neptunium Series (4n+1 Series)|Neptunium Series]]
+*[[/Uranium Series (4n+2 Series)|Uranium Series]]
+*[[/Actiuranium Series (4n+3 Series)|Actiuranium Series]]
+==Industrial Applications==
+*Albert Zeller et al. Chimia (Aarau). 2020. Radiochemical Applications in Industry - A Journey through Time with RC Tritec ([[PMID: 33357297]])
+
+{{BookCat}}

@@ -1,0 +1,29 @@
+{{Radiation Oncology:TOC}}
+
+
+<big>'''Cancer Syndromes'''</big>
+
+*[[Radiation_Oncology/Cancer_Syndromes/Syndromes_You_Should_Know|Syndromes You Should Know]]
+*[[Radiation_Oncology/Cancer_Syndromes/Ataxia-Telangiectasia|Ataxia-Telangiectasia]]
+*[[Radiation_Oncology/Cancer_Syndromes/Ataxia-Telangiectasia-Like_Disorder|Ataxia-Telangiectasia-Like Disorder (ATLD)]]
+*[[Radiation_Oncology/Cancer_Syndromes/Nijmegen_Breakage_Syndrome|Nijmegen Breakage Syndrome (NBS)]]
+*[[Radiation_Oncology/Cancer_Syndromes/Nijmegen_Breakage_Syndrome-Like_Disorder|Nijmegen Breakage Syndrome-Like Disorder (NBSLD)]]
+*[[Radiation_Oncology/Cancer_Syndromes/Bloom_Syndrome|Bloom Syndrome]]
+*[[Radiation_Oncology/Cancer_Syndromes/Fanconi_Anemia|Fanconi Anemia]]
+*[[Radiation_Oncology/Cancer_Syndromes/Xeroderma_pigmentosum|Xeroderma pigmentosum]]
+*[[Radiation_Oncology/Cancer_Syndromes/Cockayne_Syndrome|Cockayne Syndrome]]
+*[[Radiation_Oncology/Cancer_Syndromes/HNPCC|Hereditary Non-Polyposis Colorectal Cancer (HNPCC) / Lynch Syndrome]]
+*[[Radiation_Oncology/Cancer_Syndromes/FAP|Familial adenomatous polyposis (FAP) / Gardner Syndrome]]
+*[[Radiation_Oncology/Cancer_Syndromes/NBCCS|Nevoid Basal Cell Carcinoma Syndrome (NBCCS) / Gorlin Syndrome]]
+*[[Radiation_Oncology/Cancer_Syndromes/PTEN|PTEN Hamartoma Tumor Syndrome (PHTS)]]
+*[[Radiation_Oncology/Cancer_Syndromes/PTEN|Cowden syndrome (part of PHTS)]]
+*[[Radiation_Oncology/Cancer_Syndromes/Li-Fraumeni|Li-Fraumeni Syndrome]]
+*[[Radiation_Oncology/Cancer_Syndromes/VHL|Von Hippel-Lindau Disease]]
+*[[Radiation_Oncology/Cancer_Syndromes/NF1|Neurofibromatosis Type 1 (NF-1)]]
+*[[Radiation_Oncology/Cancer_Syndromes/Wiskott-Aldrich|Wiskott-Aldrich Syndrome]]
+
+*'''MD Anderson; 2009''' {{PMID|19616740}} -- "Clinical radiation sensitivity with DNA repair disorders: an overview." (Pollard JM, Int J Radiat Oncol Biol Phys. 2009 Aug 1;74(5):1323-31.)
+
+===Paraneoplastic Syndromes===
+*[[Syndrome of Inappropriate Antidiuretic Hormone]]
+*[[Myasthenia Gravis]]

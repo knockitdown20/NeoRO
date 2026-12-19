@@ -1,0 +1,40 @@
+{{:Radiation_Oncology:TOC}}
+
+
+<big>'''Facial Nerve Toxicity'''</big>
+
+
+
+==Grading==
+'''House-Brackmann Scale'''
+{| class="wikitable"
+! Grade !! Definition
+|-
+| '''I''' || Normal symmetrical function in all areas
+|-
+| '''II'''
+| Slight weakness noticeable only on close inspection<br>
+Complete eye closure with minimal effort<br>
+Slight asymmetry of smile with maximal effort<br>
+Synkinesis barely noticeable, contracture, or spasm absent
+|-
+| '''III'''
+|Obvious weakness, but not disfiguring<br>
+May not be able to lift eyebrow<br>
+Complete eye closure and strong but asymmetrical mouth movement with maximal effort<br>
+Obvious, but not disfiguring synkinesis, mass movement or spasm
+|-
+| '''IV'''
+|Obvious disfiguring weakness<br>
+Inability to lift brow<br>
+Incomplete eye closure and asymmetry of mouth with maximal effort<br>
+Severe synkinesis, mass movement, spasm<br>
+|-
+| '''V'''
+|Motion barely perceptible<br>
+Incomplete eye closure, slight movement corner mouth<br>
+Synkinesis, contracture, and spasm usually absent<br>
+|-
+| '''VI''' 
+| No movement, loss of tone, no synkinesis, contracture, or spasm
+|}

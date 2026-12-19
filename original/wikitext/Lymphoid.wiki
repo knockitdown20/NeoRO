@@ -1,0 +1,138 @@
+{{Radiation Oncology:TOC}}
+
+
+<big>'''Hematologic Malignancies'''</big>
+==Chapter Links==
+'''''Indications'''''
+*[[Radiation Oncology/Hodgkin|Hodgkin lymphoma]]
+*[[Radiation Oncology/NHL|Non-Hodgkin lymphoma]]
+*[[Radiation_Oncology/Primary_CNS_Lymphoma|Primary CNS lymphoma]]
+*[[Radiation_Oncology/NHL/Cutaneous|Cutaneous lymphomas]]
+*[[Radiation Oncology/Leukemia|Leukemia]]
+**[[Radiation Oncology/Chloroma|Chloroma (Granulocytic sarcoma)]]
+*[[Radiation Oncology/Multiple myeloma|Multiple myeloma and plasmacytoma]]
+*[[Radiation_Oncology/Waldenstroms|Waldenstroms macroglobulinemia]]
+*[[Radiation_Oncology/Histiocytosis|Langerhans' Cell Histiocytosis]]
+
+'''''Technique'''''
+*[[Radiation_Oncology/Spleen|Spleen Irradiation]]
+*[[Radiation_Oncology/TBI|Total Body Irradiation]]
+*[[Radiation Oncology/Miscellaneous lymphoid|Miscellaneous]]
+
+==Conceptual Simplified Classification==
+===Lymphoid Disorders===
+*[[Radiation_Oncology/Leukemia/ALL|Acute lymphocytic leukemia (ALL)]]
+*Chronic lymphoproliferative disorders
+**[[Radiation_Oncology/Hodgkin|Hodgkin's disease (HD)]]
+**[[Radiation_Oncology/NHL|Non-Hodgkin's lymphoma (NHL)]]
+**[[Radiation Oncology/Multiple myeloma|Multiple Myeloma]]
+**[[Radiation_Oncology/NHL/CLL-SLL|Chronic lymphoid leukemias (CLL)]]
+ 
+===Myeloid Disorders===
+*Acute myeloid leukemia (AML)
+*Chronic myeloid disorders
+**Myeloproliferative disease (MPD)
+***Chronic myelogenous leukemia (CML)
+***Polycythemia vera
+***Essential thrombocythemia
+**Myelodysplastic/myeloproliferative diseases
+**Myelodysplastic syndromes (MDS)
+
+
+==WHO classification==
+===Myeloid Neoplasms===
+*Acute myeloid leukemia (AML)
+*Acute biphenotypic leukemias
+*Myeloproliferative disease
+**Chronic myelogenous leukemia (CML)
+**Chronic neutrophilic leukemia
+**Chronic eosinophilic leukemia/hypereosinophilic syndrome
+**Chronic idiopathic myelofibrosis
+**Polycythemia vera
+**Essential thrombocythemia
+**Myeloproliferative disease, unclassifiable
+*Myelodysplastic/myeloproliferative diseases
+**Chronic myelomonocytic leukemia
+**Atypical chronic myelogenous leukemia
+**Juvenile myelomonocytic leukemia
+*Myelodysplastic syndromes (MDS)
+**Refractory anemia
+**With ringed sideroblasts
+**Without ringed sideroblasts
+**Refractory cytopenia
+**Refractory anemia
+**5q- (5q deletion) syndrome
+**Myelodysplastic syndrome, unclassifiable
+
+===Lymphoid: B-cell neoplasms===
+*'''Precursor B-cell neoplasms'''
+**[[Radiation_Oncology/NHL/Lymphoblastic|Precursor B-lymphoblastic leukemia/lymphoma]]
+**Precursor B-cell acute lymphoblastic leukemia
+*'''Mature (peripheral) B-cell neoplasms'''
+**B-cell chronic lymphocytic leukemia / small lymphocytic lymphoma
+**B-cell prolymphocytic leukemia
+**Lymphoplasmacytic lymphoma
+**Splenic marginal zone B-cell lymphoma
+**Hairy cell leukemia
+**[[Radiation_Oncology/Multiple_myeloma|Plasma cell myeloma/plasmacytoma]]
+**[[Radiation_Oncology/NHL/MALT|Extranodal marginal zone B-cell lymphoma of MALT type]]
+**[[Radiation_Oncology/NHL/Nodal_marginal_zone|Nodal marginal zone B-cell lymphoma]]
+**[[Radiation_Oncology/NHL/Follicular|Follicular lymphoma]]
+**[[Radiation_Oncology/NHL/Mantle_cell_lymphoma|Mantle cell lymphoma]]
+**[[Radiation_Oncology/NHL/DLBCL|Diffuse large B-cell lymphoma]]
+**[[Radiation_Oncology/NHL/Burkitt_lymphoma|Burkitt lymphoma]] / Burkitt cell leukemia
+
+===Lymphoid: T-cell and NK-cell neoplasms===
+*'''Precursor T-cell neoplasm'''
+**[[Radiation_Oncology/NHL/Lymphoblastic|Precursor T-lymphoblastic lymphoma/leukemia]]
+**Precursor T-cell acute lymphoblastic leukemia
+*'''Mature (peripheral) T/NK-cell neoplasms'''
+**T-cell prolymphocytic leukemia
+**T-cell granular lymphocytic leukemia
+**Aggressive NK-cell leukemia
+**Adult T-cell lymphoma/leukemia (HTLV1+)
+**[[Radiation_Oncology/NHL/NK_T_cell_lymphoma|Extranodal NK/T-cell lymphoma, nasal type]]
+**Enteropathy-type T-cell lymphoma
+**Hepatosplenic gamma-delta T-cell lymphoma
+**Subcutaneous panniculitis-like T-cell lymphoma
+**[[Radiation_Oncology/Mycosis_fungoides|Mycosis fungoides / Sezary syndrome]]
+**[[Radiation_Oncology/NHL/Anaplastic_large_cell|Anaplastic large cell lymphoma, T/null cell, primary cutaneous type]]
+**[[Radiation_Oncology/NHL/Anaplastic_large_cell|Anaplastic large cell lymphoma, T/null ell, primary systemic type]]
+**Peripheral T-cell lymphoma, not otherwise characterized
+**Angioimmunoblastic T-cell lymphoma
+
+===Lymphoid: Hodgkin Lymphoma===
+*Nodular lymphocyte-predominant Hodgkin lymphoma
+*Classical Hodgkin lymphoma
+**Nodular sclerosis Hodgkin lymphoma (grades 1 and 2)
+**Lymphocyte-rich classical Hodgkin lymphoma
+**Mixed cellularity Hodgkin lymphoma
+**Lymphocyte depletion Hodgkin lymphoma
+
+===Lymphoid: Posttransplant Lymphoproliferative Disorders===
+*Early lesions
+**Reactive plasmacytic hyperplasia
+**Infectious mononucleosis-like
+*PTLD polymorphic
+**Polyclonal (rare)
+**Monoclonal
+*PTLD monomorphic (classify according to lymphoma classification)
+**B-cell lymphomas
+**T-cell lymphomas
+*Other types (rare)
+
+===Mast Cell Disorders===
+*Cutaneous mastocytosis
+*Systemic mast cell disease (+/- skin involvement)
+*Systemic mast cell disease with associated hematologic disorder (+/- skin involvement)
+*Mast cell leukemia/sarcoma
+
+===Histiocytic and Dendritic Cell Neoplasms===
+*Macrophage/Histiocytic neoplasm
+**Histiocytic sarcoma
+*Dendritic-cell neoplasms
+**[[Radiation_Oncology/Histiocytosis|Langerhans cell histiocytosis]]
+**Langerhans cell sarcoma
+**Interdigitating dendritic cell sarcoma/tumor
+**Follicular dendritic cell sarcoma/tumor
+**Dendritic cell sarcoma, not otherwise specified

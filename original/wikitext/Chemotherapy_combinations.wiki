@@ -1,0 +1,386 @@
+{{Radiation Oncology:TOC}}
+
+'''This page is for listing chemotherapy combinations, e.g. CHOP.'''
+:''Note: pages may link directly to a particular chemo combination''
+<!-- Editor's note: This page supports HTML anchors for linking directly to a particular chemo combination
+ Each chemo combination should use <div id="name"> and each linking page should use the # notation within the wiki link
+ e.g. [[Radiation Oncology/Chemotherapy combinations#CHOP|CHOP]] will show a link to CHOP and link directly to CHOP's entry 
+ on this page -->
+
+
+
+*<span id="ABVD">'''ABVD''' - Hodgkin's Disease</span>
+**adriamycin (doxorubicin)
+**bleomycin
+**vinblastine
+**dacarbazine
+
+*<span id="ABVE-PC">'''ABVE-PC / DBVE-PC''' - pediatric HD</span>
+**adriamycin (doxorubicin)
+**bleomycin
+**vincristine
+**etoposide
+**prednisone
+**cyclophosphamide
+
+*<span id="ACVBP">'''ACVBP'''</span>
+**adriamycin (doxorubicin)
+**cyclophosphamide
+**vindesine
+**bleomycin
+**prednisone
+
+*<span id="AMF">'''AMF''' - pancreas</span>
+**adriamycin (doxorubicin)
+**mitomycin C
+**fluorouracil (5-FU)
+
+*<span id="AVPC">'''AVPC''' - pediatric HL</span>
+**adriamycin (doxorubicin)
+**vincristine
+**prednisone
+**cyclophosphamide
+
+*<span id="BEACOPP">'''BEACOPP''' - Hodgkin's</span>
+**bleomycin
+**etoposide
+**adriamycin (doxorubicin)
+**cyclophosphamide
+**oncovin (vincristine)
+**procarbazine
+**prednisone
+
+*<span id="BEAM">'''BEAM''' - Myeloma</span>
+**BCNU (carmustine)
+**etoposide
+**ara-C
+**melphalan
+
+*<span id="BEC">'''BEC''' - H&N</span>
+**bleomycin
+**epirubicin
+**cisplatinum
+
+*<span id="BEP">'''BEP''' - Germ cell tumors, testicular</span>
+**bleomycin
+**etoposide
+**cisplatin
+
+*<span id="CEPP">'''CEPP'''</span>
+**cyclophosphamide
+**etoposide
+**procarbazine
+**prednisone
+
+*<span id="CEOP">'''CEOP'''</span>
+**cyclophosphamide
+**etoposide
+**oncovin (vincristine)
+**prednisone
+
+*<span id="CHOP">'''CHOP''' (CHOP-14 is given over 2 weeks, CHOP-21 is given over 3 weeks)</span>
+**cyclophosphamide
+**hydroxydaunomycin (doxorubicin)
+**oncovin (vincristine)
+**prednisone
+
+*<span id="CNOP">'''CNOP'''</span>
+**cyclophosphamide
+**mitoxantrone
+**oncovin (vincristine)
+**prednisone
+
+*<span id="CODOX-M">'''CODOX-M''' - Burkitt's lymphoma</span>
+**cyclophosphamide
+**oncovin (vincristine)
+**doxorubicin
+**methotrexate
+
+*<span id="CVP">'''CVP''' - lymphoma</span>
+**cyclophosphamide
+**vincristine
+**prednisone
+
+*<span id="DBVE">'''DBVE''' - pediatric HL</span>
+**Doxorubicin 
+**Bleomycin 
+**Vincristine 
+**Etoposide 
+
+*<span id="DBVE-PC">'''DBVE-PC / ABVE-PC''' - pediatric HL</span>
+**Doxorubicin 
+**Bleomycin 
+**Vincristine 
+**Etoposide 
+**Prednisone 
+**Cyclophosphamide 
+
+*<span id="DECA">'''DECA'''</span>
+**dexamethasone
+**etoposide
+**cytarabine
+
+*<span id="EAP">'''EAP''' - gastric</span>
+**etoposide
+**adriamycin
+**cisplatin
+
+*<span id="ECF">'''ECF''' - gastric</span>
+**epirubicin
+**cisplatin
+**5-FU
+
+*<span id="ELFE">'''ELFE''' - gastric</span>
+**epirubicin
+**leucovorin
+**5-FU
+**etoposide
+
+*<span id="EP">'''EP''' - Germ cell tumors, testicular</span>
+**etoposide
+**cisplatin
+
+*<span id="EPOCH">'''EPOCH''' - lymphoma</span>
+**etoposide
+**prednisone
+**vincristine ("Oncovin")
+**cyclophosphamide
+**doxorubicin ("H")
+
+*<span id="ESHAP">'''ESHAP'''</span>
+**etoposide
+**solu-medrol(Methylprednisolone)
+**high-dose Ara-C
+**cisplatinum
+
+*<span id="FAM">'''FAM''' - gastric</span>
+**5-FU/leucovorin
+**adriamycin
+**mitomycin C
+
+*<span id="FAMTX">'''FAMTX''' - gastric</span>
+**5-FU/leucovorin
+**adriamycin
+**methotrexate
+
+*<span id="FCR">'''FCR''' - lymphoma</span>
+**fludarabine
+**cyclophosphamide
+**rituximab
+
+*<span id="FEMTX">'''FEMTX''' - gastric</span>
+**5-FU/leucovorin
+**epirubicin
+**methotrexate
+
+*<span id="FOLFIRI">'''FOLFIRI'''</span>
+**FOL – folinic acid (leucovorin)
+**F – fluorouracil (5-FU)
+**IRI – irinotecan (Camptosar)
+
+*<span id="FOLFOX">'''FOLFOX'''</span>
+**FOL– Folinic acid (leucovorin) - sometimes called FA   
+**F – Fluorouracil 5FU   
+**OX – oxaliplatin
+
+*<span id="FR">'''FR''' - lymphoma</span>
+**fludarabine
+**rituximab
+
+*<span id="Hyper-CVAD">'''Hyper-CVAD''' - intensified CHOP + more</span>
+**Course A:
+***cyclophosphamide
+***vincristine
+***doxorubicin
+***decadron
+**Course B:
+***methotrexate
+***leucovorin
+***cytarabine
+
+*<span id="ICE">'''ICE'''</span>
+**ifosfamide
+**carboplatin
+**etoposide
+
+*<span id="IVAC">'''IVAC''' - Burkitt's lymphoma</span>
+**ifosfamide
+**VP-16 (etoposide)
+**ara-C (cytarabine)
+**mesna
+
+*<span id="MACOP-B">'''MACOP-B''' - NHL</span>
+**methotrexate
+**adriamycin (doxorubicin)
+**cyclophosphamide
+**oncovin (vincristine)
+**prednisone
+**bleomycin
+
+*<span id="MBVP">'''MBVP''' - PCNSL</span>
+**methotrexate (MTX)
+**carmustine (BCNU)
+**teniposide (Vumon)
+**methylprednisolone
+
+*<span id="MCF">'''MCF''' - Gastric</span>
+**mitomycin
+**cisplatin
+**5-FU
+
+*<span id="MCV">'''MCV''' - Bladder</span>
+**methotrexate (MTX) - days 1,15,22; 30 mg/m2
+**cisplatin - days 2-4; 25 mg/m2
+**vinblastine - days 2,15,22; 3 mg/m2
+**Cycle: every 28 days
+**Ref: RTOG 97-06
+
+*<span id="MOF">'''MOF''' - Colorectal</span>
+**semustine (Methyl-CCNU)
+**vincristine (Oncovin)
+**5-FU
+**Ref: NSABP R-01
+
+*<span id="MOPP">'''MOPP''' - pediatric HD</span>
+**mechlorethamine
+**oncovin (vincristine)
+**procarbazine
+**prednisone 
+
+*<span id="MPV">'''MPV''' - multiple myeloma</span>
+**melphalan
+**prednisone
+**velcade
+
+*<span id="PCR">'''PCR''' - lymphoma</span>
+**pentostatin
+**cyclophosphamide
+**rituximab
+
+*<span id="PCV">'''PCV''' - glioma</span>
+**procarbazine - oral 75 mg/m2
+**lomustine (CCNU) - oral 130 mg/m2
+**vincristine - IV 1.4 mg/m2
+**Cycle: CCNU on day 1, P qd days 8-21, V days 8 and 29. Repeat every 6 weeks. 
+
+*<span id="PELF">'''PELF''' - gastric</span>
+**cisplatin
+**epirubicin
+**leucovorin
+**5-FU
+
+*<span id="Pro-MACE-MOPP">'''Pro-MACE-MOPP'''</span>
+**prednisolone
+**methotrexate with leucovorin rescue
+**adriamycin (doxorubicin)
+**cyclophosphamide
+**etoposide
+**mechlorethamine (nitrogen mustard)
+**oncovin (vincristine)
+**procarbazine
+
+*<span id="R-CHOP">'''R-CHOP'''</span>
+**rituxan
+**cyclophosphamide
+**hydroxydaunomycin (doxorubicin)
+**oncovin (vincristine)
+**prednisone
+
+*<span id="R-ICE">'''R-ICE'''</span>
+**Rituximab 
+**ifosfamide
+**carboplatin
+**etoposide
+
+*<span id="R-MPV">'''R-MPV''' -- PCNSL</span>
+**Rituximab
+**methotrexate
+**procarbazine
+**vincristine 
+
+*<span id="Stanford 5"><span id="Stanford V">'''Stanford 5 (accelerated MOPP/ABVE)''' - Hodgkin's Disease</span></span>
+**bleomycin
+**doxorubicin
+**etoposide
+**mechlorethamine
+**prednisone
+**vinblastine
+**vincristine 
+
+*<span id="TCH">'''TCH''' - breast cancer</span>
+**Taxotere
+**Carboplatin
+**Herceptin
+
+*<span id="TPDCV">'''TPDCV''' - pediatric low grade glioma</span>
+**6-thioguanine
+**procarbazine
+**dibromodulcitol
+**CCNU
+**vincristine
+
+*<span id="VAD">'''VAD'''</span>
+**Vincristine
+**Adriamycin (doxorubicin)
+**Dexamethasone
+
+*<span id="VACOP-B">'''VACOP-B'''</span>
+**VP-16 (etoposide)
+**adriamycin (doxorubicin)
+**cyclophosphamide
+**oncovin (vincristine)
+**prednisone
+**bleomycin
+
+*<span id="VAMP">'''VAMP''' - pediatric HD</span>
+**Vinblastine
+**Adriamycin (doxorubicin)
+**Methotrexate
+**Prednisone 
+
+*<span id="VCA">'''VCA''' - H&N</span>
+**vincristine
+**cyclophosphamide
+**adriamycin
+
+*<span id="VBM">'''VBM'''</span>
+**'''V=vinblastine''' - Hodgkin's
+***vinblastine
+***bleomycin
+***methotrexate
+**'''V=vincristine''' - H&N
+***vincristine
+***bleomycin
+***methotrexate
+
+*<span id="VBP">'''VBP''' - GYN</span>
+**vincristine
+**bleomycin
+**cisplatin
+
+*<span id="VMV-VAC">'''VMV-VAC''' - SCLC</span>
+**vincristine
+**methotrexate
+**VP-16 (etoposide)
+**doxorubicin
+**cyclophosphamide
+
+*<span id="XELOX">'''XELOX'''</span>
+**Xeloda (capecitabine) 
+**Oxaliplatin (Eloxatin) 
+
+
+''need to add full info:''
+*<span id="VAMP/COP">VAMP/COP</span>
+*<span id="MOPP/ABVD">MOPP/ABVD</span>
+*<span id="MOPP-ABV"><span id="MOPP/ABV">MOPP/ABV</span></span>
+*<span id="CHOD/BVAM">CHOD/BVAM</span>
+*<span id="EBVP">EBVP</span>
+*<span id="COPP">COPP  (and COPP/ABVD)</span>
+*<span id="ABV">ABV</span>
+*<span id="AVD">AVD</span>
+*<span id="AV">AV</span>
+*<span id="EVE">EVE</span>
+
+
+[http://www.chemocare.com/bio/list_by_acronym.asp?acronym=CHOP Chemocare.com Acronym list]

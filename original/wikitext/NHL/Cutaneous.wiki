@@ -1,0 +1,52 @@
+{{:Radiation Oncology/NHL:TOC}}
+
+
+<big>'''Cutaneous Lymphoma'''</big>
+
+
+*[[Radiation_Oncology/Mycosis_fungoides|Mycosis fungoides]]
+*[[Sezary syndrome]]
+*[[Radiation_Oncology/NHL/Anaplastic_large_cell|Cutaneous anaplastic large cell lymphoma]]
+*[[Radiation_Oncology/NHL/Cutaneous_B-cell_lymphoma|Cutaneous B-cell lymphoma]]
+
+
+*'''Liao et al. 2010 ({{PMID|20586627}})''' Clinicopathologic analysis of cutaneous lymphoma in taiwan: a high frequency of extranodal natural killer/t-cell lymphoma, nasal type, with an extremely poor prognosis (Arch Pathol Lab Med. 2010 Jul.): (1) A total of 56 patients with cutaneous lymphomas were retrospectively collected and were reclassified according to the 2005 World Health Organization and the European Organization for Research and Treatment of Cancer and the 2008 World Health Organization classifications (2) Thirty-one (55%) tumors were primary cutaneous lymphomas, and twenty-five (45%) tumors were secondary or concurrent cutaneous lymphomas (3) Among primary cutaneous lymphomas, 23 cases (74%) were T-cell or natural killer-cell lymphomas, and 8 cases (26%) were B-cell lymphomas (extranodal natural killer/T-cell lymphoma, nasal type, and primary cutaneous peripheral T-cell lymphoma, unspecified) '''Conclusion:''' Compared with the Western countries, there was a higher frequency of extranodal natural killer/T-cell lymphoma, nasal type, and a lower frequency of mycosis fungoides in Taiwan.
+*
+*
+*
+*
+*'''WHO; 2008''' {{PMID|15692063}} -- "WHO-EORTC classification for cutaneous lymphomas." (Willemze R, Blood. 2005 May 15;105(10):3768-85.)
+**Classification system for primary cutaneous lymphomas
+
+
+{| class="wikitable"
+!Histology !! Frequency !! 5-year DSS !! Clinical Course
+|-
+| colspan="4" | '''''T-cell cutaneous lymphomas'''''
+|-
+| [[Radiation_Oncology/Mycosis_fungoides|Mycosis fungoides]] || align="center" | 44% || align="center" |  88% || Indolent
+|-
+| Variants of MF ||  align="center" | <5% || align="center" | 80-100% || Indolent
+|-
+| [[Sezary syndrome]] ||  align="center" | 3% || align="center" | 24% || Aggressive
+|-
+| [[Radiation_Oncology/NHL/Anaplastic_large_cell|Primary cutaneous anaplastic large cell lymphoma (CD30+)]] ||  align="center" | 8% || align="center" | 95% || Indolent
+|-
+| [[Radiation_Oncology/NHL/Anaplastic_large_cell#Cuteneous_ALCL_Overview|Lymphomatoid papulosis (CD30+)]] || align="center" | 12% || align="center" | 100% || Indolent
+|-
+| Subcutaneous panniculitis-like T-cell lymphoma || align="center" | 1% || align="center" | 82% || Indolent
+|-
+| [[Radiation_Oncology/NHL/NK_T_cell_lymphoma|Extranodal NK/T-cell lymphoma, nasal type]] || align="center" | <1% || align="center" | -- || Aggressive
+|-
+| Primary cutaneous T-cell lymphoma, unspecified ||  align="center" | 2% ||  align="center" | 16% || Aggressive
+|-
+| colspan="4" | '''''B-cell cutaneous lymphomas'''''
+|-
+| [[Radiation_Oncology/NHL/Cutaneous_B-cell_lymphoma|Primary cutaneous marginal zone B-cell lymphoma]] || align="center" | 7% || align="center" | 99% || Indolent
+|-
+| [[Radiation_Oncology/NHL/Cutaneous_B-cell_lymphoma|Primary cutaneous follicle center lymphoma]] || align="center" | 11% || align="center" | 95% || Indolent
+|-
+| [[Radiation_Oncology/NHL/Cutaneous_B-cell_lymphoma|Primary cutaneous diffuse large B-cell lymphoma, leg type]] || align="center" | 4% || align="center" | 55% || Intermediate
+|-
+| [[Radiation_Oncology/NHL/Cutaneous_B-cell_lymphoma|Primary cutaneous diffuse large B-cell lymphoma, other]] ||  align="center" | <1% || align="center" | 50% || Intermediate
+|}

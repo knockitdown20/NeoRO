@@ -1,0 +1,59 @@
+{{Radiation Oncology:TOC}}
+
+Definitions of terminology used in reporting cancer survival statistics. (NOTE: different authors may use varying definitions. Examples of trials using certain definitions are given for the purpose of comparison.)
+
+== Survival statistics ==
+* '''Overall survival (OS)'''
+** From date of diagnosis until death from '''any cause'''. {{ref|BritishColumbia}}
+* '''Disease-free survival (DFS)'''
+** From date of diagnosis until date of first recurrence, locoregional or systemic. All other events were censored. {{ref|BritishColumbia}}
+** Events are death or recurrence. {{ref|EBMT}} {{ref|Sargent}}
+** May also include second primary tumors (NSABP B-04).
+** Only includes pts who reached a CR at the end of treatment. {{ref|GELA}}
+* '''Local-recurrence-free survival'''
+* '''Locoregional recurrence-free survival'''
+** 1) survival free of an isolated locoregional recurrence at a minimum of 6 months before a systemic event, or 2) survival free of locoregional recurrence occurring at any time before systemic recurrence. Other events were censored. {{ref|BritishColumbia}}
+* '''Event-free survival'''
+** From date of diagnosis until 1) locoregional or systemic recurrence, 2) second malignancy, or 3) death from any cause {{ref|BritishColumbia}}
+** 1) disease progression or relapse, institution of new unplanned anticancer treatment, or death from any cause {{ref|GELA}}
+
+* '''Disease-specific survival'''
+** From diagnosis until death due to the cancer (with or without a prior known date of locoregional or systemic relapse). All other causes of death censored. {{ref|BritishColumbia}}
+* '''Metastasis-free survival'''
+* '''Relapse-free survival (RFS)'''
+** Includes any recurrence. Does not include death (i.e., ''deaths are censored''). May also include a contralateral breast cancer that is deemed a recurrence of the primary tumor (NSABP B-04).
+* '''Progression-free survival (PFS)'''
+** Same as EFS except late deaths not related to cancer or its treatment were excluded. 1) disease progression or relapse, institution of new unplanned anticancer treatment, or death related to disease {{ref|GELA}}
+
+* '''Systemic disease-free survival'''
+** From date of diagnosis until date of first systemic recurrence, including: 1) systemic recurrence outside the locoregional area at any time before or after locoregional relapse, 2) systemic recurrence with or without locoregional relapse, or 3) death from cancer with no information on systemic recurrence. (All other causes of death were censored.) {{ref|BritishColumbia}}
+
+* '''Freedom from progression (FFP)'''
+** Until first treatment failure. Includes failure to achieve CR (as opposed to RFS). Does not include deaths. {{ref|MilanHD}} {{ref|EORTC_H3}}
+
+== Tumor response ==
+* CR - complete response
+** CRu - complete response (undocumented)
+* PR - partial response
+* Stable disease
+* Progressive disease
+
+== References ==
+* WHO definitions - {{PMID|7459811}} &mdash; "Reporting results of cancer treatment" Miller AB et al. Cancer. 1981 Jan 1;47(1):207-14.
+** I believe this publication gives the definitions for partial response, complete response, etc.
+* '''RECIST''' criteria (2000) - Response Evaluation Criteria In Solid Tumors
+** Response is defined as a 30% decrease in the largest diameter instead of 50% decrease in bidimensional measurements. (0.7 * 0.7 is close to 0.50)
+** [http://ctep.cancer.gov/forms/TherasseRECISTJNCI.pdf Full publication (PDF)] ({{PMID|10655437}}) - [http://ctep.cancer.gov/forms/quickrcst.doc Quick Reference (Microsoft Word)]
+* '''RECIST 1.1''' criteria (2009) - Response Evaluation Criteria In Solid Tumors Updated and Clarified
+** HIGHLIGHTS OF REVISED RECIST 1.1: Major changes include: Number of lesions required to be assess tumor burden for response determination has been reduced from a max of 10 to a max of 5 total. Assessment of pathological lymph nodes is now incorporated such that nodes with a short axis of 15 mm are considered measurable and assessable as target lesions. The short axis measurement should be included in the sum of lesions in calculation of tumour response. Nodes that shrink to <10mm short axis are considered normal. Confirmation of response is required for trials with response primary endpoint but is no longer required in randomised studies since the control arm serves as appropriate means of interpretation of data. Disease progression is clarified in several aspects: in addition to the previous definition of progression in target disease of 20% increase in sum, a 5mm absolute increase is now required as well to guard against over calling PD when the total sum is very small. Furthermore, there is guidance offered on what constitutes 'unequivocal progression' of non-measurable/non-target disease, a source of confusion in the original RECIST guideline. Finally, a section on detection of new lesions, including the interpretation of FDG-PET scan assessment is included. Imaging guidance: the revised RECIST includes a new imaging appendix with updated recommendations on the optimal anatomical assessment of lesions.
+** [http://www.sciencedirect.com/science?_ob=MImg&_imagekey=B6T68-4V7D0M4-2-F&_cdi=5024&_user=590808&_orig=search&_coverDate=01%2F31%2F2009&_sk=999549997&view=c&wchp=dGLbVlb-zSkWb&md5=b4cfaa1f31ab93d577a2eae2301261d7&ie=/sdarticle.pdf Full publication (PDF)] [http://ctep.info.nih.gov/protocolDevelopment/docs/recist_guideline.pdf PDF at CDC.gov] ({{PMID|19097774}})
+<br>
+# {{note|BritishColumbia}} - definition from British Columbia post-mastectomy RT trial
+# {{note|GELA}} - GELA LNH 98-5, {{PMID|15867204}}
+# {{note|MilanHD}} - Milan Hodgkin's disease trial - {{PMID|15199092}}
+# {{note|EBMT}} - European Group for Blood and Marrow Transplantation [http://www.ebmt.org/1WhatisEBMT/Op_Manual/OPMAN_StatGuidelines_oct2003.pdf PDF]
+# {{note|Sargent}} - {{PMID|16260700}} "Disease free survival in colon cancer"
+# {{note|EORTC_H3}} - EORTC H3 Hodgkin's trial - {{PMID|2578012}}
+
+'''Standards for specific disease sites:'''
+# {{note|NHL}} - Report of an international workshop to standardize response criteria for non-Hodgkin's lymphomas. NCI Sponsored International Working Group, {{PMID|10561185}} (1999)

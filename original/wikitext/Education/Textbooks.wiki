@@ -1,0 +1,98 @@
+{{:Radiation Oncology:TOC}}
+
+
+=Online=
+*[[Radiation_Oncology|wikibooks]]
+*[http://www.emedicine.com/med/ONCOLOGY.htm eMedicine.com]
+*[http://www.uptodate.com/ UpToDate] - requires subscription
+
+=Print=
+==Clinical==
+
+*'''2008''' [http://www.amazon.com/Clinical-Radiation-Oncology-Gunderson/dp/0443068402 Clinical Radiation Oncology], 2nd Edition, Editors: Leonard L. Gunderson and Joel E. Tepper, Publisher: Churchill Livingstone, ISBN-13: 978-0443068409
+
+*'''2007''' [http://www.amazon.com/Image-Guided-Radiotherapy-Lung-Cancer-James/dp/0849387833 Image-Guided Radiotherapy of Lung Cancer], 1st Edition, Editors: James Cox, Joe Chang, Ritsuko Komaki, Publisher: Informa Healthcare, ISBN-13: 978-0849387838
+
+*'''2007''' [http://www.amazon.com/Bradys-Principles-Practice-Radiation-Oncology/dp/078176369X/ref=pd_sim_b_njs_4  Perez and Brady's Principles and Practice of Radiation Oncology], 5th Edition, Editors: Edward Halperin, Carlos Perez, Luther Brady, David Wazer, Carolyn Freeman; Publisher: Lippincott Williams & Wilkins, ISBN-13: 978-0781763691
+
+*'''2006''' [http://www.amazon.com/Handbook-Evidence-based-Radiation-Oncology-Hansen/dp/0387306471/ref=sr_1_4/105-6563565-9551659?ie=UTF8&s=books&qid=1183693200&sr=1-4 Handbook of Evidence-based Radiation Oncology], 1st Edition, Editors: Eric Hansen, Mack Roach, Publisher: Springer, ISBN-13: 978-0387306476
+
+*'''2006''' [http://www.amazon.com/Clinical-Radiation-Oncology-Leonard-Gunderson/dp/0443068402/ref=pd_bxgy_b_img_b/105-6563565-9551659?ie=UTF8&qid=1183693200&sr=1-4  Clinical Radiation Oncology], 2nd Edition, Editors: Leonard Gunderson, Joel Tepper, Publisher: Churchill Livingstone, ISBN-13: 978-0443068409
+
+*'''2005''' [http://www.amazon.com/Radiotherapy-Head-Neck-Cancers-Indications/dp/0781760933/ref=pd_sim_b_3/105-6563565-9551659?ie=UTF8&qid=1183693200&sr=1-4 Radiotherapy for Head and Neck Cancers: Indications and Techniques], 3rd Edition, Editors: K. Kian Ang, Adam Garden, Publisher: Lippincott Williams & Wilkins, ISBN-13: 978-0781760935 
+
+*'''2004''' [http://www.amazon.com/Textbook-Radiation-Oncology-Steven-Leibel/dp/0721600263/ref=pd_bbs_sr_1/103-7574810-5647836?ie=UTF8&s=books&qid=1183750839&sr=8-1 Textbook of Radiation Oncology], 2nd Edition, Stephen Leibel, Publisher: Saunders, ISBN-13: 978-0721600260
+
+*'''2004''' [http://www.amazon.com/Pediatric-Radiation-Oncology-Edward-Halperin/dp/0781742528/ref=pd_sim_b_5/105-6563565-9551659?ie=UTF8&qid=1183693200&sr=1-4 Pediatric Radiation Oncology], 4th Edition, Editors: Edward Halperin, Louis Constine, Nancy Tarbell, Larry Kun, Publisher: Lippincott Williams & Wilkins, ISBN-13: 978-0781742528
+
+*'''2003''' [http://www.amazon.com/Principles-Practice-Radiation-Therapy-Washington/dp/0323017487/ref=pd_sim_b_1/105-6563565-9551659?ie=UTF8&qid=1183693200&sr=1-4 Principles and Practice of Radiation Therapy], 2nd Edition, Editors: Charles Washington, Dennis Leaver, Publisher: Mosby, ISBN-13: 978-0323017480
+
+*'''2001''' [http://www.amazon.com/Radiation-Oncology-K-S-Clifford-Chao/dp/0781732220/ref=pd_sim_b_4_img/105-6563565-9551659?ie=UTF8&qid=1183693200&sr=1-4 Radiation Oncology: Management Decisions], 2nd Edition, Editors: K.S. Clifford Chao, Carlos Perez, Luther Brady, Publisher: Lippincott Williams & Wilkins, ISBN-13: 978-0781732222
+
+*'''1980''' [http://www.amazon.com/Textbook-Radiotherapy-Gilbert-Hungerford-Fletcher/dp/0812106741/ref=sr_1_4/105-6563565-9551659?ie=UTF8&s=books&qid=1183725254&sr=1-4 Textbook of Radiotherapy], 3rd Edition, Editor: Gilbert Fletcher, Publisher: Lea & Febiger, ISBN-13: 978-0812106749
+
+==Radiobiology==
+*'''2005''' [http://www.amazon.com/Radiobiology-Radiologist-Eric-J-Hall/dp/0781741513/ref=pd_sim_b_1_img/105-6563565-9551659?ie=UTF8&qid=1183693200&sr=1-4 Radiobiology for the Radiologist], 6th Edition, Editors: Eric Hall, Amato Giaccia, Publisher: Lippincott Williams & Wilkins, ISBN-13: 978-0781741514
+
+*'''2002''' [http://www.amazon.com/Clinical-Radiobiology-Hodder-Arnold-Publication/dp/0340807830/ref=pd_sim_b_5_img/105-6563565-9551659?ie=UTF8&qid=1183693200&sr=1-4 Basic Clinical Radiobiology], 3rd Edition, Editor: Gordon Steel, Publisher: A Hodder Arnold Publication, ISBN-13: 978-0340807835
+
+*'''1989''' [http://www.amazon.com/Primer-Medical-Radiobiology-Elizabeth-LaTorre/dp/0815188374/ref=pd_sim_b_5/105-6563565-9551659?ie=UTF8&qid=1183693200&sr=1-4 Primer of Medical Radiobiology], 2nd Edition, Author: Elizabeth LaTorre Travis, Publisher: Mosby, ISBN-13: 978-0815188377
+
+==Radiation Physics==
+*'''2005''' [http://www.amazon.com/Modern-Technology-Radiation-Oncology-Oncologists/dp/1930524250/ref=pd_sim_b_3/105-6563565-9551659?ie=UTF8&qid=1183693200&sr=1-4 The Modern Technology of Radiation Oncology: A Compendium for Medical Physicists and Radiation Oncologists], Author: J. Van Dyk, Publisher: Medical Physics Publishing Corporation, ISBN-13: 978-1930524255
+
+*'''2004''' [http://www.amazon.com/Radiation-Therapy-Physics-William-Hendee/dp/0471394939/ref=pd_sim_b_4_img/105-6563565-9551659?ie=UTF8&qid=1183693200&sr=1-4 Radiation Therapy Physics], 3rd Edition, Editor: William Hendee, Geoffrey Ibbott, Eric Hendee, Publisher: Wiley-Liss, ISBN-13: 978-0471394938
+
+*'''2004''' [http://www.amazon.com/Clinical-Radiotherapy-Physics-Subramania-Jayaraman/dp/3540402845/ref=sid_dp_dp/105-6563565-9551659?ie=UTF8&qid=1183693200&sr=1-4 Clinical Radiotherapy Physics], 2nd Edition, Editor: Subramania Jayaraman, Lawrence Lanzl, E.F. Lanzl, Publisher: Springer, ISBN-13: 978-3540402848
+
+*'''2003''' [http://www.amazon.com/Physics-Radiation-Therapy-Faiz-Khan/dp/0781730651/ref=pd_sim_b_2_img/105-6563565-9551659?ie=UTF8&qid=1183693200&sr=1-4 The Physics of Radiation Therapy], 3rd Edition, Editor: Faiz Khan, Publisher: Lippincott Williams & Wilkins, ISBN-13: 978-0781730655
+
+*'''2003''' [http://www.amazon.com/Physics-Nuclear-Medicine-Simon-Cherry/dp/072168341X/ref=pd_sim_b_4_img/105-6563565-9551659?ie=UTF8&qid=1183693200&sr=1-4 Physics in Nuclear Medicine], 3rd Edition, Editors: Simon Cherry, James Sorenson, Michael Phelps, Publisher: Saunders, ISBN-13: 978-0721683416
+
+*'''2002''' [http://www.amazon.com/Shielding-Techniques-Radiation-Oncology-Facilities/dp/1930524072/ref=pd_sim_b_2_img/105-6563565-9551659?ie=UTF8&qid=1183693200&sr=1-4 Shielding Techniques for Radiation Oncology Facilities], 2nd Edition, Editor: Patton McGinley, Publisher: Medical Physics Publishing Corporation, ISBN-13: 978-1930524071
+
+*'''1997''' [http://www.amazon.com/Primer-Operation-Accelerators-Radiation-Therapy/dp/0944838669/ref=pd_sim_b_4_img/105-6563565-9551659?ie=UTF8&qid=1183693200&sr=1-4 A Primer on Theory and Operation of Linear Accelerators in Radiation Therapy], Editors: C.J. Karzmark, Robert Morton, Publisher: Medical Physics Publishing Corporation, ISBN-13: 978-0944838662
+
+*'''1996''' [http://www.amazon.com/Applied-Physics-Radiation-Oncology-Stanton/dp/094483860X/ref=pd_sim_b_2/105-6563565-9551659?ie=UTF8&qid=1183693200&sr=1-4 Appliced Physics for Radiation Oncology], Editors: Robert Stanton, Donna Stinson, Publisher: Medical Physics Publishing Corporation, ISBN-13: 978-0944838600
+
+*'''1993''' [http://www.amazon.com/Physical-Aspects-Stereotactic-Radiosurgery-Phillips/dp/0306445352/ref=sr_1_4/105-6563565-9551659?ie=UTF8&s=books&qid=1183698328&sr=1-4 Physical Aspects of Stereotactic Radiosurgery], 1st Edition, Editor: M.H. Phillips, Publisher: Springer, ISBN-13: 978-0306445354
+
+*'''1986''' [http://www.amazon.com/Introduction-Radiological-Physics-Radiation-Dosimetry/dp/0471011460/ref=pd_sim_b_4_img/105-6563565-9551659?ie=UTF8&qid=1183693200&sr=1-4 Introduction to Radiological Physics and Radiation Dosimetry], Editor: Frank Attix, Publisher: Wiley-Interscience, ISBN-13: 978-0471011460
+
+*'''1983''' [http://www.amazon.com/Physics-Radiology-Harold-Elford-Johns/dp/0398046697/ref=pd_sim_b_4_img/105-6563565-9551659?ie=UTF8&qid=1183693200&sr=1-4 Physics of Radiology], 4th Edition, Editors: Harold Johns, John Cunningham, Publisher: Charles C. Thomas Publisher, ISBN-13: 978-0398046699
+
+==Treatment Planning==
+*'''2006''' [http://www.amazon.com/Technical-Basis-Radiation-Therapy-Applications/dp/3540213384/ref=pd_sim_b_5/105-6563565-9551659?ie=UTF8&qid=1183693200&sr=1-4 Technical Basis of Radiation Therapy], 4th Edition, Editors: S.H. Levitt, James Purdy, Carlos Perez, Srinivasan Vijayakumar, Publisher: Springer, ISBN-13: 978-3540213383
+
+*'''2006''' [http://www.amazon.com/Treatment-Planning-Radiation-Oncology-Faiz/dp/0781785413/ref=pd_sim_b_2_img/105-6563565-9551659?ie=UTF8&qid=1183693200&sr=1-4 Treatment Planning in Radiation Oncology], 2nd Edition, Editor: Faiz Khan, Publisher: Lippincott Williams & Wilkins, ISBN-13: 978-0781785419
+
+*'''2006''' [http://www.amazon.com/Portal-Design-Radiation-Therapy-Dasher/dp/0964271516/ref=pd_sim_b_3_img/105-6563565-9551659?ie=UTF8&qid=1183693200&sr=1-4 Portal Design in Radiation Therapy], 2nd Edition, Author: Byron Dasher, Anne Vann, Publisher: R.L. Bryan Co., ISBN-13: 978-0964271517  
+
+*'''1995''' [http://www.amazon.com/Radiation-Therapy-Planning-Gunilla-Bentel/dp/0070051151/ref=pd_bxgy_b_img_b/105-6563565-9551659?ie=UTF8&qid=1183693200&sr=1-4 Radiation Therapy Planning], 2nd Edition, Editor: Gunilla Bentel, Publisher: McGraw-Hill Professional, ISBN-13: 978-0070051157
+
+==IMRT==
+*'''2005''' [http://www.amazon.com/Image-Guided-IMRT-Thomas-Bortfeld/dp/354020511X/ref=pd_sim_b_4/105-6563565-9551659?ie=UTF8&qid=1183693200&sr=1-4 Image-Guided IMRT], 1st Edition, Editors: Thomas Bortfeld, Rupert Schmidt-Ullrich, Wilfried De Neve, David Wazer, Publisher: Springer, ISBN-13: 978-3540205111
+
+*'''2005''' [http://www.amazon.com/Intensity-Modulated-Radiation-Therapy-Perspective/dp/1550092464/ref=pd_sim_b_2/105-6563565-9551659?ie=UTF8&qid=1183693200&sr=1-4 Intensity Modulated Radiation Therapy: A Clinical Perspective], 1st Edition, Editors: Arno Mundt, John Roeske, Publisher: BC Decker Inc., ISBN-13: 978-1550092462
+
+*'''2004''' [http://www.amazon.com/Practical-Essentials-Intensity-Modulated-Radiation/dp/0781752795/ref=pd_sim_b_3/105-6563565-9551659?ie=UTF8&qid=1183693200&sr=1-4 Practical Essentials of Intensity Modulated Radiation Therapy], 2nd Edition, Editors: K.S. Clifford Chao, Smith Apisarnthanarax, Gokhan Ozyigit, Publisher: Lippincott Williams & Wilkins, ISBN-13: 978-0781752794 
+
+*'''2003''' [http://www.amazon.com/Clinical-Conformal-Intensity-Modulated-Radiation/dp/3540413804/ref=pd_sim_b_1/105-6563565-9551659?ie=UTF8&qid=1183693200&sr=1-4 Clinical Target Volumes in Conformal and Intensity Modulated Radiation Therapy], 1st Edition, Editors: V. Gregorie, P. Scalliet, K.K. Ang, Publisher: Springer, ISBN-13: 978-3540413806
+
+*'''2003''' [http://www.amazon.com/Intensity-Modulated-Radiation-Therapy-Cancer/dp/0781741041/ref=pd_sim_b_5/105-6563565-9551659?ie=UTF8&qid=1183693200&sr=1-4 Intensity Modulated Radiation Therapy for Head and Neck Cancer], Editors: K.S. Clifford Chao, Ozyigit Gokhan, Publisher: Lippincott Williams & Wilkins, ISBN-13: 978-0781741040
+
+==Stereotactic==
+*'''2005''' [http://www.amazon.com/Extracranial-Stereotactic-Radiotherapy-Radiosurgery-Slotman/dp/0824726979/ref=pd_bxgy_b_img_b/105-6563565-9551659?ie=UTF8&qid=1183693200&sr=1-4 Extracranial Stereotactic Radiotherapy and Radiosurgery], Editors: Ben Slotman, Timothy Solberg, Dirk Verellen, Publisher: Informa Healthcare, ISBN-13: 978-0824726973 
+
+*'''2004''' [http://www.amazon.com/Stereotactic-Radiation-Therapy-Brian-Kavanagh/dp/0781754208/ref=sr_1_6/105-6563565-9551659?ie=UTF8&s=books&qid=1183698328&sr=1-6 Stereotactic Body Radiation Therapy], 1st Edition, Editors: Brian Kavanagh, Robert Timmerman, Publisher: Lippincott Williams & Wilkins, ISBN-13: 978-0781754200 
+
+*'''2003''' [http://www.amazon.com/Contemporary-Stereotactic-Radiosurgery-Technique-Evaluation/dp/0879937084/ref=pd_sim_b_1/105-6563565-9551659?ie=UTF8&qid=1183693200&sr=1-4 Contemporary Sterotactic Radiosurgery: Technique and Evaluation], 1st Edition, Editor: Bruce Pollock, Publisher: Blackwell Publishing Limited, ISBN-13: 978-0879937089
+
+==Brachytherapy==
+*'''2006''' [http://www.amazon.com/Brachytherapy-Applications-Techniques-Phillip-Devlin/dp/0781762774/ref=pd_sim_b_3_img/105-6563565-9551659?ie=UTF8&qid=1183693200&sr=1-4 Brachytherapy: Applications and Techniques], 1st Edition, Editor: Phillip Devlin, Publisher: Lippincott Williams & Wilkins, ISBN-13: 978-0781762779
+
+*'''1997''' [http://www.amazon.com/Principles-Practice-Brachytherapy-Subir-Nag/dp/0879936541/ref=sr_1_1/105-6563565-9551659?ie=UTF8&s=books&qid=1183724774&sr=8-1 Principles and Practice of Brachytherapy], 1st Edition, Editor: Subir Nag, Publisher: Blackwell Publishing Limited, ISBN-13: 978-0879936549
+
+
+==Anatomy==
+*'''2001''' [http://www.amazon.com/Anatomy-Diagnostic-Imaging-Peter-Fleckenstein/dp/072169358X/ref=pd_sim_b_4/105-6563565-9551659?ie=UTF8&qid=1183693200&sr=1-4 Anatomy in Diagnostic Imaging], 2nd Edition, Editors: Peter Fleckstein, Jorgen Tranum-Jensen, Publisher: Saunders, ISBN-13: 978-0721693583

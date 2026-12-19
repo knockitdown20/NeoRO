@@ -1,0 +1,279 @@
+{{Radiation Oncology:TOC}}
+
+*[http://www.gog.org GOG Website]  
+*Wikibooks list of [[Radiation_Oncology/GOG|GOG trials]]
+
+{|border=1 width=100%
+|+'''Endometrial Cancer: GOG OPEN TRIALS''' 
+|''Number''||''Title''
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=649079&version=HealthProfessional&protocolsearchid=7617753 GOG-0258] || '''Phase III Randomized Study of Adjuvant Chemoradiotherapy Comprising Cisplatin and Tumor Volume-Directed Radiotherapy Followed by Carboplatin and Paclitaxel Versus Carboplatin and Paclitaxel Alone in Patients With Stage III or IVA Endometrial Carcinoma'''
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=629591&version=HealthProfessional&protocolsearchid=7617753 GOG-0249] || '''Phase III Randomized Study of Pelvic Radiotherapy Versus Vaginal Cuff Brachytherapy, Paclitaxel, and Carboplatin in Patients With High-Risk Stage I or II Endometrial Carcinoma'''
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=668836&version=HealthProfessional&protocolsearchid=7617753 GOG-0247] || Study of Patient, Physician, and Nurse Factors Associated With Entry Onto Clinical Trials and Completion of Treatment in Patients With Primary or Recurrent Invasive Carcinoma of the Uterine Corpus or Uterine Cervix
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=646813&version=HealthProfessional&protocolsearchid=7617753 GOG-0244] || Prospective Study of the Incidence, Risk Factors, and Impact of Lymphedema After Radical Surgery in Patients With Stage I-II Endometrial (Uterine) Cancer, Stage IA-IIA Cervical Cancer, or Stage I-IV Vulvar Cancer
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=550975&version=HealthProfessional&protocolsearchid=7617753 GOG-0238] || Phase II Randomized Study of Pelvic Radiotherapy With Versus Without Cisplatin in Patients With Recurrent Endometrial Cancer
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=521453&version=HealthProfessional&protocolsearchid=7617753 GOG-0233] || '''Phase I/II Study of the Utility of Preoperative Fludeoxyglucose F 18 Positron Emission Tomography/CT Scanning and Ferumoxtran-10 MRI Scanning Prior to Primary Chemoradiotherapy in Detecting Retroperitoneal Lymph Node Metastasis in Patients With Locoregionally Advanced Carcinoma of the Cervix or High-Risk Endometrial Carcinoma'''
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=651456&version=HealthProfessional&protocolsearchid=7617753 GOG-0229H] || Phase II Study of MEK inhibitor AZD6244 in Patients With Recurrent or Persistent Endometrial Carcinoma
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=322261&version=HealthProfessional&protocolsearchid=7617753 GOG-0210] || Study to Collect Clinical Specimens For Molecular Staging of Endometrial Carcinoma
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=78647&version=HealthProfessional&protocolsearchid=7617753 GOG-0136] || Research Study of Collection of Gynecological Tumor Specimens
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=654472&version=HealthProfessional&protocolsearchid=7617753 GOG-0086P] || Phase II Randomized Study of Paclitaxel, Carboplatin, and Bevacizumab Versus Paclitaxel, Carboplatin, and Temsirolimus Versus Ixabepilone, Carboplatin, and Bevacizumab in Patients With Stage III-IV or Recurrent Endometrial Cancer
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=580419&version=HealthProfessional&protocolsearchid=7617753 GOG-9920] || Phase I Study of Doxorubicin Hydrochloride in Combination With Intraperitoneal (IP) Paclitaxel and Intravenous or IP Cisplatin in Patients With Endometrial Cancer At High Risk for Peritoneal Failure
+|}
+
+
+{|border=1 width=100%
+|+'''Endometrial Cancer: GOG CLOSED TRIALS INVOLVING RADIATION'''
+|''Number''||''Title'' || ''Publication''
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=68020&version=HealthProfessional&protocolsearchid=7617864 GOG-0184] || Phase III Randomized Adjuvant Study of Tumor Volume-Directed Pelvic Radiotherapy With or Without Paraaortic Radiotherapy Followed By Cisplatin and Doxorubicin With or Without Paclitaxel in Patients With Stage III Endometrial Carcinoma || {{PMID|19108877}}
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=64171&version=HealthProfessional&protocolsearchid=7617864 GOG-0156] || Phase III Randomized Study of Adjuvant Pelvic Irradiation vs DOX/CDDP for Stage IB/IC/IIA/IIB Endometrial Carcinoma || Terminated
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=67844&version=HealthProfessional&protocolsearchid=7617864 GOG-9908] || Phase I Study of Doxorubicin and Cisplatin Followed By Whole Abdominal Radiotherapy in Patients With Stage III or IV Endometrial Cancer || {{PMID|19135232}}
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=67856&version=HealthProfessional&protocolsearchid=7617864 GOG-9907] || Phase I Study of Paclitaxel and Cisplatin With Radiotherapy in Patients With Stage III or IV Endometrial Cancer || {{PMID|18962846}}
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=68040&version=HealthProfessional&protocolsearchid=7617864 GOG-9905] || Phase III Randomized Study of Adjuvant Radiotherapy With or Without Cisplatin and Paclitaxel After Total Abdominal Hysterectomy and Bilateral Salpingo-oophorectomy in Patients With Stage I or II Endometrial Cancer (also RTOG 9905) || Terminated
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=64001&version=HealthProfessional&protocolsearchid=7617864 GOG-9403] || Phase I Dose-Seeking Study of TAX Administered During Pelvic Irradiation for Advanced or Recurrent Cancer of the Cervix, Vagina, Endometrium, or Bladder || &nbsp;
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=78244&version=HealthProfessional&protocolsearchid=7617864 GOG-9301] || Phase I Study of Weekly CDDP and Whole-Abdominal Radiotherapy Followed by DOX/CDDP in Patients with Stage III/IV Endometrial Carcinoma || {{PMID|15385116}}
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=63265&version=HealthProfessional&protocolsearchid=7617864 GOG-147] || Companion Protocol to Evaluate the Quality of Life in Patients with Advanced Endometrial Cancer Simultaneously Enrolled on GOG-122 || &nbsp;
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=77572&version=HealthProfessional&protocolsearchid=7617864 GOG-122] || Phase III Randomized Trial of Whole-Abdominal Irradiation vs DOX/CDDP in Patients Who Have Undergone Maximum Debulking of Advanced Endometrial Carcinoma || {{PMID|16330675}} 
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=74340&version=HealthProfessional&protocolsearchid=7617864 GOG-99] || Phase III Randomized Evaluation of Adjuvant Postoperative Pelvic Radiotherapy vs No Adjuvant Therapy for Surgical Stage I and Occult Stage II Intermediate-Risk Endometrial Carcinoma || {{PMID|14984936}}
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=74147&version=HealthProfessional&protocolsearchid=7617864 GOG-94] || Phase II Study of Whole-Abdominal Radiotherapy in Patients with Papillary Serous Carcinoma and Clear Cell Carcinoma of the Endometrium or with Maximally Debulked Advanced Endometrial Carcinoma || {{PMID|16213007}}
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=75340&version=HealthProfessional&protocolsearchid=7617864 GOG-18] || Multimodality Therapy with Surgery and Radiotherapy for Stage II Adenocarcinoma and Adeno-Acanthoma of the Endometrium || Terminated
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=75329&version=HealthProfessional&protocolsearchid=7617864 GOG-17] || Radiotherapy plus Endocrine Therapy with Progestin for Stage III and Stage IV Adenocarcinoma of the Endometrium || Terminated
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=75318&version=HealthProfessional&protocolsearchid=7618023 GOG-16] || Preoperative vs Postoperative Radiotherapy Adjunctive to Surgery for Stage I Adenocarcinoma of the Endometrium || Terminated
+|}
+
+
+{|border=1 width=100%
+|+'''Endometrial Cancer: GOG CLOSED TRIALS'''
+|''Number''||''Title'' || ''Publication''
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=609740&version=HealthProfessional&protocolsearchid=7617864 GOG-0248] || Phase II Randomized Study of Temsirolimus With or Without Hormonal Therapy Comprising Megestrol Acetate and Tamoxifen Citrate in Patients With Advanced, Persistent, or Recurrent Endometrial Carcinoma || &nbsp;
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=641191&version=HealthProfessional&protocolsearchid=7617864 GOG-0229I] || Phase II Study of Brivanib Alaninate in Patients With Recurrent or Persistent Endometrial Carcinoma || &nbsp;
+|- 
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=601291&version=HealthProfessional&protocolsearchid=7617864 GOG-0229G] || Phase II Study of Bevacizumab and Temsirolimus in Patients With Recurrent or Persistent Endometrial Carcinoma || &nbsp;
+|- 
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=540237&version=HealthProfessional&protocolsearchid=7617864 GOG-0229F] || Phase II Study of VEGF Trap in Patients With Recurrent or Persistent Endometrial Carcinoma || &nbsp;
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=465502&version=HealthProfessional&protocolsearchid=7617864 GOG-0229E] || Phase II Study of Bevacizumab in Patients With Recurrent or Persistent Endometrial Cancer || &nbsp;
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=393398&version=HealthProfessional&protocolsearchid=7617864 GOG-0229D] || Phase II Study of Lapatinib in Patients With Recurrent or Persistent Endometrial Carcinoma || &nbsp;
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=69057&version=HealthProfessional&protocolsearchid=7617864 GOG-0229C] || Phase II Study of Gefitinib in Patients With Persistent or Recurrent Endometrial Carcinoma || &nbsp;
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=68964&version=HealthProfessional&protocolsearchid=7617864 GOG-0229B] || Phase II Study of Thalidomide in Patients With Recurrent or Persistent Endometrial Cancer || {{PMID|17306350}}
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=555427&version=HealthProfessional&protocolsearchid=7617864 GOG-0224] || Phase II Randomized Study of Megestrol Acetate in Patients With Endometrial Intraepithelial Neoplasia or Atypical Endometrial Hyperplasia || &nbsp; 
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=306440&version=HealthProfessional&protocolsearchid=7617864 GOG-0211] || Phase II Pilot Study of Medroxyprogesterone in Patients With Endometrioid Adenocarcinoma of the Uterine Corpus || &nbsp;
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=305940&version=HealthProfessional&protocolsearchid=7617864 GOG-0209] || Phase III Randomized Study of Doxorubicin, Cisplatin, Paclitaxel, and Filgrastim (G-CSF) Versus Carboplatin and Paclitaxel in Patients With Stage III or IV or Recurrent Endometrial Cancer || &nbsp;
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=68624&version=HealthProfessional&protocolsearchid=7617864 GOG-0189] || Phase III Randomized Study of Doxorubicin, Cisplatin, Paclitaxel, and Filgrastim (G-CSF) Versus Tamoxifen and Megestrol in Patients With Stage III or IV or Recurrent Endometrial Cancer || &nbsp;
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=68339&version=HealthProfessional&protocolsearchid=7617864 GOG-0188] || Phase II Study of Fulvestrant in Patients With Newly Recurrent, Persistent, or Metastatic Endometrial Cancer || &nbsp;
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=68020&version=HealthProfessional&protocolsearchid=7617864 GOG-0184] || Phase III Randomized Adjuvant Study of Tumor Volume-Directed Pelvic Radiotherapy With or Without Paraaortic Radiotherapy Followed By Cisplatin and Doxorubicin With or Without Paclitaxel in Patients With Stage III Endometrial Carcinoma || &nbsp;
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=68091&version=HealthProfessional&protocolsearchid=7617864 GOG-0181B] || Phase II Study of Trastuzumab (Herceptin®) in Patients With Advanced, Recurrent, or Persistent Endometrial Adenocarcinoma || {{PMID|1984088}}
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=66794&version=HealthProfessional&protocolsearchid=7617864 GOG-0177] || Phase III Randomized Study of Doxorubicin/Cisplatin With or Without Paclitaxel and Filgrastim (G-CSF) Support in Patients with Stage III, Stage IV, or Recurrent Endometrial Cancer || &nbsp;
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=64758&version=HealthProfessional&protocolsearchid=7617864 GOG-0163] || Phase III Randomized Study of Doxorubicin/Cisplatin vs Doxorubicin/Paclitaxel/G-CSF for Primary Stage III/IV or Recurrent Endometrial Carcinoma || &nbsp;
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=64171&version=HealthProfessional&protocolsearchid=7617864 GOG-0156] || Phase III Randomized Study of Adjuvant Pelvic Irradiation vs DOX/CDDP for Stage IB/IC/IIA/IIB Endometrial Carcinoma || Terminated
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=65498&version=HealthProfessional&protocolsearchid=7617864 GOG-0137A] || Phase III Randomized Study of Estrogen Replacement Therapy Versus Placebo in Women With Stage I or II Endometrial Adenocarcinoma || &nbsp;
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=631591&version=HealthProfessional&protocolsearchid=7617864 GOG-0129Q]] || Phase II Study of Gemcitabine Hydrochloride in Patients With Recurrent or Persistent Endometrial Adenocarcinoma || &nbsp;
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=391849&version=HealthProfessional&protocolsearchid=7617864 GOG-0129P] || Phase II Study of Ixabepilone in Patients With Recurrent or Persistent Endometrial Adenocarcinoma || {{PMID|19451430}}
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=372921&version=HealthProfessional&protocolsearchid=7617864 GOG-0129O] || Phase II Study of Pemetrexed Disodium in Patients With Persistent or Recurrent Endometrial Adenocarcinoma || {{PMID|19804902}}
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=368634&version=HealthProfessional&protocolsearchid=7617864 GOG-0129N] || Phase II Study of Docetaxel in Patients With Recurrent or Persistent Endometrial Carcinoma || {{PMID|18675446}}
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=68874&version=HealthProfessional&protocolsearchid=7617864 GOG-0129M] || Phase II Study of Flavopiridol in Patients With Recurrent or Persistent Endometrial Carcinoma || {{PMID|15978659}}
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=68235&version=HealthProfessional&protocolsearchid=7617864 GOG-0129K] || Phase II Study of Oxaliplatin in Patients With Persistent or Recurrent Endometrial Carcinoma || {{PMID|16712905}} 
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=67809&version=HealthProfessional&protocolsearchid=7617864 GOG-0087J] || Phase II Study of Doxorubicin HCl Liposome in Patients With Recurrent or Advanced Uterine Sarcoma || {{PMID|15721421}}
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=67891&version=HealthProfessional&protocolsearchid=7617864 GOG-0086M] || Phase II Study of Doxorubicin HCl Liposome in Patients With Advanced or Recurrent Endometrial Cancer || {{PMID|15975638}}
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=68825&version=HealthProfessional&protocolsearchid=7617864 GOG-0026A] || Master Protocol Template for Individual Phase II Studies of New Drug Therapies in Patients With Metastatic or Recurrent Gynecologic Malignancies || &nbsp;
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=67844&version=HealthProfessional&protocolsearchid=7617864 GOG-9908] || Phase I Study of Doxorubicin and Cisplatin Followed By Whole Abdominal Radiotherapy in Patients With Stage III or IV Endometrial Cancer || {{PMID|19135232}} 
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=67856&version=HealthProfessional&protocolsearchid=7617864 GOG-9907] || Phase I Study of Paclitaxel and Cisplatin With Radiotherapy in Patients With Stage III or IV Endometrial Cancer || {{PMID|18962846}}
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=68040&version=HealthProfessional&protocolsearchid=7617864 GOG-9905] || Phase III Randomized Study of Adjuvant Radiotherapy With or Without Cisplatin and Paclitaxel After Total Abdominal Hysterectomy and Bilateral Salpingo-oophorectomy in Patients With Stage I or II Endometrial Cancer (also RTOG 9905) || Terminated
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=66938&version=HealthProfessional&protocolsearchid=7617864 GOG-9902] || Quality of Life of Gynecologic Cancer Survivors || &nbsp;
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=66705&version=HealthProfessional&protocolsearchid=7617864 GOG-9805] || Phase II Study of Amifostine for Protection Against Cisplatin and Paclitaxel Induced Neurotoxicity in Women With Ovarian, Peritoneal, Cervical, Fallopian Tube, Uterine, or Endometrial Cancer || {{PMID|14615449}}
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=63922&version=HealthProfessional&protocolsearchid=7617864 GOG-9405] || Phase I Study of Paclitaxel Combined with Fixed Doses of CDDP/DOX for Advanced Gynecologic Malignancies and Recurrent Bladder Cancer with or without Pelvic Irradiation || {{PMID|11181665}} 
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=64001&version=HealthProfessional&protocolsearchid=7617864 GOG-9403] || Phase I Dose-Seeking Study of TAX Administered During Pelvic Irradiation for Advanced or Recurrent Cancer of the Cervix, Vagina, Endometrium, or Bladder || &nbsp;
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=78244&version=HealthProfessional&protocolsearchid=7617864 GOG-9301] || Phase I Study of Weekly CDDP and Whole-Abdominal Radiotherapy Followed by DOX/CDDP in Patients with Stage III/IV Endometrial Carcinoma || {{PMID|15385116}}
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=78388&version=HealthProfessional&protocolsearchid=7617864 GOG-9206] || Phase II Study of Laparoscopic-Assisted Vaginal Hysterectomy/Bilateral Salpingo-Oophorectomy, Intraperitoneal Staging, and Pelvic and Aortic Lymph Node Sampling in Patients with Presumed Stage I/IIA Adenocarcinoma of the Endometrium || {{PMID|15086735}}
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=77970&version=HealthProfessional&protocolsearchid=7617864 GOG-9102] || The Effect of Alopecia on the Cancer Patient's Body Image and the Role of Audiovisual Information on Improving Body Image || &nbsp; 
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=77200&version=HealthProfessional&protocolsearchid=7617864 GOG-9101] || Phase I Study of Intraperitoneal TAX in Patients with Recurrent Ovarian, Fallopian Tube, or Primary Peritoneal Cavity Carcinoma || {{PMID|8523061}}
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=76552&version=HealthProfessional&protocolsearchid=7617864 GOG-9001] || Phase I Limited-Access Study of Weekly Cisplatin and Whole-Abdominal Irradiation in Patients with Stage III/IV Endometrial Carcinoma || {{PMID|8946862}}
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=76379&version=HealthProfessional&protocolsearchid=7617864 GOG-8909] || Phase I Study of CDDP plus Cyclosporine in Patients with Refractory Gynecologic Cancer || &nbsp;
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=76194&version=HealthProfessional&protocolsearchid=7617864 GOG-8808] || Phase I Study of Intraperitoneal Taxol in Patients with Recurrent and/or Persistent Gynecologic Carcinoma || {{PMID|7912515}} 
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=75636&version=HealthProfessional&protocolsearchid=7617864 GOG-7892] || Phase II Hormone Therapy with Tamoxifen for Advanced or Recurrent Endometrial Adenocarcinoma || Terminated
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=67139&version=HealthProfessional&protocolsearchid=7617864 GOG-180] || Phase II Study of Danazol in Patients with Advanced or Recurrent Endometrial Cancer || {{PMID|12798713}}
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=65358&version=HealthProfessional&protocolsearchid=7617864 GOG-168] || Phase II Study of Anastrozole (Arimidex) in Advanced, Recurrent or Persistent Endometrial Cancer || {{PMID|10926805}}
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=65999&version=HealthProfessional&protocolsearchid=7617864 GOG-167] || Prospective Study of Immediate Hysterectomy and Phase II Randomized Study of Medroxyprogesterone Acetate (Provera) Versus Medroxyprogesterone Acetate Suspension (Depo-Provera) Prior to Hysterectomy in Patients With Atypical Endometrial Hyperplasia || {{PMID|16400639}}
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=65236&version=HealthProfessional&protocolsearchid=7617864 GOG-166] || Phase II Study of High-Dose Intravenous Progesterone and Doxorubicin for Progressive Endometrial Carcinoma Resistant to Ongoing Doxorubicin Alone || &nbsp;
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=64056&version=HealthProfessional&protocolsearchid=7617864 GOG-159] || Phase II Study of ZDX in Advanced, Recurrent, or Persistent Endometrial Cancer || &nbsp;
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=63605&version=HealthProfessional&protocolsearchid=7617864 GOG-153] || Phase II Study of Alternating Courses of Megestrol and Tamoxifen for Recurrent or Persistent Endometrial Adenocarcinoma || {{PMID|14751131}}
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=63265&version=HealthProfessional&protocolsearchid=7617864 GOG-147] || Companion Protocol to Evaluate the Quality of Life in Patients with Advanced Endometrial Cancer Simultaneously Enrolled on GOG-122 || &nbsp; 
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=78088&version=HealthProfessional&protocolsearchid=7617864 GOG-139] || Phase III Randomized Study of DOX/CDDP Administered on Standard vs Circadian-Timed Schedules in Patients with Primary Stage III/IV/Recurrent Endometrial Carcinoma || {{PMID|14551299}}
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=67554&version=HealthProfessional&protocolsearchid=7617864 GOG-129L] || Phase II Study of 6-Hydroxymethylacylfulvene (Irofulven) in Patients With Persistent or Recurrent, Refractory Endometrial Carcinoma || {{PMID|15122083}}
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=66792&version=HealthProfessional&protocolsearchid=7617864 GOG-129J] || Phase II Study of Topotecan in Patients With Persistent, Recurrent, or Refractory Endometrial Carcinoma || {{PMID|12468321}}
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=65872&version=HealthProfessional&protocolsearchid=7617864 GOG-129I] || Phase II Study of Pyrazoloacridine (PZA) in Patients with Recurrent or Refractory Endometrial Carcinoma || {{PMID|11812081}}
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=65355&version=HealthProfessional&protocolsearchid=7617864 GOG-129H] || Phase II Study of the Effects of DOXIL in the Treatment of Recurrent or Persistent Endometrial Carcinoma || {{PMID|11981008}}
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=64454&version=HealthProfessional&protocolsearchid=7617864 GOG-129E] || Phase II Study of Dactinomycin for Recurrent or Persistent Endometrial Carcinoma || {{PMID|10600310}}
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=63851&version=HealthProfessional&protocolsearchid=7617864 GOG-129C] || Phase II Study of TAX for Recurrent or Persistent Endometrial Cancer  || {{PMID|12648575}}
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=78503&version=HealthProfessional&protocolsearchid=7617864 GOG-129B] || Phase II Study of Prolonged Oral VP-16 in Patients with Recurrent or Advanced Endometrial Cancer || &nbsp;
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=77572&version=HealthProfessional&protocolsearchid=7617864 GOG-122] || Phase III Randomized Trial of Whole-Abdominal Irradiation vs DOX/CDDP in Patients Who Have Undergone Maximum Debulking of Advanced Endometrial Carcinoma || {{PMID|16330675}}
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=77171&version=HealthProfessional&protocolsearchid=7617864 GOG-121] || Phase II Trial of High-Dose MEG in Patients with Advanced or Recurrent Endometrial Carcinoma ||  &nbsp;
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=77010&version=HealthProfessional&protocolsearchid=7617864 GOG-119] || Phase II Study of Tamoxifen plus Medroxyprogesterone for Advanced, Recurrent, or Metastatic Endometrial Carcinoma || {{PMID|14751130}}
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=75322&version=HealthProfessional&protocolsearchid=7617864 GOG-107] || Phase III Randomized Study Comparing ADR vs ADR/CACP in Patients with Recurrent Primary Stage III/IV Endometrial Carcinoma || {{PMID|15459211}}
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=74340&version=HealthProfessional&protocolsearchid=7617864 GOG-99] || Phase III Randomized Evaluation of Adjuvant Postoperative Pelvic Radiotherapy vs No Adjuvant Therapy for Surgical Stage I and Occult Stage II Intermediate-Risk Endometrial Carcinoma || {{PMID|14984936}}
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=73876&version=HealthProfessional&protocolsearchid=7617864 GOG-96] || Phase II Circadian-Timed Combination Chemotherapy with ADR/CDDP in Patients with Advanced Primary Endometrial Carcinoma || {{PMID|8256764}}
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=74147&version=HealthProfessional&protocolsearchid=7617864 GOG-94] || Phase II Study of Whole-Abdominal Radiotherapy in Patients with Papillary Serous Carcinoma and Clear Cell Carcinoma of the Endometrium or with Maximally Debulked Advanced Endometrial Carcinoma || {{PMID|16213007}}
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=77903&version=HealthProfessional&protocolsearchid=7617864 GOG-860] || Phase II Master Protocol for Chemotherapy in Patients with Advanced or Recurrent Carcinoma of the Endometrium --- TAX/G-CSF || &nbsp;
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=75022&version=HealthProfessional&protocolsearchid=7617864 GOG-86J] || Phase II Master Protocol for Treatment of Patients with Advanced or Recurrent Carcinoma of the Endometrium --- Tumor Necrosis Factor || &nbsp;
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=77174&version=HealthProfessional&protocolsearchid=7617864 GOG-86I] || Phase II Study of IFF/Mesna for Advanced or Recurrent Carcinoma of the Endometrium || &nbsp;
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=73980&version=HealthProfessional&protocolsearchid=7617864 GOG-86E] || Phase II Master Protocol for Chemotherapy in Patients with Advanced or Recurrent Carcinoma of the Endometrium --- Vincristine || {{PMID|8424397}}
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=73979&version=HealthProfessional&protocolsearchid=7617864 GOG-86D] || Phase II Master Protocol for Chemotherapy in Patients with Advanced or Recurrent Carcinoma of the Endometrium --- MTX || {{PMID|2407104}} 
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=73275&version=HealthProfessional&protocolsearchid=7617864 GOG-86] || Phase II Master Protocol for Advanced or Recurrent Carcinoma of the Endometrium: Phase I/II Study of Hexamethylmelamine || {{PMID|3141250}}
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=73397&version=HealthProfessional&protocolsearchid=7617864 GOG-083] || Phase II Clinico-Pathological Study of Adjuvant Chemotherapy with L-PAM in Patients with Simultaneous Endometrial and Ovarian Carcinoma || &nbsp; 
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=73273&version=HealthProfessional&protocolsearchid=7617864 GOG-81F] || Master Protocol for Hormonal Treatment of Advanced or Recurrent Endometrial Carcinoma --- Phase II Tamoxifen for Disease Responsive to Progestins || {{PMID|11208827}}
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=75577&version=HealthProfessional&protocolsearchid=7617864 GOG-81] || Phase III Randomized Study of Low-Dose vs High-Dose Medroxyprogesterone Acetate (Provera) in Patients with Advanced, Persistent, or Recurrent Endometrial Carcinoma || {{PMID|11208827}}
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=74591&version=HealthProfessional&protocolsearchid=7617864 GOG-62] || Data Collection Form for Extravasation Injury with Doxorubicin || &nbsp;
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=70956&version=HealthProfessional&protocolsearchid=7617864 GOG-48] || Phase III Provera (MPA) vs ADR vs ADR/CTX for Stage III/IV or Recurrent Endometrial Cancer || {{PMID|8021731}}
+|- 
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=75515&version=HealthProfessional&protocolsearchid=7617864 GOG-28] || Phase III L-PAM/5-FU/MEG Chemotherapy vs ADR/CTX/5-FU/MEG for Primary Stage III or IV Recurrent or Residual Endometrial Cancer || {{PMID|6371627}}
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=69642&version=HealthProfessional&protocolsearchid=7617864 GOG-34] || Phase III Randomized Trial of Surgery plus Radiotherapy Followed by Chemotherapy with ADR vs Surgery plus Radiotherapy Alone in Patients with High-Risk Stage I/High-Risk Occult Stage II Endometrial Carcinoma, Including Those with Adnexal Metastases || {{PMID|2298404}}
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=75537&version=HealthProfessional&protocolsearchid=7617864 GOG-30] || Phase II Chemotherapy with Adriamycin for Endometrial Adenocarcinoma || &nbsp;
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=77114&version=HealthProfessional&protocolsearchid=7617864 GOG-26MM] || Phase II Master Protocol for Advanced, Recurrent Gynecologic Malignancies: EDAM || {{PMID|7900709}} 
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=76663&version=HealthProfessional&protocolsearchid=7617864 GOG-26KK] || Phase II Master Protocol for Advanced, Recurrent Endometrial Carcinoma: Merbarone || {{PMID|8554040}}
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=76034&version=HealthProfessional&protocolsearchid=7617864 GOG-26HH] || Phase II Master Protocol for Advanced, Recurrent Pelvic Gynecologic Malignancies: Fluorouracil/Leucovorin || &nbsp;
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=76265&version=HealthProfessional&protocolsearchid=7617864 GOG-26GG] || Phase II Master Protocol for Advanced, Recurrent Pelvic Gynecologic Malignancies: Fazarabine || {{PMID|7534978}}
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=73873&version=HealthProfessional&protocolsearchid=7617864 GOG-26Y] || Phase II Master Protocol for Advanced, Recurrent Gynecologic Malignancies: Vinblastine || {{PMID|2239800}}
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=73394&version=HealthProfessional&protocolsearchid=7617864 GOG-26W] || Phase II Master Protocol for Advanced, Recurrent Gynecologic Malignancies: Echinomycin || {{PMID|2198794}}
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=73393&version=HealthProfessional&protocolsearchid=7617864 GOG-26V] || Phase II Master Protocol for Advanced, Recurrent Gynecologic Malignancies: N-Methylformamide || {{PMID|2384305}}
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=72422&version=HealthProfessional&protocolsearchid=7617864 GOG-26T] || Phase II Master Protocol Chemotherapy with 4'-Deoxydoxorubicin for Advanced, Recurrent Pelvic Malignancies || {{PMID|2557300}}
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=70980&version=HealthProfessional&protocolsearchid=7617864 GOG-26P] || Phase II Master Protocol for Advanced, Recurrent Pelvic Malignancies: AT-125 || {{PMID|3700040}}
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=75492&version=HealthProfessional&protocolsearchid=7617864 GOG-26M] || Phase II Chemotherapy with PALA for Advanced Recurrent Pelvic Malignancies || {{PMID|6731346}}
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=75481&version=HealthProfessional&protocolsearchid=7617864 GOG-26K] || Phase II Chemotherapy with Chlorozotocin for Advanced, Recurrent and Metastatic Pelvic Malignancies in Progression || &nbsp;
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=75470&version=HealthProfessional&protocolsearchid=7617864 GOG-26J] || Phase II Chemotherapy with YOSHI-864 for Advanced, Recurrent Pelvic Malignancies || {{PMID|6288239}}
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=75459&version=HealthProfessional&protocolsearchid=7617864 GOG-26H] || Phase II Chemotherapy with Maytansine for Advanced Recurrent Pelvic Malignancies || {{PMID|6869315}}
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=70316&version=HealthProfessional&protocolsearchid=7617864 GOG-26I] || Phase II Chemotherapy with AMSA for Advanced, Recurrent Pelvic Malignancies (Cervix) || {{PMID|6687445}}
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=70944&version=HealthProfessional&protocolsearchid=7617864 GOG-26G] || Phase II Master Protocol for Advanced, Recurrent Pelvic Malignancies: ICRF-159 || {{PMID|3953488}}
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=75448&version=HealthProfessional&protocolsearchid=7617864 GOG-26F] || Phase II Chemotherapy with Baker's Antifol for Advanced Recurrent Pelvic Malignancies || {{PMID|6236163}}
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=70943&version=HealthProfessional&protocolsearchid=7617864 GOG-26E] || Phase II Master Protocol for Advanced, Recurrent Gynecologic Malignancies: Dianhydrogalactitol || {{PMID|6511240}} 
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=70940&version=HealthProfessional&protocolsearchid=7617864 GOG-26D] || Phase II Master Protocol for Advanced, Recurrent Gynecologic Malignancies: VP-16 || {{PMID|6509456}}
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=75437&version=HealthProfessional&protocolsearchid=7617864 GOG-26B] || Phase II Chemotherapy with Piperazinedione for Advanced Gynecologic Malignancies in Women || {{PMID|3754086}}
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=75408&version=HealthProfessional&protocolsearchid=7617864 GOG-23] || Chemotherapy with ADR/VCR/CTX for Carcinoma of the Cervix and for Adenocarcinoma of the Endometrium ||  &nbsp;
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=75340&version=HealthProfessional&protocolsearchid=7617864 GOG-18] || Multimodality Therapy with Surgery and Radiotherapy for Stage II Adenocarcinoma and Adeno-Acanthoma of the Endometrium || Terminated
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=75329&version=HealthProfessional&protocolsearchid=7617864 GOG-17] || Radiotherapy plus Endocrine Therapy with Progestin for Stage III and Stage IV Adenocarcinoma of the Endometrium || Terminated
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=75318&version=HealthProfessional&protocolsearchid=7618023 GOG-16] || Preoperative vs Postoperative Radiotherapy Adjunctive to Surgery for Stage I Adenocarcinoma of the Endometrium || Terminated
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=75307&version=HealthProfessional&protocolsearchid=7617864 GOG-15] || Modified Phase II-III Chemotherapy with CCNU or MeCCNU for Advanced Gynecologic Cancers || {{PMID|350400}} 
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=75244&version=HealthProfessional&protocolsearchid=7617864 GOG-P12] || Relation of Progestin Receptor Concentration to Efficacy of Progestin Therapy for Endometrial Adenocarcinoma - Pilot Study || &nbsp;
+|}

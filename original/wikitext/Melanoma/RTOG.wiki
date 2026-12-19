@@ -1,0 +1,24 @@
+{{:Radiation_Oncology:TOC}}
+
+
+'''RTOG Melanoma Trials'''
+
+
+
+{|border=1 
+|+'''MELANOMA RTOG OPEN TRIALS''' 
+|''Number''|| width="700" | ''Title''
+|-
+| None || &nbsp;
+|}
+
+
+
+{|border=1 
+|+'''MELANOMA RTOG CLOSED TRIALS''' 
+|''Number''||''Title''
+|-
+| [http://www.rtog.org/members/protocols/93-02/93-02.pdf 93-02]|| A PROSPECTIVE RANDOMIZED PHASE III CLINICAL TRIAL EVALUATING THE USE OF POST-OPERATIVE ADJUVANT RADIOTHERAPY IN THE TREATMENT OF PATIENTS WITH CUTANEOUS MELANOMA OF THE HEAD AND NECK
+|-
+| [[Radiation_Oncology/Melanoma/Radiobiology|83-05]] || Fraction size in external beam radiation therapy in the treatment of melanoma
+|}

@@ -1,0 +1,16 @@
+<!--Thy-roid and thy staff comfort me-->
+{{Radiation Oncology:TOC}}
+{{Radiation Oncology:Template Edit|Radiation Oncology/Thyroid:TOC|the thyroid table of contents bar}}
+<!--changes on this page should be reflected at Radiation Oncology/Thyroid:TOC-->
+
+*[[/Workup/]]
+*[[/Staging/]]
+*[[/Guidelines|Official Guidelines]]
+*[[/Papillary and follicular|Papillary and follicular]]
+*[[/Medullary|Medullary]]
+*[[/Hurthle cell|Hurthle cell]]
+*[[/Anaplastic|Anaplastic]]
+
+
+See also:
+*[[Radiation_Oncology/NHL/Thyroid|Thyroid Lymphoma]]

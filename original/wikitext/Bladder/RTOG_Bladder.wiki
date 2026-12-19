@@ -1,0 +1,70 @@
+{{Radiation_Oncology/TOC}}
+
+*[http://www.rtog.org/ RTOG Website]  
+*Wikibooks list of [[Radiation_Oncology/RTOG_Trials|RTOG trials]]
+
+{|border=1 width=100%
+|+'''Bladder: RTOG OPEN TRIALS''' 
+|''Number''||''Title''
+|-
+| [http://www.rtog.org/members/protocols/0926/0926.pdf 09-26] || A Phase II Protocol For Patients With Stage T1 Bladder Cancer To Evaluate Selective Bladder Preserving Treatment By Radiation Therapy Concurrent With Cisplatin Chemotherapy Following a Thorough Transurethral Surgical Re-Staging
+|-
+| [http://www.rtog.org/members/protocols/0712/0712.pdf 07-12] || A Phase II Randomized Study For Patients With Muscle-Invasive Bladder Cancer Evaluating Transurethral Surgery And Concomitant Chemoradiation By Either BID Irradiation Plus 5-Fluorouracil And Cisplatin Or QD Irradiation Plus Gemcitabine Followed By Selective Bladder Preservation And Gemcitabine/Cisplatin Adjuvant Chemotherapy
+|-
+| [http://www.rtog.org/members/protocols/0524/0524.pdf 05-24] || A Phase I/II Trial Of A Combination Of Paclitaxel And Trastuzumab With Daily Irradiation Or Paclitaxel Alone With Daily Irradiation Following Transurethral Surgery For Non-Cystectomy Candidates With Muscle-Invasive Bladder Cancer
+|}
+
+
+
+{|border=1 width=100%
+|+'''Bladder: RTOG CLOSED TRIALS'''
+|''Number''||''Title'' || ''Publication''
+|-
+| [http://www.rtog.org/members/protocols/0233/0233.pdf 02-33] || A Phase II Randomized Trial For Patients With Muscle-Invading Bladder Cancer Evaluating Transurethral Surgery And BID Irradiation Plus Either Paclitaxel And Cisplatin Or 5-Fluorouracil And Cisplatin Followed By Selective Bladder Preservation And Gemcitabine/Paclitaxel/Cisplatin Adjuvant Chemotherapy || &nbsp;
+|-
+| [http://www.rtog.org/members/protocols/99-06/99-06.pdf 99-06] || A Phase I/II Trial In Patients With Muscle-Invading Bladder Cancer Of Transurethral Surgery Plus Taxol, Cisplatin, And BID Irradiation Followed By Either Selective Bladder Preservation Or Radical Cystectomy And Adjuvant Chemotherapy || {{PMID|19100600}}
+|-
+| [http://www.rtog.org/members/protocols/97-06/97-06.pdf 97-06] || A Phase I/II Trial In Operable Patients With Muscle-Invading Bladder Cancer Of Transurethral Surgery And Cisplatinum/ BID Irradiation Followed by Either Selective Bladder Preservation Or Radical Cystectomy And Adjuvant Chemotherapy || {{PMID|14529770}} 
+|-
+| [http://www.rtog.org/members/protocols/95-06/95-06.pdf 95-06] || A Phase I/II Trial Of Transurethral Surgery Plus Induction Chemoradiotherapy Followed By Either Selective Bladder Preservation Or Radical Cystectomy As Determined By Initial Response And Operability In Patients With Muscle-Invading Bladder Cancer || {{PMID|11110598}}
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=77369&version=HealthProfessional&protocolsearchid=7657347 91-16] || Pilot Study of the Quality of Life of Bladder Cancer Patients Being Treated on the Companion Protocol RTOG-8903 || &nbsp;
+|-
+| [http://www.rtog.org/members/protocols/89-03/8903.pdf 89-03] || A Phase III Trial To Study The Role of Neoadjuvant MCV Chemotherapy Combined With Transurethral Surgery Plus Cisplatin With Radiation Therapy For Selective Bladder Preservation In Patients With Muscle-Invading Bladder Cancer || {{PMID|9817278}} 
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=75592&version=HealthProfessional&protocolsearchid=7657347 88-14] || Phase I/II Study of Neoadjuvant Chemotherapy with MCV (MTX/CDDP/VBL) with Intraoperative Electron Beam Radiotherapy and Pre- and Postoperative External Beam Radiotherapy in Patients with Invasive Bladder Carcinoma || &nbsp;
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=74863&version=HealthProfessional&protocolsearchid=7657347 88-02] || Phase I/II Study of Neoadjuvant Combined Modality Treatment with Chemotherapy with MCV (MTX/DDP/VBL) plus Radiotherapy and DDP with Selective Bladder Preservation in Patients with Invasive Bladder Cancer || {{PMID|8558186}} 
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=74757&version=HealthProfessional&protocolsearchid=7657347 87-05] || Phase I/II Study of Radiotherapy and Hyperthermia in Patients with Selected Measurable Superficial Tumors  || {{PMID|8256760}} 
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=74618&version=HealthProfessional&protocolsearchid=7657347 87-03] || Phase I/II Study of Combined Modality Therapy with DDP and Regional Hyperthermia in Patients with Malignancies of the Pelvis and Lower Abdomen || &nbsp;
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=74210&version=HealthProfessional&protocolsearchid=7657347 86-08] || Phase II Trial of WR-2721 Administered Before Protracted Fractionated Radiotherapy in Patients with Cancer of the Rectum, Cervix, or Bladder || &nbsp;
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=73501&version=HealthProfessional&protocolsearchid=7657347 85-12] || Phase II Study of Radiotherapy plus Chemotherapy with cis-Platinum for Stage B/C/D1 Carcinoma of the Bladder with Surgery for Treatment Failures || {{PMID|8478228}} 
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=71414&version=HealthProfessional&protocolsearchid=7657347 83-08] || Phase I/II Evaluation of Twice-Daily Fractional Radiotherapy for Locally Advanced Stage B/C/D Transitional Cell and Unresectable Squamous Cell Carcinoma of the Bladder || {{PMID|3058657}} 
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=71401&version=HealthProfessional&protocolsearchid=7657347 81-10] || Phase III Photon vs Mixed Beam Preoperative Radiotherapy for Stage B/C/D Carcinoma of the Bladder  || &nbsp;
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=70599&version=HealthProfessional&protocolsearchid=7657347 81-06] || Phase III Randomized Comparison of Sandwich vs Standard Preoperative Adjuvant Radiotherapy in Stage B/C Bladder Cancer  || &nbsp;
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=70595&version=HealthProfessional&protocolsearchid=7657347 81-05] || Phase I/II Misonidazole and Radiotherapy for Inoperable Bladder Cancer || &nbsp;
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=68826&version=HealthProfessional&protocolsearchid=7657347 78-26] || Photon Radiotherapy vs Pion Radiotherapy for Transitional Cell Carcinoma of the Urinary Bladder || &nbsp;
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=68785&version=HealthProfessional&protocolsearchid=7657347 78-21] || Phase I/II Radiosensitization with Misonidazole plus Radiotherapy for Bladder Cancer  || {{PMID|7180834}} 
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=68775&version=HealthProfessional&protocolsearchid=7657347 78-17] || Phase II Study of Misonidazole plus Intraoperative Radiotherapy for Nonresectable Carcinomas || &nbsp;
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=68765&version=HealthProfessional&protocolsearchid=7657347 78-16] || Phase I-II Hyperthermia (43.5 Degrees Centigrade) Before and After Radiation Treatment for Human Tumors || &nbsp;
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=68676&version=HealthProfessional&protocolsearchid=7657347 78-04] || Adjuvant Radiotherapy before and after Surgery for Bladder Cancer || {{PMID|3967204}} 
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=68628&version=HealthProfessional&protocolsearchid=7657347 77-05] || Radiotherapy with Neutrons Alone or with Photons with or without Surgery for Urinary Bladder Cancer || {{PMID|6375854}} 
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=68561&version=HealthProfessional&protocolsearchid=7657347 76-12] || Preoperative or Postoperative Radiotherapy or Radiotherapy Alone for Clinical Stage B1 or B2 or C Bladder Carcinoma || &nbsp;
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=68404&version=HealthProfessional&protocolsearchid=7657347 71-04] || Comparison of Split-Course versus Continuous Radiotherapy for Carcinoma of the Head and Neck and Urogenital Regions || {{PMID|4050737}}
+|}

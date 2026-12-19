@@ -1,0 +1,17 @@
+{{Radiation_Oncology/TOC}}
+
+
+<big>'''NCI Common Terminology Criteria for Adverse Events (CTCAE)'''</big>
+
+
+*[http://ctep.cancer.gov/protocolDevelopment/electronic_applications/ctc.htm NCI CTC page]
+
+
+*'''Version 4.0''' (2009): [http://evs.nci.nih.gov/ftp1/CTCAE/CTCAE_4.03_2010-06-14_QuickReference_5x7.pdf NCI link]
+
+
+*'''Version 3.0''' (2003): [http://ctep.cancer.gov/protocolDevelopment/electronic_applications/docs/ctcaev3.pdf NCI link]
+**'''2003''' {{PMID|12903007}} -- "CTCAE v3.0: development of a comprehensive grading system for the adverse effects of cancer treatment." (Trotti A, Semin Radiat Oncol. 2003 Jul;13(3):176-81.)
+**'''2003''' {{PMID|12903008}} -- "The biological basis of a comprehensive grading system for the adverse effects of cancer treatment." (Williams J, Semin Radiat Oncol. 2003 Jul;13(3):182-8.)
+
+*'''Version 2.0''' (1999): [http://ctep.cancer.gov/protocolDevelopment/electronic_applications/docs/ctcv20_4-30-992.pdf NCI link]

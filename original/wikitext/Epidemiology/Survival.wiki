@@ -1,0 +1,96 @@
+{{:Radiation_Oncology:TOC}}
+
+
+<big>'''Cancer Survival Data'''</big>
+
+
+
+{| class="wikitable"
+|-
+! colspan ="3" | Disease !! Median OS !! 1-year OS !! 2-year OS !! 5-year OS !! 10-year OS
+|-
+| colspan="3" | [[Radiation_Oncology/Chordoma|Chordoma]] 
+|-
+| &nbsp; || &nbsp; || Overall (SEER data) || align="center" | 6.3 years || &nbsp; || &nbsp; || align="center" | 68% || align="center" | 40%
+|-
+| colspan="3" | [[Radiation_Oncology/CNS/Glioma|Glioma]] 
+|-
+| &nbsp; || colspan="2" | [[Radiation_Oncology/CNS/Low_grade_glioma| Low Grade (WHO II)]]
+|-
+| &nbsp; || &nbsp; || RT alone (EORTC 22844) || align="center" | ~6 years || &nbsp; || &nbsp; || align="center" | 59% || &nbsp;
+|-
+| &nbsp; || &nbsp; || RT alone (NCCTG) || align="center" | ~9 years || &nbsp; || align="center" | 94% || align="center" | 72% || &nbsp;
+|-
+| &nbsp; || &nbsp; || Observation (EORTC 22845) || align="center" | 7.4 years || &nbsp; || &nbsp; || align="center" | 66% || &nbsp;
+|-
+| &nbsp; || colspan="2" | [[Radiation_Oncology/CNS/High_grade_glioma| High Grade (WHO III)]]
+|-
+| &nbsp; || &nbsp; || RT alone (RTOG 9402) || align="center" | 4.7 years || &nbsp; || &nbsp; || align="center" | 46% || &nbsp;
+|-
+| &nbsp; || &nbsp; || RT alone (EORTC 26951) || align="center" | 3.4 years || &nbsp; || &nbsp; || align="center" | 37% || &nbsp;
+|-
+| &nbsp; || colspan="2" | [[Radiation_Oncology/CNS/High_grade_glioma| High Grade (WHO IV)]]
+|-
+| &nbsp; || &nbsp; || Observation (BTCG 69-01) || align="center" | 3.2 months || &nbsp; || &nbsp; || &nbsp; || &nbsp;
+|-
+| &nbsp; || &nbsp; || RT alone (BTCG 69-01) || align="center" | 8.1 months || &nbsp; || &nbsp; || &nbsp; || &nbsp;
+|-
+| colspan="3" | [[Radiation_Oncology/Pancreas|Pancreas]]
+|-
+| &nbsp; || colspan="2" | [[Radiation_Oncology/Pancreas/Resectable|Resectable]]
+|-
+| &nbsp; || &nbsp; || Surgery only (CONKO-001) || align="center" | 1.7 years || &nbsp; || &nbsp; || align="center" | 9% || &nbsp;
+|-
+| &nbsp; || &nbsp; || Adjuvant 5FU/RT (GITSG 9173) || align="center" | 1.7 years || &nbsp; || align="center" | 42% || &nbsp; || &nbsp;
+|-
+| &nbsp; || &nbsp; || Adjuvant 5FU/RT/Chemo (ESPAC-1) || align="center" | 1.7 years || &nbsp; || &nbsp; || &nbsp; || &nbsp;
+|-
+| &nbsp; || &nbsp; || Adjuvant GEM-RT/5-FU/GEM (RTOG 9704) || align="center" | 1.7 years || &nbsp; || &nbsp; || &nbsp; || &nbsp;
+|-
+| &nbsp; || &nbsp; || Adjuvant GEM (CONKO-001) || align="center" | 1.9 years || &nbsp; || &nbsp; || align="center" | 21% || &nbsp; 
+|-
+| &nbsp; || colspan="2" | [[Radiation_Oncology/Pancreas/Unresectable|Unresectable]] 
+|-
+| &nbsp; || &nbsp; || No treatment || align="center" | ~4 months || &nbsp; || &nbsp; || &nbsp; || &nbsp;
+|-
+| &nbsp; || &nbsp; || Palliative bypass || align="center" | 6-7 months || &nbsp; || &nbsp; || &nbsp; || &nbsp; 
+|-
+| &nbsp; || &nbsp; || RT/5-FU (FFCD-SFRO) || align="center" | 9 months || align="center" | 32% || &nbsp; || &nbsp; || &nbsp;
+|-
+| &nbsp; || &nbsp; || RT/GEM (ECOG E4201)|| align="center" | 11 months || &nbsp; || &nbsp; || &nbsp; || &nbsp; 
+|-
+| &nbsp; || &nbsp;  || GEM (FFCD-SFRO) || align="center" | 13 months || align="center" | 53% || &nbsp; || &nbsp; || &nbsp; 
+|-
+| &nbsp; || &nbsp;  || RT/GEM (Taipei) || align="center" | 14 months || align="center" | 56% || align="center" | 15% || &nbsp; || &nbsp; 
+|-
+| &nbsp; || &nbsp; || RT/TNFerade(PACT) || align="center" | 1.4 years || align="center" | 71% || &nbsp; || &nbsp; || &nbsp;
+|-
+|-
+| colspan="3" | [[Radiation_Oncology/Prostate|Prostate]]
+|-
+| &nbsp; || colspan="2" | [[Radiation_Oncology/Prostate|Early Stage (cT1-T2)]]
+|-
+| &nbsp; || &nbsp; || Watchful waiting (SPCG-4) || &nbsp; || &nbsp; || &nbsp; || &nbsp; || align="center" | 86%
+|-
+| &nbsp; || &nbsp; || Surgery (SPCG-4) || &nbsp; || &nbsp; || &nbsp; || &nbsp; || align="center" | 91%
+|-
+| colspan="3" | [[Radiation_Oncology/Lung/NSCLC|NSCLC]]
+|-
+| &nbsp; || colspan="2" | [[Radiation_Oncology/Lung/NSCLC/Early_Stage_Operable|Early Stage Operable]]
+|-
+| &nbsp; || &nbsp; || Surgery (Stage I) composite || &nbsp; || &nbsp; || &nbsp; || align="center" | 65% || &nbsp;
+|-
+| &nbsp; || &nbsp; || Surgery (Stage I) Brazil || &nbsp; || &nbsp; || &nbsp; || align="center" | 95% || &nbsp;
+|-
+| &nbsp; || &nbsp; || Conventional RT (Stage I) composite || &nbsp; || &nbsp; || &nbsp; || align="center" | 20% || &nbsp;
+|-
+| &nbsp; || &nbsp; || SBRT (Stage I) Japan || &nbsp; || &nbsp; || &nbsp; || align="center" | 83% || &nbsp;
+|-
+| &nbsp; || &nbsp; || Surgery (Stage II) || &nbsp; || &nbsp; || &nbsp; || align="center" | 45% || &nbsp;
+|-
+| colspan="3" | [[Radiation_Oncology/Palliation/Spinal_Cord_Compression|Spinal Cord Compression]] 
+|-
+| &nbsp; || &nbsp; || RT Alone (Patchell) || align="center" | 3 months
+|-
+| &nbsp; || &nbsp; || Surgery + RT (Patchell) || align="center" | 4 months
+|}

@@ -1,0 +1,47 @@
+{{Radiation Oncology:TOC}}
+
+
+==Hormones and related agents==
+
+===Estrogens===
+*Diethylstilbestrol
+*Polyestradiol phosphate
+*Ethinylestradiol
+*Fosfestrol
+
+===Progestogens===
+*Megestrol
+*Medroxyprogesterone
+*Gestonorone
+
+===GnRH analogues===
+*Buserelin
+*Leuprorelin
+*Goserelin
+*Triptorelin
+
+
+==Hormone antagonists and related agents==
+
+===Anti-estrogens===
+*Tamoxifen
+*Toremifene
+*Fulvestrant
+
+*Raloxifen (selective estrogen receptor modulator, agonist and antagonist)
+
+===Anti-androgens===
+*Flutamide
+*Nilutamide
+*Bicalutamide
+
+===Enzyme inhibitors===
+*Aminogluthetimide
+*Formestane
+*Anastrozole
+*Letrozole
+*Vorozole
+*Exemestane
+
+===Other hormone antagonists===
+*Abarelix

@@ -1,0 +1,36 @@
+{{{{BOOKTEMPLATE}}/Cervix/TOC}}
+
+*[http://www.rtog.org/ RTOG Website]  
+*Wikibooks list of [[Radiation_Oncology/RTOG_Trials|RTOG trials]]
+
+{|border=1 
+|+'''CERVICAL CANCER: RTOG OPEN TRIALS''' 
+|''Number''||''Title''
+|-
+| [http://rtog.org/members/protocols/0724/0724.pdf 07-24] || Phase III Randomized Study of Concurrent Chemotherapy and Pelvic Radiation Therapy with or without Adjuvant Chemotherapy in High-Risk Patients with Early-Stage Cervical Carcinoma Following Radical Hysterectomy
+|}
+
+
+
+{|border=1 width=100%
+|+'''CERVICAL CANCER: RTOG CLOSED TRIALS'''
+|- valign="top"
+|''Number''||''Title''||''Publication'' <br><span style="visibility:hidden">PMID&nbsp;XXXXXXXXXX</span>  <!-- This is to size the column to prevent wrapping of PMIDs-->
+|-
+| [http://rtog.org/members/protocols/0418/0418.pdf 04-18] [http://clinicaltrials.gov/ct2/show/NCT00331760 Clinicaltrials.gov] || A Phase II Study of Intensity Modulated Radiation Therapy (IMRT) to the Pelvis +/- Chemotherapy for Post-Operative Patients With Either Endometrial or Cervical Carcinoma || 
+|-
+| [http://rtog.org/members/protocols/0417/0417.pdf 04-17] [http://clinicaltrials.gov/ct2/show/NCT00369122 Clinicaltrials.gov] || A Phase II Study of Bevacizumab in Combination with Definitive Radiotherapy and Cisplatin Chemotherapy in Untreated Patients with Locally Advanced Cervical Carcinoma ||
+|-
+| [http://rtog.org/members/protocols/c0128/c0128.pdf 01-28] [http://clinicaltrials.gov/ct2/show/NCT00023660? Clinicaltrials.gov] || A Phase I/II Study Of Cox-2 Inhibitor, Celebrex (Celecoxib), and Chemoradiation in Patients with Locally Advanced Cervical Cancer || {{PMID|17482376}} <br>{{PMID|17084549}} <br>{{PMID|18299147}} <br>{{PMID|19509178}} 
+|-
+| [http://rtog.org/members/protocols/c0116/c0116.pdf 01-16] [http://clinicaltrials.gov/ct2/show/NCT00012012? Clinicaltrials.gov] || A Two-Part Phase I/II Study Of Extended Field External Irradiation And Intracavitary Brachytherapy Combined With Chemotherapy (Weekly Cisplatin-Arm 1) And Amifostine (Weekly Cisplatin And Amifostine-Arm 2) In Carcinoma Of The Cervix With Positive Para-Aortic Or High Common Iliac Lymph Nodes 
+| {{PMID|17398031}} 
+|-
+|71-05 || [<nowiki>Split course vs continuous RT]</nowiki> || {{PMID|6406397}}
+|}
+
+
+'''''Review of RTOG Cervix trials:'''''
+*'''RTOG Review; 1999''' {{PMID|11240808}} &mdash; "Radiation Therapy Oncology Group clinical trials for carcinoma of the cervix." Grigsby PW et al. Int J Gynecol Cancer. 1999 Nov;9(6):439-447.
+**Review of primary data from trials covering hyperbaric oxygen, altered fractionation, hypoxic cell sensitization, chemo-sensitization, prophylactic PA irradiation, and neutrons
+**Positive trials: RTOG 79-20 prophylactic PA RT with IB2 and II disease; RTOG 90-01 concurrent chemo

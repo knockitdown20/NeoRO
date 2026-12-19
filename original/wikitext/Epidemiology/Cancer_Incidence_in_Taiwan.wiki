@@ -1,0 +1,14 @@
+'''Cancer Incidence (2016) by Taiwan Cancer Registry:'''
+
+# Colon cancer
+# Lung cancer
+# Female breast cancer
+# Liver cancer
+# Oral cavity cancer (including oropharyngeal cancer, hypopharyngeal cancer, etc.)
+# Prostate cancer
+# Thyroid cancer
+# Stomach cancer
+# Skin cancer
+# Esophageal cancer
+
+{{BookCat}}

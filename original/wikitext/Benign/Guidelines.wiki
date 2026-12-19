@@ -1,0 +1,8 @@
+<big>'''Radiation Therapy for Benign Disease Official Guidelines'''</big>
+
+'''DEGRO (German Society for Radiation Oncology):'''
+
+*'''2014''' {{PMID|25238992}} -- "DEGRO guidelines for the radiotherapy of non-malignant disorders : Part II: Painful degenerative skeletal disorders."
+*'''2002''' {{PMID|11872298}} -- "Consensus guidelines for radiation therapy of benign diseases: a multicenter approach in Germany."
+
+{{BookCat}}

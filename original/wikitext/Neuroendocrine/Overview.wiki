@@ -1,0 +1,25 @@
+<big>'''Neuroendocrine Overview'''</big>
+
+==Background==
+'''''Pathology:'''''
+*NANETS
+**'''2010''' {{PMID|20664470}} [http://nanets.net/pdfs/pancreas/02.pdf Full text] -- "The pathologic classification of neuroendocrine tumors: a review of nomenclature, grading, and staging systems." (Klimstra DS, Pancreas. 2010 Aug;39(6):707-12.)
+
+==Official Guidelines==
+*NANETS [http://nanets.net/research/articles/nanets-guidelines Website] - North American Neuroendocrine Tumor Society
+**Diagnosis:
+***'''2010''' {{PMID|20664471}} [http://nanets.net/pdfs/pancreas/03.pdf Full text] -- "NANETS consensus guidelines for the diagnosis of neuroendocrine tumor." (Vinik AI, Pancreas. 2010 Aug;39(6):713-34.)
+**Treatment: Stomach and pancreas
+***'''2010''' {{PMID|20664472}} [http://nanets.net/pdfs/pancreas/04.pdf Full text] -- "NANETS treatment guidelines: well-differentiated neuroendocrine tumors of the stomach and pancreas."
+**Treatment: Jejunum, Ileum, Appendix, and Cecum
+***'''2010''' {{PMID|20664473}} [http://nanets.net/pdfs/pancreas/05.pdf Full text] -- "The NANETS consensus guideline for the diagnosis and management of neuroendocrine tumors: well-differentiated neuroendocrine tumors of the Jejunum, Ileum, Appendix, and Cecum."
+**Treatment: Distal colon and rectum
+***'''2010''' {{PMID|20664474}} [http://nanets.net/pdfs/pancreas/06.pdf Full text] -- "The NANETS consensus guidelines for the diagnosis and management of gastrointestinal neuroendocrine tumors (nets): well-differentiated nets of the distal colon and rectum." 
+**Treatment: Pheochromocytoma, paraganglioma, medullary thyroid cancer
+***'''2010''' {{PMID|20664475}} [http://nanets.net/pdfs/pancreas/07.pdf Full text] -- "The North American Neuroendocrine Tumor Society consensus guideline for the diagnosis and management of neuroendocrine tumors: pheochromocytoma, paraganglioma, and medullary thyroid cancer."
+**Treatment: Thorax (lung and thymus)
+***'''2010''' {{PMID|20664476}} [http://nanets.net/pdfs/pancreas/08.pdf Full text] -- "NANETS consensus guideline for the diagnosis and management of neuroendocrine tumors: well-differentiated neuroendocrine tumors of the thorax (includes lung and thymus)."
+**Treatment: High grade extrapulmonary
+***'''2010''' {{PMID|20664477}} [http://nanets.net/pdfs/pancreas/09.pdf Full text] -- "The NANETS consensus guidelines for the diagnosis and management of poorly differentiated (high-grade) extrapulmonary neuroendocrine carcinomas." (Strosberg JR, Pancreas. 2010 Aug;39(6):799-800.)
+
+{{BookCat}}

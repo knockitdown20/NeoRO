@@ -1,0 +1,8 @@
+<big>'''Bladder Cancer Guidelines'''</big>
+
+'''''Contouring:'''''
+*A multidisciplinary group of bladder cancer specialists:
+**'''2016:''' {{PMID|27511849}} -- Adjuvant RT after radical cystectomy
+*** "Development and Validation of Consensus Contouring Guidelines for Adjuvant Radiation Therapy for Bladder Cancer After Radical Cystectomy." (Baumann BC, Int J Radiat Oncol Biol Phys. 2016 Sep 1;96(1):78-86.)
+
+{{BookCat}}

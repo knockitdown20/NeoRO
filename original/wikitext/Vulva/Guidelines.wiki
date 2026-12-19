@@ -1,0 +1,10 @@
+<big>'''Vulvar Cancer Guidelines'''</big>
+
+'''''Contouring:'''''
+*'''NRG Oncology'''
+**'''2016''': PMID http://www.ncbi.nlm.nih.gov/pubmed/27130794 -- "Consensus Recommendations for Radiation Therapy Contouring and Treatment of Vulvar Carcinoma." (Gaffney DK, Int J Radiat Oncol Biol Phys. 2016 Jul 15;95(4):1191-200.)
+***[http://www.nrgoncology.org/Resources/Contouring-Atlases Contouring atlas]
+***[http://www.redjournal.org/cms/attachment/2062079726/2063563119/mmc1.doc Appendix E1](DOC format) -- Definition of lymph node regions and OAR
+***[http://www.redjournal.org/cms/attachment/2062079726/2063563120/mmc2.doc Appendix E2](DOC format) -- Radiation dose and chemotherapy recommendations
+
+{{BookCat}}

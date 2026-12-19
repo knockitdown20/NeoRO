@@ -1,0 +1,113 @@
+{{:Radiation_Oncology:TOC}}
+
+
+<big>'''NSCLC Guidelines'''</big>
+
+:see also: [[Radiation Oncology/Palliation/Lung tumor/Guidelines | Palliative Lung Guidelines]]
+
+
+'''National Comprehensive Cancer Network (NCCN)'''
+*[http://www.nccn.org/professionals/physician_gls/PDF/nscl.pdf Clinical Practice Guidelines]
+
+
+'''National Cancer Institute (NCI)'''
+*[http://www.cancer.gov/cancertopics/pdq/treatment/non-small-cell-lung/healthprofessional Health Professional PDQ]
+
+
+'''U.S. Preventive Services Task Force'''
+*[http://www.ahrq.gov/clinic/uspstf/uspslung.htm Screening recommendations (2004)]
+
+
+'''American College of Radiology (ACR)'''
+*[http://www.guideline.gov/summary/summary.aspx?doc_id=10606&nbr=005548&string=lung+AND+cancer Hemoptysis]
+*[http://www.acr.org/SecondaryMainMenuCategories/quality_safety/app_criteria/pdf/ExpertPanelonInterventionalRadiology/NeedleBiopsyintheThoraxUpdateinProgressDoc3.aspx Needle Biopsy in the Thorax]
+*[http://www.acr.org/SecondaryMainMenuCategories/quality_safety/app_criteria/pdf/ExpertPanelonRadiationOncologyLungWorkGroup/StagingofBronchogenicCarcinomaDoc6.aspx Staging]
+*[http://www.acr.org/SecondaryMainMenuCategories/quality_safety/app_criteria/pdf/ExpertPanelonRadiationOncologyLungWorkGroup/PostoperativeAdjuvantTherapyinNonSmallCellLungCancerDoc5.aspx Postoperative Adjuvant Therapy]
+*[http://www.acr.org/SecondaryMainMenuCategories/quality_safety/app_criteria/pdf/ExpertPanelonRadiationOncologyLungWorkGroup/InductionandAdjuvantTherapyforN2NonSmallCellLungCancerDoc2.aspx Induction and Adjuvant Therapy for N2 Disease]
+*[http://www.acr.org/SecondaryMainMenuCategories/quality_safety/app_criteria/pdf/ExpertPanelonRadiationOncologyLungWorkGroup/NonsurgicalAggressiveTherapyforNonSmallCellLungCancerDoc4.aspx Nonsurgical Aggressive Therapy]
+*[http://www.acr.org/SecondaryMainMenuCategories/quality_safety/app_criteria/pdf/ExpertPanelonRadiationOncologyLungWorkGroup/NonaggressiveNonsurgicalTreatmentofInoperableNonSmallCellLungCancerUpdateinProgressDoc3.aspx Nonsurgical Poor Performance or Palliative Care]
+*[http://www.guideline.gov/summary/summary.aspx?doc_id=8329&nbr=004661&string=lung+AND+cancer Follow-Up]
+*[http://www.acr.org/SecondaryMainMenuCategories/quality_safety/app_criteria/pdf/ExpertPanelonThoracicImaging/ScreeningforPulmonaryMetastasesDoc9.aspx Screening for Pulmonary Metastases]
+
+
+'''American Brachytherapy Society (ABS)'''
+*'''2001''' {{PMID|11301833}} -- "Brachytherapy for carcinoma of the lung." (Nag S, Oncology (Williston Park). 2001 Mar;15(3):371-81.)
+
+
+'''American College of Chest Physicians (ACCP)'''
+*[http://chestjournal.chestpubs.org/content/132/3_suppl/56S.full.pdf+html Chemoprevention]
+*[http://chestjournal.chestpubs.org/content/132/3_suppl/69S.full.pdf+html Screening]
+*[http://chestjournal.chestpubs.org/content/132/3_suppl/78S.full.pdf+html Diagnostic Surgical Pathology]
+*[http://chestjournal.chestpubs.org/content/132/3_suppl/108S.full.pdf+html Evaluation of Pulmonary Nodules]
+*[http://chestjournal.chestpubs.org/content/132/3_suppl/94S.full.pdf+html Treatment of Pulmonary Nodules]
+*[http://chestjournal.chestpubs.org/content/132/3_suppl/149S.full.pdf+html Initial Evaluation of Signs and Symptoms]
+*[http://chestjournal.chestpubs.org/content/132/3_suppl/131S.full.pdf+html Initial Diagnosis]
+*[http://chestjournal.chestpubs.org/content/132/3_suppl/161S.full.pdf+html Physiologic Evaluation]
+*[http://chestjournal.chestpubs.org/content/132/3_suppl/178S.full.pdf+html Noninvasive Staging]
+*[http://chestjournal.chestpubs.org/content/132/3_suppl/202S.full.pdf+html Invasive Mediastinal Staging]
+*[http://chestjournal.chestpubs.org/content/132/3_suppl/221S.full.pdf+html Bronchial Intraepithelial Neoplasia]
+*[http://chestjournal.chestpubs.org/content/132/3_suppl/234S.full.pdf+html Treatment of Stage I and Stage II]
+*[http://chestjournal.chestpubs.org/content/132/3_suppl/243S.full.pdf+html Treatment of Stage IIIA]
+*[http://chestjournal.chestpubs.org/content/132/3_suppl/266S.full.pdf+html Treatment of Stage IIIB]
+*[http://chestjournal.chestpubs.org/content/132/3_suppl/277S.full.pdf+html Treatment of Stage IV]
+*[http://chestjournal.chestpubs.org/content/132/3_suppl/290S.full.pdf+html Special Treatment Issues] (e.g. Pancoast, T4N0, solitary mets, etc)
+*[http://chestjournal.chestpubs.org/content/132/3_suppl/306S.full.pdf+html Bronchioloalveolar Lung Cancer]
+*[http://chestjournal.chestpubs.org/content/132/3_suppl/340S.full.pdf+html Complementary Therapies]
+*[http://chestjournal.chestpubs.org/content/132/3_suppl/368S.full.pdf+html Palliative Care]
+*[http://chestjournal.chestpubs.org/content/132/3_suppl/404S.full.pdf+html Quality of Life, Bereavement]
+*[http://www.guideline.gov/summary/summary.aspx?doc_id=8663&nbr=004828&string=lung+AND+cancer Chronic Cough Due to Lung Tumors]
+*[http://www.guideline.gov/summary/summary.aspx?doc_id=10856&nbr=005669&string=lung+AND+cancer Pulmonary Rehabilitation]
+
+
+
+'''American Society of Clinical Oncology (ASCO)'''
+*[http://www.asco.org/ASCOv2/Practice+%26+Guidelines/Guidelines/Clinical+Practice+Guidelines/Lung+Cancer/Cancer+Care+Ontario+and+the+American+Society+of+Clinical+Oncology+Guideline+for+Adjuvant+Chemotherapy+and+Adjuvant+Radiation+Therapy+for+Stages+I-IIIA+Resectable+Non-Small+Cell+Lung+Cancer Adjuvant Chemotherapy and Adjuvant Radiotherapy for Resectable Stage I-IIIA] ([http://jco.ascopubs.org/cgi/reprint/JCO.2007.14.1226v1.pdf PDF])
+*[http://www.asco.org/ASCOv2/Practice+%26+Guidelines/Guidelines/Clinical+Practice+Guidelines/Lung+Cancer/American+Society+of+Clinical+Oncology+Clinical+Practice+Guideline+Update+on+Chemotherapy+for+Stage+IV+Non-Small+Cell+Lung+Cancer Chemotherapy for Stage IV] ([http://www.asco.org/ASCO/Downloads/Cancer%20Policy%20and%20Clinical%20Affairs/Clinical%20Affairs%20(derivative%20products)/NSCLC/NSCLC%20Unabridged%2011.16.09.pdf PDF])({{PMID|19917871}})
+
+
+'''American Society for Radiation Oncology (ASTRO)'''
+*'''2015: Adjuvant''' {{PMID|25957185}} -- "Adjuvant radiation therapy in locally advanced non-small cell lung cancer: Executive summary of an American Society for Radiation Oncology (ASTRO) evidence-based clinical practice guideline." (Rodrigues G, Pract Radiat Oncol. 2015 May-Jun;5(3):149-55.)
+*'''2015: Definitive RT / Loc Adv''' {{PMID|25957184}} -- "Definitive radiation therapy in locally advanced non-small cell lung cancer: Executive summary of an American Society for Radiation Oncology (ASTRO) evidence-based clinical practice guideline." (Rodrigues G, Pract Radiat Oncol. 2015 May-Jun;5(3):141-8.)
+*'''2011: Palliative''' {{PMID|25740118}} -- "Palliative thoracic radiotherapy in lung cancer: An American Society for Radiation Oncology evidence-based clinical practice guideline." (Rodrigues G, Pract Radiat Oncol. 2011 Apr-Jun;1(2):60-71.)
+
+
+'''EORTC'''
+*'''2010''' {{PMID|21079134}} -- "European Organisation for Research and Treatment of Cancer recommendations for planning and delivery of high-dose, high-precision radiotherapy for lung cancer." (De Ruysscher D, J Clin Oncol. 2010 Dec 20;28(36):5301-10. Epub 2010 Nov 15.)
+
+
+'''Cancer Care Ontario'''
+*[http://www.cancercare.on.ca/pdf/pebcdilungf.pdf Cross-sectional Imaging]
+*[http://www.cancercare.on.ca/common/pages/UserFile.aspx?fileId=14200 Role of PET in Diagnosis]; [http://www.cancercare.on.ca/common/pages/UserFile.aspx?fileId=34341 Evidence-Based Series]
+*[http://www.cancercare.on.ca/common/pages/UserFile.aspx?fileId=14158 Postoperative RT in Stage II-IIIA]
+*[http://www.cancercare.on.ca/common/pages/UserFile.aspx?fileId=14166 Postoperative Chemotherapy +/- RT in Completely Resected Lung Cancer]
+*[http://www.cancercare.on.ca/common/pages/UserFile.aspx?fileId=34359 Preoperative Chemotherapy +/- Postoperative RT in Technically Resectable Lung Cancer]
+*[http://www.cancercare.on.ca/common/pages/UserFile.aspx?fileId=14206 Management of Unresectable Stage III]; [http://www.cancercare.on.ca/common/pages/UserFile.aspx?fileId=14204 Evidence-Based Series]
+*[http://www.cancercare.on.ca/common/pages/UserFile.aspx?fileId=14170 Altered Fractionation in Unresectable Lung Cancer]
+*[http://www.cancercare.on.ca/common/pages/UserFile.aspx?fileId=14192 Role of Brachytherapy in Palliation]; [http://www.cancercare.on.ca/common/pages/UserFile.aspx?fileId=34351 Evidence-Based Series]
+*[http://www.cancercare.on.ca/common/pages/UserFile.aspx?fileId=14190 Role of Photodynamic Therapy]
+*[http://www.cancercare.on.ca/common/pages/UserFile.aspx?fileId=34361 Chemotherapy in Stage IV]
+*[http://www.cancercare.on.ca/common/pages/UserFile.aspx?fileId=45735 First-Line Chemotherapy in Stage IV]
+*[http://www.cancercare.on.ca/common/pages/UserFile.aspx?fileId=14198 Second-Line of Progressive Chemotherapy]
+*[http://www.cancercare.on.ca/common/pages/UserFile.aspx?fileId=34357 Role of Taxanes in Advanced Stage]
+*[http://www.cancercare.on.ca/common/pages/UserFile.aspx?fileId=34355 Use of Gemcitabine]
+*[http://www.cancercare.on.ca/common/pages/UserFile.aspx?fileId=14214 Use of EGFR Inhibitors]
+
+
+'''National Institute for Clinical Excellence (NICE)'''
+*[http://www.nice.org.uk/nicemedia/pdf/cg024fullguideline.pdf Full Guideline (2005)]
+*[http://www.nice.org.uk/nicemedia/pdf/ip/IPG137guidance.pdf Photodynamic Therapy for Inorperable Endobronichial Cancer (2005)]
+*[http://www.nice.org.uk/nicemedia/pdf/TA124Guidance.pdf Pemetrexed (2007)]
+*[http://www.nice.org.uk/nicemedia/pdf/TA148Advice.pdf Bevacizumab (2008))]
+*[http://www.nice.org.uk/nicemedia/pdf/TA162Guidance.pdf Erlotinib (2008)]
+
+
+'''Scottish Intercollegiate Guidelines Network (SIGN)'''
+*[http://www.sign.ac.uk/pdf/sign80.pdf Management of patients with lung cancer (2005)]
+
+
+'''British Thoracic Society'''
+*[http://www.brit-thoracic.org.uk/Portals/0/Clinical%20Information/Lung%20Cancer/Guidelines/lungcancersurgery.pdf Selection of Patients for Surgery (2001)]
+
+
+'''All-Ireland Lung Cancer Group'''
+*[http://www.imj.ie/Archive/Lung_Cancer_Guidelines.pdf Guidelines for Clinical Management (2004)]

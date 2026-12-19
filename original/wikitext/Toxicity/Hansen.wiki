@@ -1,0 +1,184 @@
+{{:Radiation_Oncology:TOC}}
+
+
+<big>'''Dose Tolerance Guidelines'''</big>
+
+Adapted from [http://www.amazon.com/Handbook-Evidence-based-Radiation-Oncology-Hansen/dp/0387306471 Handbook of Evidence-Based Radiation Oncology] (1st Edition)
+
+
+{| class="wikitable"
+|-
+! Organ !! Partial Organ !! Tolerance (1.8 - 2.0 Gy/fx)
+|-
+| Brain || Whole brain<br>
+Partial brain<br>
+Temporal lobe
+| align="center" | 50 Gy<br>
+60 Gy<br>
+70 Gy
+|-
+| Brainstem || Whole<br>
+Point dose
+|  align="center" | 54 Gy<br>
+60 Gy<br>
+|-
+| Spinal cord || &nbsp; ||  align="center" | 45-50 Gy
+|-
+| Optic chiasm || &nbsp; ||  align="center" | 50-54 Gy
+|-
+| Optic nerve || &nbsp; ||  align="center" | <54 Gy
+|-
+| Retina || &nbsp; ||  align="center" | 45 Gy
+|-
+| Lens || &nbsp; || align="center" | 10 Gy
+|-
+| Inner Ear || &nbsp; ||  align="center" | 30 Gy<br>
+Sensorineural 45-50 Gy
+|-
+| Cochlea || &nbsp; ||  align="center" | 50 Gy
+|- 
+| Epilation || &nbsp; ||  align="center" | 25 Gy
+|-
+| Lacrimal gland || &nbsp; || align="center" | 30 Gy (transient)<br>
+60 Gy (permanent)
+|-
+| Parotid gland || V24<br>
+Mean <br>
+Contralateral
+|  align="center" | <50% <br>
+<26 Gy<br>
+<20 Gy
+|-
+| TMJ || &nbsp; ||  align="center" | <70 Gy
+|-
+| Mandible || Adult<br>
+Peds 
+|  align="center" | 60-70 Gy<br>
+20-40 Gy
+|-
+| Tracheostomy || Elective<br>
+Involved
+|  align="center" | 50 Gy<br>
+60-66 Gy
+|-
+| Thyroid || Peds V20 || align="center" | 26 Gy
+|-
+| Brachial plexus || &nbsp; ||  align="center" | <60 Gy
+|-
+| Esophagus || 1/3<br>
+2/3<br>
+3/3<br>
+|  align="center" | 60 Gy<br>
+55-58 Gy<br>
+45-55 Gy
+|-
+| Lung || 2/3 volume<br>
+V20<br>
+D70<br>
+Peds whole lung <1.5 yr<br>
+Peds whole lung >1.5 yr<br>
+Peds 2/3
+|  align="center" | <20 Gy<br>
+20-30%<br>
+<20 Gy<br>
+9 Gy<br>
+12 Gy<br>
+<15 Gy
+|-
+| Heart || D50<br>
+D50<br>
+D70<br>
+Peds whole
+| align="center" | <25-40 Gy<br>
+<25 Gy<br>
+25-40 Gy<br>
+<15 Gy
+|-
+| Stomach || Whole || align="center" | <45 Gy
+|-
+| Liver || D70<br>
+Whole liver <br>
+1/3<br>
+D36<br>
+Peds 1/2
+|  align="center" | <30 Gy<br>
+<20 Gy<br>
+68.4 Gy in 38 fx<br>
+<30%<br>
+<19.8 Gy
+|-
+| Kidney || 2/3 volume<br>
+Contralateral kidney<br>
+Whole abdomen<br>
+Contralateral Wilms<br>
+Contralateral Neuroblastoma D80
+|  align="center" | <20 Gy<br>
+<20 Gy<br>
+<15 Gy each<br>
+<14.4 Gy<br>
+<12 Gy
+|-
+| Small bowel || Small volume<br>
+Whole
+|  align="center" | 50 Gy<br>
+<40 Gy
+|-
+| Ureter || &nbsp; || align="center" | <75 Gy
+|-
+| Bladder || Whole<br>
+Whole<br>
+1/3<br>
+1/3<br>
+GYN HDR
+| align="center" | 50 Gy (5-10% late)<br>
+60 Gy (10-40% late)<br>
+60 Gy (5-10% late)<br>
+70 Gy (20% late)<br>
+<70% Point A
+|-
+| Urethra || &nbsp; || align="center" | 60-70 Gy
+|-
+| Rectum || Whole<br>
+GYN HDR
+| align="center" | 60 Gy<br>
+<70% Point A
+|-
+| Femoral head || Adult<br>
+Slipped epiphysis<br>
+Avascular necrosis
+| align="center" | 42-50 Gy<br>
+<25 Gy<br>
+30-40 Gy
+|-
+| Testis || Transient azoospermia<br>
+Total azoospermia<br>
+Sterilization 
+| align="center" | 0.5 Gy<br>
+0.8-1 Gy<br>
+2-3 Gy
+|-
+| Ovary || Sterilization<br>
+Ovarian failure
+| align="center" | 2-3 Gy<br>
+5-10 Gy
+|-
+| Vagina || Upper mucosa<br>
+Mid mucosa<br>
+Lower mucosa<br>
+Fibrosis/stenosis
+|  align="center" | 120 Gy<br>
+80-90 Gy<br>
+60-70 Gy<br>
+>50-60 Gy
+|-
+| Bone marrow || Whole abdomen<br>
+Ablation
+| align="center" | <30 Gy<br>
+>40 Gy
+|-
+| Bone || Cortex || align="center" | 50 Gy
+|-
+| Joint space || Fibrotic constriction || align="center" | 40-45 Gy
+|-
+| Extremity || Circumferential || align="center" | 20-30 Gy
+|}

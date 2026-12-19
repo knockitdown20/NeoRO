@@ -1,0 +1,8 @@
+<big>'''Palliative Lung Guidelines'''</big>
+
+:see also: [[Radiation Oncology/NSCLC/Guidelines]]
+
+*'''ASTRO'''
+**'''2011''': {{PMID|25740118}} -- "Palliative thoracic radiotherapy in lung cancer: An American Society for Radiation Oncology evidence-based clinical practice guideline." (Rodrigues G, Pract Radiat Oncol. 2011 Apr-Jun;1(2):60-71.)
+
+{{BookCat}}

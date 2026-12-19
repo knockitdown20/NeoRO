@@ -1,0 +1,125 @@
+<div class="mw-content-ltr mw-parser-output" lang="en" dir="ltr"><table width="75%">
+<tbody><tr>
+<td style="background-color: #f2fff2; color:var:(--color-base-fixed,#202122);; border: solid 1px #bfffbf; padding: 1em;" valign="top">
+<ul><li><b>Front Page:</b> <a href="/wiki/Radiation_Oncology" title="Radiation Oncology">Radiation Oncology</a> | <a href="/wiki/Radiation_Oncology:RTOG_Trials" class="mw-redirect" title="Radiation Oncology:RTOG Trials">RTOG Trials</a> | <a href="/wiki/Radiation_Oncology/Randomized" title="Radiation Oncology/Randomized">Randomized Trials</a></li></ul>
+<hr />
+</td></tr></tbody></table>
+<p><br />
+<big><b>Linear-Quadratic Formalism</b></big>
+</p><p><br />
+</p>
+<div id="toc" class="toc" role="navigation" aria-labelledby="mw-toc-heading"><input type="checkbox" role="button" id="toctogglecheckbox" class="toctogglecheckbox" style="display:none" /><div class="toctitle" lang="en" dir="ltr"><h2 id="mw-toc-heading">Contents</h2><span class="toctogglespan"><label class="toctogglelabel" for="toctogglecheckbox"></label></span></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#Linear-quadratic_model"><span class="tocnumber">1</span> <span class="toctext">Linear-quadratic model</span></a></li>
+<li class="toclevel-1 tocsection-2"><a href="#Protracted_Radiation"><span class="tocnumber">2</span> <span class="toctext">Protracted Radiation</span></a></li>
+<li class="toclevel-1 tocsection-3"><a href="#LQ_and_High_Fractional_Dose"><span class="tocnumber">3</span> <span class="toctext">LQ and High Fractional Dose</span></a></li>
+<li class="toclevel-1 tocsection-4"><a href="#Extended_LQ_Models"><span class="tocnumber">4</span> <span class="toctext">Extended LQ Models</span></a></li>
+<li class="toclevel-1 tocsection-5"><a href="#References"><span class="tocnumber">5</span> <span class="toctext">References</span></a></li>
+</ul>
+</div>
+
+<div class="mw-heading mw-heading2"><h2 id="Linear-quadratic_model">Linear-quadratic model</h2></div>
+<ul><li>A model which describes cell killing, both for tumor control and for normal tissue complications</li>
+<li>Most common underlying biological rationale is that radiation produces a <a href="/wiki/Radiation_Oncology/Radiobiology/DNA_Damage" title="Radiation Oncology/Radiobiology/DNA Damage">double strand DNA break</a> (DSB) using a single radiation track</li>
+<li>Individual DSB can be repaired, with first order kinetics and half-life T<sub>1/2</sub></li>
+<li>If more than one unrepaired DSB is present in the cell at the same time (arising from two separate radiation tracks), a misjoining can produce a lethal lesion (e.g. dicentrics)</li>
+<li>The two separate DSB can happen at different times during treatment, allowing for repair of first DSB prior to misjoining with the second DSB</li>
+<li>A single radiation track can also give rise to a lethal lesion by itself (e.g. point mutation in vital gene, deletion eliminating vital gene, induced apoptosis, etc)</li>
+<li>In the LQ formalism, the yield of lethal lesions is the sum of lethal lesions produced from a single radiation track (which are linearly related to dose, αD) and lethal lesions produced from two radiation tracks (which are quadratically related to dose, βD<sup>2</sup>)
+<ul><li>Y = αD + βD<sup>2</sup></li></ul></li>
+<li>Because the two separate DSB can be repaired prior to resulting in a lethal event, the second component is modified by the Lea-Catcheside time factor (G) to show dependence on dose protraction. For single fractions, G=1
+<ul><li>Y = αD + GβD<sup>2</sup></li></ul></li>
+<li>Lethal lesions are thought to follow Poisson distribution from cell to cell. Therefore, the surviving fraction (SF) is
+<ul><li>SF = exp -(Y)</li></ul></li>
+<li>This leads to the standardized LQ equation
+<ul><li>SF = exp -(αD + GβD<sup>2</sup>)</li></ul></li></ul>
+<div class="mw-heading mw-heading2"><h2 id="Protracted_Radiation">Protracted Radiation</h2></div>
+<p><math class="mwe-math-element mwe-math-element-inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow data-mjx-texclass="ORD"><mstyle displaystyle="true" scriptlevel="0"><mi>S</mi><mi>F</mi><mo stretchy="false">=</mo><mi>exp</mi><mo>&#x2061;</mo><mo stretchy="false">−</mo><mo stretchy="false">(</mo><mi>α</mi><mi>D</mi><mo stretchy="false">+</mo><mi>β</mi><msup><mi>D</mi><mrow data-mjx-texclass="ORD"><mn>2</mn></mrow></msup><mo stretchy="false">)</mo></mstyle></mrow></math>
+</p>
+<dl><dd><i>SF</i> = surviving fraction</dd></dl>
+<ul><li>First proposed by Douglas and Fowler in 1972 (<a rel="nofollow" class="external text" href="https://www.ncbi.nlm.nih.gov/pubmed/1265229">PMID 1265229</a> - Douglas BG and Fowler JF. The effect of multiple small doses of X-rays on skin reactions in the mouse and a basic interpretation. Radiat Res 66, 401-26, 1976.)</li></ul>
+<p>E = -ln SF
+</p>
+<dl><dd><i>E</i> = biological radiation effect</dd></dl>
+<p><math class="mwe-math-element mwe-math-element-inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow data-mjx-texclass="ORD"><mstyle displaystyle="true" scriptlevel="0"><mi>E</mi><mi>T</mi><mi>D</mi><mo stretchy="false">=</mo><mi>E</mi><mo lspace="0" rspace="0">/</mo><mi>α</mi><mo stretchy="false">=</mo><mi>D</mi><mo stretchy="false">[</mo><mn>1</mn><mo stretchy="false">+</mo><mi>D</mi><mo stretchy="false">(</mo><mi>β</mi><mo lspace="0" rspace="0">/</mo><mi>α</mi><mo stretchy="false">)</mo><mo stretchy="false">]</mo><mo stretchy="false">=</mo><mi>D</mi><mo stretchy="false">×</mo><mi>R</mi><mi>E</mi></mstyle></mrow></math>
+</p>
+<dl><dd><i>ETD</i> = extrapolated tolerance dose</dd>
+<dd><i>D</i> = total dose (Gy)</dd>
+<dd><i>RE</i> = relative effectiveness per unit dose</dd></dl>
+<p>For fractionated treatments:
+<br /><math class="mwe-math-element mwe-math-element-inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow data-mjx-texclass="ORD"><mstyle displaystyle="true" scriptlevel="0"><mi>R</mi><mi>E</mi><mo stretchy="false">=</mo><mn>1</mn><mo stretchy="false">+</mo><mi>d</mi><mi>n</mi><mo stretchy="false">(</mo><mi>β</mi><mo lspace="0" rspace="0">/</mo><mi>α</mi><mo stretchy="false">)</mo></mstyle></mrow></math>
+</p>
+<dl><dd><i>d</i> = dose per fraction (Gy)</dd>
+<dd><i>n</i> = the number of total fraction</dd></dl>
+<p>For protracted irradiation (constant dose rate):
+<br /><math class="mwe-math-element mwe-math-element-inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow data-mjx-texclass="ORD"><mstyle displaystyle="true" scriptlevel="0"><mi>R</mi><mi>E</mi><mo stretchy="false">=</mo><mn>1</mn><mo stretchy="false">+</mo><mo stretchy="false">(</mo><mn>2</mn><mi>R</mi><mo lspace="0" rspace="0">/</mo><mi>μ</mi><mo stretchy="false">)</mo><mo stretchy="false">(</mo><mi>β</mi><mo lspace="0" rspace="0">/</mo><mi>α</mi><mo stretchy="false">)</mo><mrow data-mjx-texclass="INNER"><mo data-mjx-texclass="OPEN">{</mo><mn>1</mn><mo stretchy="false">−</mo><mo stretchy="false">(</mo><mn>1</mn><mo lspace="0" rspace="0">/</mo><mi>μ</mi><mo stretchy="false">)</mo><mi>T</mi><mrow data-mjx-texclass="INNER"><mo data-mjx-texclass="OPEN">[</mo><mn>1</mn><mo stretchy="false">−</mo><mi>exp</mi><mo>&#x2061;</mo><mo stretchy="false">(</mo><mo stretchy="false">−</mo><mi>μ</mi><mi>T</mi><mo stretchy="false">)</mo><mo data-mjx-texclass="CLOSE">]</mo></mrow><mo data-mjx-texclass="CLOSE">}</mo></mrow></mstyle></mrow></math>
+</p>
+<dl><dd><i>R</i> = dose rate, LDR (Gy/hr)</dd>
+<dd><math class="mwe-math-element mwe-math-element-inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow data-mjx-texclass="ORD"><mstyle displaystyle="true" scriptlevel="0"><mi>μ</mi></mstyle></mrow></math> = sublethal damage repair exponential time constant (1/hr).
+<dl><dd><math class="mwe-math-element mwe-math-element-inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow data-mjx-texclass="ORD"><mstyle displaystyle="true" scriptlevel="0"><mrow data-mjx-texclass="ORD"><mtext>also,&#xa0;</mtext></mrow><mi>μ</mi><mo stretchy="false">=</mo><mrow data-mjx-texclass="ORD"><mfrac><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>ln</mi><mo>&#x2061;</mo><mn>2</mn></mrow></mrow><mrow data-mjx-texclass="ORD"><msub><mi>T</mi><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mstyle displaystyle="false" scriptlevel="0"><mrow data-mjx-texclass="ORD"><mfrac><mrow data-mjx-texclass="ORD"><mn>1</mn></mrow><mrow data-mjx-texclass="ORD"><mn>2</mn></mrow></mfrac></mrow></mstyle></mrow></mrow></msub></mrow></mfrac></mrow><mrow data-mjx-texclass="ORD"><mtext>, where&#xa0;</mtext></mrow><msub><mi>T</mi><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mstyle displaystyle="false" scriptlevel="0"><mrow data-mjx-texclass="ORD"><mfrac><mrow data-mjx-texclass="ORD"><mn>1</mn></mrow><mrow data-mjx-texclass="ORD"><mn>2</mn></mrow></mfrac></mrow></mstyle></mrow></mrow></msub><mrow data-mjx-texclass="ORD"><mtext>&#xa0;is the half life of sublethal damage repair</mtext></mrow></mstyle></mrow></math></dd></dl></dd>
+<dd><i>T</i> = treatment time (hr)</dd></dl>
+<p>is approximately the same as,
+</p>
+<dl><dd><math class="mwe-math-element mwe-math-element-inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow data-mjx-texclass="ORD"><mstyle displaystyle="true" scriptlevel="0"><mi>R</mi><mi>E</mi><mo stretchy="false">=</mo><mn>1</mn><mo stretchy="false">+</mo><mo stretchy="false">(</mo><mn>2</mn><mi>R</mi><mo lspace="0" rspace="0">/</mo><mi>μ</mi><mo stretchy="false">)</mo><mo stretchy="false">(</mo><mi>β</mi><mo lspace="0" rspace="0">/</mo><mi>α</mi><mo stretchy="false">)</mo><mrow data-mjx-texclass="INNER"><mo data-mjx-texclass="OPEN">{</mo><mn>1</mn><mo stretchy="false">−</mo><mo stretchy="false">(</mo><mn>1</mn><mo lspace="0" rspace="0">/</mo><mi>μ</mi><mo stretchy="false">)</mo><mi>T</mi><mo data-mjx-texclass="CLOSE">}</mo></mrow></mstyle></mrow></math>,</dd>
+<dd>for values of T: 10 hr &gt; T &gt; 100 hr.</dd></dl>
+<p><br />
+</p>
+<ul><li><b>Glasgow; 1998</b> <a rel="nofollow" class="external text" href="https://www.ncbi.nlm.nih.gov/pubmed/9572622">PMID 9572622</a> -- "The linear-quadratic transformation of dose-volume histograms in fractionated radiotherapy." (Wheldon TE, Radiother Oncol. 1998 Mar;46(3):285-95.)
+<ul><li>Radiobiological transformation of physical DVH to incorporate fraction size effects</li>
+<li>Outcome: "hot spots" and "cold spots" are further from mean than physical distributions indicate; particularly important in plans with significant dose heterogeneity</li>
+<li>Conclusion: LQ-DVH should be computed in parallel with conventional DVHs</li></ul></li></ul>
+<div class="mw-heading mw-heading2"><h2 id="LQ_and_High_Fractional_Dose">LQ and High Fractional Dose</h2></div>
+<ul><li><b>Duke; 2008</b> <a rel="nofollow" class="external text" href="https://www.ncbi.nlm.nih.gov/pubmed/18725110">PMID 18725110</a> -- "The linear-quadratic model is inappropriate to model high dose per fraction effects in radiosurgery." (Kirkpatrick JP, Semin Radiat Oncol. 2008 Oct;18(4):240-3.)
+<ul><li>Counterpoint argument to <a rel="nofollow" class="external text" href="https://www.ncbi.nlm.nih.gov/pubmed/18725109">PMID 18725109</a>.</li>
+<li>LQ model does not reflect vascular and stromal damage produced at high doses per fraction, it also ignores impact of radioresistant subpopulations of cells such as cancer stem cells</li></ul></li></ul>
+<ul><li><b>Columbia; 2008</b> <a rel="nofollow" class="external text" href="https://www.ncbi.nlm.nih.gov/pubmed/18725109">PMID 18725109</a> -- "The linear-quadratic model is an appropriate methodology for determining isoeffective doses at large doses per fraction." (Brenner DJ, Semin Radiat Oncol. 2008 Oct;18(4):234-9.)
+<ul><li>Point argument to <a rel="nofollow" class="external text" href="https://www.ncbi.nlm.nih.gov/pubmed/18725110">PMID 18725110</a></li>
+<li>Linear quadratic model is reasonably well validated for doses up to 10 Gy/fraction, and could be reasonably used to about 18 Gy/fraction</li></ul></li></ul>
+<div class="mw-heading mw-heading2"><h2 id="Extended_LQ_Models">Extended LQ Models</h2></div>
+<ul><li><b>Ohio State; 2010</b> <a rel="nofollow" class="external text" href="https://www.ncbi.nlm.nih.gov/pubmed/20610850">PMID 20610850</a> -- "A generalized linear-quadratic model for radiosurgery, stereotactic body radiation therapy, and high-dose rate brachytherapy." (Wang JZ, Sci Transl Med. 2010 Jul 7;2(39):39ra48.)
+<ul><li>Generalized LQ model (gLQ) developed. Compared to in vitro data. Able to extrapolate up to 11-13 Gy from low dose data</li></ul></li></ul>
+<ul><li><b>UT Southwestern; 2008</b> <a rel="nofollow" class="external text" href="https://www.ncbi.nlm.nih.gov/pubmed/18262098">PMID 18262098</a> -- "Universal survival curve and single fraction equivalent dose: useful tools in understanding potency of ablative radiotherapy." (Park C, Int J Radiat Oncol Biol Phys. 2008 Mar 1;70(3):847-52.)
+<ul><li>Hybridization of two classic radiobiologic models: LQ model and multi-target model. LQ model good for conventionally fractionated therapy; multi-target model good for high (ablative) fractional doses seen in SBRT</li>
+<li>Allows for easier conversion of doses</li></ul></li></ul>
+<p><br />
+</p>
+<div class="mw-heading mw-heading2"><h2 id="References">References</h2></div>
+<ul><li><a rel="nofollow" class="external text" href="https://www.ncbi.nlm.nih.gov/pubmed/8631555">PMID 8631555</a> - Liu WS et al. Determination of the appropriate fraction number and size of the HDR brachytherapy for cervical cancer.Gynecol Oncol. 1996 Feb;60(2):295-300.</li></ul>
+<!-- 
+NewPP limit report
+Parsed by mw‐web.eqiad.main‐cfb87847b‐fvcv2
+Cached time: 20261213115233
+Cache expiry: 2592000
+Reduced expiry: false
+Complications: [show‐toc]
+CPU time usage: 0.040 seconds
+Real time usage: 0.053 seconds
+Preprocessor visited node count: 219/1000000
+Revision size: 5463/2097152 bytes
+Post‐expand include size: 1606/2097152 bytes
+Template argument size: 608/2097152 bytes
+Highest expansion depth: 12/100
+Expensive parser function count: 0/500
+Unstrip recursion depth: 0/20
+Unstrip post‐expand size: 4811/5000000 bytes
+Lua time usage: 0.012/10.000 seconds
+Lua memory usage: 935854/52428800 bytes
+Number of Wikibase entities loaded: 0/500
+-->
+<!--
+Transclusion expansion time report (%,ms,calls,template)
+100.00%   35.586      1 -total
+ 86.67%   30.842      1 Template:Radiation_Oncology:TOC
+ 73.46%   26.141      1 Template:BookCat
+ 19.61%    6.980      1 Template:Evalx
+  7.62%    2.710      1 Template:BOOKCATEGORY
+  5.23%    1.863      1 Template:Text_default_color
+  4.95%    1.761      9 Template:PMID
+  3.06%    1.089      1 Template:NAIVEBOOKNAME
+-->
+
+<!-- Render ID ae775b19-f6eb-11f1-ab2f-09ace5432fa9 -->
+
+<!-- Saved in parser cache with key enwikibooks:pcache:101168:|#|:idhash:canonical and timestamp 20261213115233 and revision id 4675982. Rendering was triggered because: page_view
+ -->
+</div>

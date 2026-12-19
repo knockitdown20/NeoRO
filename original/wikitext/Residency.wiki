@@ -1,0 +1,185 @@
+{| class="wikitable"
+! State !! City !! Program !! NRMP ID !! Status
+|-
+| Alabama || Birmingham || University of Alabama Medical Center Program || 4300121002 || Participating
+|-
+| Arizona || Phoenix || Mayo Clinic College of Medicine and Science (Arizona) Program || 4300300148 || Participating
+|-
+| Arizona || Tucson || University of Arizona College of Medicine-Tucson Program || 4300311003 || Participating
+|-
+| Arkansas || Little Rock || University of Arkansas for Medical Sciences (UAMS) College of Medicine Program || 4300400001 || Participating
+|-
+| California || Duarte || City of Hope National Medical Center Program || 4300513139 || Participating
+|-
+| California || La Jolla || University of California (San Diego) Medical Center Program || 4300513143 || Participating
+|-
+| California || Loma Linda || Loma Linda University Health Education Consortium Program || 4300521006 || Participating
+|-
+| California || Los Angeles || Cedars-Sinai Medical Center Program || 4300500147 || Participating
+|-
+| California || Los Angeles || Kaiser Permanente Southern California (Los Angeles) Program || 4300521115 || Participating
+|-
+| California || Los Angeles || UCLA David Geffen School of Medicine/UCLA Medical Center Program || 4300521008 || Participating
+|-
+| California || Los Angeles || University of Southern California/LAC+USC Medical Center Program || 4300511007 || Participating
+|-
+| California || Orange || University of California (Irvine) Program || 4300521005 || Participating
+|-
+| California || Sacramento || University of California Davis Health Program || 4300522132 || Participating
+|-
+| California || San Francisco || [[University of California (San Francisco) Program]]|| 4300521013 || Participating
+|-
+| California || Stanford || [[Stanford Health Care-Sponsored Stanford University Program]]|| 4300511014 || Participating
+|-
+| Colorado || Aurora || University of Colorado Program || 4300713130 || Participating
+|-
+| Connecticut || New Haven || [[Yale-New Haven Medical Center Program]]|| 4300811017 || Participating
+|-
+| District of Columbia || Washington || MedStar Health/Georgetown University Hospital Program || 4301021112 || Participating
+|-
+| Florida || Gainesville || University of Florida Program || 4301112022 || Participating
+|-
+| Florida || Jacksonville || Mayo Clinic College of Medicine and Science (Jacksonville) Program || 4301131133 || Participating
+|-
+| Florida || Miami || University of Miami/Jackson Health System Program || 4301121023 || Participating
+|-
+| Florida || Tampa || University of South Florida Morsani Program || 4301131136 || Participating
+|-
+| Georgia || Atlanta || Emory University School of Medicine Program || 4301221125 || Participating
+|-
+| Illinois || Chicago || [[McGaw Medical Center of Northwestern University Program]]|| 4301621027 || Participating
+|-
+| Illinois || Chicago || Rush University Medical Center Program || 4301611028 || Unregistered
+|-
+| Illinois || Chicago || [[University of Chicago/University of Illinois College of Medicine at Chicago Program]]|| 4301611116 || Participating
+|-
+| Illinois || Maywood || Loyola University Medical Center Program || 4301622031 || Participating
+|-
+| Indiana || Indianapolis || Indiana University School of Medicine Program || 4301711032 || Participating
+|-
+| Iowa || Iowa City || University of Iowa Hospitals and Clinics Program || 4301811033 || Participating
+|-
+| Kansas || Kansas City || University of Kansas School of Medicine Program || 4301921034 || Participating
+|-
+| Kentucky || Lexington || University of Kentucky College of Medicine Program || 4302011035 || Participating
+|-
+| Kentucky || Louisville || University of Louisville School of Medicine Program || 4302011036 || Participating
+|-
+| Maryland || Baltimore || [[Johns Hopkins University Program]]|| 4302311039 || Participating
+|-
+| Maryland || Baltimore || University of Maryland Program || 4302321040 || Participating
+|-
+| Massachusetts || Boston || [[/Brigham and Women's Hospital/Massachusetts General Hospital/Harvard Medical School Program/]]|| 4302411131 || Participating
+|-
+| Massachusetts || Boston || Tufts Medical Center Program || 4302421044 || Not Participating
+|-
+| Michigan || Ann Arbor || [[University of Michigan Health System Program]]|| 4302511045 || Participating
+|-
+| Michigan || Detroit || Detroit Medical Center/Wayne State University Program || 4302521048 || Participating
+|-
+| Michigan || Detroit || Henry Ford Hospital Program || 4302512046 || Participating
+|-
+| Michigan || Royal Oak || Beaumont Health (Royal Oak) Program || 4302512049 || Participating
+|-
+| Minnesota || Minneapolis || University of Minnesota Program || 4302621050 || Participating
+|-
+| Minnesota || Rochester || [[Mayo Clinic College of Medicine and Science (Rochester) Program]]|| 4302621051 || Participating
+|-
+| Mississippi || Jackson || University of Mississippi Medical Center Program || 4302731140 || Unregistered
+|-
+| Missouri || St Louis || Washington University/B-JH/SLCH Consortium Program || 4302811054 || Participating
+|-
+| Nebraska || Omaha || University of Nebraska Medical Center College of Medicine Program || 4303021142 || Participating
+|-
+| New Hampshire || Lebanon || Dartmouth-Hitchcock/Mary Hitchcock Memorial Hospital Program || 4303200002 || Participating
+|-
+| New Jersey || New Brunswick || Rutgers Health/Robert Wood Johnson Medical School Program || 4303313135 || Participating
+|-
+| New York || Bronx || Montefiore Medical Center/Albert Einstein College of Medicine Program || 4303521061 || Participating
+|-
+| New York || Brooklyn || New York-Presbyterian Brooklyn Methodist Hospital Program || 4303522064 || Participating
+|-
+| New York || Brooklyn || SUNY Downstate Health Sciences University Program || 4303521070 || Participating
+|-
+| New York || Buffalo || University at Buffalo Program || 4303521122 || Participating
+|-
+| New York || New Hyde Park || Zucker School of Medicine at Hofstra/Northwell Program || 4303512145 || Participating
+|-
+| New York || New York || [[Icahn School of Medicine at Mount Sinai Program]]|| 4303521119 || Participating
+|-
+| New York || New York || [[Memorial Sloan Kettering Cancer Center Program]]|| 4303521063 || Participating
+|-
+| New York || New York || [[NYU Grossman School of Medicine Program]]|| 4303521067 || Participating
+|-
+| New York || New York || [[New York Presbyterian Hospital (Columbia Campus) Program]]|| 4303511068 || Participating
+|-
+| New York || Rochester || University of Rochester Program || 4303511071 || Participating
+|-
+| New York || Stony Brook || Stony Brook Medicine Program || 4303500146 || Participating
+|-
+| New York || Syracuse || SUNY Upstate Medical University Program || 4303511072 || Participating
+|-
+| North Carolina || Chapel Hill || [[University of North Carolina Hospitals Program]]|| 4303611073 || Participating
+|-
+| North Carolina || Durham || [[Duke University Hospital Program]]|| 4303621074 || Participating
+|-
+| North Carolina || Winston-Salem || Wake Forest University School of Medicine Program || 4303611075 || Participating
+|-
+| Ohio || Cincinnati || University of Cincinnati Medical Center/College of Medicine Program || 4303821076 || Participating
+|-
+| Ohio || Cleveland || [[Case Western Reserve University/University Hospitals Cleveland Medical Center Program]]|| 4303811077 || Participating
+|-
+| Ohio || Cleveland || [[Cleveland Clinic Foundation Program]]|| 4303812078 || Participating
+|-
+| Ohio || Columbus || Ohio State University Hospital Program || 4303811079 || Participating
+|-
+| Oklahoma || Oklahoma City || University of Oklahoma Health Sciences Center Program || 4303912137 || Participating
+|-
+| Oregon || Portland || Oregon Health & Science University Program || 4304021081 || Participating
+|-
+| Pennsylvania || Philadelphia || Sidney Kimmel Medical College at Thomas Jefferson University/TJUH Program || 4304111086 || Participating
+|-
+| Pennsylvania || Philadelphia || Temple University Hospital/Fox Chase Cancer Center Program || 4304121123 || Participating
+|-
+| Pennsylvania || Philadelphia || [[University of Pennsylvania Health System Program]]|| 4304121087 || Participating
+|-
+| Pennsylvania || Pittsburgh || Allegheny Health Network Medical Education Consortium (AGH) Program || 4304131127 || Participating
+|-
+| Pennsylvania || Pittsburgh || UPMC Medical Education Program || 4304121129 || Participating
+|-
+| South Carolina || Charleston || Medical University of South Carolina Program || 4304521092 || Participating
+|-
+| Tennessee || Memphis || University of Tennessee College of Medicine Program || 4304700129 || Not Participating
+|-
+| Tennessee || Nashville || [[Vanderbilt University Medical Center Program]]|| 4304712128 || Participating
+|-
+| Texas || Dallas || [[University of Texas Southwestern Medical Center Program]]|| 4304812134 || Participating
+|-
+| Texas || Galveston || University of Texas Medical Branch Hospitals Program || 4304811097 || Participating
+|-
+| Texas || Houston || Baylor College of Medicine Program || 4304821098 || Participating
+|-
+| Texas || Houston || [[University of Texas M D Anderson Cancer Center Program]]|| 4304822099 || Participating
+|-
+| Texas || San Antonio || University of Texas Health Science Center San Antonio Joe and Teresa Lozano Long School of Medicine Program || 4304821100 || Participating
+|-
+| Texas || Temple || Texas A&M College of Medicine-Scott and White Medical Center (Temple) Program || 4304831144 || Unregistered
+|-
+| Utah || Salt Lake City || University of Utah Health Program || 4304912102 || Participating
+|-
+| Virginia || Charlottesville || University of Virginia Medical Center Program || 4305111104 || Participating
+|-
+| Virginia || Richmond || Virginia Commonwealth University Health System Program || 4305111106 || Participating
+|-
+| Washington || Seattle || [[University of Washington Program]]|| 4305421107 || Participating
+|-
+| West Virginia || Morgantown || West Virginia University School of Medicine Program || 4305500001 || Participating
+|-
+| Wisconsin || Madison || [[University of Wisconsin Hospitals and Clinics Program]]|| 4305621108 || Participating
+|-
+| Wisconsin || Milwaukee || Medical College of Wisconsin Affiliated Hospitals Program || 4305621109 || Participating
+|-
+| 89 Programs ||  ||  ||  || 
+|}
+
+{{BookCat}}

@@ -1,0 +1,14 @@
+{|border=1 
+|+'''RTOG CLOSED PALLIATION TRIALS''' 
+|''Number''||''Title''
+|-
+|[[Radiation Oncology/RTOG Trials/9714|97-14]]||Phase III Randomized Study of Palliative Radiation Therapy for Bone Metastases From Breast or Prostate Cancer 
+|-
+|[[Radiation Oncology/RTOG Trials/8822|88-22]]||A Phase I/II Study to Evaluate the Effect of Fractionated Hemibody Irradiation in the Treatment of Osseous Metastases
+|-
+|[[Radiation Oncology/RTOG Trials/8206|82-06]]||Phase III Comparison of Local Field Irradiation with and without Single-Dose Hemibody Irradiation for Control of Symptomatic Bony Metastases 
+|-
+|[[Radiation Oncology/RTOG Trials/7810|78-10]]||Phase I/II Study of Half-Body Radiotherapy for Multiple Osseous Metastases 
+|}
+
+{{BookCat}}

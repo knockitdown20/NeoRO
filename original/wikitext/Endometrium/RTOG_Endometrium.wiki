@@ -1,0 +1,24 @@
+{{Radiation Oncology:TOC}}
+
+*[http://www.rtog.org/ RTOG Website]  
+*Wikibooks list of [[Radiation_Oncology/RTOG_Trials|RTOG trials]]
+
+{|border=1 width=100%
+|+'''Endometrial Cancer: RTOG OPEN TRIALS''' 
+|''Number''||''Title''
+|-
+| [http://www.rtog.org/members/protocols/0921/0921.pdf 09-21] || A Phase II Study of Postoperative Intensity Modulated Radiation Therapy (IMRT) with Concurrent Cisplatin and Bevacizumab Followed By Carboplatin and Paclitaxel For Patients With Endometrial Cancer
+|}
+
+
+
+{|border=1 width=100%
+|+'''Endometrial Cancer: RTOG CLOSED TRIALS'''
+|''Number''||''Title'' || ''Publication''
+|-
+| [http://www.rtog.org/members/protocols/0418/0418.pdf 04-18] || A Phase II Study of Intensity Modulated Radiation Therapy (IMRT) to the Pelvis +/- Chemotherapy for Post-operative Patients with either Endometrial or Cervical Carcinoma || &nbsp;
+|-
+| [http://www.rtog.org/members/protocols/99-05/99-05.pdf 99-05] || A Phase III Study of Adjuvant Postoperative Irradiation With or Without Cisplatin/Paclitaxel Chemotherapy Following TAH/BSO For Patients With Endometrial Cancer || Terminated
+|-
+| [http://www.rtog.org/members/protocols/97-08/97-08.pdf 97-08] || A Phase II Study of Adjuvant Postoperative Irradiation Combined With Cisplatin/Taxol Chemotherapy Following TAH/BSO For Patients With High-Risk Endometrial Cancer || {{PMID|16545437}}
+|}

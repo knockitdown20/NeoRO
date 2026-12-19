@@ -1,0 +1,17 @@
+{{Radiation_Oncology:TOC}}
+
+
+<big>'''Ataxia-Telangiectasia-Like Disorder'''</big>
+
+
+*[http://www.ncbi.nlm.nih.gov/entrez/dispomim.cgi?id=604391 Online Mendelian Inheritance in Man Entry (Johns Hopkins)]
+
+
+*Mutation in MRE11 (part of MRN complex)
+*Critical in recognition and repair of DNA double strand breaks
+*Cells are radiosensitive
+*Similar clinical features as [[Radiation_Oncology/Cancer_Syndromes/Ataxia-Telangiectasia|Ataxia-Telangiectasia]]
+
+
+*'''Birmingham, UK; 2004''' {{PMID|15279810}} -- "Ataxia-telangiectasia-like disorder (ATLD)-its clinical presentation and molecular basis."(Taylor AM, DNA Repair (Amst). 2004 Aug-Sep;3(8-9):1219-25.)
+**Review

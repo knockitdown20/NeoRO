@@ -1,0 +1,15 @@
+{{Radiation_Oncology:TOC}}
+
+
+<big>'''Cockayne Syndrome'''</big>
+
+
+*[[w:Cockayne_syndrome|wikipedia entry]]
+*[http://emedicine.medscape.com/article/942516-overview Emedicine entry]
+*[[Radiation_Oncology/Radiobiology/DNA_Repair|DNA Repair chapter]]
+
+
+*Mutations in ERCC6 and ERCC8, part of the NER pathway for single strand DNA damage repair
+*Autosomal recessive syndrome
+*Growth failure, impaired development of CNS, photosensitivity, premature aging
+*No cancer predisposition

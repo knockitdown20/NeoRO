@@ -1,0 +1,16 @@
+{{Radiation Oncology:TOC}}
+> [[Radiation Oncology/Peds/Brain tumors]]
+
+
+*''Subpage:'' [[Radiation_Oncology/CNS/Germinoma|CNS Germinoma]]
+
+
+==Epidemiology==
+Rare. 1% of all CNS tumors. 
+
+==Pathology==
+*Germinomas - 60% of intracranial germ cell tumors
+*:Histologically identical to testicular germinoma.
+
+==Workup==
+Secreting germinomas may secrete AFP and B-HCG in serum and CSF. MRI of brain and spine.

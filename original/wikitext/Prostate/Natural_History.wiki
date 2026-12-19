@@ -1,0 +1,316 @@
+{{:Radiation Oncology/Prostate:TOC}}
+
+
+*Traditionally, watchful waiting was defined as no treatment until disease progression to symptomatic locally advanced or metastatic disease. Palliative treatment was with androgen ablation therapy
+*In the PSA era, patients managed with watchful waiting are sometimes still monitored with periodic PSA testing. This may allow intervention at a future time
+*Active surveillance is being evaluated as a strategy to monitor patients with low risk disease with serial PSA (PSA-DT) and repeat biopsies, and actively intercede with a curative intervention (RP or RT) as necessary
+
+
+==Latent Prostate Cancer==
+*'''Wayne State; 1993''' {{PMID|8326560}} -- "The frequency of carcinoma and intraepithelial neoplasia of the prostate in young male patients." (Sakr WA, J Urol. 1993 Aug;150(2 Pt 1):379-85.)
+**Prospective. 152 patients, age 10-49, majority died of trauma. Prostate sectioned within 24 hours of death. Black 65%, white 35%.
+**Outcome: Prostate cancer foci by decade - in 20's 0% vs 30's 27% vs 40's 34%. Majority harbored 2 or more foci of disease
+**Conclusion: Natural history of PCA must encompass many more decades than previously realized
+
+==Clinically Insignificant Prostate Cancer==
+*'''Hamburg; 2008''' (1992-2003) {{PMID|18553365}} -- "Critical assessment of tools to predict clinically insignificant prostate cancer at radical prostatectomy in contemporary men." (Chun FK, Cancer. 2008 Aug 15;113(4):701-9.)
+**Defined clinically insignificant prostate cancer (IPCa) as organ confined cancer with tumor volume < 0.5 cc and without Gleason 4 or 5 patterns.
+**Development of nomogram to predict IPCa based on PSA, clinical stage, and biopsy characteristics.
+**Out of 1132 men studied, IPCa identified in 65 (5.7%). Accuracy of nomogram 90%. However, on external validation, 63% of patients who met the nomogram cutoff for having a high probability of IPCa were found to have aggressive prostate cancer on prostatectomy.
+**Currently used models for predicting IPCa have poor performance and risk misclassifying patients who have aggressive biology as having IPCa.
+
+'''''Commentary:'''''
+*'''Johns Hopkins / NCI; 2012''' [http://jco.ascopubs.org/content/early/2012/10/01/JCO.2012.44.0586 Full text] -- "Gleason Score 6 Adenocarcinoma: Should It Be Labeled As Cancer?" (Carter HB, J Clin Oncol 2012. -- Online ahead of print Oct 1, 2012.)
+**Discussion of updated Gleason scoring system and the stage migration of lower grade tumors in the older system to G 6 in the new system. Less than 3% of men diagnosed with Gleason <= 6 prostate cancers will die of prostate cancer within 10-15 years, with or without treatment.
+
+==Watchful waiting==
+*Watchful waiting/deferred treatment may be a reasonable option for some patients with early stage PCA, particularly if their life expectancy is <10 years. The 10-year disease-specific survival is ~85% for patients with localized PCA. The studies linked above were performed with patients diagnosed in pre-PSA era. Randomized multi-institutional trials are sadly lacking.
+*Radical prostatectomy reduces overall mortality slightly (by 6% at 10 years), and disease-specific mortality, risk of mets and local progression significantly when compared with watchful waiting. This benefit may be limited to patients <65 years of age, and should be explored further. However, in the Swedish trial below, most men had palpable (T2) cancer while most men in North America have T1c disease. It is not clear how generalizable these results are to a current patient population, and whether RP would still be significantly better over these time-frames.
+*[http://www.roswellpark.org/apps/prostate_cancer_estimator/ Roswell Park Estimator for Prostate Cancer Death]
+
+
+===Cohort Studies===
+*'''Connecticut Tumor Registry''' (1971-84)
+**Retrospective cohort study. 767 patients identified through Connecticut Tumor Registry. Clinically localized. No screening (TURP 60%, biopsy 26%)  Median age 69. Treated with observation or immediate ADH (42%) or delayed hormonal therapy.
+**'''20-years; 2005''' {{PMID|15870412}} &mdash; "20-year outcomes following conservative management of clinically localized prostate cancer." (Albertsen PC, JAMA. 2005 May 4;293(17):2095-101.) Median F/U 24 years
+***Outcome: 20-year CSS 71%, OS 7%. CSS by Gleason Score: 2-6 was 81%, 7 was 55%, and 8-10 was 34%.
+***Mortality rate: 3.3% per year during first 15 years, then 1.8% per year thereafter. Low grade (GS 2-4) 0.6% per year, high grade (GS 8-10) 12% per year
+***Conclusion: Low risk of dying from prostate cancer for low risk group (Gleason 2-4). High risk of dying within 10 years for Gleason 8-10. Intermediate for Gleason 5-6. Mortality risk does not support aggressive treatment for localized low-grade PCA 
+***Comment {{PMID|15870419}}: Relatively low grade disease (33% GS <=5 compared with ~5% in contemporary series), many s/p TURP (which is effectively a prophylactic partial prostatectomy, and decreases death rate from PCA), many with serious chronic illness (which is seen less often with earlier PSA-based detection, and who would be expected to die of competing causes)
+
+*'''Orebro Medical Center, Sweden''' (1977-1984)
+**Population based study, one county in Sweden. 642 cases of prostate cancer diagnosed, no screening (16% at TURP, 84% clinically palpable; 47% localized, 28% locally advanced, 25% metastatic). Mean age 72. 223 patients, clinical T0-T2, were offered watchful waiting. Hormone treatment with disease progression 
+**'''10-years; 1992''' {{PMID|1556796}} &mdash; "High 10-year survival rate in patients with early, untreated prostatic cancer." (Johansson JE, JAMA. 1992 Apr 22-29;267(16):2191-6.
+**'''15-years; 1997''' {{PMID|9020270}} &mdash; "Fifteen-year survival in prostate cancer. A prospective, population-based study in Sweden." (Johansson JE, JAMA. 1997 Feb 12;277(6):467-71.) Average F/U 14 years, 84% patients died
+***Outcome: 15-year PFS 36%, 15-year CSS 54%, 15-year OS 12%. Localized disease PFS 48%, CSS 81% (regardless if treated or not), OS 20%. Locally advanced disease PFS 47%, CSS 56%, OS 3%. Metastatic disease PFS 6%, CSS 6%, OS 1%
+***Conclusion: Patients with localized PCA have a favorable outlook following watchful waiting, while patients with locally advance or metastatic disease need aggressive therapy
+**'''20-years; 2004''' {{PMID|15187052}} -- "Natural history of early, localized prostate cancer." (Johansson JE, JAMA. 2004 Jun 9;291(22):2713-9.)
+***Subset of 223 patients with early stage (T0-T2) initially untreated PCA. No patient lost to F/U. Mean F/U 21 years
+***Outcome: Progression in 40%, metastatic disease in 17%, PCA-death in 16%. Most cancers indolent course for first 15 years, however, from 15->20 years substantial decrease in PFS (45% to 36%), DMFS (77% to 51%), and CSS (79% to 54%). PCA-mortality increased from 15/1000 to 44/1000 (SS)
+***Conclusion: Although most PCA diagnosed at early stage have an indolent course, agressive metastatic disease may develop in the long term
+
+*'''Denmark; 1997''', (1979-83)- {{PMID|9307192}} - "The natural history of prostate carcinoma based on a Danish population treated with no intent to cure." (Borre M, Cancer. 1997 Sep 1;80(5):917-28. 
+**Population based study in a single county. No screening. 719 cases. 15 year median f/u. 45% diagnosed incidentally. 31% organ confined.  62% died of prostate cancer. 
+**Disease specific survival 80% at 1-yr, 38% at 5-yrs, 17% at 10-yrs. 
+
+*'''Karolinska; 1997'''  {{PMID|9372882}} -- "Deferred treatment of clinically localized low-grade prostate cancer: actual 10-year and projected 15-year follow-up of the Karolinska series." (Adolfsson J, Urology. 1997 Nov;50(5):722-6.)
+**122 patients with palpable, clinically localized, low-grade prostate cancer diagnosed from 1978 to 1982
+**10-year DFS 90%; 15-year DFS 75%
+**No antitumoral therapy had been given to 58 (48%) patients at follow-up or before death. The chance of being untreated 5 and 10 years after diagnosis, if still alive, was 71% and 43%, respectively
+**<u>Conclusion</u>: "Our data are mature up to 10 years of observation and, based on these data, deferred treatment is a valid option for patients with clinically localized low-grade prostate cancer with a life expectancy of 10 years or less. The data are not definitive beyond 10 years and firm conclusions will be speculative, but our findings indicate that there probably is room for efficacious local treatment in patients with localized prostate cancer and a life expectancy longer than 10 years."
+
+
+'''Meta-analyses'''
+*'''Meta-analysis, 1998''' - {{PMID|9554328}} -- ''An analysis of watchful waiting for clinically localized prostate cancer.'' (Steinberg GD, J Urol 1998; 159:1431-6.)
+**<u>Conclusion</u>: "Watchful waiting is probably the best treatment option for men with well and perhaps moderately differentiated, low volume prostate cancer who have a life expectancy of less than 10 years. However, the conclusions derived from watchful waiting studies of older men cannot and should not be applied to younger, healthier men or to those with more advanced or aggressive disease. If treated ineffectively, many of these men will die of prostate cancer. CONCLUSIONS: Most men with prostate cancer who have a life expectancy greater than 10 to 15 years should be treated with curative intent."
+
+*'''Meta-analysis, 1994''' - {{PMID|8272085}} &mdash; ''Results of conservative management of clinically localized prostate cancer.'' (Chodak GW, N Engl J Med. 1994 Jan 27;330(4):242-8.
+**Meta-analysis from six nonrandomized studies of 828 pts treated conservatively for localized prostate cancer. 
+**10-year disease specific survival was 87% for grade 1 or 2 tumors, 34% for grade 3 (out of 3). **Metastasis free survival (censoring deaths from other causes) was 81%, 58%, 26%, respectively for each grade. 
+**<u>Conclusion</u>: "The strategy of initial conservative management and delayed hormone therapy is a reasonable choice for some men with grade 1 or 2 clinically localized prostate cancer, particularly for those who have an average life expectancy of 10 years or less. New treatment strategies are needed for men with grade 3 prostate cancer."
+
+*'''Meta-analysis, 1993''' {{PMID|8319164}} -- ''Recent results of management of palpable clinically localized prostate cancer.'' (Adolfsson J, Cancer. 1993 Jul 15;72(2):310-22.)
+**Literature review for localized cancer studies since 1980
+**10-year DFS was 93% for radical prostatectomy, 83% for deferred treatment, and 62% for external radiation therapy.
+**<u>Conclusion</u>: "As judged from our analysis, clinically localized prostate cancer often has a protracted course associated with a significant competing mortality and marginal benefit from radical prostatectomy at 10 years in terms of the endpoints used."
+
+===Watchful waiting vs. Radical Treatment===
+*'''SEER-Medicare study''', 2006 (1991-99) - {{PMID|17164454}} &mdash; "Survival associated with treatment vs observation of localized prostate cancer in elderly men." Wong YN et al. JAMA. 2006 Dec 13;296(22):2683-93.
+**44,000 men (age 65-80) from SEER database, diagnosed in 1991-99 with organ-confined low or intermediate grade prostate cancer. Defined treatment as RT or prostatectomy (but not hormones) and observation as not having had RT, surgery, or hormones. 32,000 had treatment, 12,000 observation. 12 year study period.
+**37% in obs group died vs 23% in treatment group. HR=0.69 for treatment. Benefit seen in all subgroups, including older men age 75-80.
+**Conclusion: suggestion that active treatment leads to improved survival for low to intermediate risk prostate cancer.  Potential for selection bias exists.
+
+===Watchful Waiting vs. Prostatectomy===
+*'''VA/NCI/AHRQ Cooperative Studies Program #407 (PIVOT)''' (1994-2002) -- radical prostatectomy vs watchful waiting
+**Randomized. 731 men. Age <= 75 and life expectancy of at least 10 yr. Clinically localized T1-T2 of any grade. PSA < 50 and neg bone scan. [http://www.clinicaltrials.gov/ct2/show/NCT00007644?term=PIVOT&rank=2 clinicaltrials.gov entry]
+**'''1997''' {{PMID|9268976}} -- "The Prostate Cancer Intervention Versus Observation Trial (PIVOT)." (Wilt TJ, Oncology (Williston Park). 1997 Aug;11(8):1133-9; discussion 1139-40, 1143.)
+***Overview of trial. Conducted at VA and NCI medical centers. Primary outcome all-cause mortality. Secondary outcomes prostate cancer- and treatment-specific morbidity and mortality, health status, predictors of disease-specific outcomes, and cost-effectiveness. 
+**'''2009''' {{PMID|18783735}} -- "The Prostate cancer Intervention Versus Observation Trial:VA/NCI/AHRQ Cooperative Studies Program #407 (PIVOT): design and baseline results of a randomized controlled trial comparing radical prostatectomy to watchful waiting for men with clinically localized prostate cancer." (Wilt TJ, Contemp Clin Trials. 2009 Jan;30(1):81-7. Epub 2008 Aug 23.)
+***Study overview. 13,022 men screened; 5,023 met eligibility criteria; 731 agreed to participate and were randomized. 
+***Description: Mean age 67 years. Median PSA 7.8 ng/ml. Low risk 43%, intermediate risk 36%, high risk 20%. Predominately detected by rising PSA
+***Conclusion: Diverse population representative of men diagnosed with PCA in United States
+**'''2012''' [http://www.ncbi.nlm.nih.gov/pubmed/22808955] {{PMID|22808955}} -- "Radical prostatectomy versus observation for localized prostate cancer.." (Wilt et al NEJM 2012)
+***Outcome: 171 (47.0%) assigned to radical prostatectomy died vs 183 (49.9%) assigned to observation (hazard ratio, 0.88; 95% confidence interval [CI], 0.71 to 1.08; P=0.22; absolute risk reduction, 2.9 percentage points). 
+****Radical prostatectomy group: 21 (5.8%) died from prostate cancer vs with 31 men (8.4%) assigned to observation (hazard ratio, 0.63; 95% CI, 0.36 to 1.09; P=0.09; absolute risk reduction, 2.6 percentage points). 
+****Radical prostatectomy was associated with reduced all-cause mortality among men with a PSA value greater than 10 ng per milliliter (P=0.04 for interaction) and possibly among those with intermediate-risk or high-risk tumors (P=0.07 for interaction). 
+***Conclusion: Among men with localized prostate cancer detected during the early era of PSA testing, radical prostatectomy did not significantly reduce all-cause or prostate-cancer mortality, as compared with observation, through at least 12 years of follow-up. Absolute differences were less than 3 percentage points.
+***Comment: [http://www.ncbi.nlm.nih.gov/pubmed/23141224] {{PMID|23141224}}. Dr Walsh - Johns Hopkins Urology
+****Recruited only 731 men, instead of the 2,000. 
+****Protocol stated“a life expectancy of at least 10 years” was an entry criterion, by 10 years almost half of the participants had died, leaving only 176 men in the surgery group and 187 observation men, and by 15 years only 30% were alive. They did not recruit healthy men who would be candidates for surgery and randomize them to observation; rather, they recruited men with a limited life expectancy who were candidates for observation and randomized them to surgery.
+****"All that the PIVOT results tell us is that in a man who has a life expectancy of 10 years or less and who has low volume disease surgery is not an ideal option. This is old news, and is far from being a “game-changer.” The information in this article is simply not good enough to be of help to an otherwise healthy man in his forties, fifties or early sixties trying to figure out what he should do."
+**'''2017''' (20 yr) {{PMID|28700844}} -- "Follow-up of Prostatectomy versus Observation for Early Prostate Cancer." (Wilt TJ, N Engl J Med. 2017 Jul 13;377(2):132-142.)
+***Follow-up 19.5 yr (median 12.7 yr). 
+***Median survival: 13.0 yr (surg) vs 12.4 yr (obs). Death attributed to prostate ca: 7.4% vs 11.4%.
+***Treatment for disease progression (in Observation arm): in 59.7%.  Androgen deprivation therapy in 21.7% vs 44.4%.  
+***20.4% of men in Obs group received definitive treatment. 
+***Conclusion: After nearly 20 years of follow-up among men with localized prostate cancer, surgery was not associated with significantly lower all-cause or prostate-cancer mortality than observation. Surgery was associated with a higher frequency of adverse events than observation but a lower frequency of treatment for disease progression, mostly for asymptomatic, local, or biochemical progression.
+
+
+*'''Scandinavian SPCG-4''' (1989-99) - prostatectomy vs watchful waiting
+**Randomized. 695 men, early prostate cancer (T1-T2), biopsy proven. No adjuvant treatment. If symptomatic local progression, treated with orchidectomy or GnRH analog. Clinical follow-up with PSA, exam. Cause of death scored as due to prostate cancer (if progressive distant mets) or due to other causes. 75% had T2 tumors. 
+**'''QoL; 2002''' {{PMID|12226149}} -- "Quality of life after radical prostatectomy or watchful waiting." (Steineck G, N Engl J Med. 2002 Sep 12;347(11):790-6.)
+***326/376 Swedish patients randomized 1989-1996. Mean F/U 4 years
+***Symptoms:
+****Worse after RP: erectile dysfunction (80% vs. 45%); urinary leakage (49% vs. 21%)
+****Worse after observation: urinary obstruction (28% vs. 44%)
+****No difference: bowel function, anxiety, depression, well-being, quality-of-life
+***Conclusion: Different risks, but no influence on well-being or subjective quality of life
+**'''6-years; 2002''' {{PMID|12226148}} &mdash; "A randomized trial comparing radical prostatectomy with watchful waiting in early prostate cancer." Holmberg L et al. N Engl J Med. 2002 Sep 12;347(11):781-9.
+***Mean f/u 6.2 yrs. 115 deaths: 47 deaths due to prostate cancer (31 watchful waiting, WW; 16 radical prostatectomy, RP). With RP, 2% decrease risk of death due to prostate cancer at 5 years, 6.6% at 8 years. Hazard ratio 0.5. Risk of distant mets: 14% difference at 8 years (HR=0.63). Required hormones: 24% (WW) vs 17%. No overall survival difference. 
+**'''8-years; 2005''' {{PMID|15888698}}  &mdash; "Radical Prostatectomy versus Watchful Waiting in Early Prostate Cancer" Bill-Axelson A et al. N Engl J Med. 2005 May 12;Volume 352(19):1977-1984. Median 8.2 yrs f/u. 
+***Outcome: 10-year OS RP 91% vs. WW 86% (RR=0.74, SS), 10-year DFS 90% vs. 85% (SS), 10-year DMFS 85% vs. 75% (SS), 10-year LC 81% vs. 56% (SS)
+***Conclusion: Treatment of prostate cancer results in 5% fewer cancer related deaths and 5% fewer overall deaths. May not apply to modern era with PSA screening due to lag time and stage migration.
+**'''11-years; 2008''' {{PMID|18695132}} -- "Radical prostatectomy versus watchful waiting in localized prostate cancer: the Scandinavian prostate cancer group-4 randomized trial." (Bill-Axelson A, J Natl Cancer Inst. 2008 Aug 20;100(16):1144-54. Epub 2008 Aug 11.) Median F/U 10.8 years (3 weeks - 17.2 years)
+***Outcome: 12-year death due to PCA surgery 12% vs. observation 18% (SS); 12-year DM rate 19% vs. 26% (SS). For surgery, if ECE+ PCA death rate 14x higher than if ECE-
+***Conclusion: RP reduces PCA mortality, with little or no further increase in benefit 10+ years after surgery
+**'''2011''' {{PMID|21542742}} -- "Radical prostatectomy versus watchful waiting in early prostate cancer." (Bill-Axelson A, N Engl J Med. 2011 May 5;364(18):1708-17.) Median F/U 12.8 yrs
+***15-yr death due to PCA 14.6% surgery and 20.7% obs (SS); RR=0.62. Survival benefit confined to men younger than 65. NNT 15 overall and 7 for men < 65. 
+***Conclusion: RP associated with decreased death from prostate cancer. Benefit only in men younger than 65.
+
+
+*'''VACURG''' (1967-1975) -- prostatectomy vs. watchful waiting
+**Randomized. 111/142 patients, prostate cancer Stage I (no palpable tumor) or Stage II (palpable tumor believed confined to the prostatic capsule on palpation), no diagnostic pelvic staging prior to randomization. Arm 1) Radical prostatectomy vs. Arm 2) Placebo
+**'''1988''' {{PMID|3187435}} -- "Treatment of localized prostatic cancer. Radical prostatectomy versus placebo. A 15-year follow-up." (Madsen PO, Scand J Urol Nephrol Suppl. 1988;110:95-100.)
+***Outcome: 
+****Stage I: 5-year OS RP 87% vs. placebo 67%, 10-years 48% vs. 43%, 15-years 23% vs. 13%
+****Stage II: 5-year RP 92% vs. placebo 90% , 10-years 37% vs 55%, 15-years 17% vs. 20%
+***Conclusion: No significant difference in cummulative survival, either by Stage or overall
+**'''1995''' {{PMID|8578259}} -- "Radical prostatectomy versus expectant treatment for early carcinoma of the prostate. Twenty-three year follow-up of a prospective randomized study" (Iversen P, Scand J Urol Nephrol Suppl. 1995;172:65-72.) Median F/U 23 years
+***Outcome: Median OS RP 10.6 years vs. placebo 8 years (NS). Median OS superior for RP in Stage I (RR 1.5), but after Cox adjustment for imbalances, no difference in either stage or both stages combined
+***Conclusion: Small sample size and limited statistical power. Statistically significant difference by Gleason Score
+**Comment: "Although the rate of mortality from prostate cancer was similar in the two groups, methodologic flaws make the conclusions of this study suspect." (Chodak, NEJM 1994)
+
+==Active Surveillance==
+*Individualized management of early prostate cancer
+**Men with significant cancer are offered curative treatment
+**Men with low risk disease can be actively monitored with serial PSA and repeat prostate biopsies. Decision to continue AS or undergo curative treatment is individualized
+***Initial entry criteria are typically those for low risk disease: cT1-T2, GS <=6 (sometimes <=7), PSA <10 (sometimes PSA <15 or <20), low PSA velocity (PSA DT >4 years)
+***Surveillance strategies have not been refined yet
+***Action thresholds have also not yet been well defined
+**NCCN guidelines offer AS as a treatment strategy for some low and intermediate prostate cancer patients
+
+===Strategies===
+Comparison of Active Surveillance strategies (eligibility, definition of progression, and frequency of evaluation)
+
+*'''START Trial, NCIC PR.11''' (2007-ongoing)
+**Eligibility: up to T2b, Gleason 6 or less, PSA 10 or less. 
+**PSA Progression: PSA-DT < 3 yrs (based on at least 5 values over at least 12 months). Or PSA > 20 (at least 2 consecutive measurements).
+**Biopsy Progression: Gleason pattern predominant 4 or higher (i.e. 4+3 or higher).
+**Clinical Progression: Local progression results in symptoms of urinary retention, gross hematuria, or hydronephrosis. Distant metastases.
+**Evaluation:
+***Exam: DRE q3m x 2 yrs, then q6m
+***PSA: q3m x 2 yrs, then q6m
+***Re-biopsy: at year 1, 4, 7, 10, and then every 5 years
+
+===Trials===
+'''''Ongoing:'''''
+*'''START Trial, NCIC PR.11''' (2007-ongoing) -- Phase III. Radical treatment (prostatectomy, RT, or brachy) vs active surveillance
+**Eligibility: up to T2b, Gleason 6 or less, PSA 10 or less
+
+'''''Completed:'''''
+*'''Swedish National Registry; 2010''' (1997-2002) {{PMID|20562373}} -- "Outcomes in Localized Prostate Cancer: National Prostate Cancer Register of Sweden Follow-up Study." (Stattin P, J Natl Cancer Inst. 2010 Jun 18. [Epub ahead of print])
+**Retrospective. National Prostate Cancer Register cohort, 6849 patients, age &le; 70, prostate cancer, cT1-T2, GS &le; 7, PSA <20 ng/ml, treated with surveillance (active surveillance or watchful waiting, n=2021) or curative intent (RP n=3399 or RT n=1429). Low risk (T1, GS 2-6, PSA <10) in 39%. Surveillance in 40% of low-risk and 22% of intermediate risk patients. Median F/U 8.2 years
+**Outcome: 10-year CSS surveillance 3.6% vs curative intent 2.7% (RP 2.4% vs RT 3.3%). Low risk 2.4% vs 0.7% (RP 0.4% vs RT 1.8%). Intermediate risk 5.2% vs 3.6% (RP 3.4% vs RT 3.8%). 10-year risk of death from competing causes 19% vs 10%. All-cause mortality comparable to age-matched population
+**Conclusion: Surveillance may be a suitable treatment option for many patients with low-risk disease
+
+*'''Toronto''' (1995-2002)
+**Phase II. 450 patients. Initial criteria favorable disease (T1b-T2b, GS 6, PSA <10) or patients >70 intermediate disease (PSA <15 or GS 3+4=7). In 1999 amended to include only favorable disease. Intermediate risk (T3, PSA 10-15, or GS 7) in 19%. Monitored with PSA every 3 months x2 years then q6 months if stable, and repeat biopsy at 6-12 months and then every 3-4 years until age 80. Initial decision made after 6 months and 3 PSAs to calculate PSA-DT. Trigger for treatment: PSA-DT <3 years, progression to GS 7, or clinical progression (prostate nodule)
+**'''2014''' -- "Long-Term Follow-Up of a Large Active Surveillance Cohort of Patients With Prostate Cancer" (Klotz L, J Clin Oncol -- published online before print, Dec 15 2014) Median F/U 6.4 yrs
+***Outcome: 10-yr- and 15-yr-CSS 98.1% and 94.3%. 819 survivors. 85% actuarial OS. 15 deaths (1.5%) from PCa. Metastatic disease in 1.3%. 
+***Remain on surveillance: at 5 yrs, 75.7%; 10 years, 63.5%; 15 years, 55%.
+***Conclusion: "Active surveillance for favorable-risk prostate cancer is feasible and seems safe in the 15-year time frame. In our cohort, 2.8% of patients have developed metastatic disease, and 1.5% have died of prostate cancer. This mortality rate is consistent with expected mortality in favorable-risk patients managed with initial definitive intervention."
+**'''2010''' {{PMID|19917860}} -- "Clinical Results of Long-Term Follow-Up of a Large, Active Surveillance Cohort With Localized Prostate Cancer." (Klotz L, J Clin Oncol. J Clin Oncol. 2010 Jan 1;28(1):126-31. [Epub 2009 Nov 16.]) Median F/U 6.8 years
+***Outcome: OS 79%; 10-year OS 68%, but 10-year CSS 97%, bPFS 87%. Overall, 30% of patients were reclassified as higher risk and offered definitive therapy (RT+/-ADT 67%, ADT alone 7%, surgery 26%). Predictors for treatment T2, GS >6. All PCA-mortality (n=5) was in men reclassified as higher risk
+***Radical treatment (n=117): PSA failure 50%. PSA-DT <3 predictive for death
+***Conclusion: Low rate of prostate cancer PSA failure (13%) and mortality (3%). Among patient reclassified, PSA failure in 50%
+**'''2006''' {{PMID|16414494}} -- "Active surveillance with selective delayed intervention for favorable risk prostate cancer." (Klotz L, Urol Oncol. 2006 Jan-Feb;24(1):46-50.)
+***299 patients analyzed. 
+***8-year outcome: 65% free of treatment; DSS 99%
+***Conclusion: AS with selective delayed intervention is a practical middle ground between radical therapy for all and watchful waiting
+**'''2006''' {{PMID|16952640}} -- "Modeling prostate specific antigen kinetics in patients on active surveillance." (Zhang L, J Urol. 2006 Oct;176(4 Pt 1):1392-7; discussion 1397-8.)
+***231 patients analyzed
+***Outcome: 40% high risk of progression, 60% low risk of progression. Model developed
+***Conclusion: Rational decision can be recommended ~2.3 years after initially surveillance
+**'''2004''' {{PMID|15003150}} -- "Comparison of histologic grade between initial and follow-up biopsy in untreated, low to intermediate grade, localized prostate cancer." (Choo R, Can J Urol. 2004 Feb;11(1):2118-24.)
+***123 patients. 67/123 with repeat biopsy. Median time-to-biopsy 22 months
+***Gleason score: upgraded 28%, same 30%, downgraded 40%; 31% no malignancy
+***Conclusion: No consistent histologic upgrade on rebiopsy
+**'''2004''' {{PMID|15535443}} -- "Active surveillance with selective delayed intervention: using natural history to guide treatment in good risk prostate cancer." (Klotz L, J Urol. 2004 Nov;172(5 Pt 2):S48-50; discussion S50-1.)
+***PSA-DT: Median 7.0 years, 35% >10 years
+***8-year outcome: OS 85%, DSS 99%
+***Conclusion: Practical approach; longer F/U necessary to confirm in men with >15 year life expectancy
+**'''2002''' (1995- ){{PMID|11912384}} -- "Feasibility study: watchful waiting for localized low to intermediate grade prostate carcinoma with selective delayed intervention based on prostate specific antigen, histological and/or clinical progression." (Choo R, J Urol. 2002 Apr;167(4):1664-9.)
+***Prospective. 206 patients. cT1b-T2bN0, GS <=7, PSA <=15 ng/ml. Crietria for radical treatment include rate of PSA increase, clinical progression, or histological progression. Median F/U 2.4 years
+***Outcome: 2-year active surveillance rate 67%, 4-year rate 48%. 2-year PFS 81%, 4-year PFS 67%
+***Conclusion: Policy of watchful waiting with selective delayed intervention is feasible
+**'''2001''' {{PMID|11395227}} -- "PSA doubling time of prostate carcinoma managed with watchful observation alone." (Choo R, Int J Radiat Oncol Biol Phys. 2001 Jul 1;50(3):615-20.)
+***134 patients analyzed. Median F/U 2 years. Median PSA at enrollment 6.3
+***PSA-DT: <2 years 14%, 2-5 years 34%, 5-10 years 19%, 10-20 years 8%, 20-50 years 5%, >50 years 20%; median PSA-DT 5.1 years. No correlation with age, cT-stage, GS, or initial PSA
+***Conclusion: PSA-DT varies widely in untreated PCA; may be useful in watchful observation
+
+*'''Dutch PRIAS trial'''
+**Prospective observational study. [http://www.erspc-media.org/media/publications/PRIAS%20Project_background.pdf Protocol]. Expected enrollment >900. Patients with T1c-T2, PSA <=10, PSA density <0.2, GS <7. Follow up with PSA every 3 months, rebiopsy at 12 months
+**'''2009''' (2006-2008) {{PMID|19817747}} -- "Short-term outcomes of the prospective multicentre 'Prostate Cancer Research International: Active Surveillance' study." (van den Bergh RC, BJU Int. 2009 Oct 8. [Epub ahead of print])
+***First 500 patients. Median F/U 1 year
+***Outcome: 2-year continued AS rate 73%. Rebiopsy no cancer 34%, GS 2-6 44%, GS 7+ 22%. After RP (n=24), T3 disease in 17%, GS 7+ in 50%
+***Conclusion: Active surveillance seems feasible
+**'''2009''' {{PMID|19637245}} -- "Anxiety and distress during active surveillance for early prostate cancer." (van den Bergh RC, Cancer. 2009 Sep 1;115(17):3868-78.)
+***Prospective. 150 patients on prospective AS protocol, asked to fill an anxiety/distress questionnaire (decisional conflict, depression, generic anxiety, PCA-specific anxiety). Compared with reference values. Response rate 86% (n=129).
+***Outcome: Better scores than reference in decisional conflict 89%, depression 92%, generic anxiety 83%, PCA-specific anxiety 93%. Scores comparable/better than literature reports for active treatment for PCA
+***Multivariate analysis: neurotic personality score and higher PSA predicted for PCA-specific anxiety
+***Conclusion: Men on AS protocol reported favorable levels of anxiety and distress, except for neurotic personality types
+**'''2009''' {{PMID|19594731}} -- "Disease insight and treatment perception of men on active surveillance for early prostate cancer." (van den Bergh RC, BJU Int. 2009 Jul 7. [Epub ahead of print])
+***150 patients on prospective AS protocol, asked to fill a general knowledge of PCA questionnaire. Response rate 86% (n=129)
+***Outcome: Correct answers to median 13/15 knowledge questions (87%). Younger and higher educated men higher scores. Reported AS benefit: delay of side-effects. Reported downside: risk of disease progression. Specific negative experiences included feeling of loss of control over treatment decisions, desire for more active participation in disease management, and distress at follow up visits
+***Conclusion: Adequate knowledge of prostate cancer and realistic perception of AS was identified
+
+*'''Harvard; 2009''' (1986-2007) {{PMID|19720918}} -- "Prospective study of determinants and outcomes of deferred treatment or watchful waiting among men with prostate cancer in a nationwide cohort." (Shappley WV, J Clin Oncol. 2009 Oct 20;27(30):4980-5. Epub 2009 Aug 31.)
+**Cohort study. 3331 men diagnosed with PCA in Health Professionals Follow-up Study. Initial deferred treatement in 10%
+**Outcome: For deferred tretment patients, 51% untreated at median F/U 7.7 years. Those treated average 3.9 years after diagnosis. Progression to treatment if younger, higher clinical stage, higher GS, higher PSA, and high-risk group. Similar rates of DM and PCA-death for delayed treatment and immediate treatment groups
+**Conclusion: More than half of the men remained without treatment; PCA mortality didn't differ between delayed treatment and active treatment patients
+
+*'''U.S. Multi-Institutional; 2009''' {{PMID|19233410}} -- "A multi-institutional evaluation of active surveillance for low risk prostate cancer." (Eggener SE, J Urol. 2009 Apr;181(4):1635-41; discussion 1641. Epub 2009 Feb 23.)
+**Retrospective. 4 institutions. 262 men, age <=75, PSA <=10 ng/ml, cT1-T2a, Bx GS <=6, <=3 positive cores. Median F/U 2.4 years
+**Outcome: 2-year rate of AS 91%, 5-year rate 75%. Predictive factors cancer on 2nd biopsy and high number of cores. Delayed treatment in 16%, of these 95% with disease progression 2 years after treatment
+**Conclusion: Active surveillance appears safe
+
+*'''Johns Hopkins''' (1995-ongoing)
+**Prospective longitudinal surveillance. Median age 66 years. "very low risk cancers" (T1c, PSA density < 0.15 ng/mL, G &le;6, 2 or fewer cores with cancer, and &le;50% cancer involvement of any core.) Annual repeat bx. Progression if Gleason pattern 4/5, >50% on any one core, >2 cores.
+**'''2007''' {{PMID|17936806}} -- "Expectant management of prostate cancer with curative intent: an update of the Johns Hopkins experience." (Carter HB, J Urol. 2007 Dec;178(6):2359-64; discussion 2364-5. Epub 2007 Oct 22.) Median F/U 2.8 years
+***Outcome: 407 men. Continued AS in 59%. Curative intervention in 25% at median 2.2 years
+***Conclusion: Active surveillance may be a rational alternative to active treatment
+**'''2009''' {{PMID|19758635}} -- "Radical prostatectomy findings in patients in whom active surveillance of prostate cancer fails." (Duffield AS, J Urol. 2009 Nov;182(5):2274-8. Epub 2009 Sep 16.)
+***Outcome: RP in 11% (n=51). Average time-to-RP 2.5 years. Organ-confined 65%, extra-prostatic extension 35%, SV/LN+ 5%, SM+ 15%. All tumors with dominant nodule >1 cm3 (n=10) located anteriorly
+***Conclusion: Most progression after AS occurs in 1-2 years, suggesting undersampling on initial biopsy. Most progression tumors have favorable pathology. Anterior region should be sampled on biopsy
+**'''2010''' {{PMID|20439642}}  -- "Prostate-Specific Antigen Kinetics During Follow-Up Are an Unreliable Trigger for Intervention in a Prostate Cancer Surveillance Program." (Ross AE, J Clin Oncol. 2010 Jun 10;28(17):2810-6.)
+***290 men on active surveillance. 
+***Conclusion: Postdiagnostic PSA kinetics do not reliably predict adverse pathology and should not be used to replace annual surveillance biopsy for monitoring men on active surveillance.
+**'''2011''' {{PMID|21464416}} -- "Active surveillance program for prostate cancer: an update of the johns hopkins experience." (Tosoian JJ, J Clin Oncol. 2011 Jun 1;29(16):2185-90.) 
+***769 men. Median f/u 2.7 yrs (range: 15 yr). Median survival free of intervention 6.5 yrs. Percentage of men remaining free of intervention: 2-yrs 81%, 5-yr 59%, 10-yr 41%. Overall, 33% of men underwent intervention at a median of 2.2 yrs (the reason for treatment was biopsy progression in 73%). No prostate cancer deaths. The proportions of men undergoing intervention or having progression were significantly lower in men who met the definition of "very low risk" vs those who did not.
+***Conclusion: For carefully selected men, active surveillance with curative intent appears to be a safe alternative to immediate intervention. Limiting surveillance to very-low-risk patients may reduce the frequency of adverse outcomes.
+
+*'''Eindhoven, The Netherlands; 2009''' (1994-1998) {{PMID|19747357}} -- "Prostate cancer survivors who would be eligible for active surveillance but were either treated with radiotherapy or managed expectantly: comparisons on long-term quality of life and symptom burden." (Thong MS, BJU Int. 2009 Aug 28. [Epub ahead of print])
+**Retrospective population-based registry. 142 patients. 71 men managed with AD matched to 71 survivors managed with RT. Health-related QoL (HRQL) data collected 5-10 years after diagnosis
+**Outcome: HRQL mostly comparable. Patients treated with RT had worse bowel scores (SS), and erectile dysfunction (47% vs. 68%, SS)
+**Conclusion: Patients managed expectantly have comparable HRQL, and lower symptom burden
+
+*'''Swedish Prostate Registry'''
+**'''2008''' (1997-2002) {{PMID|18930283}} -- "Surveillance and deferred treatment for localized prostate cancer. Population based study in the National Prostate Cancer Register of Sweden." (Stattin P, J Urol. 2008 Dec;180(6):2423-9; discussion 2429-30. Epub 2008 Oct 18.)
+***Retrospective. 7782 men in National Prostate Cancer Registry of Sweden (94% extraction), with clinical T1-T2N0-Nx, PSA <20 ng/ml, age <70. Primary surveillance 26%, RP 48%, RT 21%, ADT 5%. Median F/U 4 years
+***Outcome: 4-year continued surveillance 66%. Deferred treatment was RP 39%, RT 30%, and ADT 30%
+***Conclusion: Surveillance a common treatment for men <70 in Sweden
+
+*'''UCSF; 2008''' (1991-) {{PMID|18433013}} -- "Active surveillance for the management of prostate cancer in a contemporary cohort." (Dall'Era MA, Cancer. 2008 Jun 15;112(12):2664-70.)
+**Retrospective. 321 patients with low risk PCA, initially undergoing active surveillance. Initial mean PSA 6.5. 
+**AS Criteria: PSA <10 ng/ml, bx GS <=6, <33% bx cores, cT1-T2a. Surveillance: PSA and DRE q3-6 months, trans-rectal U/S q6-12 months, repeat prostate bx at 12-24 months. Disease progression: increase in re-bx GS, PSA velocity change >0.75 ng/ml
+**Median F/U 3.6 years (1-17). Outcome: 120 pts (37%) had progression; 63 (38% of those undergoing bx) had higher grade on re-bx, 78 (26%) had high PSA velocity. 78 pts (24%) received treatment; 52 (16%) received treatment due to progression, 26 (8%) due to personal preference, without having progression. Treatment was at a median of 3 yrs after diagnosis. Freedom from treatmenn 85% at 2 yrs and 67% at 5 yrs. DSS 100%.
+**Note: 2/3 of those with progression did not receive treatment. Also, 13% of those without progression were treated.
+**Conclusion: Select individuals may be candidates for active surveillance
+
+*'''University of Miami; 2008''' {{PMID|17850361}} -- "Active surveillance; a reasonable management alternative for patients with prostate cancer: the Miami experience." (Soloway MS, BJU Int. 2008 Jan;101(2):165-9. Epub 2007 Sep 10.)
+**Retrospective. 99 men, Stage <=T2, GS <=6, PSA <=15, low-volume disease. Continuation of AS based on PSA-DT, re-biopsy, GS, tumor volume, stage, and patient preference. Mean F/U 3.8 years
+***Outcome: Active surveillance rate 92%. The 8% (n=8) treated, 2 RP, 3 RT, and 3 ADT only. Predictors PSA-DT and clinical stage at diagnosis
+***Conclusion: Patients must be selected using narrow criteria and closely followed
+
+*'''Royal Marsden''' (1993-2002)
+**'''2008''' (2002-2006) {{PMID|18342430}} -- "Predicting the probability of deferred radical treatment for localised prostate cancer managed by active surveillance." (van As NJ, Eur Urol. 2008 Dec;54(6):1297-305. Epub 2008 Mar 7.)
+***Prospective. 326 men. Stage T1-T2a, N0-Nx, PSA <15 ng/ml, GS <=3+4=7, % positive biopsies <50%. Radical treatment if biochemical progression (PSAV >1 ng/ml/year) or histological progression (primary GS >=4 or % biopsies >50%). Median F/U 1.8 years
+***Outcome: Continued surveillance 73%, radical treatment 20%, watchful waiting due to comorbidity 5%, death from other dauses 2%. Predictors for treatment free/total PSA and clinical T-stage
+***Conclusion: Free/total PSA may predict time to radical treatment in active surveillance 
+**'''2007''' {{PMID|17550414}} -- "Does active surveillance for men with localized prostate cancer carry psychological morbidity?" (Burnet KL, BJU Int. 2007 Sep;100(3):540-3.)
+***Prospective. 764 patients approached, 329 enrolled in psychological study (100 on AS, 229 radical treatment)
+***Outcome: 16% anxiety, 6% depression. Not associated with AS vs. active treatment. Associated with younger age, time from diagnosis
+***Conclusion: Active surveillance not associated with greater psychological distress
+**'''2005''' {{PMID|15839912}} -- "Early outcomes of active surveillance for localized prostate cancer." (Hardie C, BJU Int. 2005 May;95(7):956-60.)
+***Prospective. 80 men, fit for radical treatment, cT1-2, PSA <=20, GS <=7. PSA and DRE done at 3-6 month intervals. Decision to continue AS based on rise of PSA. At same time, 32 patients managed by watchful waiting, with hormones for symptomatic progression. Median F/U 3.5 years
+***Outcome on AS: 80% remained under observation, 14% radical treatment, 6% died from other causes. No mets, no palliative hormones, no deaths from PCA. All radically treated patients remained bNED. Median PSA-DT 12 years
+***Outcome on WW: 62% remained under observation, 25% palliative hormones, 12% died, 3% from prostate cancer
+***Conclusion: Active surveillance feasible; marked contrast with watchful waiting
+
+*'''Erasmus University, The Netherlands''' (1993-2006) 
+**'''2007''' {{PMID|17161520}} -- "Active surveillance for prostate cancers detected in three subsequent rounds of a screening trial: characteristics, PSA doubling times, and outcome." (Roemeling S, Eur Urol. 2007 May;51(5):1244-50; discussion 1251.)
+***Retrospective. 278 men. Median age 70, median PSA 3.6, 80% cT1c, 20% cT2. Median F/U 3.4 years
+***Outcome: 44% with PSA-DT >10 years. Deferred treatment in 29%. 8-year OS 89%, DSS 100%
+***Conclusion: Preliminary beneficial outcome
+
+*'''European Randomized Study of Prostate Cancer; 2007''' (Sweden data) {{PMID|17013897}} -- "PSA doubling time predicts the outcome after active surveillance in screening-detected prostate cancer: results from the European randomized study of screening for prostate cancer, Sweden section." (Khatami A, Int J Cancer. 2007 Jan 1;120(1):170-4.)
+**Randomized. 10,000 men randomized to biennial PSA screening vs. control on 12/31/1994.
+**Outcome: Through 12/2004, 6.6% diagnosed with PCA. 41% managed with active surveillance
+**Patients on AS: 39% received treatment during follow-up (67% RP, 23% RT, 10% AST). PSA-DT <4 years predicted for relapse
+**Conclusion: optimal candidate for AS is early, low-grade, low-stage PCA with PSA-DT >4 years
+
+==Review==
+*'''Toronto; 2008''' {{PMID|18813934}} -- "Active surveillance for prostate cancer: trials and tribulations." (Klotz L, World J Urol. 2008 Oct;26(5):437-42. Epub 2008 Sep 24.)
+
+*'''UCSF; 2008''' {{PMID|18306379}} -- "Active surveillance for early-stage prostate cancer: review of the current literature." (Dall'Era MA, Cancer.  2008 Apr 15;112(8):1650-9.)
+
+*'''Erasmus; 2007''' {{PMID|17364211}} -- "Overdiagnosis and overtreatment of early detected prostate cancer." (Bangma CH, World J Urol. 2007 Mar;25(1):3-9.)
+
+*'''Toronto; 2006''' {{PMID|16904052}} -- "Active surveillance versus radical treatment for favorable-risk localized prostate cancer." (Klotz L, Curr Treat Options Oncol. 2006 Sep;7(5):355-62.)
+**Review. Calculate 73 patients needed-to-treat radically to save 1 PCA-related death
+
+*'''Midwest Urology; 2006''' {{PMID|16402090}} -- "Watchful waiting for prostate cancer: a review article." (Chodak GW, Prostate Cancer Prostatic Dis. 2006;9(1):25-9.)
+ 
+*'''Hopkins; 2005''' {{PMID|16130016}} -- "Expectant management: an option for localized prostate cancer." (Khan MA, Prostate Cancer Prostatic Dis. 2005;8(4):311-5.)
+
+*'''Royal Marsden; 2004''' {{PMID|14761814}} -- "Active surveillance: towards a new paradigm in the management of early prostate cancer." (Parker C, Lancet Oncol. 2004 Feb;5(2):101-6.)

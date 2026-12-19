@@ -1,0 +1,24 @@
+{{Radiation_Oncology:TOC}}
+
+
+<big>'''Clinical Trials'''</big>
+
+
+* [[Radiation Oncology/RTOG Trials|RTOG trials]]
+* [http://www.cancer.gov/Search/SearchClinicalTrialsAdvanced.aspx Search the NCI website] for protocols - gives publication info for completed trials
+* Other cooperative groups:
+** [[Radiation Oncology/ACOSOG|ACOSOG]]
+** [[Radiation Oncology/CALGB|CALGB]]
+** [[Radiation Oncology/COG|COG]]
+** [[Radiation Oncology/ECOG|ECOG]]
+** [[Radiation Oncology/EORTC|EORTC]]
+*** EORTC All sites: http://www.eortc.be/Groups/default.asp
+** [[Radiation Oncology/GOG|GOG]]
+** [[Radiation Oncology/NCI-Canada|NCI-Canada]]
+** [[Radiation Oncology/NSABP|NSABP]]
+** [http://www.siop.nl/frameset_achter.asp?p=5 SIOP trials]
+* Lists of current protocols:
+** [http://www.grcop.org/pro/grcop/ProtocolList.asp GRCOP list of active protocols] - lists Fast Facts for several national protocols
+** [http://www.ctsu.org/ActiveProtocolList.asp?orderby=protocol CTSU] - Cancer Trials Support Unit, part of the NCI.
+* More:
+** [[Radiation Oncology/Trial acronyms|Listing of clinical trial acronyms]]

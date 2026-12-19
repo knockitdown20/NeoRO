@@ -1,0 +1,14 @@
+'''Cancer Incidence (2016) by Taiwan Cancer Registry for Male Cancer:'''
+
+# Colon cancer
+# Liver cancer
+# Lung cancer
+# Oral cavity cancer (including oropharyngeal cancer, hypopharyngeal cancer, etc.)
+# Prostate cancer
+# Esophageal cancer
+# Gastric cancer
+# Skin cancer
+# Bladder cancer
+# Leukemia
+
+{{BookCat}}

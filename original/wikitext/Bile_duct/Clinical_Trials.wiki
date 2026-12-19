@@ -1,0 +1,23 @@
+{{:Radiation_Oncology/Bile_duct/TOC}}
+
+Link to [http://www.cancer.gov/search/ResultsClinicalTrials.aspx?protocolsearchid=1878935 Cancer.gov] biliary tract cancer trials. Protocol ID below is cross-linked to the appropriate cancer.gov page.
+
+
+'''Chemotherapy'''
+{| border="1"
+! Phase !! Protocol ID !! Protocol Name
+|- 
+| Phase III || [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=389443&protocolsearchid=1878935&version=healthprofessional XL119-001] || XL119 Versus 5-Fluorouracil (5-FU) Plus Leucovorin (LV) in Subjects with Advanced Biliary Tumors 
+|-
+| Phase II || [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=340978&protocolsearchid=1878935&version=healthprofessional SWS-SAKK-44/02] || Phase II Study of Adjuvant Palliative Capecitabine and Gemcitabine in Patients With Locally Advanced or Metastatic Biliary Tract Cancer
+|-
+| Phase II || [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=346767&protocolsearchid=1878935&version=healthprofessional NYWCCC-0803945] || Phase II Study of 3-AP (Triapine®) and Gemcitabine in Patients With Unresectable or Metastatic Biliary Duct or Gallbladder Cancer
+|- 
+| Phase II || [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=369715&protocolsearchid=1878935&version=healthprofessional FCCC-03042] || Phase II Study of Bortezomib as First-Line Systemic Therapy in Patients With Unresectable Locally Advanced or Metastatic Adenocarcinoma of the Bile Duct or Gallbladder
+|-
+| Phase II || [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=391827&protocolsearchid=1878935&version=healthprofessional NCI-04-C-0273] || Phase II Study of Intrahepatic Arterial Infusion of Melphalan With Venous Filtration Via Peripheral Hepatic Perfusion in Patients With Unresectable Primary or Metastatic Liver Cancer
+|-
+| Phase II || [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=68497&protocolsearchid=1878935&version=healthprofessional UTMB-NCI-931] || Phase II Randomized Study of Immunization With Carcinoembryonic Antigen (CEA) Peptide 1-6D Emulsified in Montanide ISA-51 Versus Dissolved in Sargramostim (GM-CSF) in HLA-A2+ Patients With CEA-Producing Adenocarcinomas of Gastrointestinal Tract Origin 
+|-
+| Phase I/II || [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=298862&protocolsearchid=1878935&version=healthprofessional NCCTG-N9943] || Phase I/II Study of Gemcitabine and Pemetrexed Disodium in Patients With Unresectable or Metastatic Biliary Tract or Gallbladder Cancer
+|}

@@ -1,0 +1,186 @@
+<big>'''Listing of Oncology Clinical Trial Acronyms'''</big>
+
+This listing is for names of trials with acronyms. It should not be used to include trial results (those should be placed in other chapters.) Include the expansion of the acronym when known.
+<br>
+Technically, the "acronyms" contained herein may be [[w:Acronym and initialism|acronyms or initialisms]] and may be formed from initial or non-initial letters.
+
+{| class=wikitable
+! Trial !! Disease site !! Title / Description !! Reference
+|-
+|ACCORD || || Action Clinique COordonnées en cancérologie Digestive <br>(multiple trials) ||
+|-
+|ACCORD 11 || Pancreas || also: PRODIGE 4 ||
+|-
+|ACORN || Breast || taxol +/- sorafenib || Gradishar WJ, San Anton 2009
+|-
+|ALTTO || Breast || ||
+|-
+|ARTIST || Gastric || Adjuvant Chemoradiation Therapy in Stomach Cancer || [http://jco.ascopubs.org/content/early/2011/12/19/JCO.2011.39.1953.abstract]
+|-
+|ASCENT2 || Prostate ||castrate resistant ||
+|-
+|ATLAS || Lung || second line maintenance || Miller VA, ASCO 2009
+|-
+|AVADO || Breast || ? AVAstin and DOcetaxel || Miles D, ASCO 2008
+|-
+|AVAGAST || Gastric || ||
+|-
+|AZURE || Breast || zometa ||
+|-
+|BEATRICE || Breast || A Study of Avastin (Bevacizumab) Adjuvant Therapy in Triple Negative Breast Cancer || http://clinicaltrials.gov/ct2/show/NCT00528567
+|-
+|BENTLY || Lymphoma || ? BENdamustine T cell LYmphoma || [http://www.asco.org/ASCOv2/Meetings/Abstracts?&vmview=abst_detail_view&confID=114&abstractID=97842 Abstract]
+|-
+|BETH || Breast || chemo + herceptin +/- Avastin ||
+|-
+|BISMARK || Bone mets || zometa in bone mets ||
+|-
+|BOLERO || Breast || '''B'''reast cancer trials of '''O'''ra'''L''' '''E'''ve'''RO'''limus ||
+|-
+|BRIM3 || Melanoma || BRAF inhibitor Vemurafenib  for MELANOMA || ASCO 2011 LBA4
+|-
+|BRiTE || Colorectal || '''B'''evacizumab '''R'''egimens: '''I'''nvestigation of '''T'''reatment '''E'''ffects and Safety|| [http://jco.ascopubs.org/content/26/33/5326.abstract?ijkey=36ceea3b1dfda83c93864a6e7cc98ed490d16b36&keytype2=tf_ipsecsha]
+|-
+|CHEST || Lung || Chemotherapy for Early Stages Trial || {{PMID|22124104}}
+|-
+|CINDERELLA || Glioma || carbon ion radiotherapy versus fractionated steretotactic radiotherapy in patients with recurrent or progressive gliomas || {{PMID|20925951}}
+|-
+|CLASSIC || Gastric || Capecitabine and Oxaliplatin Adjuvant Study in Stomach Cancer || ASCO 2011 - Bang - LBA 4002
+|-
+|CLEOPATRA || Glioma || || {{PMID|20819220}}
+|-
+|CLEOPATRA <br>(another one) || Breast || '''CL'''inical '''E'''valuation '''O'''f '''P'''ertuzumab '''A'''nd '''TRA'''stuzumab || {{PMID|21147694}}
+|-
+|COMICE || Breast || Multicentre randomised controlled trial examining the cost-effectiveness of contrast-enhanced high field magnetic resonance imaging in women with primary breast cancer scheduled for wide local excision (COMICE) ||
+|-
+|CONFIRM || Breast || fulvestrant || Di Leo A, San Antonio 2009
+|-
+|CORRECT || Colorectal || regorafenib || [http://www.asco.org/ASCOv2/Meetings/Abstracts?&vmview=abst_detail_view&confID=115&abstractID=87795]
+|-
+|COSMIC || H&N / salivary || || {{PMID|20937120}}
+|-
+|CRYSTAL || Colorectal || '''C'''etuximab combined with i'''R'''inotecan in first line therap'''Y''' for meta'''ST'''atic colorect'''AL''' cancer || [http://www.medicalnewstoday.com/releases/121685.php]
+|-
+|DASISION || CML || dasatinib ||
+|-
+|DEVA || Breast || Docetaxel Epirubicin Adjuvant ||
+|-
+|EMBRACE || Breast || eribulin || Twelves C, ASCO 2010
+|-
+|EVEREST || Colorectal || ? Erbitux ... || [http://www.asco.org/ascov2/Meetings/Abstracts?&vmview=abst_detail_view&confID=45&abstractID=10373 ASCO abstract]
+|-
+|EVOLUTION || Myeloma || || Kumar S, ASH 2009
+|-
+|EXPERT-C || Rectal || ? Eloxatin (oxaliplatin) Xeloda (capecitabine) Pre-operative Radiotherapy - Cetuximab || [http://www.pelicancancer.org/bowel-cancer-research/expert-c-study]
+|-
+|FACT || Breast || fulvestrant || Bergh 2009
+|-
+|FIRST || Breast || fulvestrant || Ellis 2008
+|-
+|First-SIGNAL || Lung || '''F'''irst-Line '''S'''ingle-Agent '''I'''ressa Versus '''G'''emcitabine and Cisplatin Trial in '''N'''ever-Smokers With '''A'''denocarcinoma of the '''L'''ung  || [http://jco.ascopubs.org/content/30/10/1122.abstract?cmpid=jco_etoc_1April2012 Abstract]
+|-
+|GEPARDO || Breast || German Preoperative Adriamycin and Docetaxel ||
+|-
+|GIDEON || HCC || '''G'''lobal '''I'''nvestigation of Therapeutic '''DE'''cisions in Hepatocellular Carcinoma and '''O'''f its Treatment with Sorafe'''N'''ib || ASCO 2011 - Marrero  abs 4001 <br>{{PMID|20642705}}
+|-
+|HERA || Breast || ||
+|-
+|IMPACT || Prostate || vaccine - Provenge || Kantoff P, 2010 abs.
+|-
+|INTACT || Lung || Iressa non–small cell lung cancer trial assessing combination treatment || 
+|-
+|IPASS || Lung || || Fukuoka M, ASCO 2009 abs
+|-
+|LANDSCAPE || Breast<br>Brain) || brain mets her2. lapatinib. probably LApatiNib and CAPEcitabine || ASCO 2011 - 509 (T.Bachelor)
+|-
+|LOGiC || Gastric || '''L'''apatinib '''O'''ptimization Study in ErbB2 (HER2) Positive '''G'''astr'''i'''c '''C'''ancer || [http://clinicaltrials.gov/ct2/show/NCT00680901]
+|-
+|MACRO || Colorectal || metastatic. maintenance bevacizumab ||
+|-
+|MADeIT || Lung || '''M'''olecular '''A'''nalysis '''D'''ir'''e'''cted '''I'''ndividualized '''T'''herapy || Simon GR, Proc IASLC 2009 abst
+|-
+|MARCIE || Meningioma || || {{PMID|21062428}}
+|-
+|MONET || Lung || '''MO'''tesanib '''N'''SCLC '''E'''fficacy and '''T'''olerability Study || [http://clinicaltrials.gov/ct2/show/NCT00460317 clinicaltrials.gov]
+|-
+|MOSAIC || Colon || ||
+|-
+|OCEANS || Ovarian || A Study of Carboplatin and Gemcitabine Plus Bevacizumab in Patients With Ovary, Peritoneal, or Fallopian Tube Carcinoma || [http://clinicaltrials.gov/ct2/show/NCT00434642]
+|-
+|OPTIMIZE 2 || Breast <br>Bone mets || Zometa ||
+|-
+|OPTIMOX || Colorectal || oxaliplatin ||
+|-
+|OPUS || Colorectal || Cetuximab plus 5-FU/FA/oxaliplatin || {{PMID|21228335}}
+|-
+|PASSPORT || Lung <br>Brain mets || Avastin ||
+|-
+|PIVOT || Prostate || '''P'''rostate cancer '''I'''ntervention '''V'''ersus '''O'''bservation '''T'''rial ||
+|-
+|POET || Esophagus / Gastric || '''P'''re'''O'''perative chemotherapy or radiochemotherapy in '''E'''sophagogastric adenocarcinoma '''T'''rial
+|-
+|PRIMA || Lymphoma || '''P'''rimary '''RI'''tuximab and '''MA'''intenance. Follicular lymphoma ||
+|-
+|PRODIGE 4 || Pancreas || FOLFIRINOX. See ACCORD 11 ||
+|-
+|QUASAR || Colorectal || eval Oncotype assay for Stage II CRC  || Kerr D, ASCO 2009
+|-
+|RIBBON-1 || Breast || capecitabine/Bev || Robert NJ, ASCO 2009
+|-
+|RIBBON-2 || Breast || chemo/Bev 2nd line || Brufsky A, San Anton 2009
+|-
+|SALUTE || Lung || A Study of Bevacizumab in Previously Untreated Extensive-Stage Small Cell Lung Cancer || {{PMID|21502556}}
+|-
+|SATURN || Lung || second line maintenance || Cappuzzo F, ASCO 2009
+|-
+|SELECT || Prostate || selenium and vitamin E cancer prevention trial ||
+|-
+|SELECT <br>(another one) || RCC || high dose IL-2 ||
+|-
+|SENTINA || Breast || sentinel node biopsy, neoadjuvant ||
+|-
+|SHARP || HCC || sorafenib || Chang AI, Lancet Oncol 2009
+|-
+|START || HCC || transcatheter arterial chemoembolization, sorafenib ||
+|-
+|STEPP || || skin toxicity evaluation protocol with panitumumab || Lacouture ME, JCO 2010, 1351
+|-
+|SUPREMO || Breast || '''S'''elective '''U'''se of '''P'''ostoperative '''R'''adiotherapy Aft'''E'''r '''M'''astect'''O'''my ||
+|-
+|TAILORx || Breast || oncotype dx ||
+|-
+|TARGIT || Breast || targeted intraoperative RT || Vaidya, Lancet 2010
+|-
+|TECHNO || Breast || Pathologic Complete Response After Neoadjuvant Chemotherapy Plus Trastuzumab Predicts Favorable Survival in Human Epidermal Growth Factor Receptor 2–Overexpressing Breast Cancer: Results From the TECHNO Trial of the AGO and GBG Study Groups ||
+|-
+|TITAN || Breast || AC-> vs AC->ixabepilone ||
+|-
+|TOGA || Gastric || written as "ToGA" -  trastuzumab gastric || Van Cutsem E, ASCO 2009
+|-
+|TORAVA || RCC || temsirolimus + bevacizumab ||
+|-
+|TORCH || Lung || A study of '''T'''arceva '''OR''' '''CH'''emotherapy for the treatment of advanced NSCLC || [http://clinicaltrials.gov/ct2/show/NCT00349219 clinicaltrials.gov]
+|-
+|TRIBUTE (lung) || || ||
+|-
+|TROPIC || Prostate || metastatic, cabazitaxel  || Sartor AO, 2010 abs
+|-
+|VELOUR || Colorectal || aflibercept || [http://www.onclive.com/conference-coverage/emcc-2011/Aflibercept-Improves-Survival-in-Metastatic-Colorectal-Cancer-Patients-u2013-Late-breaking-abstract-6LBAn]
+|-
+|VERTICAL || Lymphoma || A Phase II Study of VELCADE (Bortezomib) in Combination With Bendamustine and Rituximab in Subjects With Relapsed or Refractory Follicular Lymphoma (VERTICAL) || [http://jco.ascopubs.org/content/early/2011/08/01/JCO.2010.32.1844.abstract?cmpid=jco_pap_1August2011] [http://clinicaltrials.gov/show/NCT00636792]
+|-
+|ZEAL || Lung || '''Z'''ACTIMA '''E'''fficacy with '''A'''limta in '''L'''ung cancer || [http://multivu.prnewswire.com/mnr/astrazeneca/38570/docs/38570-vadetanib%28zactima%29.pdf]
+|-
+|ZEPHYR || Lung || '''Z'''ACTIMA '''E'''fficacy trial for NSCLC '''P'''atients with '''H'''istor'''y''' of EGFR-TKI and chemo-'''r'''esistance|| [http://jco.ascopubs.org/content/30/10/1114.abstract?cmpid=jco_etoc_1April2012 Abstract] [http://multivu.prnewswire.com/mnr/astrazeneca/38570/docs/38570-vadetanib%28zactima%29.pdf]
+|-
+|ZEST || Lung || '''Z'''ACTIMA '''E'''fficacy when '''S'''tudied versus '''T'''arceva || [http://multivu.prnewswire.com/mnr/astrazeneca/38570/docs/38570-vadetanib%28zactima%29.pdf]
+|-
+|ZETA || Thyroid || medullary thryoid, vendetanib ||
+|-
+|Z-FAST || Breast || zoledronic acid <br>also: ZO-FAST and E-ZO-FAST || Brufsky A, San Antonio 2009
+|- 
+|ZODIAC || Lung || '''Z'''ACTIMA in c'''O'''mbination with '''D'''ocetaxel '''I'''n non-sm'''A'''ll cell lung '''C'''ancer || [http://multivu.prnewswire.com/mnr/astrazeneca/38570/docs/38570-vadetanib%28zactima%29.pdf]
+|-
+|ZORO || Breast || goserelin / zoladex. GBG 37 ZORO Study || {{PMID|21537042}}
+|}
+{{BookCat}}

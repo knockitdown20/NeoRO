@@ -1,0 +1,33 @@
+{{Radiation Oncology:TOC}}
+
+
+<big>'''Esophageal Cancer Official Guidelines'''</big>
+
+
+'''''General'''''
+*'''NCCN:''' Esophageal Cancer
+**[http://www.nccn.org/professionals/physician_gls/PDF/esophageal.pdf Guideline link]
+
+
+'''''Work Up'''''
+*'''ACR:''' Dysphagia
+**'''2007''' [http://www.acr.org/SecondaryMainMenuCategories/quality_safety/app_criteria/pdf/ExpertPanelonGastrointestinalImaging/DysphagiaDoc6.aspx Guideline link]
+
+*'''SAGES:''' Diagnostic Laparoscopy
+**'''2007''' [http://www.sages.org/publication/id/12/ Guideline link]
+
+*'''ASGE:''' The role of endoscopy in the surveillance of premalignant conditions of the upper GI tract
+**'''2006''' [http://www.asge.org/WorkArea/showcontent.aspx?id=3304 Guideline link]
+
+*'''AGA:''' Dyspepsia
+**'''2005''' [http://www.gastrojournal.org/article/PIIS0016508505018172/fulltext Guideline link]
+
+
+'''''Resectable: Neoadjuvant or Adjuvant Therepy'''''
+*'''Ontario:''' Preoperative or Postoperative Therapy for Resectable Esophageal Cancer: Guideline Recommendations
+**'''2008''' [http://www.cancercare.on.ca/pdf/pebc2-11f.pdf Guideline link]
+
+
+'''''Definitive Chemo-RT'''''
+*'''Ontario:''' Combined Modality Radiotherapy and Chemotherapy in the Non-surgical Management of Localized Carcinoma of the Esophagus
+**'''2005''' [http://www.cancercare.on.ca/common/pages/UserFile.aspx?fileId=13966 Guideline link]

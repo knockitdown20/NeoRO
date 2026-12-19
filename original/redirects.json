@@ -1,0 +1,318 @@
+[
+ {
+  "from": "Radiation Oncology/AJCC staging",
+  "to": "Radiation Oncology/Staging"
+ },
+ {
+  "from": "Radiation Oncology/Lung/NSCLC:TOC",
+  "to": "Template:Radiation Oncology/NSCLC/TOC"
+ },
+ {
+  "from": "Radiation Oncology/Breast:TOC",
+  "to": "Template:Radiation Oncology/Breast:TOC"
+ },
+ {
+  "from": "Radiation Oncology/Bile duct/TOC",
+  "to": "Template:Radiation Oncology/Bile duct/TOC"
+ },
+ {
+  "from": "Radiation Oncology/Head & Neck/Node staging",
+  "to": "Template:Radiation Oncology/Head & Neck/Node staging-7thEd"
+ },
+ {
+  "from": "Radiation Oncology/Head & Neck/Stage grouping",
+  "to": "Template:Radiation Oncology/Head & Neck/Stage grouping"
+ },
+ {
+  "from": "Radiation Oncology/Breast/Breast other histology",
+  "to": "Radiation Oncology/Breast/Phyllodes"
+ },
+ {
+  "from": "Radiation Oncology/Breast/Early breast/Axilla",
+  "to": "Radiation Oncology/Breast/Regional Lymphatics"
+ },
+ {
+  "from": "Radiation Oncology/Head & Neck/Nasal cavity",
+  "to": "Radiation Oncology/Head & Neck/Sinonasal/Nasal cavity"
+ },
+ {
+  "from": "Radiation Oncology/Head & Neck/Maxillary sinus",
+  "to": "Radiation Oncology/Head & Neck/Sinonasal/Maxillary sinus"
+ },
+ {
+  "from": "Radiation Oncology/Head & Neck/Ethmoid sinuses",
+  "to": "Radiation Oncology/Head & Neck/Sinonasal/Ethmoid sinuses"
+ },
+ {
+  "from": "Radiation Oncology/List of Chromosomes and their related cancer genes",
+  "to": "Radiation Oncology/Cancer genetics"
+ },
+ {
+  "from": "Radiation Oncology/Karnofsky scale",
+  "to": "Radiation Oncology/Performance scales"
+ },
+ {
+  "from": "Radiation Oncology/Lung",
+  "to": "Radiation Oncology/Thorax"
+ },
+ {
+  "from": "Radiation Oncology/Lung/NSCLC",
+  "to": "Radiation Oncology/NSCLC"
+ },
+ {
+  "from": "Radiation Oncology/Lung/SCLC",
+  "to": "Radiation Oncology/SCLC"
+ },
+ {
+  "from": "Radiation Oncology/Lung/NSCLC/Early Stage Inoperable",
+  "to": "Radiation Oncology/NSCLC/Early Stage Inoperable"
+ },
+ {
+  "from": "Radiation Oncology/Lung/NSCLC/Early Stage Operable",
+  "to": "Radiation Oncology/NSCLC/Early Stage Operable"
+ },
+ {
+  "from": "Radiation Oncology/Lung/NSCLC/Guidelines",
+  "to": "Radiation Oncology/NSCLC/Guidelines"
+ },
+ {
+  "from": "Radiation Oncology/Lung/NSCLC/LCNEC",
+  "to": "Radiation Oncology/NSCLC/LCNEC"
+ },
+ {
+  "from": "Radiation Oncology/Lung/NSCLC/Locally Advanced Resectable",
+  "to": "Radiation Oncology/NSCLC/Locally Advanced Resectable"
+ },
+ {
+  "from": "Radiation Oncology/Lung/NSCLC/Locally Advanced Unresectable",
+  "to": "Radiation Oncology/NSCLC/Locally Advanced Unresectable"
+ },
+ {
+  "from": "Radiation Oncology/Lung/NSCLC/Locally Advanced Unresectable/Concurrent-Chemo RT",
+  "to": "Radiation Oncology/NSCLC/Locally Advanced Unresectable/Concurrent-Chemo RT"
+ },
+ {
+  "from": "Radiation Oncology/Lung/NSCLC/Locally Advanced Unresectable/Induction-Chemo RT",
+  "to": "Radiation Oncology/NSCLC/Locally Advanced Unresectable/Induction-Chemo RT"
+ },
+ {
+  "from": "Radiation Oncology/Lung/NSCLC/Locally Advanced Unresectable/RT Only",
+  "to": "Radiation Oncology/NSCLC/Locally Advanced Unresectable/RT Only"
+ },
+ {
+  "from": "Radiation Oncology/Lung/NSCLC/Lung Brachytherapy",
+  "to": "Radiation Oncology/NSCLC/Lung Brachytherapy"
+ },
+ {
+  "from": "Radiation Oncology/Lung/NSCLC/Miscellaneous",
+  "to": "Radiation Oncology/NSCLC/Miscellaneous"
+ },
+ {
+  "from": "Radiation Oncology/Lung/NSCLC/NSCLC PCI",
+  "to": "Radiation Oncology/NSCLC/PCI"
+ },
+ {
+  "from": "Radiation Oncology/Lung/NSCLC/Overview",
+  "to": "Radiation Oncology/NSCLC/Overview"
+ },
+ {
+  "from": "Radiation Oncology/Lung/NSCLC/Palliation",
+  "to": "Radiation Oncology/NSCLC/Palliation"
+ },
+ {
+  "from": "Radiation Oncology/Lung/NSCLC/Protons",
+  "to": "Radiation Oncology/NSCLC/Protons"
+ },
+ {
+  "from": "Radiation Oncology/Lung/NSCLC/Randomized",
+  "to": "Radiation Oncology/NSCLC/Randomized"
+ },
+ {
+  "from": "Radiation Oncology/Lung/NSCLC/Screening",
+  "to": "Radiation Oncology/NSCLC/Screening"
+ },
+ {
+  "from": "Radiation Oncology/Lung/NSCLC/Special Situations",
+  "to": "Radiation Oncology/NSCLC/Special Situations"
+ },
+ {
+  "from": "Radiation Oncology/Lung/NSCLC/Staging",
+  "to": "Radiation Oncology/NSCLC/Staging"
+ },
+ {
+  "from": "Radiation Oncology/Lung/RTOG Lung",
+  "to": "Radiation Oncology/NSCLC/RTOG Lung"
+ },
+ {
+  "from": "Radiation Oncology/Lung/SCLC/Extensive Stage",
+  "to": "Radiation Oncology/SCLC/Extensive Stage"
+ },
+ {
+  "from": "Radiation Oncology/Lung/SCLC/Limited Stage",
+  "to": "Radiation Oncology/SCLC/Limited Stage"
+ },
+ {
+  "from": "Radiation Oncology/Lung/SCLC/Overview",
+  "to": "Radiation Oncology/SCLC/Overview"
+ },
+ {
+  "from": "Radiation Oncology/Lung/Mesothelioma",
+  "to": "Radiation Oncology/Mesothelioma"
+ },
+ {
+  "from": "Radiation Oncology/Lung/Mesothelioma/Guidelines",
+  "to": "Radiation Oncology/Mesothelioma/Guidelines"
+ },
+ {
+  "from": "Radiation Oncology/Lung/Mesothelioma/Overview",
+  "to": "Radiation Oncology/Mesothelioma/Overview"
+ },
+ {
+  "from": "Radiation Oncology/Lung/Mesothelioma/Randomized",
+  "to": "Radiation Oncology/Mesothelioma/Randomized"
+ },
+ {
+  "from": "Radiation Oncology/Lung/Mesothelioma/Staging",
+  "to": "Radiation Oncology/Mesothelioma/Staging"
+ },
+ {
+  "from": "Radiation Oncology/Lung/Anatomy",
+  "to": "Radiation Oncology/Thorax/Anatomy"
+ },
+ {
+  "from": "Radiation Oncology/Head & Neck/IMRT",
+  "to": "Radiation Oncology/Head & Neck/RT Technique"
+ },
+ {
+  "from": "Radiation Oncology/Education/Blogs",
+  "to": "Radiation Oncology/Education/Blogs and other Resources"
+ },
+ {
+  "from": "Radiation Oncology/Cervix/TOC",
+  "to": "Template:Radiation Oncology/Cervix/TOC"
+ },
+ {
+  "from": "Radiation Oncology/Hodgkin/TOC",
+  "to": "Template:Radiation Oncology/Hodgkin/TOC"
+ },
+ {
+  "from": "Radiation Oncology/Esophagus:TOC",
+  "to": "Template:Radiation Oncology/Esophagus/TOC"
+ },
+ {
+  "from": "Radiation Oncology/Prostate:RTOG Prostate",
+  "to": "Radiation Oncology/Prostate/RTOG Prostate"
+ },
+ {
+  "from": "Radiation Oncology/Prostate:External Beam RT",
+  "to": "Radiation Oncology/Prostate/External Beam RT"
+ },
+ {
+  "from": "Radiation Oncology/Prostate:Natural History",
+  "to": "Radiation Oncology/Prostate/Natural History"
+ },
+ {
+  "from": "Radiation Oncology/Thyroid:TOC",
+  "to": "Template:Radiation Oncology/Thyroid:TOC"
+ },
+ {
+  "from": "Radiation Oncology/Prostate:TOC",
+  "to": "Template:Radiation Oncology/Prostate:TOC"
+ },
+ {
+  "from": "Radiation Oncology/NHL:TOC",
+  "to": "Template:Radiation Oncology/NHL:TOC"
+ },
+ {
+  "from": "Radiation Oncology/Soft tissue sarcoma",
+  "to": "Radiation Oncology/Sarcoma/Overview"
+ },
+ {
+  "from": "Radiation Oncology/Normal tissue tolerance/Liver",
+  "to": "Radiation Oncology/Toxicity/Liver"
+ },
+ {
+  "from": "Radiation Oncology/Normal tissue tolerance",
+  "to": "Radiation Oncology/Toxicity/Emami"
+ },
+ {
+  "from": "Radiation Oncology/NHL/Radioimmunotherapy",
+  "to": "Radiation Oncology/Radioimmunotherapy"
+ },
+ {
+  "from": "Radiation Oncology/Skull Base/Chordoma",
+  "to": "Radiation Oncology/Chordoma"
+ },
+ {
+  "from": "Radiation Oncology/Radiobiology/Classic",
+  "to": "Radiation Oncology/Radiobiology/Linear-Quadratic"
+ },
+ {
+  "from": "Radiation Oncology/Treatment planning/Tumor motion",
+  "to": "Radiation Oncology/Treatment planning/Motion"
+ },
+ {
+  "from": "Radiation Oncology/Melanoma/Definitive RT",
+  "to": "Radiation Oncology/Melanoma/Primary"
+ },
+ {
+  "from": "Radiation Oncology/Melanoma/Adjuvant RT",
+  "to": "Radiation Oncology/Melanoma/Lymphatics"
+ },
+ {
+  "from": "Radiation Oncology/Technology Assessment",
+  "to": "Radiation Oncology/Health Technology Assessment"
+ },
+ {
+  "from": "Radiation Oncology/Radiobiology/Angiogenesis",
+  "to": "Radiation Oncology/Radiobiology/Hypoxia"
+ },
+ {
+  "from": "Radiation Oncology/Prostate/SBRT",
+  "to": "Radiation Oncology/Prostate/Hypofractionation"
+ },
+ {
+  "from": "Radiation Oncology/Thryoid/Staging",
+  "to": "Radiation Oncology/Thyroid/Staging"
+ },
+ {
+  "from": "Radiation Oncology/Uterus/Sarcoma/Staging",
+  "to": "Radiation Oncology/Uterine Sarcoma/Staging"
+ },
+ {
+  "from": "Radiation Oncology/Uterus/Leiomyosarcoma",
+  "to": "Radiation Oncology/Uterine Sarcoma/Leiomyosarcoma"
+ },
+ {
+  "from": "Radiation Oncology/Lung/SCLC/PCI",
+  "to": "Radiation Oncology/SCLC/PCI"
+ },
+ {
+  "from": "Radiation Oncology/Lung/SCLC/Randomized",
+  "to": "Radiation Oncology/SCLC/Randomized"
+ },
+ {
+  "from": "Radiation Oncology/Toxicity/Pharyngeal constrictors",
+  "to": "Radiation Oncology/Toxicity/Dysphagia"
+ },
+ {
+  "from": "Radiation Oncology/Miscellaneous/Hemangiopericytoma",
+  "to": "Radiation Oncology/Sarcoma/Hemangiopericytoma"
+ },
+ {
+  "from": "Radiation Oncology/Randomized/Technique",
+  "to": "Radiation Oncology/Randomized/Technology"
+ },
+ {
+  "from": "Radiation Oncology/Sarcomas of the Aorta",
+  "to": "Radiation Oncology/Sarcoma/Sarcomas of the Aorta"
+ },
+ {
+  "from": "Radiation Oncology/Uterus:TOC",
+  "to": "Template:Radiation Oncology/Uterus/TOC"
+ },
+ {
+  "from": "Radiation Oncology/Tomothrapy",
+  "to": "Radiation Oncology/Tomotherapy"
+ }
+]

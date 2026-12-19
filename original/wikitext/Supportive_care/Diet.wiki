@@ -1,0 +1,10 @@
+{{:Radiation_Oncology:TOC}}
+
+
+<big>'''Diet Interventions in Radiation Oncology'''</big>
+
+
+==Antioxidants==
+*'''Naval Medical Center, San Diego; 2008''' {{PMID|18505970}} -- "Should supplemental antioxidant administration be avoided during chemotherapy and radiation therapy?" (Lawenda BD, J Natl Cancer Inst. 2008 Jun 4;100(11):773-83. Epub 2008 May 27.)
+**Literature review
+**Conclusion: Antioxidants during chemotherapy and radiation therapy should be discouraged, because of the possibility of tumor protection and reduced survival

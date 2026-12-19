@@ -1,0 +1,12 @@
+{{Radiation Oncology:TOC}}
+Add: CALGB 8433 - (Dillman) rt alone and sequential chemo + RT
+<br>RTOG 8808 - RT alone, sequential chemo/RT, hyperfrac RT
+<br>RTOG 8311 - hyperfractionation 60-79.2 Gy, phase I/II
+<br>Arriagada IJROBP 1991, 20:1183
+<br>ECOG 4593 - hyperfract
+
+
+==Resectable and unresectable==
+
+*Ongoing trials:
+**RTOG L-0117 - 3D-CRT with chemotherapy for Stage III

@@ -1,0 +1,19 @@
+{{{{BOOKTEMPLATE}}/TOC}}
+
+
+This page is about technical concepts related to intensity-modulated radiation therapy (IMRT).  Information pertaining to clinical results of IMRT should go elsewhere.
+
+==3D-CRT==
+*'''U Washington''' {{PMID|15774592}} -- ''Automatic selection of non-coplanar beam directions for three-dimensional conformal radiotherapy.'' ('''2005 Meyer''' J, Br J Radiol. 2005 Apr;78(928):316-27.)
+**Algorithm that automatically searches all permitted beam directions
+**<u>Conclusion</u>: "For the clinical cases the plans based on optimized beam directions were simpler and resulted in better sparing of critical structures compared with plans based on manual angle selection. The approach provides a practical alternative to elaborate and time consuming beam angle optimization schemes and is suitable for routine clinical usage."
+
+
+==Optimizing leaf sequence==
+*Beavis, 2001 - {{PMID|11580181}} &mdash; "Optimization of the step-and-shoot leaf sequence for delivery of intensity modulated radiation therapy using a variable division scheme."
+
+==Homogeneity==
+*'''U. Michigan, 2002''' - {{PMID|11955726}} &mdash; "Is uniform target dose possible in IMRT plans in the head and neck?" Vineberg KA et al.  Int J Radiat Oncol Biol Phys. 2002 Apr 1;52(5):1159-72.
+
+
+{{BookCat}}

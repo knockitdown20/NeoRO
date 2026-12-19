@@ -1,0 +1,10 @@
+{
+ "source": "https://en.wikibooks.org/wiki/Radiation_Oncology",
+ "api": "https://en.wikibooks.org/w/api.php",
+ "started": "2026-12-19T15:24:08+00:00",
+ "finished": "2026-12-19T15:42:11+00:00",
+ "content_pages": 853,
+ "redirects": 79,
+ "pages_with_images": 36,
+ "license": "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)"
+}

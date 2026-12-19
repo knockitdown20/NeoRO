@@ -1,0 +1,4 @@
+* Bragg-Gray cavity theory relates the radiation dose in a cavity volume of material ''g'' to the dose that would exist in a surrounding medium ''m'' in the absence of the cavity volume
+* It was developed in 1936 by British scientists Louis Harold Gray, William Henry Bragg, and William Lawrence Bragg
+
+{{BookCat}}

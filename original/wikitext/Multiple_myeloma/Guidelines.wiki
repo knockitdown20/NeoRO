@@ -1,0 +1,43 @@
+<big>'''Multiple Myeloma Official Guidelines'''</big>
+
+'''''Classification, Diagnosis, and Staging'''''
+*'''International Myeloma Working Group:''' -  Molecular classification of multiple myeloma
+**'''2009''' {{PMID|19798094}} 
+*'''International Myeloma Working Group:''' - Consensus statement and guidelines regarding the current role of imaging techniques in the diagnosis and monitoring of multiple myeloma.
+**'''2009''' {{PMID|19421229}} [http://myeloma.org/pdfs/IMWG_consensus_imaging.pdf PDF]
+*Criteria for diagnosis, staging, risk stratification and response assessment of multiple myeloma.
+**'''2009''' {{PMID|18971951}} 
+*'''International Myeloma Working Group:''' - Guidelines for serum-free light chain analysis in multiple myeloma and related disorders.
+**'''2009''' [http://myeloma.org/pdfs/IMWF_FLC%20guidelines_Leukemia2008.pdf Official Guidelines] {{PMID|19020545}} 
+*'''International Myeloma Working Group:''' - Criteria for the classification of monoclonal gammopathies, multiple myeloma and related disorders
+**'''2003''' {{PMID|12780789}} 
+
+
+'''''Allogenic Stem Cell Transplant'''''
+*'''International Myeloma Working Group:''' - Consensus Statement Regarding the Current Status of Allogeneic Stem-Cell Transplantation for Multiple Myeloma
+**'''2010''' [http://jco.ascopubs.org/content/early/2010/09/17/JCO.2010.29.7929 Official Guideline] {{PMID|20697091}} 
+*'''International Myeloma Working Group:''' - Consensus statement and guidelines regarding the current status of stem cell collection and high-dose therapy for multiple myeloma and the role of plerixafor
+**'''2009''' {{PMID|19554029}} 
+
+
+'''''Treatment'''''
+*'''International Myeloma Working Group:''' - Recommendations for the treatment of multiple myeloma-related bone disease.
+**'''2013''' {{PMID|23690408}}
+*'''International Myeloma Working Group:''' - Guidelines for the management of multiple myeloma patients ineligible for standard high-dose chemotherapy with autologous stem cell transplantation.
+**'''2009''' {{PMID|19494840}} 
+
+
+'''''MGUS'''''
+*'''International Myeloma Working Group:''' - Monoclonal gammopathy of undetermined significance (MGUS) and smoldering (asymptomatic) multiple myeloma: IMWG consensus perspectives risk factors for progression and guidelines for monitoring and management.
+**'''2010''' {{PMID|20410922}} 
+
+
+'''''Response Criteria'''''
+*'''International Myeloma Working Group:''' - Consensus statement and guidelines regarding the current role of imaging techniques in the diagnosis and monitoring of multiple myeloma.
+**'''2009''' {{PMID|19421229}} 
+*Criteria for diagnosis, staging, risk stratification and response assessment of multiple myeloma.
+**'''2009''' {{PMID|18971951}} 
+*International uniform response criteria for multiple myeloma
+**'''2006''' {{PMID|16855634}}
+
+{{BookCat}}

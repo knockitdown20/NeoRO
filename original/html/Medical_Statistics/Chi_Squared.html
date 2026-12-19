@@ -1,0 +1,209 @@
+<div class="mw-content-ltr mw-parser-output" lang="en" dir="ltr"><table width="75%">
+<tbody><tr>
+<td style="background-color: #f2fff2; color:var:(--color-base-fixed,#202122);; border: solid 1px #bfffbf; padding: 1em;" valign="top">
+<ul><li><b>Front Page:</b> <a href="/wiki/Radiation_Oncology" title="Radiation Oncology">Radiation Oncology</a> | <a href="/wiki/Radiation_Oncology:RTOG_Trials" class="mw-redirect" title="Radiation Oncology:RTOG Trials">RTOG Trials</a> | <a href="/wiki/Radiation_Oncology/Randomized" title="Radiation Oncology/Randomized">Randomized Trials</a></li></ul>
+<hr />
+</td></tr></tbody></table>
+<p><br />
+<big><i>Χ<sup>2</sup></i> (Chi-Squared)</big>
+</p><p><br />
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Overview">Overview</h2></div>
+<ul><li>Used for comparison of two classifications schemes, which may each have multiple categories</li>
+<li>Purpose is to determine the probability that observed data are (or are not) consistent with the hypothesis H0: the probability of outcomes in the different groups is the same</li>
+<li>Used to approximate <a href="/wiki/Radiation_Oncology/Medical_Statistics/Fishers_Test" title="Radiation Oncology/Medical Statistics/Fishers Test">Fisher's Exact Test (2x2)</a> for large numbers:
+<ul><li>Accuracy of estimation depends on the total number of observations in each cell</li>
+<li>Expected observations number (calculated from actual observations; see below) should be at least 5 in each cell</li></ul></li>
+<li>Used to extend <a href="/wiki/Radiation_Oncology/Medical_Statistics/Fishers_Test" title="Radiation Oncology/Medical Statistics/Fishers Test">Fisher's Exact Test</a> for comparison of classification schemes with &gt;2 categories</li></ul>
+<div class="mw-heading mw-heading2"><h2 id="Χ2_for_2x2_Table"><span id=".CE.A72_for_2x2_Table"></span><i>Χ<sup>2</sup></i> for 2x2 Table</h2></div>
+<ul><li>Used for tables, which are too large for <a href="/wiki/Radiation_Oncology/Medical_Statistics/Fishers_Test" title="Radiation Oncology/Medical Statistics/Fishers Test">Fisher's Exact Test</a></li>
+<li>The process is parallel; please see that page for details of initial set-up</li></ul>
+<table border="0">
+
+<tbody><tr>
+<td>
+<table border="1">
+<caption><b>2x2 Table</b>
+</caption>
+<tbody><tr>
+<td>&#160;</td>
+<td>Outcome 1</td>
+<td>Outcome 2</td>
+<td width="60" align="center">Total
+</td></tr>
+<tr>
+<td>Group 1</td>
+<td align="center">O<sub>11</sub></td>
+<td align="center">O<sub>12</sub></td>
+<td align="center">R1
+</td></tr>
+<tr>
+<td>Group 2</td>
+<td align="center">O<sub>21</sub></td>
+<td align="center">O<sub>22</sub></td>
+<td align="center">R2
+</td></tr>
+<tr>
+<td>Total</td>
+<td align="center">C1</td>
+<td align="center">C2</td>
+<td align="center">N
+</td></tr></tbody></table>
+</td>
+<td width="50">&#160;
+</td>
+<td>
+<table border="1">
+<caption><b>2x2 Table Example</b>
+</caption>
+<tbody><tr>
+<td>&#160;</td>
+<td>Basketball</td>
+<td>Softball/Baseball</td>
+<td width="60" align="center">Total
+</td></tr>
+<tr>
+<td>Boys</td>
+<td align="center">12</td>
+<td align="center">14.7</td>
+<td align="center">27
+</td></tr>
+<tr>
+<td>Girls</td>
+<td align="center">13</td>
+<td align="center">15.3</td>
+<td align="center">28
+</td></tr>
+<tr>
+<td>Total</td>
+<td align="center">25</td>
+<td align="center">30</td>
+<td align="center">55
+</td></tr></tbody></table>
+</td></tr></tbody></table>
+<ul><li>Start by assuming that H0 is true, and that <i>p<sub>0</sub></i> = <i>p1</i> = <i>p2</i></li>
+<li>Calculate the expected 2x2 table based on the observed total numbers
+<ul><li>Expected population "success rate" is <i>p<sub>0</sub></i> = C1 / N</li>
+<li>Using <i>p<sub>0</sub></i>, and the observed Group 1/2, Outcome 1/2 numbers, calculate the expected 2x2 table</li></ul></li>
+<li>Compare the expected table to the observed table, by calculating test statistic <b>T</b></li>
+<li>One way of calculating <b>T</b> is to evaluate the proportional difference in each cell between the observed and expected values, and then sum them all
+<ul><li><b>T</b> = ((O<sub>11</sub>-E<sub>11</sub>)<sup>2</sup>/E<sub>12</sub>) + ((O<sub>12</sub>-E<sub>12</sub>)<sup>2</sup>/E<sub>12</sub>) + ((O<sub>21</sub>-E<sub>21</sub>)<sup>2</sup>/E<sub>21</sub>) + ((O<sub>22</sub>-E<sub>22</sub>)<sup>2</sup>/E<sub>22</sub>)</li></ul></li>
+<li>After some nifty mathematics, this can more simply be calculated from the original observed table
+<ul><li><b>T</b> = N * (|O<sub>11</sub> * O<sub>22</sub> - O<sub>12</sub> * O<sub>21</sub>| - 1/2*N)<sup>2</sup> / R1 * R2 * C1 * C2</li></ul></li>
+<li>Because <b>T</b> is derived from observed-expected difference, the larger the <b>T</b>, the more different the tables are, and the less likely H0</li>
+<li>In order to calculate the significance level, we need to evaluate the probability that the observed table was due to random sampling, which is related to the size of <b>T</b>. We also need to evaluate the probability of all the other possible tables that could have been observed (again, same as in Fisher's test)</li>
+<li>When H0 is true, the probability distribution of <b>T</b> is <i>approximately</i> the same as the probability distribution for the Χ<sup>2</sup> function</li>
+<li>We can therefore approximately determine the probability of observed <b>T</b> by evaluating the Χ<sup>2</sup> function at the <b>T</b> level (by looking it up in a table)</li>
+<li>Because these are approximations, the table typically gives critical values:
+<ul><li class="mw-empty-elt"></li></ul></li></ul>
+<table border="1">
+<caption><b>Χ<sup>2</sup> for 2x2 Table</b>
+</caption>
+<tbody><tr>
+<td align="center"><b>Probability</b></td>
+<td width="40" align="center">0.25</td>
+<td width="40" align="center">0.10</td>
+<td width="40" align="center">0.05</td>
+<td width="40" align="center">0.01</td>
+<td width="40" align="center">0.005</td>
+<td width="40" align="center">0.001
+</td></tr>
+<tr>
+<td align="center"><b>T</b></td>
+<td align="center">1.323</td>
+<td align="center">2.706</td>
+<td align="center">3.841</td>
+<td align="center">6.635</td>
+<td align="center">7.879</td>
+<td align="center">10.83
+</td></tr></tbody></table>
+<ul><li>This is the probability that the observed outcome (and any possible outcomes less likely than this one) occurred due to random sampling only</li></ul>
+<div class="mw-heading mw-heading2"><h2 id="Χ2_for_2x2_Table_Example"><span id=".CE.A72_for_2x2_Table_Example"></span><i>Χ<sup>2</sup></i> for 2x2 Table Example</h2></div>
+<ul><li>Based on data from <a rel="nofollow" class="external text" href="https://www.ncbi.nlm.nih.gov/pubmed/136605">PMID 136605</a>, as shown in <a rel="nofollow" class="external text" data-mw-original-href="http://www.amazon.com/Using-Understanding-Medical-Statistics-Matthews/dp/3805581890/ref=pd_bbs_sr_1/105-9016758-3810830?ie=UTF8&amp;s=books&amp;qid=1189655997&amp;sr=8-1" href="https://www.amazon.com/Using-Understanding-Medical-Statistics-Matthews/dp/3805581890/ref=pd_bbs_sr_1/105-9016758-3810830?ie=UTF8&amp;s=books&amp;qid=1189655997&amp;sr=8-1">Using and Understanding Medical Statistics</a></li>
+<li>Test question is whether size of bone marrow dose correlates with graft rejection rate</li></ul>
+<table border="0">
+
+<tbody><tr>
+<td>
+<table border="1">
+<caption><b>Observed</b>
+</caption>
+<tbody><tr>
+<td align="center">&#160;</td>
+<td align="center">Graft Rejected</td>
+<td align="center">Engraftment
+</td></tr>
+<tr>
+<td>Low cell dose</td>
+<td align="center">17</td>
+<td align="center">19
+</td></tr>
+<tr>
+<td>High cell dose</td>
+<td align="center">4</td>
+<td align="center">28
+</td></tr></tbody></table>
+</td>
+<td width="20">&#160;
+</td>
+<td>
+<table border="1">
+<caption><b>Expected (Calculated)</b>
+</caption>
+<tbody><tr>
+<td align="center">&#160;</td>
+<td align="center">Graft Rejected</td>
+<td align="center">Engraftment
+</td></tr>
+<tr>
+<td>Low cell dose</td>
+<td align="center">11</td>
+<td align="center">25
+</td></tr>
+<tr>
+<td>High cell dose</td>
+<td align="center">10</td>
+<td align="center">22
+</td></tr></tbody></table>
+</td></tr></tbody></table>
+<ul><li><b>T</b> = 8.01</li>
+<li>From the Χ<sup>2</sup> table above, p is between 0.005 and 0.001.</li>
+<li>We can therefore conclude that p &lt; 0.005 and that high cell dose correlates strongly with engraftment</li></ul>
+<!-- 
+NewPP limit report
+Parsed by mw‐web.eqiad.main‐67c5b48488‐mn5nh
+Cached time: 20261201200058
+Cache expiry: 2592000
+Reduced expiry: false
+Complications: []
+CPU time usage: 0.035 seconds
+Real time usage: 0.043 seconds
+Preprocessor visited node count: 124/1000000
+Revision size: 5589/2097152 bytes
+Post‐expand include size: 1140/2097152 bytes
+Template argument size: 487/2097152 bytes
+Highest expansion depth: 12/100
+Expensive parser function count: 0/500
+Unstrip recursion depth: 0/20
+Unstrip post‐expand size: 0/5000000 bytes
+Lua time usage: 0.012/10.000 seconds
+Lua memory usage: 919472/52428800 bytes
+Number of Wikibase entities loaded: 0/500
+-->
+<!--
+Transclusion expansion time report (%,ms,calls,template)
+100.00%   30.076      1 -total
+ 95.39%   28.688      1 Template:Radiation_Oncology:TOC
+ 83.55%   25.129      1 Template:BookCat
+ 21.30%    6.405      1 Template:Evalx
+  6.73%    2.023      1 Template:BOOKCATEGORY
+  4.31%    1.295      1 Template:PMID
+  3.73%    1.123      1 Template:NAIVEBOOKNAME
+  2.85%    0.858      1 Template:Text_default_color
+-->
+
+<!-- Render ID eca684b6-edc1-11f1-bf33-9beca3bab822 -->
+
+<!-- Saved in parser cache with key enwikibooks:pcache:133662:|#|:idhash:canonical and timestamp 20261201200058 and revision id 4673161. Rendering was triggered because: page_view_oldid
+ -->
+</div>

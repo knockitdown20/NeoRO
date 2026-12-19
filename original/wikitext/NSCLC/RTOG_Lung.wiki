@@ -1,0 +1,86 @@
+{{Radiation Oncology:TOC}}
+
+*[http://www.rtog.org/ RTOG Website]  
+*Wikibooks list of [[Radiation_Oncology/RTOG_Trials|RTOG trials]]
+
+{|border=1 
+|+'''NSCLC: RTOG OPEN TRIALS''' 
+|''Number''||''Title''
+|-
+| [http://www.rtog.org/members/protocols/0915/0915.pdf 09-15] || A Randomized Phase II Study Comparing 2 Stereotactic Body Radiation Therapy (SBRT) Schedules For Medically Inoperable Patients With Stage I Peripheral Non-Small Cell Lung Cancer
+|-
+| [http://www.rtog.org/members/protocols/0813/0813.pdf 08-13] || Seamless Phase I/II Study of Stereotactic Lung Radiotherapy (SBRT) For Early Stage, Centrally Located, Non-Small Cell Lung Cancer (NSCLC) In Medically Inoperable Patients
+|-
+| [http://www.rtog.org/members/protocols/0618/0618.pdf 06-18] || A Phase II Trial of Stereotactic Body Radiation Therapy (SBRT) in the Treatment of Patients with Operable Stage I/II Non-Small Cell Lung Cancer
+|-
+| [http://www.rtog.org/members/protocols/0617/0617.pdf 06-17] || A Randomized Phase III Comparison of Standard-Dose (60 Gy) Versus High Dose (74 Gy) Conformal Radiotherapy With Concurrent and Consolidation Carboplatin/Paclitaxel +/- Cetuximab (IND #103444) In Patients With Stage IIIA/IIIB Non-Small Cell Lung Cancer
+|-
+| [http://www.rtog.org/members/protocols/0229/0229.pdf 02-29] || A Phase II Trial Of Neoadjuvant Therapy With Concurrent Chemotherapy And High Dose Radiotherapy Followed by Surgical Resection And Consolidative Therapy For Locally Advanced Non-Small Cell Lung Carcinoma
+|}
+
+
+
+{|border=1
+|+'''NSCLC: RTOG CLOSED TRIALS'''
+|- valign="top"
+|''Number''||''Title''||''Publication'' <br><span style="visibility:hidden">PMID&nbsp;XXXXXXXXXX</span>  <!-- This is to size the column to prevent wrapping of PMIDs-->
+|-
+| [http://www.rtog.org/members/protocols/0515/0515.pdf 05-15] || A Comparative Study Of Gross Tumor Volume Definition With Or Without PET Fusion For Patients With Non-Small Cell Lung Carcinoma ||
+|-
+| [http://rtog.org/members/protocols/0412/0412.pdf 04-12] || ''SWOG S0332'' <br>Phase III Randomized Trial of Preoperative Chemotherapy Versus Preoperative Concurrent Chemotherapy and Thoracic Radiotherapy Followed by Surgical Resection and Consolidation Chemotherapy in Favorable Prognosis Patients with Stage IIIA (N2) Non-Small Cell Lung Cancer
+:CLOSED - POOR ACCRUAL
+||
+|-
+| [http://www.rtog.org/members/protocols/0324/0324.pdf 03-24] || A Phase II Study Of Cetuximab (C225) In Combination With Chemoradiation In Patients With Stage IIIA/B Non-Small Cell Lung Cancer (NSCLC) || [[Radiation_Oncology/NSCLC/Locally_Advanced_Unresectable#Chemotherapy_combinations_with_RT | chapter link]] <br>{{PMID|21555682}}
+|-
+| [http://www.rtog.org/members/protocols/0236/0236.pdf 02-36] || A Phase II Trial of Stereotactic Body Radiation Therapy (SBRT) in the Treatment of Patients with Medically Inoperable Stage I/II Non-Small Cell Lung Cancer ||
+|-
+| [http://www.acrin.org/TabID/155/Default.aspx 02-35] || Positron Emission Tomography Pre- and Post-treatment Assessment for Locally Advanced Non-small Cell Lung Carcinoma ||
+|-
+| [http://www.rtog.org/members/protocols/0214/0214.pdf 02-14] || A Phase III Comparison Of Prophylactic Cranial Irradiation Versus Observation In Patients With Locally Advanced Non-Small Cell Lung Cancer ||
+|-
+| [http://rtog.org/members/protocols/0213/0213.pdf 02-13] || A Phase I/II Trial of A Cox-2 Inhibitor, Celebrex (Celecoxib), with Limited Field Radiation for Intermediate Prognosis Patients with Locally Advanced Non-Small Cell Lung Cancer, with Analysis of Prognostic Factors
+:CLOSED - ACCRUAL NOT MET
+|
+|-
+| [[Radiation_Oncology/RTOG_Trials/0117|01-17]] <br>[http://rtog.org/members/protocols/L0117/0117.pdf 01-17] || A Phase I/II Dose Intensification Study using Three Dimensional Conformal Radiation Therapy and Concurrent Chemotherapy for Patients with Inoperable, Non-Small Cell Lung Cancer || {{PMID|20368547}} <br>{{PMID|20457350}}
+|-
+| [http://rtog.org/members/protocols/L0017/L0017.pdf 00-17] [http://clinicaltrials.gov/ct2/show/NCT00016315 Clinicaltrials.gov] || A Phase I Study Of Gemcitabine, Carboplatin Or Gemcitabine, Paclitaxel And Radiation Therapy Followed By Adjuvant Chemotherapy For Patients With Favorable Prognosis Inoperable Stage IIIA/B Non-Small Cell Lung Cancer (NSCLC) || {{PMID|19096311}}
+|-
+| [http://swog.org/intergroup/viewprotocol.asp?ProtocolNumber=S9900&AccessCode=32t6q69 00-15] [http://clinicaltrials.gov/ct2/show/NCT00004011 Clinicaltrials.gov] || ''SWOG S9900'' <br>A Randomized Phase III Trial Surgery Alone or Surgery Plus Preoperative Paclitaxel/Carboplatin in Clinical Stage IB (T2N0), II (T1-2N1, T3N0) and Selected IIIA (T3N1) Non Small Cell Lung Cancer (NSCLC) || {{PMID|20231678}} 
+|-
+| [http://rtog.org/members/protocols/99-09/99-09.pdf 99-09] || Phase II Study of Postoperative Adjuvant Immunotherapy and Radiation in Patients with Completely Resected Stage II and Stage IIIA Non-Small Cell Lung Cancer ||
+|-
+| [http://rtog.org/members/protocols/98-01/98-01.pdf 98-01] [http://clinicaltrials.gov/ct2/show/NCT00003313 Clinicaltrials.gov] || A Phase III Study Of Amifostine Mucosal Protection For Patients With Favorable Prognosis Inoperable Stage II-IIIA/B Non-Small Cell Lung Cancer (NSCLC) Receiving Sequential Induction And Concurrent Hyperfractionated Radiotherapy With Paclitaxel And Carboplatin || {{PMID|15800308}} <br>{{PMID|18501528}} <br>{{PMID|19858383}}
+|-
+| [http://rtog.org/members/protocols/97-05/pdf.html 97-05] || Phase II Study of Postoperative Adjuvant Therapy in Patients With Completely Resected Stage II and Stage IIIA Non-Small Cell Lung Cancer || {{PMID|15908657}}
+|-
+| [http://rtog.org/members/protocols/97-01/97-01.pdf 97-01] || Phase III Randomized Trial of Radiation Therapy Alone versus Concurrent Chemotherapy plus Radiation Therapy for Poor-Risk Stage III Non-Small-Cell Lung Carcinoma
+:CLOSED - POOR ACCRUAL
+|| 
+|-
+| [http://rtog.org/members/protocols/96-16/index.html 96-16] || ''CALGB 9633''<br> A Phase III Study of Adjuvant Chemotherapy After Resection for Patients with T2N0 Stage I Non-small Cell Carcinoma of the Lung || {{PMID|18809614}}
+|-
+|[[Radiation Oncology/RTOG Trials/9511|95-11]]||''CALGB 9334, Intergroup''<br>Sclerois of Pleural Effusions by Talc Thoracoscopy Versus Talc Slurry: A Phase III Study ||
+|-
+|[[Radiation Oncology/RTOG Trials/9410|94-10]] <br>[http://rtog.org/members/protocols/94-10/pdf.html 94-10]||A Three-Arm Phase III Study of Concomitant Versus Sequential  Chemotherapy and Thoracic Radiotherapy for Patients with Locally Advanced Inoperable Non-Small Cell Lung Cancer || [http://www.asco.org/ASCOv2/Meetings/Abstracts?&vmview=abst_detail_view&confID=23&abstractID=102234 ASCO 2003]
+|-
+|[http://rtog.org/members/protocols/94-09/index.html 94-09] [http://www.ecog.org/rtog/e4592doc.pdf ECOG] || ''ECOG E4592''<br>LABORATORY/CLINICAL CORRELATIVE STUDIES IN NON-SMALL CELL LUNG CANCER. ANCILLARY STUDY TO RTOG 91-05/INT 0115 ||
+|-
+|[[Radiation Oncology/RTOG Trials/9311|93-11]] <br>[http://rtog.org/members/protocols/93-11/93-11.pdf 93-11] ||A Phase I-II Dose Escalation Study in Patients with Inoperable Non-Small Cell Lung Cancer || {{PMID|15667949}}
+|-
+|[[Radiation Oncology/RTOG Trials/9309|93-09]] <br>[http://rtog.org/members/protocols/93-09/93-09.pdf 93-09] ||''INT 0139''<br>A Phase III Comparison Between Concurrent Chemotherapy Plus Radiotherapy, and Concurrent Chemotherapy plus Radiotherapy followed by Surgical Resection for Stage IIIA (N2) Non-Small Cell Lung Cancer || {{PMID|19632716}}
+|-
+|92-04 || || {{PMID|12062596}} 
+|-
+|91-06 <br>[http://www.cancer.gov/clinicaltrials/RTOG-9106 Clinicaltrials.gov] || Phase I/II Study of Chemotherapy with CDDP/Oral VP-16 plus Radiotherapy in Patients with Locally Advanced, Inoperable non-Small Cell Lung Cancer || {{PMID|8648357}} 
+|-
+|[[Radiation Oncology/RTOG Trials/9105|91-05]] <br>[http://www.ecog.org/rtog/e3590doc.pdf 91-05]||''INT 0115, ECOG E3590''<br>Randomized Trial of Postoperative Adjuvant Therapy in Patients with Completely Resected Stages II and IIIa Non-Small Cell Lung Cancer || {{PMID|11071672}}
+|-
+|[http://rtog.org/members/protocols/91-03/91-03.pdf 91-03] || PULMONARY FUNCTION OF PATIENTS WITH RADIATION THERAPY FOR NON-SMALL LUNG CANCER ||
+|-
+|89-01 || Phase III study comparing chemotherapy and radiotherapy with preoperative chemotherapy and surgical resection in patients with non-small-cell lung cancer with spread to mediastinal lymph nodes (N2) || {{PMID|12243809}} 
+|}
+
+<p><br>'''See also:'''</p>
+* {{PMID|7635796}} (1995) — "The evolution of Radiation Therapy Oncology Group (RTOG) protocols for nonsmall cell lung cancer." Byhardt RW et al. Int J Radiat Oncol Biol Phys. 1995 Jul 30;32(5):1513-25.

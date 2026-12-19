@@ -1,0 +1,56 @@
+{{:Radiation Oncology/Hodgkin/TOC}}
+
+
+<big>'''Hodgkin's Lymphoma: Official Guidelines'''</big>
+
+
+'''''Staging'''''
+*'''ACR: Staging Evaluation'''
+**'''2005''' [http://www.acr.org/SecondaryMainMenuCategories/quality_safety/app_criteria/pdf/ExpertPanelonRadiationOncologyHodgkinsWorkGroup/StagingEvaluationHodgkinsDiseaseDoc7.aspx Guideline link]
+**'''2000''' {{PMID|11037543}} -- "Staging evaluation for patients with Hodgkin's disease. American College of Radiology. ACR Appropriateness Criteria." (Wolkov HB, Radiology. 2000 Jun;215 Suppl:1207-23.)
+
+
+'''''Radiotherapy Management:'''''
+*'''ILROG''' - International Lymphoma Radiation Oncology Group
+**'''2013:''' {{PMID|23790512}} -- "Modern Radiation Therapy for Hodgkin Lymphoma: Field and Dose Guidelines From the International Lymphoma Radiation Oncology Group (ILROG)." (Specht L, Int J Radiat Oncol Biol Phys. 2013 Jun 18. [Epub ahead of print])
+*'''UK National Cancer Research Institute''' 
+**'''2013:''' {{PMID|22889569}} [http://www.clinicaloncologyonline.net/article/S0936-6555(12)00214-2/fulltext Full text] -- "Recommendations for the use of radiotherapy in nodal lymphoma." (Hoskin PJ, Clin Oncol (R Coll Radiol). 2013 Jan;25(1):49-58.)
+***Note: For both Hodgkin's and Non-Hodgkin's lymphoma
+
+
+'''''Early Stage Favorable Prognosis'''''
+*'''ACR: Favorable Prognosis Stage I and II''' 
+**'''2008''' [http://www.acr.org/SecondaryMainMenuCategories/quality_safety/app_criteria/pdf/ExpertPanelonRadiationOncologyhodgkinsWorkGroup/FavorablePrognosisStageIandIIhodgkinsdiseaseUpdateinProgressDoc1.aspx Guideline link]
+**'''2008''' {{PMID|18812149}} -- "ACR Appropriateness Criteria on Hodgkin's lymphoma: favorable prognosis stage I and II." (Das P, J Am Coll Radiol. 2008 Oct;5(10):1054-66.)
+
+
+
+'''''Early Stage Unfavorable Prognosis'''''
+*'''ACR: Unfavorable Clinical Stage I and II''' 
+**'''2006''' [http://www.acr.org/SecondaryMainMenuCategories/quality_safety/app_criteria/pdf/ExpertPanelonRadiationOncologyHodgkinsWorkGroup/HodgkinsDisease151UnfavorableClinicalStageIandIIDoc3.aspx Guideline link]
+
+
+'''''Advanced Stage'''''
+*'''ACR: Stage III and IV'''
+**'''2007''' [http://www.acr.org/SecondaryMainMenuCategories/quality_safety/app_criteria/pdf/ExpertPanelonRadiationOncologyHodgkinsWorkGroup/StageIIIandIVHodgkinsDiseaseUpdateinProgressDoc6.aspx Guideline link]
+**'''2000''' {{PMID|11037545}} -- "Stage III and IV Hodgkin's disease treatment guidelines. American College of Radiology. ACR Appropriateness Criteria." (Prosnitz LR, Radiology. 2000 Jun;215 Suppl:1257-68.)
+
+
+'''''General Hodgkin's Lymphoma'''''
+*'''ESMO: Clinical Recommendations''' 
+**'''2009''' [http://annonc.oxfordjournals.org/content/20/suppl_4/iv108.full.pdf+html Guideline link]
+**'''2009''' {{PMID|19454425}} -- "Hodgkin's lymphoma: ESMO clinical recommendations for diagnosis, treatment and follow-up." (Engert A, Ann Oncol. 2009 May;20 Suppl 4:108-9.)
+
+
+
+'''''Follow up'''''
+*'''ACR: Follow-up of Hodgkin's Lymphoma''' 
+**'''2005''' [http://www.acr.org/SecondaryMainMenuCategories/quality_safety/app_criteria/pdf/ExpertPanelonRadiationOncologyHodgkinsWorkGroup/FollowUpofHodgkinsDiseaseDoc2.aspx Guideline link]
+**'''2000''' {{PMID|11037546}} -- "Follow-up of Hodgkin's disease. American College of Radiology. ACR Appropriateness Criteria." (Deming RL, Radiology. 2000 Jun;215 Suppl:1269-79.) 
+
+
+
+'''''Pediatric Hodgkin's Lymphoma'''''
+*'''ACR:Pediatric Hodgkin's Lymphoma''' 
+**'''2005''' [http://www.acr.org/SecondaryMainMenuCategories/quality_safety/app_criteria/pdf/ExpertPanelonRadiationOncologyHodgkinsWorkGroup/PediatricHodgkinsDiseaseDoc4.aspx Guideline link]
+**'''2000''' {{PMID|11037544}} -- "Pediatric Hodgkin's disease. American College of Radiology. ACR Appropriateness Criteria." (Constine LS, Radiology. 2000 Jun;215 Suppl:1225-56.

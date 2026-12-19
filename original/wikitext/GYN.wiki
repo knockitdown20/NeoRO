@@ -1,0 +1,13 @@
+{{:Radiation_Oncology:TOC}}
+
+
+<big>'''Gynecologic Tumors'''</big>
+*[[Radiation Oncology/Vulva|Vulva]]
+*[[Radiation Oncology/Vagina|Vagina]]
+*[[Radiation Oncology/Cervix|Cervix]]
+*[[Radiation_Oncology/Uterus|Uterus]]
+**[[Radiation_Oncology/Endometrium|Endometrial carcinoma]]
+**[[Radiation_Oncology/Uterine Sarcoma|Uterine sarcomas]]
+*[[Radiation Oncology/Fallopian tube|Fallopian tube]]
+*[[Radiation Oncology/Ovary|Ovary]]
+*[[Gestational trophoblastic disease (GTD)]]

@@ -1,0 +1,101 @@
+{{Radiation_Oncology/TOC}}
+
+*[http://www.rtog.org/ RTOG Website]  
+*Wikibooks list of [[Radiation_Oncology/RTOG_Trials|RTOG trials]]
+
+{|border=1 width=100%
+|+'''Brain/CNS: RTOG OPEN TRIALS''' 
+|''Number''||''Site''||''Title''
+|-
+| [http://rtog.org/members/protocols/0837/0837.pdf 08-37] || GBM || Randomized, Phase II, Double-Blind, Placebo-Controlled Trial of Conventional Chemoradiation and Adjuvant Temozolomide Plus Cediranib Versus Conventional Chemoradiation and Adjuvant Temozolomide Plus Placebo in Patients With Newly Diagnosed Glioblastoma
+|-
+| 08-34 || Anaplastic Glioma || Phase III Trial on Concurrent and Adjuvant Temozolomide Chemotherapy in Non-1p/19q Deleted Anaplastic Glioma: The CATNON Intergroup Trial
+|-
+| [http://rtog.org/members/protocols/0825/0825.pdf 08-25] || GBM || PHASE III DOUBLE-BLIND PLACEBO-CONTROLLED TRIAL OF CONVENTIONAL CONCURRENT CHEMORADIATION AND ADJUVANT TEMOZOLOMIDE PLUS BEVACIZUMAB VERSUS CONVENTIONAL CONCURRENT CHEMORADIATION AND ADJUVANT TEMOZOLOMIDE IN PATIENTS WITH NEWLY DIAGNOSED GLIOBLASTOMA
+|-
+| [http://rtog.org/members/protocols/0627/0627.pdf 06-27] || GBM (recur.) || Phase II Trial of Dasatinib in Patients With Recurrent Glioblastoma Multiforme
+|-
+| [http://rtog.org/members/protocols/0625/0625.pdf 06-25] || GBM (recur.) || A RANDOMIZED PHASE II TRIAL OF BEVACIZUMAB WITH IRINOTECAN OR BEVACIZUMAB WITH TEMOZOLOMIDE IN RECURRENT GLIOBLASTOMA
+|-
+| [http://rtog.org/members/protocols/0614/0614.pdf 06-14] || WBRT || A Randomized, Phase III, Double-Blind, Placebo-Controlled Trial of Memantine for Prevention of Cognitive Dysfunction in Patients Receiving Whole-Brain Radiotherapy
+|-
+| [http://rtog.org/members/protocols/0611/0611.pdf 06-11] || GBM || Urinary VEGF and MMP Levels in Patients Receiving Radiation Therapy for Glioblastoma Multiforme: Prospective Determination of a Predictive Value for Recurrence
+|-
+| [http://rtog.org/members/protocols/0539/0539.pdf 05-39] || Meningioma || Phase II Trial of Observation for Low-Risk Meningiomas and of Radiotherapy for Intermediate- and High-Risk Meningiomas
+|-
+| [https://silver1.phila.acr.org/Clinical_RTOG/RTOGSecureLink.html?file=\\Testsite\TestSite\members\protocols\0525\0525.pdf 05-25] || GBM || Phase III Trial Comparing Conventional Adjuvant Temozolomide With Dose-Intensive Temozolomide in Patients With Newly Diagnosed Glioblastoma
+|-
+| [https://silver1.phila.acr.org/Clinical_RTOG/RTOGSecureLink.html?file=\\Testsite\TestSite\members/protocols/0320/0320.pdf 03-20] [http://www.cancer.gov/clinicaltrials/RTOG-0320 Cancer.gov] || Mets || A PHASE III TRIAL COMPARING WHOLE BRAIN RADIATION AND STEREOTACTIC RADIOSURGERY ALONE VERSUS WITH TEMOZOLOMIDE OR ERLOTINIB IN PATIENTS WITH NON-SMALL LUNG CANCER AND 1-3 BRAIN METASTASES
+|-
+| [http://rtog.org/members/protocols/0227/0227.pdf 02-27] [http://www.cancer.gov/clinicaltrials/RTOG-0227 Cancer.gov] || PCNSL || Phase I/II Study of Pre-Irradiation Chemotherapy With Methotrexate, Rituximab, and Temozolomide and Post-Irradiation Temozolomide for Primary Central Nervous System Lymphoma
+|-
+| [https://silver1.phila.acr.org/Clinical_RTOG/RTOGSecureLink.html?file=\\Testsite\TestSite\members/protocols/98-13/98-13.pdf 98-13] [http://www.cancer.gov/clinicaltrials/RTOG-9813 Cancer.gov] || AA and AOA || A Phase I/III Randomized Study Of Radiation Therapy And Temozolomide (IND #60,265) Versus Radiation Therapy And Nitrosourea For Anaplastic Astrocytoma and Mixed Anaplastic Oligoastrocytoma (Astrocytoma Dominant) || {{PMID|15234047}} (phase I)
+|-
+| [https://silver1.phila.acr.org/Clinical_RTOG/RTOGSecureLink.html?file=\\Testsite\TestSite\members/protocols/98-06/98-06.pdf 98-06] || GBM || A Phase II Study of Conventional Radiation Therapy Plus Thalidomide For Supratentorial Glioblastoma || 
+|}
+
+
+
+{|border=1 width=100%
+|+'''Brain/CNS: RTOG CLOSED TRIALS'''
+|width=10%|''Number'' || ''Site'' || ''Title'' || width=10%|''Publication''
+|-
+| [http://rtog.org/members/protocols/0513/0513.pdf 05-13] [http://www.cancer.gov/clinicaltrials/RTOG-0513 Cancer.gov] || GBM || A Phase I/II Trial of Temozolomide, Motexafin Gadolinium, and 60 Gy Fractionated Radiation for Newly Diagnosed Supratentorial Glioblastoma Multiforme || Closed 7/1/2009
+|-
+| [https://silver1.phila.acr.org/Clinical_RTOG/RTOGSecureLink.html?file=\\Testsite\TestSite\members\protocols\0424\0424.pdf 04-24] [http://www.cancer.gov/clinicaltrials/RTOG-0424 Cancer.gov]|| LGG || A Phase II Study of Temozolomide-Based Chemoradiotherapy Regimen for High Risk Low-Grade Gliomas || Closed 10/31/2009
+|- 
+| [https://silver1.phila.acr.org/Clinical_RTOG/RTOGSecureLink.html?file=\\Testsite\TestSite\members/protocols/0420/0420.pdf 04-20] [http://www.cancer.gov/clinicaltrials/RTOG-0420 Cancer.gov] || GBM || A PHASE II STUDY OF RADIATION THERAPY PLUS LOW DOSE TEMOZOLOMIDE FOLLOWED BY TEMOZOLOMIDE PLUS IRINOTECAN FOR GLIOBLASTOMA MULTIFORME || [http://meeting.ascopubs.org/cgi/content/abstract/24/18_suppl/1510 ASCO 2006]
+|-
+| [https://silver1.phila.acr.org/Clinical_RTOG/RTOGSecureLink.html?file=\\Testsite\TestSite\members/protocols/0211/0211.pdf 02-11] [http://www.cancer.gov/clinicaltrials/RTOG-0211 Cancer.gov] || GBM || A PHASE I/II STUDY OF AN ORAL EPIDERMAL GROWTH FACTOR RECEPTOR TYROSINE KINASE INHIBITOR (EGFR-TKI), ZD 1839 (IRESSA), [NSC# 715055] WITH RADIATION THERAPY IN GLIOBLASTOMA MULTIFORME || [http://meeting.ascopubs.org/cgi/content/abstract/22/14_suppl/1571 ASCO 2004]<br>[http://meeting.ascopubs.org/cgi/content/abstract/24/18_suppl/1527 ASCO 2006]
+|-
+| [https://silver1.phila.acr.org/Clinical_RTOG/RTOGSecureLink.html?file=\\Testsite\TestSite\members/protocols/br0131/br0131.pdf 01-31] [http://clinicaltrials.gov/ct2/show/NCT00033280 Clinicaltrials.gov]|| Glioma: AO and Mixed AOA || A Phase II Trial of Pre-Irradiation and Concurrent Temozolomide in Patients with Newly Diagnosed Anaplastic Oligodendrogliomas and Mixed Anaplastic Oligoastrocytomas || {{PMID|18779504}}
+|-
+| 01-18 [http://clinicaltrials.gov/ct2/show/NCT00033254 Clinicaltrials.gov] || Mets || A Phase III Study of Conventional Radiation Therapy Plus Thalidomide (NSC# 66847) Versus Conventional Radiation Therapy for Multiple Brain Metastases || {{PMID|18164847}} <br>{{PMID|18164829}} 
+|-
+| 00-23 [http://clinicaltrials.gov/ct2/show/NCT00006386 Clinicaltrials.gov] || GBM || A Phase II Trial of Accelerated Radiotherapy Using Weekly Stereotactic Conformal Boosts For Supratentorial Glioblastoma Multiforme || {{PMID|16750317}} 
+|-
+| [http://rtog.org/members/protocols/b0021/b0021.pdf 00-21] || GBM || A Phase II Trial Of Conventional Radiation Therapy Plus High Dose Tamoxifen For The Treatment Of Supratentorial Glioblastoma Multiforme || {{PMID|16443947}} 
+|-
+| 98-13 || AA || || {{PMID|15234047}} 
+|-
+| 98-06 || Glioma || <nowiki>[Phase II, RT + Thalidomide]</nowiki> ||
+|-
+| [http://rtog.org/members/protocols/98-03/98-03.pdf 98-03] || GBM || Phase I/II Radiation Dose Escalation Study Applying Conformal Radiation Therapy In Supratentorial Glioblastoma Multiforme || {{PMID|19533025}} (QOL) <br>{{PMID|18723297}}
+|-
+| [http://rtog.org/members/protocols/98-02/98-02.pdf 98-02] [http://clinicaltrials.gov/ct2/show/NCT00003375 Clinicaltrials.gov] || LGG || A Phase II Study of Observation in Favorable Low-Grade Glioma and a Phase III Study of Radiation With or Without PCV Chemotherapy in Unfavorable Low-Grade Glioma || {{PMID|18976072}}
+|-
+| [http://rtog.org/members/protocols/97-10/97-10.pdf 97-10] || GBM || A phase II study of conventional radiation therapy followed with recombinant interferon beta for supratentorial glioblastoma || [http://www.redjournal.org/article/S0360-3016%2801%2902202-7/fulltext ASTRO 2001] <br> {{PMID|16887285}} 
+|-
+| 96-02 || Glioma || <nowiki>[Phase II, RT + Taxol]</nowiki> || 
+|-
+| [http://rtog.org/members/protocols/95-08/95-08.pdf 95-08] [http://www.cancer.gov/clinicaltrials/RTOG-9508 Cancer.gov] || Mets || A PHASE III TRIAL COMPARING WHOLE BRAIN IRRADIATION WITH VERSUS WITHOUT STEREOTACTIC RADIOSURGERY BOOST FOR PATIENTS WITH ONE TO THREE UNRESECTED BRAIN METASTASES || {{PMID|15158627}} 
+|-
+| [http://rtog.org/members/protocols/95-07/95-07.pdf 95-07] || GBM || Phase I Study of Topotecan plus Cranial Radiotherapy for Glioblastoma Multiforme || {{PMID|11181676}} 
+|-
+| 94-04 || AA || || {{PMID|15001257}} 
+|-
+| [http://rtog.org/members/protocols/94-02/94-02.pdf 94-02] [http://clinicaltrials.gov/ct2/show/NCT00002569 Clinicaltrials.gov] || AO || Phase III intergroup randomized comparison of radiation alone vs pre-radiation chemotherapy for pure and mixed anaplastic oligodendrogliomas || {{PMID|11586105}} <br>{{PMID|16782910}} <br>{{PMID|18371182}} <br>{{PMID|19783377}} (QOL)
+|-
+| 93-10 || PCNSL || || {{PMID|16193393}} 
+|-
+| 93-05 || Glioma || <nowiki>[+/- SRS then RT + BCNU]</nowiki> || 
+|-
+| 91-13 || HGG (Recur.) || || {{PMID|9210068}} 
+|-
+| [http://rtog.org/members/protocols/91-10/9110.pdf 91-10] || LGG || A phase III evaluation of postoperative radiation in low grade intracranial astrocytomas and oligodendrogliomas || {{PMID|11980997}} <br>{{PMID|12829670}} (Cognitive) <br>{{PMID|15964709}} (Cognitive)
+|-
+| 90-06 || Glioma || <nowiki>[BCNU + (HF-RT vs RT)]</nowiki> ||
+|-
+| 90-05 || Mets || <nowiki>[Single dose radiosurgical treatment of recurrent previously irradiated primary brain tumors and brain metastases]</nowiki> || {{PMID|8621289}} <br>{{PMID|10802351}}
+|-
+| 85-28 || Mets || <nowiki>[Phase I/II trial of accelerated fractionation in brain metastases]</nowiki> || {{PMID|8330997}} <br>{{PMID|8435812}} 
+|-
+| 84-09 || Glioma || <nowiki>[Phase I/II WBRT + AZQ]</nowiki> || 
+|-
+| [[Radiation Oncology/RTOG Trials/8302|83-02]] || HGG || <nowiki>[Phase I/II trial of hyperfractionated and accelerated hyperfractionated radiation therapy with carmustine for adults with supratentorial malignant gliomas]</nowiki> || {{PMID|1451073}} <br>{{PMID|8380567}} <br>{{PMID|8608540}} more..
+|-
+| 79-18 || Glioma || <nowiki>[WBRT + (BCNU vs Misonidazole + BCNU)]</nowiki> || 
+|-
+| 74-01 || HGG || <nowiki>[WBRT 60 Gy vs 60 Gy + 10 Gy boost vs 60 Gy + BCNU vs 60 Gy + BCNU + dacarbazine]</nowiki> || {{PMID|3281031}} 
+|}
+Note: Titles are given in brackets when the official protocol title is not known

@@ -1,0 +1,34 @@
+{{{{BOOKTEMPLATE}}/TOC}}
+
+
+[http://www.rtog.org/ RTOG Website]  
+
+{|border=1 width=100%
+|+'''LIVER RTOG OPEN TRIALS''' 
+|width=5|''Number''||''Title''
+|-
+|[[Radiation Oncology/RTOG Trials/0438|04-38]] || A Phase I Trial of Highly Conformal Radiation Therapy for Patients with Liver Metastases
+|}
+ 
+
+
+{|border=1 width=100%
+|+'''LIVER RTOG CLOSED TRIALS'''
+|''Number''||''Title''
+|-
+| [[Radiation_Oncology/RTOG_Trials/8823|88-23]] || Phase I/II Study of Integrated Intra-Arterial CDDP and Intravenous I131-Antiferritin in the Treatment of Nonresectable Hepatocellular Cancer
+|-
+| [[Radiation_Oncology/RTOG_Trials/8405|84-05]] || Phase I/II Dose-Escalating Trial of Accelerated Fractionation in the Palliative Irradiation of Hepatic Metastases from Primary Cancer of the GI Tract 
+|-
+| [[Radiation_Oncology/RTOG_Trials/8319|83-19]] || Phase III Randomized Comparison of ADR/5-FU plus I131-Antiferritin IgG vs ADR/5-FU Alone Following ADR/5-FU plus External Beam Radiotherapy in Nonmetastatic Nonresectable Primary Hepatoma
+|-
+| [[Radiation_Oncology/RTOG_Trials/8301|83-01]] || Phase I/II Escalating ADR/5-FU Integrated with Isotopic Immunoglobulin Following Radiotherapy plus ADR/5-FU for Liver Cancer 
+|-
+| [[Radiation_Oncology/RTOG_Trials/8003|80-03]] || Phase III Comparison of Radiation Alone vs Radiation plus Misonidazole in the Treatment of Liver Metastases 
+|-
+| [[Radiation_Oncology/RTOG_Trials/7928|79-28]]  || Phase I-II Study of Combined Modality Treatment of Primary Liver Cancer with Isotopic Immunoglobulin, Liver Irradiation, and ADR/5-FU
+|-
+| [[Radiation_Oncology/RTOG_Trials/7605|76-05]] || Pilot Study of Radiotherapy for Palliation of Symptomatic Hepatic Metastases 
+|}
+
+{{BookCat}}

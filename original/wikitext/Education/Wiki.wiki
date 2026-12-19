@@ -1,0 +1,76 @@
+{{:Radiation Oncology:TOC}}
+
+
+==Editorials and News Reports==
+*'''2007''' {{PMID|17521060}} -- "Proceed with caution: using Wikipedia as a reference." (Taylor-Mendes C, Neonatal Netw. 2007 May-Jun;26(3):140-1.)
+**Editorial
+
+*'''2007''' {{PMID|17383254}} -- "Blogs, podcasts, and wikis: the new names in information dissemination." (Mathieu J, J Am Diet Assoc. 2007 Apr;107(4):553-5.)
+**News report
+
+*'''2007''' {{PMID|17342106}} -- "WikiMedia." (Keim B, Nat Med. 2007 Mar;13(3):231-3.)
+**News report
+
+*'''2007''' {{PMID|17301755}} -- "Key biology databases go wiki." (Giles J, Nature. 2007 Feb 15;445(7129):691.)
+**News report
+
+*'''2007''' {{PMID|17331140}} -- "The emerging Web 2.0 social software: an enabling suite of sociable technologies in health and health care education." (Kamel Boulos MN, Health Info Libr J. 2007 Mar;24(1):2-23.)
+**Review
+
+*'''2006''' {{PMID|17594577}} -- "Twelve tips for using blogs and wikis in medical education." (Sandars J, Med Teach. 2006 Dec;28(8):680-2.)
+**Review
+
+*'''2006''' {{PMID|17024058}} -- "Wikipedia rival calls in the experts." (Giles J, Nature. 2006 Oct 5;443(7111):493.)
+**News report
+
+*'''2006''' {{PMID|16911779}} -- "Wikis, blogs and podcasts: a new generation of Web-based tools for virtual collaborative clinical practice and education." (Boulos MN, BMC Med Educ. 2006 Aug 15;6:41.)
+**Review
+
+*'''2005''' {{PMID|16355180}} -- "Internet encyclopaedias go head to head." (Giles J, Nature. 2005 Dec 15;438(7070):900-1.)
+**Comment: {{PMID|16452957}} -- "Gene-function wiki would let biologists pool worldwide resources." (Wang K, Nature. 2006 Feb 2;439(7076):534.)
+**Comment: {{PMID|16355169}} -- "Wiki's wild world." ([No Authors Listed], Nature. 2005 Dec 15;438(7070):890.)
+
+*'''2006''' {{PMID|17462335}} -- "Introducing Wikisurgery.com: The blueprint for a surgical architecture of participation." (Agha R, Int J Surg. 2006;4(3):140-3.)
+**Editorial
+
+*'''2006''' {{PMID|16452941}} -- "Experts plan to reclaim the web for pop science." (Butler D, Nature. 2006 Feb 2;439(7076):516-7.)
+**Comment: {{PMID|16541049}} -- "Wiki ware could harness the Internet for science." (Yager K, Nature. 2006 Mar 16;440(7082):278.)
+
+*'''2006''' {{PMID|16760944}} -- "Online methods share insider tricks." (Pearson H, Nature. 2006 Jun 8;441(7094):678.)
+*News
+*Commnent: {{PMID|16915264}} -- "Wiki and other ways to share learning online." (Caddick S, Nature. 2006 Aug 17;442(7104):744.)
+
+*'''2005''' {{PMID|15921129}} -- "Do your students wiki?" (Skiba DJ, Nurs Educ Perspect. 2005 Mar-Apr;26(2):120-1.)
+
+*'''2005''' {{PMID|15644088}} -- ""Blogs" and "wikis" are valuable software tools for communication within research groups." (Sauer IM, Artif Organs. 2005 Jan;29(1):82-3.)
+
+*'''2002''' {{PMID|12493672}} -- "Four futures for scientific and medical publishing." (Abbasi K, BMJ. 2002 Dec 21;325(7378):1472-5.)
+**Review
+**Comment: {{PMID|12714483}} -- "Four futures for scientific and medical publishing. It's a wiki wiki world." (Guest DG, BMJ. 2003 Apr 26;326(7395):932.)
+**Comment: {{PMID|12718300}} -- "Four futures for scientific and medical publishing. There needs to be a fifth world." (Ana J, BMJ. 2003 Apr 26;326(7395):932.)
+
+==Applications==
+*'''2007''' {{PMID|17274839}} -- "Genome re-annotation: a wiki solution?" (Salzberg SL, Genome Biol. 2007;8(1):102.)
+
+*'''2007''' {{PMID|17142225}} -- "CutDB: a proteolytic event database." (Igarashi Y, Nucleic Acids Res. 2007 Jan;35(Database issue):D546-9. Epub 2006 Nov 16.)
+
+*'''2007''' {{PMID|17090585}} -- "Xanthusbase: adapting Wikipedia principles to a model organism database." (Arshinoff BI, Nucleic Acids Res. 2007 Jan;35(Database issue):D422-6. Epub 2006 Nov 7.)
+
+*'''2006''' {{PMID|16899134}} -- "Gene and protein nomenclature in public databases." (Fundel K, BMC Bioinformatics. 2006 Aug 9;7:372.)
+
+*'''2005''' {{PMID|15980584}} -- "LitMiner and WikiGene: identifying problem-related key players of gene regulation using publication abstracts." (Maier H, Nucleic Acids Res. 2005 Jul 1;33(Web Server issue):W779-82.)
+
+*'''2006''' {{PMID|16566495}} -- "A student-written, faculty-reviewed, free, on-line textbook of public health management and policy." (Neuhauser D, J Health Adm Educ. 2006 Winter;23(1):31-8.)
+
+
+==Research==
+*'''2006''' {{PMID|17025717}} -- "Preferential attachment in the growth of social networks: the internet encyclopedia Wikipedia." (Capocci A, Phys Rev E Stat Nonlin Soft Matter Phys. 2006 Sep;74(3 Pt 2):036116. Epub 2006 Sep 25.)
+**Analysis of statistical properties and growth of Wikipedia
+
+*'''2006''' {{PMID|16907159}} -- "Wikipedias: collaborative web-based encyclopedias as complex networks." (Zlatic V, Phys Rev E Stat Nonlin Soft Matter Phys. 2006 Jul;74(1 Pt 2):016115.)
+
+*'''2005''' {{PMID|16160349}} -- "Representation of Medical Informatics in the Wikipedia and its Perspectives." (Altmann U, Stud Health Technol Inform. 2005;116:755-760.)
+
+
+==Lay Press==
+*'''2006''' [http://www.eweek.com/article2/0,1895,2061136,00.asp Article] -- "Using a Wiki: A Textbook Case" (Gibson, eWeek, 2006 Nov 20)

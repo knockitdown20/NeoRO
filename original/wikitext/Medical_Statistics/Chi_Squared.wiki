@@ -1,0 +1,100 @@
+{{Radiation Oncology:TOC}}
+
+
+<big>''Χ<sup>2</sup>'' (Chi-Squared)</big>
+
+
+==Overview==
+*Used for comparison of two classifications schemes, which may each have multiple categories 
+*Purpose is to determine the probability that observed data are (or are not) consistent with the hypothesis H0: the probability of outcomes in the different groups is the same
+*Used to approximate [[Radiation_Oncology/Medical_Statistics/Fishers_Test|Fisher's Exact Test (2x2)]] for large numbers:
+**Accuracy of estimation depends on the total number of observations in each cell
+**Expected observations number (calculated from actual observations; see below) should be at least 5 in each cell
+*Used to extend [[Radiation_Oncology/Medical_Statistics/Fishers_Test|Fisher's Exact Test]] for comparison of classification schemes with >2 categories
+
+==''Χ<sup>2</sup>'' for 2x2 Table==
+*Used for tables, which are too large for [[Radiation_Oncology/Medical_Statistics/Fishers_Test|Fisher's Exact Test]] 
+*The process is parallel; please see that page for details of initial set-up
+{| border="0"
+|-
+|
+{| border="1"
+|+ '''2x2 Table'''
+|-
+| &nbsp; || Outcome 1 || Outcome 2 || width="60" align="center" | Total
+|-
+| Group 1 || align="center" | O<sub>11</sub> || align="center" | O<sub>12</sub> || align="center" | R1
+|-
+| Group 2 || align="center" | O<sub>21</sub> || align="center" | O<sub>22</sub> || align="center" | R2
+|-
+| Total || align="center" | C1 || align="center" | C2 || align="center" | N
+|}
+|width=50|&nbsp;
+|
+{| border="1"
+|+ '''2x2 Table Example'''
+|-
+| &nbsp; || Basketball || Softball/Baseball || width="60" align="center" | Total
+|-
+| Boys || align="center" | 12 || align="center" | 14.7 || align="center" | 27
+|-
+| Girls || align="center" | 13 || align="center" | 15.3 || align="center" | 28
+|-
+| Total || align="center" | 25 || align="center" | 30 || align="center" | 55
+|}
+|}
+*Start by assuming that H0 is true, and that ''p<sub>0</sub>'' = ''p1'' = ''p2''
+*Calculate the expected 2x2 table based on the observed total numbers 
+**Expected population "success rate" is ''p<sub>0</sub>'' = C1 / N
+**Using ''p<sub>0</sub>'', and the observed Group 1/2, Outcome 1/2 numbers, calculate the expected 2x2 table
+*Compare the expected table to the observed table, by calculating test statistic '''T''' 
+*One way of calculating '''T''' is to evaluate the proportional difference in each cell between the observed and expected values, and then sum them all
+**'''T''' = ((O<sub>11</sub>-E<sub>11</sub>)<sup>2</sup>/E<sub>12</sub>) + ((O<sub>12</sub>-E<sub>12</sub>)<sup>2</sup>/E<sub>12</sub>) + ((O<sub>21</sub>-E<sub>21</sub>)<sup>2</sup>/E<sub>21</sub>) + ((O<sub>22</sub>-E<sub>22</sub>)<sup>2</sup>/E<sub>22</sub>)
+*After some nifty mathematics, this can more simply be calculated from the original observed table
+**'''T''' = N * (|O<sub>11</sub> * O<sub>22</sub> - O<sub>12</sub> * O<sub>21</sub>| - 1/2*N)<sup>2</sup> / R1 * R2 * C1 * C2
+*Because '''T''' is derived from observed-expected difference, the larger the '''T''', the more different the tables are, and the less likely H0
+*In order to calculate the significance level, we need to evaluate the probability that the observed table was due to random sampling, which is related to the size of '''T'''. We also need to evaluate the probability of all the other possible tables that could have been observed (again, same as in Fisher's test)
+*When H0 is true, the probability distribution of '''T''' is ''approximately'' the same as the probability distribution for the Χ<sup>2</sup> function
+*We can therefore approximately determine the probability of observed '''T''' by evaluating the Χ<sup>2</sup> function at the '''T''' level (by looking it up in a table)
+*Because these are approximations, the table typically gives critical values:
+**
+{| border="1"
+|+ '''Χ<sup>2</sup> for 2x2 Table'''
+|-
+| align="center" | '''Probability''' || width="40" align="center" | 0.25 || width="40" align="center" | 0.10 || width="40" align="center" | 0.05 || width="40" align="center" | 0.01 || width="40" align="center" | 0.005 || width="40" align="center" | 0.001
+|-
+| align="center" | '''T''' || align="center" | 1.323 || align="center" | 2.706 || align="center" | 3.841 || align="center" | 6.635 || align="center" | 7.879 || align="center" | 10.83
+|}
+*This is the probability that the observed outcome (and any possible outcomes less likely than this one) occurred due to random sampling only
+
+==''Χ<sup>2</sup>'' for 2x2 Table Example==
+*Based on data from {{PMID|136605}}, as shown in [http://www.amazon.com/Using-Understanding-Medical-Statistics-Matthews/dp/3805581890/ref=pd_bbs_sr_1/105-9016758-3810830?ie=UTF8&s=books&qid=1189655997&sr=8-1 Using and Understanding Medical Statistics]
+*Test question is whether size of bone marrow dose correlates with graft rejection rate
+
+{| border="0"
+|-
+|
+{| border="1"
+|+ '''Observed'''
+|-
+| align="center" | &nbsp; || align="center" | Graft Rejected || align="center" | Engraftment
+|-
+| Low cell dose || align="center" | 17 || align="center" | 19 
+|-
+| High cell dose || align="center" | 4 || align="center" | 28 
+|}
+|width=20|&nbsp;
+|
+{| border="1"
+|+ '''Expected (Calculated)'''
+|-
+| align="center" | &nbsp; || align="center" | Graft Rejected || align="center" | Engraftment
+|-
+| Low cell dose || align="center" | 11 || align="center" | 25 
+|-
+| High cell dose || align="center" | 10 || align="center" | 22 
+|}
+|}
+*'''T''' = 8.01
+*From the Χ<sup>2</sup> table above, p is between 0.005 and 0.001. 
+*We can therefore conclude that p < 0.005 and that high cell dose correlates strongly with engraftment

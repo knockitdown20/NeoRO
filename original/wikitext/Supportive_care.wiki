@@ -1,0 +1,81 @@
+{{Radiation Oncology:TOC}}
+==Medical Care==
+===Paraneoplastic Syndromes===
+*[[Neurological]]
+*[[Endocrine]]
+*[[Rheumatological]]
+*[[Hematological]]
+*[[Dermatological ]]
+*[[Renal]]
+*[[Miscellaneous]]
+===Oncologic Emergencies===
+*[[Tumor Lysis Syndrome (TLS)]]
+*[[Spinal Cord Compression]]
+*[[Superior Vena Cava (SVC) Syndrome]]
+*[[Hypercalcemia of Malignancy]]
+*[[Febrile Neutropenia]]
+*[[Cardiac Tamponade]]
+*[[Pericardial Effusion]]
+*[[Malignant Pleural Effusion]]
+*[[Malignant Ascites]]
+*[[Raised Intracranial Pressure]]
+*[[Syndrome of Inappropriate Antidiuretic Hormone (SIADH)]]
+===Commonly Performed Medical Procedures===
+*[[Ascites Tapping]]
+*[[Central Venous Access]]
+*[[Endotracheal Intubation]]
+*[[Foley Catheterization]]
+
+==Palliative Care==
+*Dac Teoli et al. Palliative Care. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2023 Jan. 2023 Feb 6. ([[PMID: 30725798]])
+*Mehak Swami et al. Effective Palliative Care: What Is Involved? Oncology (Williston Park). 2018 Apr 15;32(4):180-4. ([[PMID: 29684230]])
+*Toni L Glover et al. Palliative medicine and end-of-life care. Handb Clin Neurol. 2019;167:545-561. ([[PMID: 31753154]])
+===Types of Treatment===
+*[[Radiation Oncology/Palliation|Palliative Radiotherapy]]
+*[[Palliative Chemotherapy]]
+*[[Palliative Surgery]]
+*[[Symptom Control Medications]]
+
+==Supportive Care==
+<big>'''Radiation Therapy Supportive Care'''</big>
+* [[Radiation Oncology/Supportive care/Guidelines|Official Guidelines]]
+* [[Radiation Oncology/Performance scales|Performance scales]] - Karnofsky, ECOG, Lansky (pediatric)
+* Constitutional
+** [[Radiation Oncology/Supportive care/Diet|Dietary interventions]]
+** [[Radiation Oncology/Anemia|Anemia]]
+** [[Radiation Oncology/Cachexia|Cachexia]]
+** [[Radiation Oncology/Fatigue|Fatigue]]
+** [[Radiation Oncology/Supportive care/Hot flashes|Hot flashes]]
+** [[Radiation Oncology/Supportive care/Pain|Pain]]
+** [[Radiation Oncology/Supportive care/Exercise|Exercise]]
+** [[Radiation Oncology/Supportive care/Stress|Stress]]
+** [[/Libido/]]
+* [[Radiation Oncology/Supportive care/Neurologic symptoms|Neurologic symptoms]]
+* [[Radiation Oncology/HN-supportive care|Head and neck]]
+** [[Radiation Oncology/Supportive care/Oral mucositis|Oral mucositis]]
+** [[Radiation Oncology/Toxicity/Osteoradionecrosis|Osteoradionecrosis]]
+* Thorax
+** [[Radiation Oncology/Dyspnea|Dyspnea and Pneumonitis]]
+* [[Radiation Oncology/Supportive care/Gynecomastia|Gynecomastia]]
+* [[Radiation Oncology/Gastrointestinal symptoms|Gastrointestinal symptoms]]
+** [[Radiation Oncology/Supportive care/Nausea|Nausea and vomiting]]
+** [[Radiation Oncology/Supportive care/Esophagitis|Esophagitis]]
+** [[Radiation Oncology/Supportive care/Diarrhea|Diarrhea]]
+** [[Radiation Oncology/Supportive care/Proctitis|Proctitis]]
+* Genitourinary symptoms
+** [[Radiation Oncology/Supportive care/Cystitis|Cystitis]]
+* [[Radiation Oncology/Skin care|Skin care]]
+* [[Radiation Oncology/Supportive care/Thromboembolism|Thromboembolism]]
+* [[Radiation Oncology/Supportive care/Hyperbaric|Hyperbaric oxygen]]
+
+
+* ''[[Radiation Oncology/Supportive care/Randomized|Level I Evidence]]''
+==Emotional Support==
+==Family Support==
+
+== Nutritional Support ==
+
+* Paula Ravasco et al. J Clin Med. 2019 Aug; 8(8): 1211. Nutrition in Cancer Patients ([[PMID: 31416154]])
+
+== External links ==
+* [http://www.mascc.org/ Multinational Association of Supportive Care in Cancer (MASCC)]

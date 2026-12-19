@@ -1,0 +1,7 @@
+{{:Radiation_Oncology:TOC}}
+
+
+<big>'''History of Radiation Oncology'''</big>
+
+*'''2022''' {{PMID|34653717}} -- "The First Human Heart Transplant and Radiation Therapy" (Randall ME, Pract Radiat Oncol. Jan-Feb 2022;12(1):16-18. doi: 10.1016/j.prro.2021.09.012. Epub 2021 Oct 12.)
+**Historical narrative surrounding the first heart implant in Groote Schuur Hospital, Cape Town, South Africa in 1967 and the use of radiation in it to suppress risk of rejection. Radiation delivered using a custom 1 Curie portable cobalt unit in the operating theater using 100 rads day #2, 85 rads days #3, and then in the radiation department using 200 rads day #4, #5, and #8.

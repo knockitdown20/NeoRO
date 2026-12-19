@@ -1,0 +1,10 @@
+{{Radiation Oncology:TOC}}
+
+
+<big>'''Gastrointestinal Symptoms Management'''</big>
+
+
+*[[Radiation_Oncology/Supportive_care/Nausea|Nausea and vomiting]]
+*[[Radiation_Oncology/Supportive_care/Esophagitis|Esophagitis]]
+*[[Radiation_Oncology/Supportive_care/Diarrhea|Diarrhea]]
+*[[Radiation_Oncology/Supportive_care/Proctitis|Proctitis]]

@@ -1,0 +1,20 @@
+<big>'''Non-Hodgkin's Lymphoma: Official Guidelines'''</big>
+
+<br>
+'''''General Management:'''''
+*'''ESMO'''
+**'''2011:''' {{PMID|23175624}} -- "ESMO Guidelines consensus conference on malignant lymphoma 2011 part 1: diffuse large B-cell lymphoma (DLBCL), follicular lymphoma (FL) and chronic lymphocytic leukemia (CLL)." (Ghielmini M. Ann Oncol. 2013 Mar;24(3):561-76.)
+
+<br>
+'''''Radiotherapy Management:'''''
+*'''ILROG''' - International Lymphoma Radiation Oncology Group
+**'''2014''' [http://redjournal.org/article/S0360-3016(14)00064-9/fulltext Link] -- "Modern Radiation Therapy for Nodal Non-Hodgkin Lymphoma—Target Definition and Dose Guidelines From the International Lymphoma Radiation Oncology Group." (Illidge T, Int J Radiat Oncol Biol Phys 2014 May 1;89(1):49-58.)
+*'''UK National Cancer Research Institute'''
+**'''2013:''' {{PMID|22889569}} [http://www.clinicaloncologyonline.net/article/S0936-6555(12)00214-2/fulltext Full text] -- "Recommendations for the use of radiotherapy in nodal lymphoma." (Hoskin PJ, Clin Oncol (R Coll Radiol). 2013 Jan;25(1):49-58.)
+***Note: For both Hodgkin's and Non-Hodgkin's lymphoma
+
+==Primary CNS Lymphoma==
+*'''British Neuro-Oncology Society:'''
+**[http://www.bcshguidelines.com/documents/PCNSL__bcsh_2007.pdf Link] -- "Guidelines on the diagnosis and management of primary CNS and intra-ocular Lymphoma (PCNSL)"
+
+{{BookCat}}

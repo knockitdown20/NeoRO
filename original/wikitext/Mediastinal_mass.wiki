@@ -1,0 +1,23 @@
+{{Radiation_Oncology/TOC}}
+
+
+<big>'''Differential Diagnosis of a Mediastinal Mass'''</big>
+
+
+*Anterior Mediastinum
+**[[Radiation_Oncology/Thymoma|Thymoma]]
+**[[Radiation_Oncology/Lymphoid|Lymphoma]]
+**[[Radiation_Oncology/Thyroid|Thyroid carcinoma]]
+**[[Radiation_Oncology/Germ_cell|Germ cell tumor]]
+**[[Radiation_Oncology/Sarcoma|Sarcoma]]
+
+*Middle Mediastinum
+**Pericardial cyst
+**Bronchogenic cyst
+**[[Radiation_Oncology/Lymphoid|Lymphoma]]
+
+*Posterior Mediastinum
+**[[Radiation_Oncology/Neuroblastoma|Neuroblastoma]]
+**[[Radiation_Oncology/Paraganglioma|Paraganglioma]]
+**[[Radiation_Oncology/Esophagus|Esophageal cancer]]
+**Neurenteric cyst

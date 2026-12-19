@@ -1,0 +1,39 @@
+{{Radiation_Oncology:TOC}}
+
+
+<big>'''Concurrent chemo-RT schedules'''</big>
+
+
+{| class="wikitable"
+! Section !! Site !! Chemo !!  RT !! Rationale
+|-
+| CNS || [[Radiation_Oncology/CNS/High_grade_glioma|Glioblastoma]]: adjuvant || Temozolomide 75 mg/m2 daily || align="center" | 46 + 14 = 60 Gy || EORTC 26981
+|-
+| GI || [[Radiation_Oncology/Esophagus | Esophagus]]: neoadjuvant || Cisplatin 100 mg/m2 D1, D29 + C.I. 5-FU 1000 mg/m2 D1-4, D29-32 || align="center" | 45 + 5.4 = 50.4 Gy || CALGB 9781
+|-
+| GI || [[Radiation_Oncology/Stomach| Gastric]]: adjuvant || Bolus 5-FU 400 mg/m2 + LV 20 mg/m2 first 4 and last 3 days of RT || align="center" | 45 Gy || INT 0116 
+|-
+| GI || [[Radiation_Oncology/Pancreas| Pancreas]]: adjuvant || C.I. 5-FU 250 mg/m2 daily || align="center" | 45 + 5.4 = 50.4 Gy || NCCN
+|-
+| GI || [[Radiation_Oncology/Rectum| Rectum]]: neoadjuvant || C.I. 5-FU 225 mg/m2 daily || align="center" | 45 + 5.4 = 50.4 Gy || NCCN
+|-
+| GI || [[Radiation_Oncology/Rectum| Rectum]]: adjuvant || C.I. 5-FU 225 mg/m2 daily || align="center" | 45 + 9.0 = 54 Gy || NCCN
+|-
+| GI || [[Radiation_Oncology/Anal_canal| Anal]]: definitive || C.I. 5-FU 1000 mg/m2 D1-4, D29-32; mitomycin 10 mg/m2 D1 and D29 || align="center" | 30.6 + 14.4 +/- 5.4-15 Gy = 45-59 Gy || RTOG 98-11
+|-
+| GU || [[Radiation_Oncology/Prostate| Prostate]]: definitive || Lupron 7.5 mg IM every month and flutamide 250 mg TID || align="center" | 70 (to 80) Gy || Harvard
+|-
+| GYN || [[Radiation_Oncology/Cervix| Cervix]]: adjuvant || Cisplatin 70 mg/m2 and C.I. 5-FU 1000 mg/m2 Q3W || align="center" | 49.3 Gy || GOG 109
+|-
+| GYN || [[Radiation_Oncology/Cervix| Cervix]]: definitive || Cisplatin 40 mg/m2 weekly || align="center" | 80-85 Gy Point A || GOG 120
+|-
+| H&N || [[Radiation_Oncology/Head_%26_Neck/Post-op| Head & Neck]]: adjuvant || Cisplatin 100 mg/m2 Q3W || align="center" | 60-66 Gy || RTOG 95-01
+|-
+| Peds || [[Radiation Oncology/Medulloblastoma| Medulloblastoma]]: adjuvant || Vincristine 1.5 mg/m2 weekly || align="center" | 55. 8 Gy || CCG A9961
+|-
+| Thorax || [[Radiation_Oncology/NSCLC/Locally_Advanced_Resectable| NSCLC]]: neoadjuvant || Cisplatin 50 mg/m2 D1,8,29,36 and etoposide 50 mg/m2 D1-5,29-33 || align="center" | 45 Gy || INT-0139 
+|-
+| Thorax || [[Radiation_Oncology/NSCLC/Locally_Advanced_Unresectable| NSCLC]]: definitive || Cisplatin 50 mg/m2 D1,8,29,36 and etoposide 50 mg/m2 D1-5,29-33 || align="center" | 66 Gy || NCCN 
+|-
+| Thorax || [[Radiation_Oncology/SCLC| SCLC]]: definitive || Cisplatin 60 mg/m2 D1 and etoposide 120 mg/m2 D1-3 Q3W || align="center" | 45 Gy BID || INT-0096
+|}

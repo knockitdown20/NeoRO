@@ -1,0 +1,33 @@
+{{Radiation Oncology:TOC}}
+
+
+<big>'''Cancer Epidemiology and Survival'''</big>
+
+
+==Cancer Epidemiology==
+*[[Radiation Oncology/Epidemiology/USA|USA]]
+*[[Radiation Oncology/Epidemiology/Worldwide|Worldwide]]
+*[[Radiation Oncology/China|China]]
+*[[/Taiwan Cancer Registry/|Taiwan]]
+*[[Radiation Oncology/Cancer epidemiology|Cancer epidemiology]]
+*[[Radiation Oncology/Epidemiology/By cancer site|By cancer site]]
+*[[Radiation Oncology/Epidemiology/Most commons|List of most commons]]
+*[[Radiation_Oncology/Epidemiology/Survival|Survival data]]
+*[[Radiation Oncology/Epidemiology/Cancer screening|Cancer screening]]
+*[[Radiation Oncology/Epidemiology/Cancer prevention|Cancer prevention]]
+
+==Known/Probable Human Carcinogens==
+'''[https://monographs.iarc.fr/list-of-classifications/ IARC MONOGRAPHS ON THE IDENTIFICATION OF CARCINOGENIC HAZARDS TO HUMANS]'''
+
+* [[/Group 1: Carcinogenic to humans (120 agents)]]
+* [[/Group 2A: Probably carcinogenic to humans (88 agents)]]
+* [[/Group 2B: Possibly carcinogenic to humans (313 agents)]]
+* [[/Group 3: Not classifiable as to its carcinogenicity to humans (499 agents)]]
+
+==Radiotherapy Epidemiology==
+*'''Sweden; 2003''' {{PMID|14596502}} -- "A prospective survey of radiotherapy practice 2001 in Sweden." (Moller TR, Acta Oncol. 2003;42(5-6):387-410.)
+
+==Global Oncology==
+*[https://globalonc.org/ JCO Global Oncology - ASCO Journals]
+*[https://jamanetwork.com/journals/jama/fullarticle/2737536 Global Oncology | Global Health | JAMA | JAMA Network]
+*

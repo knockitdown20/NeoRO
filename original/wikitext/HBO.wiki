@@ -1,0 +1,20 @@
+{{:Radiation_Oncology:TOC}}
+
+
+<big>'''Hyperbaric Oxygen'''</big>
+
+• On Monday, October 7th, 2019, it was awarded the Nobel Prize in Medicine
+
+• The winners were William Kaelin, Gregg Semenza and Peter Ratcliffe, two Americans and a British who discovered the molecular mechanism by which cells adapt to lack of oxygen
+
+• The scientists found that cells have the ability to make adjustments in their metabolic rates for the functioning of the body when there is not enough oxygen
+
+• These investigations were based on the theory that cells need oxygen to produce energy
+
+===Tumor Control===
+*[[Radiation_Oncology/Head_%26_Neck/General#Hypoxia|Head & neck cancer]]
+*[[Radiation_Oncology/Cervix/Locally_Advanced|Cervical cancer]]
+
+
+===Supportive Care===
+*[[Radiation_Oncology/Supportive_care/Hyperbaric|Supportive care]]

@@ -1,0 +1,14 @@
+{{Radiation_Oncology/TOC}}
+
+
+<big>'''LENT SOMA Toxicity Grading'''</big>
+
+
+From '''Late Effects of Normal Tissues (LENT) Consensus Conference'''
+
+
+*'''LENT SOMA Scale:''' [http://download.journals.elsevierhealth.com/pdfs/journals/0360-3016/PII0360301695901590.pdf PDF] 
+**'''1995''' - {{PMID|7713776}} -- "LENT SOMA scales for all anatomic sites." (Int J Radiat Oncol Biol Phys. 1995 Mar 30;31(5):1049-91.)
+**{{PMID|7713775}} -- "EORTC Late Effects Working Group. Late Effects toxicity scoring: the SOMA scale." (Pavy JJ, Int J Radiat Oncol Biol Phys. 1995 Mar 30;31(5):1043-7.)
+**See full issue of Int J Radiat Oncol Biol Phys: [http://www.redjournal.org/issues/contents?issue_key=S0360-3016%2800%29X0017-X LENT Conference]
+***numerous articles on late effects

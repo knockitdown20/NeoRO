@@ -1,0 +1,26 @@
+{{Radiation Oncology:TOC}}
+
+*[http://www.rtog.org/ RTOG Website]  
+*Wikibooks list of [[Radiation_Oncology/RTOG_Trials|RTOG trials]]
+
+{|border=1 width=100%
+|+'''Sarcoma: RTOG OPEN TRIALS''' 
+|''Number''||''Title''
+|-
+| [http://www.rtog.org/members/protocols/0630/0630.pdf 06-30] || A Phase II Trial of Image Guided Preoperative Radiotherapy for Primary Soft Tissue Sarcomas of the Extremity
+|}
+
+
+
+{|border=1 width=100%
+|+'''Sarcoma: RTOG CLOSED TRIALS'''
+|''Number''||''Title'' || ''Publication''
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=365499&version=HealthProfessional&protocolsearchid=7628490 03-30] || Phase II Pilot Study of Pre-Operative Thalidomide With Radiotherapy Alone in Patients With Low-Grade Primary Soft Tissue Sarcoma or With Radiotherapy and Doxorubicin, Ifosfamide, and Dacarbazine in Patients With High- or Intermediate-Grade Primary Soft Tissue Sarcoma of the Extremity or Body Wall || &nbsp;
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=69111&version=HealthProfessional&protocolsearchid=7628499 01-32] || Phase II Study of Neoadjuvant and Adjuvant Imatinib Mesylate in Patients With Primary or Recurrent Potentially Resectable Malignant Gastrointestinal Stromal Tumor || {{PMID|18942073}} 
+|-
+| [http://www.rtog.org/members/protocols/95-14/95-14.pdf 95-14] || A Phase II Study of Neoadjuvant Chemotherapy and Radiation therapy in the Management of High-Risk, High-Grade, Soft Tissue Sarcomas of the Extremities and Body Wall || {{PMID|16446334}}
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=73240&version=HealthProfessional&protocolsearchid=7628511 84-11] || Phase III Randomized Comparison of Radiotherapy plus Hyperthermia vs Radiotherapy Alone in the Treatment of Patients with Head and Neck Carcinoma, Breast Cancer, or Soft Tissue Sarcoma Amenable to Potentially Curable Radiotherapy || &nbsp;
+|}

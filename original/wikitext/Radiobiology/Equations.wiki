@@ -1,0 +1,116 @@
+{{Radiation Oncology:TOC}}
+
+
+<big>'''Radiobiology Equations'''</big>
+
+
+===Tumor Growth===
+*Mitotic Index:<ref name="Chang14">{{cite book|title=Basic Radiotherapy Physics and Biology|isbn=9783319068411|authors=David S. Chang, Foster D. Lasley, Indra J. Das, Marc S. Mendonca, Joseph R. Dynlacht|publisher=Springer|date=2014}}</ref>{{rp|252}}<br /><math>MI={\text{Number of mitoses} \over \text{Number of cells}}={{\lambda \times {T_m \over T_c}}}</math>
+*Labeling Index:<br /><math>LI={\text{Number labeled} \over \text{Number of cells}}={\lambda \times {T_s \over T_c}}</math>
+*Growth fraction:<br /><math>GF={LI \over MI}</math>
+*Tumor volume doubling time:<br /><math>T_d</math>
+*Potential doubling time:<br /><math>T_{pot}={T_c \over GF}={\lambda \times {T_s \over LI}}</math>
+*Cell loss factor:<br /><math>CLF={1-{T_{pot} \over T_d}}</math>
+*Gompertzian Growth<ref name="Awwad13">{{cite book|title=Radiation Oncology: Radiobiological and Physiological Perspectives|isbn=9789401578653|authors=H. Awwad|publisher=Springer|date=2013}}</ref>{{rp|475}}
+**Progressively slowing:<br /><math>V=V_0 \times \exp {\left [ {{A \over B} \times {\left ( 1- \exp {\left [-Bt \right ]} \right )}} \right ]}</math>
+**Small t (early):<br /><math>V=V_0 \times \exp \left ( At \right )</math>
+**Large t (late):<br /><math>V=V_0 \times \exp \left ( {A \over B} \right )</math>
+==== Definitions ====
+*<math>T_m</math>=M phase duration
+*<math>T_c</math>=cell cycle duration (total duration of all phases)
+*<math>\lambda</math>=correction factor for uneven distribution of cells
+*<math>T_s</math>=S phase duration
+*<math>V</math>= tumor volume
+*<math>V_0</math>= original tumor volume
+*<math>t</math>= time
+*<math>A</math>,<math>B</math>= constants
+===Cell survival curves===
+*Plating efficiency:<br /><math>PE={\text{Number of colonies counted} \over \text{Number of cells seeded}}</math>
+*Surviving fraction:<br /><math>SF={\text{Number of colonies counted} \over {\text{Number of cells seeded}} \times {PE}}</math>
+Do not distinguish mode of death (mitotic vs apoptotic)
+===Target theory===
+*Surviving fraction (single target-single hit):<ref name="Beyzadeoglu10">{{cite book|title=Basic Radiation Oncology|authors=Beyzadeoglu, Murat, Ozyigit, Gokhan, Ebruli, Cüneyt|publisher=Springer|date=2010|isbn=978-3-642-11665-0}}</ref><br /><math>SF= \exp \left ( {-D \over D_0} \right )</math>
+*Surviving fraction (multiple target-single hit):<br /><math>SF=1- {\left ( 1- \exp \left [ {-D \over D_0} \right ] \right )}^n</math>
+*Quasi-threshold dose:<ref name="Dale07">{{cite book|title=Radiobiological Modelling in Radiation Oncology|authors=Roger G. Dale, Bleddyn Jones|publisher=British Institute of Radiology|date=2007|isbn=9780905749600}}</ref><br /><math>D_q=D_0 \times \ln n</math>
+*<math>D_{10} = 2.3 \times D_0</math>
+*<math>{SF_{\text{single-hit}}}^N=SF_{\text{multi-hit}}</math>
+====Definitions====
+*<math>D</math>=dose
+*<math>D_0</math>=dose that decreases surviving fraction to 37%
+*<math>n</math>=extrapolation number, <math>D_0</math> doses required to kill all cells
+*<math>D_{10}</math>=dose that decreases SF to 10%
+*<math>N</math>=number of fractions
+
+===Linear Quadratic model===
+*Fraction of cells surviving single dose <math>d</math>:<ref name="Chang14" />{{rp|228}}<ref name="Lemoigne11">{{cite book|last1=Lemoigne|first1=Yves|last2=Caner|first2=Alessandra|title=Radiation Protection in Medical Physics|date=2011|publisher=Springer|location=Dordrecht|isbn=9789400702479}}</ref>{{rp|31}}<br /><math>SF_d=\exp \left( - \alpha d - \beta d^2 \right )</math>
+*Fraction of cells surviving fractions <math>N</math>:<ref name="Lemoigne11" />{{rp|31}}<br \><math>SF_N= {\left ( \exp \left [ - \alpha d - \beta d^2 \right ] \right )}^N =  \exp \left [ - \alpha D - \beta D d \right ] </math>
+*Biologically Effective Dose (same RBE):<ref name="Chang14" />{{rp|230}}<br /><math>BED_{\alpha \over \beta}=N \times d \times \left [ 1 + {d \over {\left ( {\alpha \over \beta} \right )}} \right ]</math>
+*BED for high LET radiation (RBE adjusted):<ref name="Dale07" />{{rp|268}}<br /><math>BED_H=N \times d \times \left [ RBE_{max} + {d \over {\left ( {\alpha \over \beta} \right )}} \right ]</math>
+*BED (time adjusted):<ref>{{cite book|last1=Levitt|first1=S.H.|title=Technical basis of radiation therapy : practical clinical applications ; with 146 tables|date=2006|publisher=Springer|location=Berlin|isbn=978-3-540-21338-3|page=8|edition=4th}}</ref><br /><math>BED_{time}= N \times d \times \left [ 1 + {d \over {\left ( {\alpha \over \beta} \right )}} \right ] - {0.693 \over \alpha \times T_p} \times { \left [ T-T_k \right ]}</math>
+*Isoeffective dose:<ref>{{cite journal|last1=Wambersie|first1=A.|last2=Menzel|first2=H. G.|last3=Andreo|first3=P.|last4=DeLuca|first4=P. M.|last5=Gahbauer|first5=R.|last6=Hendry|first6=J. H.|last7=Jones|first7=D. T. L.|title=Isoeffective dose: a concept for biological weighting of absorbed dose in proton and heavier-ion therapies|journal=Radiation Protection Dosimetry|date=7 December 2010|volume=143|issue=2-4|pages=481–486|doi=10.1093/rpd/ncq410}}</ref><ref>{{cite book|last1=Brahme|first1=Anders|title=Comprehensive Biomedical Physics|date=2014|publisher=Newnes|isbn=9780444536334|page=137|url=https://books.google.co.uk/books?id=9RR0AwAAQBAJ&dq=isoeffective+dose+d1+d2&source=gbs_navlinks_s|language=en}}</ref><br /><math>D_{\text{IsoE}}=D \times W_{\text{IsoE}}</math><br /><math>D_2=D_1 \times \left [ { {d_1 + {\alpha \over \beta}} \over {d_2 + {\alpha \over \beta}}} \right ]</math>
+*Equivalent Dose in 2 Gy Fractions:<br /><math>EQD_2 = N \times d \times { {d + { \alpha \over \beta } } \over {2 + {\alpha \over \beta } } }</math>
+====Definitions====
+*<math>N</math>=number of fractions
+*<math>d</math>=dose
+*<math>\alpha</math>=linear coefficient, reflects cell radiosensitivity
+*<math>\beta</math>=quadratic coefficient, reflects cell repair mechanisms
+*<math>T_k</math>=kick-off or onset time
+*<math>T_p</math>=average cell-number doubling time
+*<math>D</math>=total absorbed dose
+*<math>W_{\text{IsoE}}</math>=weighting factor
+
+===Dose-response===
+*Tumor control probability (TCP)<br /><math>TCP={\text{Number of colonies counted} \over {\text{Number of cells seeded}} \times {PE}}</math><br /><math>TCP= \exp \left [ - \lambda \right ]</math><br /><math>TCP= \exp \left [ - N_0 \times \exp \left (-\alpha D - \beta d D \right ) \right ]</math><br /><math>TCP={SF_2}^N</math>
+
+====Definitions====
+*<math>N</math>=number of fractions
+
+===Linear Energy Transfer===
+*Linear Energy Transfer (LET):<ref name="Hall06">{{cite book|last1=Hall|first1=Eric J.|last2=Giaccia|first2=Amato J.|title=Radiobiology for the radiologist|date=2006|publisher=Lippincott Williams & Wilkins|location=Philadelphia|isbn=9780781741514|edition=6th}}</ref>{{rp|106}}<br /><math>LET = {\operatorname{d}E\over\operatorname{d}l}</math>
+{| class="wikitable"
+|-
+! Radiation type !! LET (keV/μm)
+|-
+| Co-60 photon || 0.2
+|-
+| 250 kVp photon || 2.0
+|-
+| 150 MeV proton || 0.5
+|-
+| 10 MeV proton || 4.7
+|-
+| 14 MeV neutron || 100
+|-
+| 18 MeV carbon || 108
+|-
+| 2.5 MeV alpha || 166
+|-
+| 75 MeV argon || 250
+|-
+| 2 GeV iron || 1000
+|}
+
+Optimal RBE as a function of LET at 100 keV/μm
+====Definitions====
+*<math>\operatorname{d}E</math>=average energy locally imparted to medium
+*<math>\operatorname{d}l</math>=track length
+
+===Relative Biological Effectiveness===
+*Relative Biological Effectiveness (RBE):<ref name="Hall06" />{{rp|115}}<br /><math>RBE = {D_{250} \over D_r}</math>
+
+====Definitions====
+*<math>D_{250}</math>=dose of 250 kVp x-rays
+*<math>D_r</math>=dose of test radiation required to produce equal biological effect to <math>D_{250}</math>
+
+===Hypoxia===
+*Oxygen enhancement ratio:<ref name="Chang14" />{{rp|237}}<br /><math>OER= {\text{dose in hypoxic cells} \over \text{dose in aerated cells to cause same effect}}</math>
+*OER Values:
+**photon 3
+**proton 3
+**neutron 1.6
+**energized ion 1
+**alpha 1
+*<math>\text{Initial proportion of hypoxic cells} = {\text{SF aerated} \over \text{SF hypoxic}}</math>
+
+==References==
+{{reflist}}

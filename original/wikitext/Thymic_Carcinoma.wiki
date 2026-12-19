@@ -1,0 +1,11 @@
+<big>'''Thymic Carcinoma'''</big>
+
+==Epidemiology==
+
+==Pathology==
+Most thymic carcinomas are CD5+ CD70+ CD117+ (c-kit).
+<br>In contrast, thymomas are CD5- (except type B3). Squamous cell carcinomas of other organs are CD5- and CD70-. (Hodgkin lymphoma and nasopharyngeal carcinoma can be CD70+)
+<br>Neuroendocrine markers are positive in 2/3 of cases.
+<ref>"World Health Organization Classification of Tumors: Pathology & Genetics: Tumors of the Lung, Pleura, Thymus and Heart", 2004, [http://www.iarc.fr/en/publications/pdfs-online/pat-gen/bb10/BB10.pdf PDF]</ref>
+
+{{BookCat}}

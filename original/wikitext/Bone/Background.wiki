@@ -1,0 +1,38 @@
+{{Radiation Oncology:TOC}}
+
+==Epidemiology==
+Incidence: 8 per 1,000,000.
+<br>2440 cases in 2004.
+
+Incidence: osteosarcoma (35%), chondrosarcoma (30%), Ewing's sarcoma (16%)
+
+
+==Histology==
+{| class="wikitable" 
+|-
+! Histologic Origin !! Proportion !! Malignant Tumor
+|-
+| Hematopoietic || align="center" | 41% || [[Radiation_Oncology/Multiple_myeloma|Myeloma]]
+|-
+| Chondrogenic || align="center" | 21% || [[Radiation_Oncology/Sarcoma/Chondrosarcoma|Chondrosarcoma]]
+|-
+| Osteogenic || align="center" | 19% || [[Radiation_Oncology/Sarcoma/Osteosarcoma|Osteosarcoma]]
+|-
+| Unknown/bone marrow || align="center" | 10% || [[Radiation_Oncology/Sarcoma/Ewing%27s_sarcoma|Ewing's tumor]]<br>
+Malignant giant cell tumor<br>
+Adamantinoma
+|- 
+| Fibrogenic || align="center" | 4% || [[Radiation_Oncology/Sarcoma/Fibrosarcoma|Fibrosarcoma]]
+|-
+| Notochordal || align="center" | 3% || [[Radiation_Oncology/Chordoma|Chordoma]]
+|-
+| Vascular || align="center" | 2% || [[Radiation_Oncology/Sarcoma/Hemangioendothelioma|Hemangioendothelioma]]<br>
+[[Radiation_Oncology/Miscellaneous/Hemangiopericytoma|Hemangiopericytoma]]
+|}
+Note: Adapted from Dahlin DC, ''Bone tumors: general aspects and data on 6,221 cases'', 3rd ed. 1978
+
+==Location==
+*EG-MODE
+**Epiphysis: Giant cell
+**Metaphysis: Osteosarcoma
+**Diaphysis: Ewing's sarcoma

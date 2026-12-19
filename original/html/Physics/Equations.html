@@ -1,0 +1,293 @@
+<div class="mw-content-ltr mw-parser-output" lang="en" dir="ltr"><table width="75%">
+<tbody><tr>
+<td style="background-color: #f2fff2; color:var:(--color-base-fixed,#202122);; border: solid 1px #bfffbf; padding: 1em;" valign="top">
+<ul><li><b>Front Page:</b> <a href="/wiki/Radiation_Oncology" title="Radiation Oncology">Radiation Oncology</a> | <a href="/wiki/Radiation_Oncology:RTOG_Trials" class="mw-redirect" title="Radiation Oncology:RTOG Trials">RTOG Trials</a> | <a href="/wiki/Radiation_Oncology/Randomized" title="Radiation Oncology/Randomized">Randomized Trials</a></li></ul>
+<hr />
+</td></tr></tbody></table>
+<p><br />
+<big><b>Radiation Physics Equations</b></big>
+</p><p><br />
+</p>
+<div id="toc" class="toc" role="navigation" aria-labelledby="mw-toc-heading"><input type="checkbox" role="button" id="toctogglecheckbox" class="toctogglecheckbox" style="display:none" /><div class="toctitle" lang="en" dir="ltr"><h2 id="mw-toc-heading">Contents</h2><span class="toctogglespan"><label class="toctogglelabel" for="toctogglecheckbox"></label></span></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#Diagnostic_Radiology"><span class="tocnumber">1</span> <span class="toctext">Diagnostic Radiology</span></a></li>
+<li class="toclevel-1 tocsection-2"><a href="#Photon_Dosimetry"><span class="tocnumber">2</span> <span class="toctext">Photon Dosimetry</span></a>
+<ul>
+<li class="toclevel-2 tocsection-3"><a href="#d_max"><span class="tocnumber">2.1</span> <span class="toctext">d_max</span></a></li>
+<li class="toclevel-2 tocsection-4"><a href="#PDD"><span class="tocnumber">2.2</span> <span class="toctext">PDD</span></a></li>
+<li class="toclevel-2 tocsection-5"><a href="#Equivalent_squares"><span class="tocnumber">2.3</span> <span class="toctext">Equivalent squares</span></a></li>
+<li class="toclevel-2 tocsection-6"><a href="#Skin_dose"><span class="tocnumber">2.4</span> <span class="toctext">Skin dose</span></a></li>
+<li class="toclevel-2 tocsection-7"><a href="#Dose_Ratios"><span class="tocnumber">2.5</span> <span class="toctext">Dose Ratios</span></a></li>
+<li class="toclevel-2 tocsection-8"><a href="#MU_Calculation"><span class="tocnumber">2.6</span> <span class="toctext">MU Calculation</span></a></li>
+<li class="toclevel-2 tocsection-9"><a href="#Wedges"><span class="tocnumber">2.7</span> <span class="toctext">Wedges</span></a></li>
+<li class="toclevel-2 tocsection-10"><a href="#Penumbra"><span class="tocnumber">2.8</span> <span class="toctext">Penumbra</span></a></li>
+<li class="toclevel-2 tocsection-11"><a href="#Superficial_energies"><span class="tocnumber">2.9</span> <span class="toctext">Superficial energies</span></a></li>
+<li class="toclevel-2 tocsection-12"><a href="#Blocks"><span class="tocnumber">2.10</span> <span class="toctext">Blocks</span></a></li>
+<li class="toclevel-2 tocsection-13"><a href="#Scattered_dose"><span class="tocnumber">2.11</span> <span class="toctext">Scattered dose</span></a></li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-14"><a href="#Treatment_margins"><span class="tocnumber">3</span> <span class="toctext">Treatment margins</span></a></li>
+<li class="toclevel-1 tocsection-15"><a href="#Electron_Dosimetry"><span class="tocnumber">4</span> <span class="toctext">Electron Dosimetry</span></a></li>
+<li class="toclevel-1 tocsection-16"><a href="#Radiation_Quality"><span class="tocnumber">5</span> <span class="toctext">Radiation Quality</span></a></li>
+<li class="toclevel-1 tocsection-17"><a href="#Brachytherapy"><span class="tocnumber">6</span> <span class="toctext">Brachytherapy</span></a></li>
+<li class="toclevel-1 tocsection-18"><a href="#Shielding"><span class="tocnumber">7</span> <span class="toctext">Shielding</span></a></li>
+<li class="toclevel-1 tocsection-19"><a href="#Internal_Sources"><span class="tocnumber">8</span> <span class="toctext">Internal Sources</span></a></li>
+<li class="toclevel-1 tocsection-20"><a href="#Radiation_Protection"><span class="tocnumber">9</span> <span class="toctext">Radiation Protection</span></a></li>
+</ul>
+</div>
+
+<div class="mw-heading mw-heading2"><h2 id="Diagnostic_Radiology">Diagnostic Radiology</h2></div>
+<ul><li>Film
+<ul><li><math class="mwe-math-element mwe-math-element-inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow data-mjx-texclass="ORD"><mstyle displaystyle="true" scriptlevel="0"><mi>O</mi><mi>D</mi><mo stretchy="false">=</mo><mi>l</mi><mi>o</mi><mi>g</mi><mo stretchy="false">(</mo><mrow data-mjx-texclass="ORD"><mfrac><mrow data-mjx-texclass="ORD"><msub><mi>I</mi><mrow data-mjx-texclass="ORD"><mn>0</mn></mrow></msub></mrow><mrow data-mjx-texclass="ORD"><msub><mi>I</mi><mrow data-mjx-texclass="ORD"><mi>t</mi></mrow></msub></mrow></mfrac></mrow><mo stretchy="false">)</mo></mstyle></mrow></math>, where OD is optical density, <math class="mwe-math-element mwe-math-element-inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow data-mjx-texclass="ORD"><mstyle displaystyle="true" scriptlevel="0"><msub><mi>I</mi><mrow data-mjx-texclass="ORD"><mn>0</mn></mrow></msub></mstyle></mrow></math> is amount of incident light, and <math class="mwe-math-element mwe-math-element-inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow data-mjx-texclass="ORD"><mstyle displaystyle="true" scriptlevel="0"><msub><mi>I</mi><mrow data-mjx-texclass="ORD"><mi>t</mi></mrow></msub></mstyle></mrow></math> is amount of transmitted (measured) light</li>
+<li><math class="mwe-math-element mwe-math-element-inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow data-mjx-texclass="ORD"><mstyle displaystyle="true" scriptlevel="0"><msub><mi>I</mi><mrow data-mjx-texclass="ORD"><mi>t</mi></mrow></msub><mo stretchy="false">=</mo><msub><mi>I</mi><mrow data-mjx-texclass="ORD"><mn>0</mn></mrow></msub><mo stretchy="false">⋅</mo><mn>1</mn><msup><mn>0</mn><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mo stretchy="false">−</mo><mi>O</mi><mi>D</mi></mrow></mrow></msup></mstyle></mrow></math></li>
+<li>OD values are additive</li>
+<li>H and D curve (Hurter-Driffield) gives relationship between OD and absorbed dose. Sigmoid shape
+<ul><li>Flat region: OD independent of dose</li>
+<li>Toe region: OD increases rapidly</li>
+<li>Linear region: OD increases linearly with dose</li>
+<li>Saturation region: OD doesn't increase as function of dose</li></ul></li></ul></li></ul>
+<div class="mw-heading mw-heading2"><h2 id="Photon_Dosimetry">Photon Dosimetry</h2></div>
+<ul><li>Atomic coefficient dependence</li></ul>
+<p>Note: Probability of interation is not the same as mass attenuation coefficient
+Consult Page 36-39 of IAEA text (radiation oncology physics)
+Below are the Mass attenuation coefficient dependencies
+</p>
+<ul><li><ul><li>Coherent scattering ≈ Z</li>
+<li><a href="https://en.wikipedia.org/wiki/Photoelectric_effect" class="extiw" title="w:Photoelectric effect">Photoelectric absorption</a> ≈ Z<sup>3</sup>/E<sup>3</sup></li>
+<li><a href="https://en.wikipedia.org/wiki/Compton_scattering" class="extiw" title="w:Compton scattering">Compton scattering</a> ≈ independent of Z, ≈ 1/E, ≈ electrons/gram</li>
+<li><a href="https://en.wikipedia.org/wiki/Pair_production" class="extiw" title="w:Pair production">Pair production</a> ≈ Z</li>
+<li><a href="https://en.wikipedia.org/wiki/Triple_production" class="extiw" title="w:Triple production">Triple production</a> ≈ Z<sup>2</sup></li></ul></li>
+<li>Hounsfield units
+<ul><li>HU = 1000* (μ<sub>tissue</sub> - μ<sub>water</sub>) / μ<sub>water</sub></li></ul></li>
+<li>Heterogeneity corrections
+<ul><li>Lung: 10 cm of lung ≈ 3 cm of tissue = 3.3x</li>
+<li>Bone: 10 cm of bone ≈ 16 cm of tissue = 0.6x</li>
+<li>With higher energy, less correction necessary (since Compton effect is 1/E)</li>
+<li>With higher energy, slower build-up at lung/tumor interface, and thus possibly underdosing</li>
+<li>If no correction, higher dose at prescription point due to lower attenuation in lung</li></ul></li>
+<li>LET
+<ul><li>Specific ionization: number of ion pairs formed per unit path length; depends on velocity and particle charge</li>
+<li>Energy transferred to medium per unit path length (energy gain)</li>
+<li>LET is proportionate to (Q<sup>2</sup> * ρ) / (v<sup>2</sup> * Z)</li>
+<li>LET = Specific ionization * W</li></ul></li>
+<li>Stopping power
+<ul><li>Energy deposited by particle; depends on charge and density of medium
+<ul><li>Colisional: lost due to collisional processes (secondary electrons); predominates, especially at lower energies</li>
+<li>Radiative: lost due to radiative processes (photons, high energy secondary electrons)</li>
+<li>Restricted stopping power: energy lost by particle per unit length, locally absorbed</li></ul></li></ul></li>
+<li>Inverse square law: I<sub>2</sub>/I<sub>1</sub> = (r<sub>1</sub>/r<sub>2</sub>)<sup>2</sup></li>
+<li>Back scatter factor (SSD setup): BSF = Exposure at surface / Exposure in air
+<ul><li>Dose = Exposure (X) * f * BSF</li>
+<li>Only applies at low energies, dmax at surface</li></ul></li>
+<li>Peak scatter factor (SSD setup): PSF = Dose at dmax / Dose in air</li></ul>
+<div class="mw-heading mw-heading3"><h3 id="d_max">d_max</h3></div>
+<p><b>Photon d_max (cm)</b>
+</p>
+<ul><li>Co-60 0.5</li>
+<li>4MV 1.0</li>
+<li>6MV 1.5</li>
+<li>10MV 2.5</li>
+<li>15MV 3.0</li>
+<li>18MV 3.2</li>
+<li>20MV 3.5</li>
+<li>25MV 4.0</li></ul>
+<p>In most centers, we have 6MV, 10MV and 18MV so
+</p>
+<ul><li>6MV&#160;: 1.5cm</li>
+<li>10MV&#160;: 2.5cm</li>
+<li>18MV&#160;: 3.2cm</li></ul>
+<p><b>Photon attenuation</b>
+</p>
+<ul><li>Co-60 ~4.0% per 1 cm depth</li>
+<li>6MV ~3.5% per 1 cm depth</li>
+<li>20MV ~2.0% per 1 cm depth</li></ul>
+<div class="mw-heading mw-heading3"><h3 id="PDD">PDD</h3></div>
+<ul><li>Percent depth dose (SSD setup): PDD = Dose at depth / Dose at dmax</li></ul>
+<p><b>Two components: patient attenuation and inverse square dose fall-off</b>
+</p><p>Factors that affect PDD:
+</p>
+<ul><li>Energy ==&gt; Increases</li>
+<li>Field size ==&gt; Increases</li>
+<li>SSD ==&gt; Increases</li>
+<li>Depth ==&gt;Decreases</li></ul>
+<p>D<sub>2</sub> = D<sub>1</sub> * (PDD<sub>2</sub> / PDD<sub>1</sub>)
+</p><p>By energy at 100 cm SSD, 10x10 field, and depth of 10cm
+</p>
+<ul><li>Co-60 56%</li>
+<li>4MV 61%</li>
+<li>6MV 67%</li>
+<li>10MV 73%</li>
+<li>20MV 80%</li>
+<li>25MV 83%</li></ul>
+<div class="mw-heading mw-heading3"><h3 id="Equivalent_squares">Equivalent squares</h3></div>
+<ul><li>Square area that has the same PDD as the rectangular field</li>
+<li><math class="mwe-math-element mwe-math-element-inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow data-mjx-texclass="ORD"><mstyle displaystyle="true" scriptlevel="0"><mi>E</mi><mi>S</mi><mo stretchy="false">=</mo><mrow data-mjx-texclass="ORD"><mfrac><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mn>4</mn><mo stretchy="false">⋅</mo><mi>a</mi><mi>r</mi><mi>e</mi><mi>a</mi></mrow></mrow><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>p</mi><mi>e</mi><mi>r</mi><mi>i</mi><mi>m</mi><mi>e</mi><mi>t</mi><mi>e</mi><mi>r</mi></mrow></mrow></mfrac></mrow><mo stretchy="false">=</mo><mrow data-mjx-texclass="ORD"><mfrac><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mn>2</mn><mi>W</mi><mi>L</mi></mrow></mrow><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>W</mi><mo stretchy="false">+</mo><mi>L</mi></mrow></mrow></mfrac></mrow></mstyle></mrow></math> --- This is only true for W = L since <math class="mwe-math-element mwe-math-element-inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow data-mjx-texclass="ORD"><mstyle displaystyle="true" scriptlevel="0"><mrow data-mjx-texclass="ORD"><mfrac><mrow data-mjx-texclass="ORD"><mi>A</mi></mrow><mrow data-mjx-texclass="ORD"><mi>P</mi></mrow></mfrac></mrow><mo stretchy="false">=</mo><mrow data-mjx-texclass="ORD"><mfrac><mrow data-mjx-texclass="ORD"><mi>w</mi></mrow><mrow data-mjx-texclass="ORD"><mn>4</mn></mrow></mfrac></mrow></mstyle></mrow></math></li></ul>
+<p><br />
+</p>
+<ul><li>Otherwise:</li></ul>
+<p><br />
+</p>
+<ul><li><math class="mwe-math-element mwe-math-element-inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow data-mjx-texclass="ORD"><mstyle displaystyle="true" scriptlevel="0"><mi>E</mi><mi>S</mi><mo stretchy="false">=</mo><mrow data-mjx-texclass="ORD"><mfrac><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>a</mi><mi>r</mi><mi>e</mi><mi>a</mi></mrow></mrow><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>p</mi><mi>e</mi><mi>r</mi><mi>i</mi><mi>m</mi><mi>e</mi><mi>t</mi><mi>e</mi><mi>r</mi></mrow></mrow></mfrac></mrow><mo stretchy="false">=</mo><mrow data-mjx-texclass="ORD"><mfrac><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>W</mi><mi>L</mi></mrow></mrow><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mn>2</mn><mo stretchy="false">(</mo><mi>W</mi><mo stretchy="false">+</mo><mi>L</mi><mo stretchy="false">)</mo></mrow></mrow></mfrac></mrow></mstyle></mrow></math>.
+<ul><li>See, The Physics of Radiation Therapy by Khan, Chapter 9, p. 185.</li></ul></li></ul>
+<p><br />
+</p>
+<ul><li>Equivalent Square for circular field <math class="mwe-math-element mwe-math-element-inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow data-mjx-texclass="ORD"><mstyle displaystyle="true" scriptlevel="0"><mo stretchy="false">=</mo><mn>0.89</mn><mo stretchy="false">×</mo><mi>D</mi></mstyle></mrow></math> (D=diameter)
+<ul><li>See reference <a rel="nofollow" class="external autonumber" href="http://www-naweb.iaea.org/nahu/dmrp/pdf_files/Chapter6.pdf">[1]</a>.</li>
+<li>A square with side a will be equivalent to a circle with radius r when they have the same area, <math class="mwe-math-element mwe-math-element-inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow data-mjx-texclass="ORD"><mstyle displaystyle="true" scriptlevel="0"><msup><mi>a</mi><mrow data-mjx-texclass="ORD"><mn>2</mn></mrow></msup><mo stretchy="false">=</mo><mi>π</mi><mo stretchy="false">×</mo><msup><mi>r</mi><mrow data-mjx-texclass="ORD"><mn>2</mn></mrow></msup></mstyle></mrow></math>, so <math class="mwe-math-element mwe-math-element-inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow data-mjx-texclass="ORD"><mstyle displaystyle="true" scriptlevel="0"><mi>a</mi><mo stretchy="false">=</mo><mi>r</mi><mrow data-mjx-texclass="ORD"><msqrt><mi>π</mi></msqrt></mrow></mstyle></mrow></math>, or <math class="mwe-math-element mwe-math-element-inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow data-mjx-texclass="ORD"><mstyle displaystyle="true" scriptlevel="0"><mi>a</mi><mo stretchy="false">=</mo><mn>0.89</mn><mo stretchy="false">×</mo><mi>D</mi></mstyle></mrow></math></li></ul></li>
+<li>Elliptical fields:
+<ul><li>Equivalent diameter of elliptical fields:</li>
+<li><math class="mwe-math-element mwe-math-element-inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow data-mjx-texclass="ORD"><mstyle displaystyle="true" scriptlevel="0"><mi>D</mi><mo stretchy="false">=</mo><mrow data-mjx-texclass="ORD"><mfrac><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mn>2</mn><mi>a</mi><mi>b</mi></mrow></mrow><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mo stretchy="false">(</mo><mi>a</mi><mo stretchy="false">+</mo><mi>b</mi><mo stretchy="false">)</mo></mrow></mrow></mfrac></mrow></mstyle></mrow></math> -- see <a rel="nofollow" class="external text" href="https://www.ncbi.nlm.nih.gov/pubmed/15507419">PMID 15507419</a></li></ul></li></ul>
+<div class="mw-heading mw-heading3"><h3 id="Skin_dose">Skin dose</h3></div>
+<p>Factors that affect Skin dose:
+</p>
+<ul><li>Energy ==&gt; Decreases</li>
+<li>SSD ==&gt; Decreases</li>
+<li>Field size ==&gt; Increases</li>
+<li>Bolus ==&gt; Increases</li>
+<li>Oblique incidence ==&gt;Increases</li></ul>
+<div class="mw-heading mw-heading3"><h3 id="Dose_Ratios">Dose Ratios</h3></div>
+<ul><li>Mayneord F-factor: <math class="mwe-math-element mwe-math-element-inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow data-mjx-texclass="ORD"><mstyle displaystyle="true" scriptlevel="0"><mi>f</mi><mo stretchy="false">=</mo><msup><mrow data-mjx-texclass="INNER"><mo data-mjx-texclass="OPEN">(</mo><mrow data-mjx-texclass="ORD"><mfrac><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>S</mi><mi>S</mi><msub><mi>D</mi><mrow data-mjx-texclass="ORD"><mn>2</mn></mrow></msub><mo stretchy="false">+</mo><msub><mi>d</mi><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>m</mi><mi>a</mi><mi>x</mi></mrow></mrow></msub></mrow></mrow><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>S</mi><mi>S</mi><msub><mi>D</mi><mrow data-mjx-texclass="ORD"><mn>1</mn></mrow></msub><mo stretchy="false">+</mo><msub><mi>d</mi><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>m</mi><mi>a</mi><mi>x</mi></mrow></mrow></msub></mrow></mrow></mfrac></mrow><mo data-mjx-texclass="CLOSE">)</mo></mrow><mrow data-mjx-texclass="ORD"><mn>2</mn></mrow></msup><msup><mrow data-mjx-texclass="INNER"><mo data-mjx-texclass="OPEN">(</mo><mrow data-mjx-texclass="ORD"><mfrac><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>S</mi><mi>S</mi><msub><mi>D</mi><mrow data-mjx-texclass="ORD"><mn>1</mn></mrow></msub><mo stretchy="false">+</mo><mi>d</mi></mrow></mrow><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>S</mi><mi>S</mi><msub><mi>D</mi><mrow data-mjx-texclass="ORD"><mn>2</mn></mrow></msub><mo stretchy="false">+</mo><mi>d</mi></mrow></mrow></mfrac></mrow><mo data-mjx-texclass="CLOSE">)</mo></mrow><mrow data-mjx-texclass="ORD"><mn>2</mn></mrow></msup></mstyle></mrow></math></li>
+<li><math class="mwe-math-element mwe-math-element-inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow data-mjx-texclass="ORD"><mstyle displaystyle="true" scriptlevel="0"><mi>P</mi><mi>D</mi><msub><mi>D</mi><mrow data-mjx-texclass="ORD"><mn>2</mn></mrow></msub><mo stretchy="false">=</mo><mi>P</mi><mi>D</mi><msub><mi>D</mi><mrow data-mjx-texclass="ORD"><mn>1</mn></mrow></msub><mo stretchy="false">⋅</mo><mi>f</mi></mstyle></mrow></math></li></ul>
+<p>Tissue air ratio (SAD setup): <b>TAR</b> = Dose at depth / Dose in air
+</p><p>Tissue phantom ratio (SAD setup): <b>TPR</b> = Dose at depth / Dose at reference depth
+</p><p>Tissue maximum ratio (SAD setup): <b>TMR</b> = Dose at depth / Dose at dmax
+</p>
+<ul><li><math class="mwe-math-element mwe-math-element-inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow data-mjx-texclass="ORD"><mstyle displaystyle="true" scriptlevel="0"><msub><mi>D</mi><mrow data-mjx-texclass="ORD"><mn>2</mn></mrow></msub><mo stretchy="false">=</mo><msub><mi>D</mi><mrow data-mjx-texclass="ORD"><mn>1</mn></mrow></msub><mo stretchy="false">⋅</mo><mrow data-mjx-texclass="ORD"><mfrac><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>T</mi><mi>M</mi><msub><mi>R</mi><mrow data-mjx-texclass="ORD"><mn>2</mn></mrow></msub></mrow></mrow><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>T</mi><mi>M</mi><msub><mi>R</mi><mrow data-mjx-texclass="ORD"><mn>1</mn></mrow></msub></mrow></mrow></mfrac></mrow><mo stretchy="false">⋅</mo><msup><mrow data-mjx-texclass="INNER"><mo data-mjx-texclass="OPEN">(</mo><mrow data-mjx-texclass="ORD"><mfrac><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>S</mi><mi>A</mi><mi>D</mi></mrow></mrow><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>S</mi><mi>S</mi><mi>D</mi><mo stretchy="false">+</mo><msub><mi>d</mi><mrow data-mjx-texclass="ORD"><mn>2</mn></mrow></msub></mrow></mrow></mfrac></mrow><mo data-mjx-texclass="CLOSE">)</mo></mrow><mrow data-mjx-texclass="ORD"><mn>2</mn></mrow></msup></mstyle></mrow></math> via inverse square correction</li></ul>
+<div class="mw-heading mw-heading3"><h3 id="MU_Calculation">MU Calculation</h3></div>
+<p>Treatment time or monitor units: <math class="mwe-math-element mwe-math-element-inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow data-mjx-texclass="ORD"><mstyle displaystyle="true" scriptlevel="0"><mi>M</mi><mi>U</mi><mo stretchy="false">=</mo><mrow data-mjx-texclass="ORD"><mfrac><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mtext>dose at prescription point</mtext></mrow></mrow><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>O</mi><mi>F</mi><mo stretchy="false">⋅</mo><mi>P</mi><mi>D</mi><mi>D</mi><mo stretchy="false">⋅</mo><mi>F</mi><mi>S</mi><mi>C</mi><mo stretchy="false">⋅</mo><mi>W</mi><mi>F</mi><mo stretchy="false">⋅</mo><mi>T</mi><mi>F</mi><mo stretchy="false">⋅</mo><mi>I</mi><mi>S</mi><mi>F</mi></mrow></mrow></mfrac></mrow></mstyle></mrow></math>
+</p>
+<dl><dd>where OF is the output factor, WF is the wedge factor, TF is the tray factor, and ISF is the inverse square factor.</dd></dl>
+<div class="mw-heading mw-heading3"><h3 id="Wedges">Wedges</h3></div>
+<ul><li>Wedge angle: angle by which the isodose curve is turned by the wedge, typically at 10 cm</li>
+<li>Hinge angle: angle between the central axes of two incident beams</li>
+<li><math class="mwe-math-element mwe-math-element-inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow data-mjx-texclass="ORD"><mstyle displaystyle="true" scriptlevel="0"><mi>W</mi><mi>A</mi><mo stretchy="false">=</mo><mn>90</mn><mo stretchy="false">−</mo><mi>H</mi><mi>A</mi><mo lspace="0" rspace="0">/</mo><mn>2</mn></mstyle></mrow></math></li>
+<li>Dose for arbitrary wedge field θ using flying wedge or dynamic wedge = W<sub>0</sub>*dose<sub>0</sub> + W<sub>60</sub>*dose<sub>60</sub>, where W<sub>0</sub> = 1-W<sub>60</sub>, and W<sub>60</sub> = tan θ/tan 60</li></ul>
+<div class="mw-heading mw-heading3"><h3 id="Penumbra">Penumbra</h3></div>
+<ul><li>P = s * (SSD + d - SDD) / SDD, where s is source width and SDD is source-diaphragm/collimator distance</li></ul>
+<div class="mw-heading mw-heading3"><h3 id="Superficial_energies">Superficial energies</h3></div>
+<ul><li>HVL (in Al or Cu) specifies penetrability of low-energy photon beam. HVL is determined by the combination of kVp and filtration (different combinations can give same HVL)</li>
+<li>Typically short SSD is used</li>
+<li>Compared with electrons, superficial photons have sharper penumbra, deliver higher skin dose, but also higher dose to underlying tissues</li></ul>
+<div class="mw-heading mw-heading3"><h3 id="Blocks">Blocks</h3></div>
+<ul><li>Dose under 1.5 cm width block (5 HVL), in 15 x 15 cm field, 6 MV, 5 cm depth is ~15% of open field dose. Transmitted dose is ~3% (shielded by 5 HVL), scattered dose from open field contributes the rest</li></ul>
+<div class="mw-heading mw-heading3"><h3 id="Scattered_dose">Scattered dose</h3></div>
+<ul><li>Patient with pacemaker, if dose to pacemaker to be &lt;5%, need to be at least 2cm from 6 MV beam edge</li>
+<li>Patient with breast tangents, ovaries 20 cm from field: dose to ovaries ~0.5%</li>
+<li>Dose at 1 m laterally from treatment beam: ~0.1%</li></ul>
+<div class="mw-heading mw-heading2"><h2 id="Treatment_margins">Treatment margins</h2></div>
+<ul><li>PTV margin
+<ul><li>PTV margin = 2.5 (quadratic sum of standard deviation of all preparation (systematic) errors) + 0.7 * (quadratic sum of standard deviation of all execution (random) errors) <a rel="nofollow" class="external text" href="https://www.ncbi.nlm.nih.gov/pubmed/10863086">PMID 10863086</a> (<b>2000:</b> van Herk M, Int J Radiat Oncol Biol Phys. 2000 Jul 1;47(4):1121-35.)</li>
+<li>PTV margin = 2.5 sigma + 0.7 delta (cover CTV for 90% of patients with 95% isodose)</li></ul></li></ul>
+<div class="mw-heading mw-heading2"><h2 id="Electron_Dosimetry">Electron Dosimetry</h2></div>
+<ul><li>Probability of bremsstrahlung interaction: Z<sup>2</sup></li>
+<li>X-ray emission spectrum proportionate to kVp<sup>2</sup> * mAs / d<sup>2</sup>, also depends on amount of filtration</li>
+<li>Lead block thickness to attenuate 95%: t<sub>Pb</sub> (mm) = Electron energy / 2
+<ul><li>Cerrobend block thickness t<sub>Cerr</sub> = 1.2 * t<sub>Pb</sub></li></ul></li>
+<li>Range
+<ul><li>Practical range in water: R<sub>p</sub> (cm) = Electron energy / 2</li>
+<li>R50: depth at which dose is 50% of maximum</li></ul></li>
+<li>Depth of calibration
+<ul><li>I50: Find depth of 50% ionization in water</li>
+<li>R50: Calculate R50 = 1.029 * I50 - 0.06 if &lt;10 cm depth, R50=1.059 * I50 - 0.37 if &gt;10 cm depth</li>
+<li>d<sub>ref</sub> = 0.6 * R50 - 0.1</li>
+<li>Energy is specified by the R50 parameter</li></ul></li>
+<li>Typically treated as SSD setup
+<ul><li>No physical source in accelerator head; clinical beams appears to emerge from a "virtual source". Can be found by backprojecting beam profiles at different depths</li>
+<li>Virtual SSD shorter than actual (photon) SSD</li>
+<li>Inverse square corrections can be done on virtual SSD for large fields; for small fields effective SSD should be determined</li>
+<li>Output Dose rate = Applicator Dose rate * Back scatter factor(cutout)/Back scatter factor(Applicator)/ (SSD/SSD+SO)^2  (SSD= Source to surface distance &amp; SO= Stand Off)</li></ul></li></ul>
+<div class="mw-heading mw-heading2"><h2 id="Radiation_Quality">Radiation Quality</h2></div>
+<ul><li>Half Value Layer: HVL = ln 2 / μ</li>
+<li>Tenth Value Layer: 1 TVL = 3.32 HVL</li>
+<li>Attenuation: N = N<sub>0</sub> * e<sup>-μx</sup>, where N is number of photons remaining, μ is linear attenuation coefficient, x is thickness of block</li>
+<li>Attenuation: N = N<sub>0</sub> * (1/2)<sup>n</sup>, where n is number of HVLs</li></ul>
+<div class="mw-heading mw-heading2"><h2 id="Brachytherapy">Brachytherapy</h2></div>
+<ul><li>1 Ci = 37 x 10<sup>9</sup> Bq</li>
+<li>Activity: A = A<sub>0</sub> * e<sup>-λt</sup></li>
+<li>Activity: A = A<sub>0</sub> * (1/2)<sup>n</sup>, where n is number of half-lives elapsed</li>
+<li>Specific activity: SA = A / m = λ * (N<sub>a</sub> / A<sub>W</sub>)</li>
+<li>Half-life: t<sub>1/2</sub> = ln 2 / λ</li>
+<li>Mean (average) life: t<sub>avg</sub> = 1 / λ = 1.44 * t<sub>1/2</sub></li>
+<li>Permanent implant: Dose<sub>total</sub> = Dose rate<sub>0</sub> * t<sub>avg</sub></li>
+<li>Temporary implant: Dose<sub>total</sub> = Dose rate<sub>0</sub> * t<sub>avg</sub> * (1 - exp(-t/t<sub>avg</sub>) = Dose rate<sub>0</sub> * t<sub>avg</sub> * (1 - exp(-λt))</li>
+<li>Exposure rate: X = Γ * Α / d<sup>2</sup>
+<ul><li>Where Γ is gamma constant, A is activity, and d is distance from source</li></ul></li>
+<li>Dose rate: D = S<sub>k</sub> * Λ * G * F * g
+<ul><li>Where S<sub>k</sub> is air-kerma strength, Λ is dose-rate constant, G is geometry factor (see below), F is anisotropy factor, and g is radial dose function</li></ul></li>
+<li>Geometry factor G(r,θ)
+<ul><li>Point source: 1/r<sup>2</sup></li>
+<li>Line source: (θ<sub>2</sub> - θ<sub>1</sub>)/Ly, where L is length of line, y is distance</li></ul></li>
+<li>ICRU dose rate:
+<ul><li>Low 0.4 - 2.0 Gy/h</li>
+<li>Medium 2.0 - 12.0 Gy/h</li>
+<li>High &gt;12.0 Gy/h</li></ul></li>
+<li>Brachytherapy systems
+<ul><li>Paterson-Parker (Manchester): non-uniform needles (1/3, 1/2, 2/3 center vs periphery depending on plane size), uniform dose</li>
+<li>Quimby: uniform needles, non-uniform dose (higher in center)</li></ul></li></ul>
+<div class="mw-heading mw-heading2"><h2 id="Shielding">Shielding</h2></div>
+<ul><li>Workload (W): Beam-on time (in Gy at 1 m from source)</li>
+<li>Use factor (U): Fraction of time beam aimed at particular target (dimensionless)</li>
+<li>Occupancy factor (T): Fraction of time area is occupied by an individual (dimensionless)</li>
+<li>Distance (d): from isocenter to area of interest (m)</li>
+<li>Barrier transmission factor (B): amount of radiation passing through barrier</li>
+<li>Permissible dose (P): maximum dose for an area of interest (Gy)</li>
+<li>Shielding equations
+<ul><li>Primary barrier dose equation: <math class="mwe-math-element mwe-math-element-inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow data-mjx-texclass="ORD"><mstyle displaystyle="true" scriptlevel="0"><mi>D</mi><mo stretchy="false">=</mo><mi>B</mi><mo stretchy="false">⋅</mo><mrow data-mjx-texclass="ORD"><mfrac><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>W</mi><mi>U</mi><mi>T</mi></mrow></mrow><mrow data-mjx-texclass="ORD"><msup><mi>d</mi><mrow data-mjx-texclass="ORD"><mn>2</mn></mrow></msup></mrow></mfrac></mrow></mstyle></mrow></math></li>
+<li>Primary barrier shielding equation: <math class="mwe-math-element mwe-math-element-inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow data-mjx-texclass="ORD"><mstyle displaystyle="true" scriptlevel="0"><mi>B</mi><mo stretchy="false">=</mo><mrow data-mjx-texclass="ORD"><mfrac><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>P</mi><msup><mi>d</mi><mrow data-mjx-texclass="ORD"><mn>2</mn></mrow></msup></mrow></mrow><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>W</mi><mi>U</mi><mi>T</mi></mrow></mrow></mfrac></mrow></mstyle></mrow></math></li>
+<li>Secondary barrier scattering equation: <math class="mwe-math-element mwe-math-element-inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow data-mjx-texclass="ORD"><mstyle displaystyle="true" scriptlevel="0"><mi>B</mi><mo stretchy="false">=</mo><mrow data-mjx-texclass="ORD"><mfrac><mrow data-mjx-texclass="ORD"><mi>P</mi></mrow><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>α</mi><mi>W</mi><mi>T</mi></mrow></mrow></mfrac></mrow><msubsup><mi>d</mi><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>i</mi><mi>s</mi><mi>o</mi></mrow></mrow><mrow data-mjx-texclass="ORD"><mn>2</mn></mrow></msubsup><msubsup><mi>d</mi><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>w</mi><mi>a</mi><mi>l</mi><mi>l</mi></mrow></mrow><mrow data-mjx-texclass="ORD"><mn>2</mn></mrow></msubsup><mrow data-mjx-texclass="ORD"><mfrac><mrow data-mjx-texclass="ORD"><mn>400</mn></mrow><mrow data-mjx-texclass="ORD"><mi>F</mi></mrow></mfrac></mrow></mstyle></mrow></math></li></ul></li></ul>
+<dl><dd><dl><dd><dl><dd>where α is the scattered fraction, d<sub>iso</sub> is the distance from the source to the isocenter, d<sub>wall</sub> is the distance from the isocenter to the wall, and F is the maximum field area in cm<sup>2</sup>.</dd></dl></dd></dl>
+<ul><li>Secondary barrier leakage equation: <math class="mwe-math-element mwe-math-element-inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow data-mjx-texclass="ORD"><mstyle displaystyle="true" scriptlevel="0"><mi>B</mi><mo stretchy="false">=</mo><mrow data-mjx-texclass="ORD"><mfrac><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mn>1000</mn><mi>P</mi><msubsup><mi>d</mi><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>h</mi><mi>e</mi><mi>a</mi><mi>d</mi></mrow></mrow><mrow data-mjx-texclass="ORD"><mn>2</mn></mrow></msubsup></mrow></mrow><mrow data-mjx-texclass="ORD"><mrow data-mjx-texclass="ORD"><mi>W</mi><mi>T</mi></mrow></mrow></mfrac></mrow></mstyle></mrow></math></li></ul>
+<dl><dd><dl><dd>where d<sub>head</sub> is the minimum distance from the linac head to the wall.</dd></dl></dd></dl></dd></dl>
+<div class="mw-heading mw-heading2"><h2 id="Internal_Sources">Internal Sources</h2></div>
+<ul><li>Effective half-life: Accounts for physical half-life and for biologic half-life, always less than either</li>
+<li>t<sub>eff,uptake</sub> = (t<sub>biol, uptake</sub> * t<sub>phys</sub>) / (t<sub>biol, uptake</sub> + t<sub>phys</sub>)</li>
+<li>t<sub>eff,elim</sub> = (t<sub>biol, elim</sub> * t<sub>phys</sub>) / (t<sub>biol, elim</sub> + t<sub>phys</sub>)</li></ul>
+<p><br />
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Radiation_Protection">Radiation Protection</h2></div>
+<ul><li>Dose equivalent (H): Absorbed dose (D) * W<sub>R</sub> * N
+<ul><li>W<sub>R</sub>, previously known as Q, is the quality factor</li>
+<li>N is geometry factor</li>
+<li>Unit in Sievert (Sv)</li></ul></li>
+<li>Effective dose equivalent (H<sub>T</sub>): Sum of H for a given tissue across different radiation types (e.g. for nuclear explosion)
+<ul><li>Formerly known as "equivalent" dose</li></ul></li>
+<li>Effective dose (E): Sum of H<sub>T</sub> for whole body across different tissues
+<ul><li>Gonads have W<sub>T</sub> = 0.12 (lower than lung/breasts/stomach/bone marrow/colon)</li></ul></li></ul>
+<!-- 
+NewPP limit report
+Parsed by mw‐web.eqiad.migration‐d95c76ddc‐tq7xz
+Cached time: 20261211203354
+Cache expiry: 2592000
+Reduced expiry: false
+Complications: [show‐toc]
+CPU time usage: 0.034 seconds
+Real time usage: 0.043 seconds
+Preprocessor visited node count: 290/1000000
+Revision size: 12031/2097152 bytes
+Post‐expand include size: 1048/2097152 bytes
+Template argument size: 442/2097152 bytes
+Highest expansion depth: 12/100
+Expensive parser function count: 0/500
+Unstrip recursion depth: 0/20
+Unstrip post‐expand size: 13152/5000000 bytes
+Lua time usage: 0.007/10.000 seconds
+Lua memory usage: 935818/52428800 bytes
+Number of Wikibase entities loaded: 0/500
+-->
+<!--
+Transclusion expansion time report (%,ms,calls,template)
+100.00%   24.411      1 -total
+ 83.20%   20.309      1 Radiation_Oncology:TOC
+ 70.04%   17.098      1 Template:BookCat
+ 18.20%    4.444      1 Template:Evalx
+  6.19%    1.511      1 Template:BOOKCATEGORY
+  3.78%    0.923      1 Template:Text_default_color
+  3.50%    0.856      2 Template:PMID
+  3.45%    0.843      1 Template:NAIVEBOOKNAME
+-->
+
+<!-- Render ID 2e91b4d2-f5a2-11f1-b663-23af3b2ee73d -->
+
+<!-- Saved in parser cache with key enwikibooks:pcache:191862:|#|:idhash:canonical and timestamp 20261211203354 and revision id 4675678. Rendering was triggered because: page_view
+ -->
+</div>

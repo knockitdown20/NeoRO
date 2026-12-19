@@ -1,0 +1,52 @@
+{{:Radiation Oncology:TOC}}
+
+
+*'''ASTRO; 2007''' {{PMID|17674973}} -- "ASTRO's 2007 Core Physics Curriculum for Radiation Oncology Residents." (Klein EE, Int J Radiat Oncol Biol Phys. 2007 Aug 1;68(5):1276-88.)
+
+
+{| class="wikitable"
+|-
+! Subject !! Hours !! References
+|-
+| Atomic and nuclear structure || align="center" | 2 || Khan Ch 1, Cherry Ch 2
+|-
+| Production of X-rays, photons, electrons || align="center" | 2 || Khan Ch 3, Hendee Ch 2
+|-
+| [[Radiation_Oncology/Physics/Treatment_Machines|Treatment machines and generators, simulators]] || align="center" | 3 || Chan Ch 4&7, Metcalfe Ch 1, Van Dyk Ch 4-7
+|-
+| [[Radiation_Oncology/Physics/Radiation_Interactions|Radiation interactions]] || align="center" | 3 || Khan Ch 5, Metcalfe Ch 2, Cherry Ch 6, Hendee Ch 3
+|-
+| [[Radiation_Oncology/Physics/Dosimetry|Radiation beam quality and dose]] || align="center" | 3 || Khan Ch 7, Hendee Ch 4
+|-
+| Radiation measurement and calibration || align="center" | 3 || Khan Ch 8, Hendee Ch 5&6
+|-
+| Photons and X-rays || align="center" | 7 || Khan Ch 11-13, Metcalfe Ch 6
+|-
+| Electrons || align="center" | 2 || Khan Ch 14, AAPM TG-25/70
+|-
+| External beam QA || align="center" | 2 || Khan Ch 17, AAPM TG-40
+|-
+| Informatics || align="center" | 1 || 
+|-
+| Radiation protection, shielding || align="center" | 2 || Khan Ch 16, NCRP 151, Thomadsen Ch 10, McGinley
+|-
+| Imaging || align="center" | 4 || Van Dyk Ch 2, Curry Ch 10-16, 19, 20, 22-24, Sprawls
+|-
+| 3D-CRT, ICRU, beam-related biology || align="center" | 3 || Khan&Potish Ch 4, 10, 18-28, ICRU-62
+|-
+| Patient setup and treatment || align="center" | 2 || Van Dyk Ch 7, Bentel
+|-
+| IMRT || align="center" | 3 || Khan Ch 20, Palta&Mackie, Roeske&Mundt
+|-
+| Special procedures (SRS, TBI, etc) || align="center" | 3 || Khan Ch 21, 18, Metcalfe Ch 5
+|-
+| Brachytherapy || align="center" | 6 || Khan Ch 22-24, Thomadsen Ch 28-33, 41-49
+|-
+| Radiopharmaceuticals || align="center" | 2 || Khan Ch 15, Cherry Ch 5, Thomadsen Ch 11
+|-
+| Hyperthermia || align="center" | 1 || Hall Ch 28
+|-
+| Particle therapy || align="center" | 1 || Van Dyk Ch 20-21
+|-
+| Total || align="center" | 55
+|}

@@ -1,0 +1,38 @@
+{{Radiation Oncology:TOC}}
+
+*[http://www.rtog.org/ RTOG Website]  
+*Wikibooks list of [[Radiation_Oncology/RTOG_Trials|RTOG trials]]
+
+{|border=1 width=95%
+|+'''SCLC: RTOG OPEN TRIALS''' 
+|''Number''||''Title''
+|-
+| [http://www.rtog.org/members/protocols/0937/0937.pdf 09-37] || Randomized Phase II Study Comparing Prophylactic Cranial Irradiation Alone to Prophylactic Cranial Irradiation And Consolidative Extra-Cranial Irradiation for Extensive Disease Small Cell Lung Cancer
+|-
+| [http://www.cancer.gov/clinicaltrials/CALGB-30610 05-38] || ''(CALGB 30610)'' Phase III Randomized Study of Three Different Thoracic Radiotherapy Regimens in Patients With Limited-Stage Small Cell Lung Cancer Receiving Cisplatin and Etoposide
+|}
+
+
+
+{|border=1 width=95%
+|+'''SCLC: RTOG CLOSED TRIALS'''
+|''Number''||''Title'' || ''Publication''
+|-
+| [http://www.rtog.org/members/protocols/0623/0623.pdf 06-23] || A Phase II Trial Of Combined Modality Therapy With Growth Factor Support For Patients With Limited Stage Small Cell Lung Cancer || &nbsp;
+|-
+| [http://www.rtog.org/members/protocols/0241/0241.pdf 02-41] || Phase I Study Of Irinotecan And Cisplatin In Combination With Twice Daily Thoracic Radiotherapy (45 Gy) Or Once Daily Thoracic Radiotherapy (70 Gy) For Patients With Limited Stage Small Cell Lung Cancer || &nbsp;
+|-
+| [http://www.rtog.org/members/protocols/0239/0239.pdf 02-39] || A Phase II Study Of Accelerated High Dose Of Thoracic Irradiation With Concurrent Chemotherapy For Patients With Limited Small Cell Lung Cancer || &nbsp;
+|-
+| [http://www.rtog.org/members/protocols/0212/0212.pdf 02-12] || A Phase II/III Randomized Trial Of Two Doses And two High Dose Schedules For Delivering Prophylactic Cranial Irradiation For Patients With Limited Disease Small Cell Lung Cancer || {{PMID|19386548}}
+|-
+| [http://www.rtog.org/members/protocols/97-12/97-12.pdf 97-12] || A Phase I Dose Escalation Study of Thoracic Irradiation With Concurrent Chemotherapy For Patients With Limited Small Cell Lung Cancer || {{PMID|15890573}}
+|-
+| [http://www.rtog.org/members/protocols/96-09/96-09.pdf 96-09] || Phase II Study of Phase II Study of Paclitaxel, Etoposide, and Cisplatin Chemotherapy Combined with Twice Daily Thoracic Radiotherapy For Patients With Limited Stage Small Cell Lung Cancer || {{PMID|15939930}}
+|-
+| [http://www.rtog.org/members/protocols/95-11/9511.pdf 95-11] || Sclerosis of Pleural Effusions By Talc Thoracoscopy Versus Talc Slurry: A Phase III Study || {{PMID|15764775}}
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=75573&version=HealthProfessional&protocolsearchid=7804901 88-15] || A Phase III Study of Cisplatin Plus Etoposide Combined with Standard Fractionation Thoracic Radiotherapy Versus Cisplatin Plus Etoposide Combined With Multiple Daily Fractionated Thoracic Radiotherapy For Limited Stage Small Cell Lung Cancer || {{PMID|9920950}}
+|-
+| [http://www.cancer.gov/search/ViewClinicalTrials.aspx?cdrid=71408&version=HealthProfessional&protocolsearchid=7629121 82-06] || Phase III Comparison of Local Field Irradiation with and without Single-Dose Hemibody Irradiation for Control of Symptomatic Bony Metastases || {{PMID|1374061}} 
+|}

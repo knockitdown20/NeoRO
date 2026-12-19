@@ -1,0 +1,4 @@
+*Sven de Mey et al. Radioresistance of Human Cancers: Clinical Implications of Genetic Expression Signatures. Front Oncol. 2021; 11: 761901. ([[PMID: 34778082]])
+*Fabio Busato et al. Biological Mechanisms to Reduce Radioresistance and Increase the Efficacy of Radiotherapy: State of the Art. Int J Mol Sci. 2022 Sep; 23(18): 10211. ([[PMID: 36142122]])
+
+{{BookCat}}

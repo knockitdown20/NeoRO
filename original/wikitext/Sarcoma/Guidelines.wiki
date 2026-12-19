@@ -1,0 +1,9 @@
+{{Radiation_Oncology/TOC}}
+
+
+<big>'''Sarcoma Official Guidelines'''</big>
+
+
+'''''Brachytherapy'''''
+*'''ABS:''' Brachytherapy of soft tissues sarcomas
+**'''2001''' {{PMID|11240245}} — "The American Brachytherapy Society recommendations for brachytherapy of soft tissue sarcomas." (Nag S et al. Int J Radiat Oncol Biol Phys. 2001 Mar 15;49(4):1033-43.)

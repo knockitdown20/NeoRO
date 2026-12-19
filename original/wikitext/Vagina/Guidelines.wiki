@@ -1,0 +1,7 @@
+<big>'''Vaginal Cancer Guidelines'''</big>
+
+*'''ABS:''' American Brachytherapy Society
+**'''2012: Interstitial''' {{PMID|22265440}} -- "American Brachytherapy Society consensus guidelines for interstitial brachytherapy for vaginal cancer."
+***Note: includes use of interstitial brachytherapy for primary vaginal cancer or recurrent cervical, endometrial, or vulvar carcinomas involving the vagina.
+
+{{BookCat}}

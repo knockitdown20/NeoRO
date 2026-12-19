@@ -1,0 +1,12 @@
+{{{{BOOKTEMPLATE}}/TOC}}
+
+
+<big>'''Vaginal Cancer'''</big>
+
+
+*[[Radiation_Oncology/Vagina/Staging|Staging]]
+*[[Radiation Oncology/Vagina/Guidelines|Official Guidelines]]
+*[[Radiation_Oncology/Vagina/Overview|Overview]]
+*[[Radiation_Oncology/Vagina/Treatment|Treatment]]
+
+{{BookCat}}
