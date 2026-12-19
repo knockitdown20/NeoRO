@@ -3,42 +3,12 @@
   "first": "Haas",
   "year": "2021",
   "title": "Stereotactic body radiation therapy for ultra-large (> 100 cc) prostate glands: oncologic, toxicity and patient-reported outcomes",
-  "term": "Haas JA[1au] AND ultra-large[tiab]"
+  "term": "Haas JA[au] AND stereotactic[tiab] AND 100 cc[tiab]"
  },
  "SB68": {
   "first": "Efstathiou",
   "year": "2024",
   "title": "Prostate advanced radiation technologies investigating quality of life (PARTIQoL): phase III randomized clinical trial of proton therapy vs. IMRT for localized prostate cancer",
-  "term": "Efstathiou JA[1au] AND PARTIQoL[tiab]"
- },
- "SB84": {
-  "first": "Colvill",
-  "year": "2026",
-  "title": "A dosimetric comparison of real-time adaptive and non-adaptive radiotherapy: a multi-institutional study encompassing robotic, gimbaled, multileaf collimator and couch tracking. 10 C. Draulans et al",
-  "term": "Colvill E[1au] AND real-time adaptive[tiab]"
- },
- "SB86": {
-  "first": "Shimomura",
-  "year": "2024",
-  "title": "Monitoring intrafraction motion of the prostate during radiation therapy: suggested practice points from a focused review",
-  "term": "Shimomura A[1au] AND intrafraction[tiab]"
- },
- "SB94": {
-  "first": "Osman",
-  "year": "2026",
-  "title": "Identifying high-risk components in online adaptive RT through a multi-centre FMEA to inform clinical trial QA needs",
-  "term": "Osman SO[1au] AND adaptive[tiab]"
- },
- "SB97": {
-  "first": "Persson",
-  "year": "2025",
-  "title": "Prostate-specific antigen bounce after prostate ultrahypofractionation: associations with 5-year outcomes in the phase 3 trial HYPORT-PC",
-  "term": "Persson AE[1au] AND bounce[tiab]"
- },
- "FB77": {
-  "first": "Adamson",
-  "year": "2009",
-  "title": "Inferences about prostate intrafraction motion from pre- and posttreatment volumetric imaging",
-  "term": "Adamson J[1au] AND intrafraction[tiab] AND volumetric[tiab]"
+  "term": "Efstathiou JA[1au] AND proton[tiab] AND intensity-modulated[tiab] AND 2024[dp]"
  }
 }
