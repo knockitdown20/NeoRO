@@ -1,0 +1,872 @@
+{
+ "F1": {
+  "pmid": "33002437",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Adjuvant radiotherapy versus early salvage radiotherapy following radical prostatectomy (TROG 08.03/ANZUP RAVES): a randomised, controlled, phase 3, non-inferiority trial.",
+  "source": "Lancet Oncol",
+  "pubdate": "2020 Oct",
+  "first_author": "Kneebone A",
+  "n_hits": 1
+ },
+ "F2": {
+  "pmid": "33002429",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Timing of radiotherapy after radical prostatectomy (RADICALS-RT): a randomised, controlled phase 3 trial.",
+  "source": "Lancet",
+  "pubdate": "2020 Oct 31",
+  "first_author": "Parker CC",
+  "n_hits": 1
+ },
+ "F3": {
+  "pmid": "33002438",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Adjuvant radiotherapy versus early salvage radiotherapy plus short-term androgen deprivation therapy in men with localised prostate cancer after radical prostatectomy (GETUG-AFU 17): a randomised, phase 3 trial.",
+  "source": "Lancet Oncol",
+  "pubdate": "2020 Oct",
+  "first_author": "Sargos P",
+  "n_hits": 1
+ },
+ "F4": {
+  "pmid": "33002431",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Adjuvant or early salvage radiotherapy for the treatment of localised and locally advanced prostate cancer: a prospectively planned systematic review and meta-analysis of aggregate data.",
+  "source": "Lancet",
+  "pubdate": "2020 Oct 31",
+  "first_author": "Vale CL",
+  "n_hits": 1
+ },
+ "F6": {
+  "pmid": "30037499",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Radiotherapy for recurrent prostate cancer: 2018 Recommendations of the Australian and New Zealand Radiation Oncology Genito-Urinary group.",
+  "source": "Radiother Oncol",
+  "pubdate": "2018 Nov",
+  "first_author": "Lieng H",
+  "n_hits": 1
+ },
+ "F8": {
+  "pmid": "35290082",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Adjuvant Versus Early Salvage Radiation Therapy After Radical Prostatectomy for pN1 Prostate Cancer and the Risk of Death.",
+  "source": "J Clin Oncol",
+  "pubdate": "2022 Jul 10",
+  "first_author": "Tilki D",
+  "n_hits": 1
+ },
+ "F10": {
+  "pmid": "32933887",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Management of Patients with Node-positive Prostate Cancer at Radical Prostatectomy and Pelvic Lymph Node Dissection: A Systematic Review.",
+  "source": "Eur Urol Oncol",
+  "pubdate": "2020 Oct",
+  "first_author": "Marra G",
+  "n_hits": 1
+ },
+ "F12": {
+  "pmid": "25245445",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Impact of adjuvant radiotherapy on survival of patients with node-positive prostate cancer.",
+  "source": "J Clin Oncol",
+  "pubdate": "2014 Dec 10",
+  "first_author": "Abdollah F",
+  "n_hits": 1
+ },
+ "F13": {
+  "pmid": "22795730",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "The timing of salvage radiotherapy after radical prostatectomy: a systematic review.",
+  "source": "Int J Radiat Oncol Biol Phys",
+  "pubdate": "2012 Sep 1",
+  "first_author": "King CR",
+  "n_hits": 1
+ },
+ "F14": {
+  "pmid": "27528718",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Contemporary Update of a Multi-Institutional Predictive Nomogram for Salvage Radiotherapy After Radical Prostatectomy.",
+  "source": "J Clin Oncol",
+  "pubdate": "2016 Oct 20",
+  "first_author": "Tendulkar RD",
+  "n_hits": 1
+ },
+ "F17": {
+  "pmid": "33039206",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "EAU-EANM-ESTRO-ESUR-SIOG Guidelines on Prostate Cancer. Part II-2020 Update: Treatment of Relapsing and Metastatic Prostate Cancer.",
+  "source": "Eur Urol",
+  "pubdate": "2021 Feb",
+  "first_author": "Cornford P",
+  "n_hits": 1
+ },
+ "F18": {
+  "pmid": "30342843",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "Prognostic Value of Biochemical Recurrence Following Treatment with Curative Intent for Prostate Cancer: A Systematic Review.",
+  "source": "Eur Urol",
+  "pubdate": "2019 Jun",
+  "first_author": "Van den Broeck T",
+  "n_hits": 2
+ },
+ "F19": {
+  "pmid": "30955970",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "External Validation of the European Association of Urology Biochemical Recurrence Risk Groups to Predict Metastasis and Mortality After Radical Prostatectomy in a European Cohort.",
+  "source": "Eur Urol",
+  "pubdate": "2019 Jun",
+  "first_author": "Tilki D",
+  "n_hits": 1
+ },
+ "F21": {
+  "pmid": "30929846",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "A Systematic Review on the Role of Imaging in Early Recurrent Prostate Cancer.",
+  "source": "Eur Urol Oncol",
+  "pubdate": "2019 Feb",
+  "first_author": "De Visschere PJL",
+  "n_hits": 1
+ },
+ "F22": {
+  "pmid": "12639656",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Limited value of bone scintigraphy and computed tomography in assessing biochemical failure after radical prostatectomy.",
+  "source": "Urology",
+  "pubdate": "2003 Mar",
+  "first_author": "Kane CJ",
+  "n_hits": 1
+ },
+ "F23": {
+  "pmid": "30773328",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Gallium-68 Prostate-specific Membrane Antigen Positron Emission Tomography in Advanced Prostate Cancer-Updated Diagnostic Utility, Sensitivity, Specificity, and Distribution of Prostate-specific Membrane Antigen-avid Lesions: A Systematic Review and Meta-analysis.",
+  "source": "Eur Urol",
+  "pubdate": "2020 Apr",
+  "first_author": "Perera M",
+  "n_hits": 1
+ },
+ "F31": {
+  "pmid": "31680398",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Use of gallium-68 prostate-specific membrane antigen positron-emission tomography for detecting lymph node metastases in primary and recurrent prostate cancer and location of recurrence after radical prostatectomy: an overview of the current literature.",
+  "source": "BJU Int",
+  "pubdate": "2020 Feb",
+  "first_author": "Luiting HB",
+  "n_hits": 1
+ },
+ "F32": {
+  "pmid": "27011373",
+  "how": "author+words",
+  "score": 0.996,
+  "pubmed_title": "(68)Ga-PSMA I&T PET/CT for assessment of prostate cancer: evaluation of image quality after forced diuresis and delayed imaging.",
+  "source": "Eur Radiol",
+  "pubdate": "2016 Dec",
+  "first_author": "Derlin T",
+  "n_hits": 1
+ },
+ "F33": {
+  "pmid": "28747524",
+  "how": "author+words",
+  "score": 0.997,
+  "pubmed_title": "Treatment Outcomes from (68)Ga-PSMA PET/CT-Informed Salvage Radiation Treatment in Men with Rising PSA After Radical Prostatectomy: Prognostic Value of a Negative PSMA PET.",
+  "source": "J Nucl Med",
+  "pubdate": "2017 Dec",
+  "first_author": "Emmett L",
+  "n_hits": 1
+ },
+ "F34": {
+  "pmid": "31676727",
+  "how": "author+words",
+  "score": 0.997,
+  "pubmed_title": "3-Year Freedom from Progression After (68)Ga-PSMA PET/CT-Triaged Management in Men with Biochemical Recurrence After Radical Prostatectomy: Results of a Prospective Multicenter Trial.",
+  "source": "J Nucl Med",
+  "pubdate": "2020 Jun",
+  "first_author": "Emmett L",
+  "n_hits": 1
+ },
+ "F36": {
+  "pmid": "30442757",
+  "how": "author+words",
+  "score": 0.996,
+  "pubmed_title": "Prospective, Multisite, International Comparison of (18)F-Fluoromethylcholine PET/CT, Multiparametric MRI, and (68)Ga-HBED-CC PSMA-11 PET/CT in Men with High-Risk Features and Biochemical Failure After Radical Prostatectomy: Clinical Performance and Patient Outcomes.",
+  "source": "J Nucl Med",
+  "pubdate": "2019 Jun",
+  "first_author": "Emmett L",
+  "n_hits": 1
+ },
+ "F37": {
+  "pmid": "32633674",
+  "how": "author+words",
+  "score": 0.992,
+  "pubmed_title": "Evaluating Biochemically Recurrent Prostate Cancer: Histologic Validation of (18)F-DCFPyL PET/CT with Comparison to Multiparametric MRI.",
+  "source": "Radiology",
+  "pubdate": "2020 Sep",
+  "first_author": "Lindenberg L",
+  "n_hits": 1
+ },
+ "F40": {
+  "pmid": "34140144",
+  "how": "author+words",
+  "score": 0.927,
+  "pubmed_title": "Dose-intensified Versus Conventional-dose Salvage Radiotherapy for Biochemically Recurrent Prostate Cancer After Prostatectomy: The SAKK 09/10 Randomized Phase 3 Trial.",
+  "source": "Eur Urol",
+  "pubdate": "2021 Sep",
+  "first_author": "Ghadjar P",
+  "n_hits": 1
+ },
+ "F41": {
+  "pmid": "31669564",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Toxicity and Biochemical Outcomes of Dose-Intensified Postoperative Radiation Therapy for Prostate Cancer: Results of a Randomized Phase III Trial.",
+  "source": "Int J Radiat Oncol Biol Phys",
+  "pubdate": "2020 Feb 1",
+  "first_author": "Qi X",
+  "n_hits": 1
+ },
+ "F43": {
+  "pmid": "27339115",
+  "how": "author+words",
+  "score": 0.997,
+  "pubmed_title": "Conventional versus hypofractionated high-dose intensity-modulated radiotherapy for prostate cancer: 5-year outcomes of the randomised, non-inferiority, phase 3 CHHiP trial.",
+  "source": "Lancet Oncol",
+  "pubdate": "2016 Aug",
+  "first_author": "Dearnaley D",
+  "n_hits": 1
+ },
+ "F45": {
+  "pmid": "31987961",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Ten-Year Outcomes of Moderately Hypofractionated Salvage Postprostatectomy Radiation Therapy and External Validation of a Contemporary Multivariable Nomogram for Biochemical Failure.",
+  "source": "Int J Radiat Oncol Biol Phys",
+  "pubdate": "2020 Jun 1",
+  "first_author": "Chin S",
+  "n_hits": 1
+ },
+ "F49": {
+  "pmid": "38763154",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Adding 6 months of androgen deprivation therapy to postoperative radiotherapy for prostate cancer: a comparison of short-course versus no androgen deprivation therapy in the RADICALS-HD randomised controlled trial.",
+  "source": "Lancet",
+  "pubdate": "2024 Jun 1",
+  "first_author": "Parker CC",
+  "n_hits": 3
+ },
+ "F51": {
+  "pmid": "38483412",
+  "how": "term",
+  "score": 0.511,
+  "pubmed_title": "Noninferiority of Hypofractionated vs Conventional Postprostatectomy Radiotherapy for Genitourinary and Gastrointestinal Symptoms: The NRG-GU003 Phase 3 Randomized Clinical Trial.",
+  "source": "JAMA Oncol",
+  "pubdate": "2024 May 1",
+  "first_author": "Buyyounouski MK",
+  "n_hits": 1
+ },
+ "F56": {
+  "pmid": "28146658",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "Radiation with or without Antiandrogen Therapy in Recurrent Prostate Cancer.",
+  "source": "N Engl J Med",
+  "pubdate": "2017 Feb 2",
+  "first_author": "Shipley WU",
+  "n_hits": 1
+ },
+ "F57": {
+  "pmid": "31629656",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Short-term androgen deprivation therapy combined with radiotherapy as salvage treatment after radical prostatectomy for prostate cancer (GETUG-AFU 16): a 112-month follow-up of a phase 3, randomised trial.",
+  "source": "Lancet Oncol",
+  "pubdate": "2019 Dec",
+  "first_author": "Carrie C",
+  "n_hits": 1
+ },
+ "F58": {
+  "pmid": "35569466",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "The addition of androgen deprivation therapy and pelvic lymph node treatment to prostate bed salvage radiotherapy (NRG Oncology/RTOG 0534 SPPORT): an international, multicentre, randomised phase 3 trial.",
+  "source": "Lancet",
+  "pubdate": "2022 May 14",
+  "first_author": "Pollack A",
+  "n_hits": 1
+ },
+ "F59": {
+  "pmid": "38763153",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Duration of androgen deprivation therapy with postoperative radiotherapy for prostate cancer: a comparison of long-course versus short-course androgen deprivation therapy in the RADICALS-HD randomised trial.",
+  "source": "Lancet",
+  "pubdate": "2024 Jun 1",
+  "first_author": "Parker CC",
+  "n_hits": 2
+ },
+ "F61": {
+  "pmid": "32215583",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Association of Presalvage Radiotherapy PSA Levels After Prostatectomy With Outcomes of Long-term Antiandrogen Therapy in Men With Prostate Cancer.",
+  "source": "JAMA Oncol",
+  "pubdate": "2020 May 1",
+  "first_author": "Dess RT",
+  "n_hits": 1
+ },
+ "F64": {
+  "pmid": "35155197",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Efficacy and Toxicity of Whole Pelvic Radiotherapy Versus Prostate-Only Radiotherapy in Localized Prostate Cancer: A Systematic Review and Meta-Analysis.",
+  "source": "Front Oncol",
+  "pubdate": "2021",
+  "first_author": "Wang S",
+  "n_hits": 1
+ },
+ "F65": {
+  "pmid": "25568849",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Insufficiency fracture after radiation therapy.",
+  "source": "Radiat Oncol J",
+  "pubdate": "2014 Dec",
+  "first_author": "Oh D",
+  "n_hits": 1
+ },
+ "F66": {
+  "pmid": "36428759",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "The Prevalence of Lower Limb and Genital Lymphedema after Prostate Cancer Treatment: A Systematic Review.",
+  "source": "Cancers (Basel)",
+  "pubdate": "2022 Nov 18",
+  "first_author": "Clinckaert A",
+  "n_hits": 1
+ },
+ "F70": {
+  "pmid": "17459606",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Radiotherapy after prostatectomy: improved biochemical relapse-free survival with whole pelvic compared with prostate bed only for high-risk patients.",
+  "source": "Int J Radiat Oncol Biol Phys",
+  "pubdate": "2007 Sep 1",
+  "first_author": "Spiotto MT",
+  "n_hits": 1
+ },
+ "F71": {
+  "pmid": "33497252",
+  "how": "author+words",
+  "score": 0.997,
+  "pubmed_title": "Prostate-Only Versus Whole-Pelvic Radiation Therapy in High-Risk and Very High-Risk Prostate Cancer (POP-RT): Outcomes From Phase III Randomized Controlled Trial.",
+  "source": "J Clin Oncol",
+  "pubdate": "2021 Apr 10",
+  "first_author": "Murthy V",
+  "n_hits": 1
+ },
+ "F87": {
+  "pmid": "26209446",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Determining optimal planning target volume and image guidance policy for post-prostatectomy intensity modulated radiotherapy.",
+  "source": "Radiat Oncol",
+  "pubdate": "2015 Jul 26",
+  "first_author": "Bell LJ",
+  "n_hits": 1
+ },
+ "F88": {
+  "pmid": "35602546",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "Evaluating the utility of knowledge-based planning for clinical trials using the TROG 08.03 post prostatectomy radiation therapy planning data.",
+  "source": "Phys Imaging Radiat Oncol",
+  "pubdate": "2022 Apr",
+  "first_author": "van Gysen K",
+  "n_hits": 1
+ },
+ "F89": {
+  "pmid": "20171515",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Quantitative Analyses of Normal Tissue Effects in the Clinic (QUANTEC): an introduction to the scientific issues.",
+  "source": "Int J Radiat Oncol Biol Phys",
+  "pubdate": "2010 Mar 1",
+  "first_author": "Bentzen SM",
+  "n_hits": 1
+ },
+ "F90": {
+  "pmid": "20171502",
+  "how": "author+words",
+  "score": 0.936,
+  "pubmed_title": "Use of normal tissue complication probability models in the clinic.",
+  "source": "Int J Radiat Oncol Biol Phys",
+  "pubdate": "2010 Mar 1",
+  "first_author": "Marks LB",
+  "n_hits": 1
+ },
+ "F92": {
+  "pmid": "31177044",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Radiotherapy for node-positive prostate cancer: 2019 Recommendations of the Australian and New Zealand Radiation Oncology Genito-Urinary group.",
+  "source": "Radiother Oncol",
+  "pubdate": "2019 Nov",
+  "first_author": "Lieng H",
+  "n_hits": 1
+ },
+ "F93": {
+  "pmid": "30920593",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Assessment of 68Ga-PSMA-11 PET Accuracy in Localizing Recurrent Prostate Cancer: A Prospective Single-Arm Clinical Trial.",
+  "source": "JAMA Oncol",
+  "pubdate": "2019 Jun 1",
+  "first_author": "Fendler WP",
+  "n_hits": 1
+ },
+ "F94": {
+  "pmid": "29358059",
+  "how": "author+words",
+  "score": 0.996,
+  "pubmed_title": "Efficacy, Predictive Factors, and Prediction Nomograms for (68)Ga-labeled Prostate-specific Membrane Antigen-ligand Positron-emission Tomography/Computed Tomography in Early Biochemical Recurrent Prostate Cancer After Radical Prostatectomy.",
+  "source": "Eur Urol",
+  "pubdate": "2018 May",
+  "first_author": "Rauscher I",
+  "n_hits": 1
+ },
+ "F95": {
+  "pmid": "29905907",
+  "how": "term",
+  "score": 0.994,
+  "pubmed_title": "(68)Ga-PSMA-11 PET/CT in prostate cancer patients with biochemical recurrence after radical prostatectomy and PSA <0.5 ng/ml. Efficacy and impact on treatment strategy.",
+  "source": "Eur J Nucl Med Mol Imaging",
+  "pubdate": "2019 Jan",
+  "first_author": "Farolfi A",
+  "n_hits": 2
+ },
+ "F96": {
+  "pmid": "29128208",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Multi-institutional Evaluation of Elective Nodal Irradiation and/or Androgen Deprivation Therapy with Postprostatectomy Salvage Radiotherapy for Prostate Cancer.",
+  "source": "Eur Urol",
+  "pubdate": "2018 Jul",
+  "first_author": "Ramey SJ",
+  "n_hits": 1
+ },
+ "F97": {
+  "pmid": "32861817",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "NRG Oncology Updated International Consensus Atlas on Pelvic Lymph Node Volumes for Intact and Postoperative Prostate Cancer.",
+  "source": "Int J Radiat Oncol Biol Phys",
+  "pubdate": "2021 Jan 1",
+  "first_author": "Hall WA",
+  "n_hits": 1
+ },
+ "F98": {
+  "pmid": "30528653",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Toxicity and Patient-Reported Outcomes of a Phase 2 Randomized Trial of Prostate and Pelvic Lymph Node Versus Prostate only Radiotherapy in Advanced Localised Prostate Cancer (PIVOTAL).",
+  "source": "Int J Radiat Oncol Biol Phys",
+  "pubdate": "2019 Mar 1",
+  "first_author": "Dearnaley D",
+  "n_hits": 1
+ },
+ "F99": {
+  "pmid": "21664069",
+  "how": "author+words",
+  "score": 0.996,
+  "pubmed_title": "Comparative toxicity and dosimetric profile of whole-pelvis versus prostate bed-only intensity-modulated radiation therapy after prostatectomy.",
+  "source": "Int J Radiat Oncol Biol Phys",
+  "pubdate": "2012 Mar 15",
+  "first_author": "Deville C",
+  "n_hits": 1
+ },
+ "F100": {
+  "pmid": "31680490",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Implementing daily soft tissue image guidance with reduced margins for post-prostatectomy radiotherapy: research-based changes to clinical practice.",
+  "source": "J Med Radiat Sci",
+  "pubdate": "2019 Dec",
+  "first_author": "Bell LJ",
+  "n_hits": 1
+ },
+ "E3": {
+  "pmid": "19394158",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Development of RTOG consensus guidelines for the definition of the clinical target volume for postoperative conformal radiation therapy for prostate cancer.",
+  "source": "Int J Radiat Oncol Biol Phys",
+  "pubdate": "2010 Feb 1",
+  "first_author": "Michalski JM",
+  "n_hits": 1
+ },
+ "E4": {
+  "pmid": "17706307",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Guidelines for target volume definition in post-operative radiotherapy for prostate cancer, on behalf of the EORTC Radiation Oncology Group.",
+  "source": "Radiother Oncol",
+  "pubdate": "2007 Aug",
+  "first_author": "Poortmans P",
+  "n_hits": 1
+ },
+ "E5": {
+  "pmid": "17967303",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Anatomic boundaries of the clinical target volume (prostate bed) after radical prostatectomy.",
+  "source": "Int J Radiat Oncol Biol Phys",
+  "pubdate": "2007 Nov 15",
+  "first_author": "Wiltshire KL",
+  "n_hits": 1
+ },
+ "E9": {
+  "pmid": "34990777",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Adherence to Contouring and Treatment Planning Requirements Within a Multicentric Trial: Results of the Quality Assurance of the SAKK 09/10 trial.",
+  "source": "Int J Radiat Oncol Biol Phys",
+  "pubdate": "2022 May 1",
+  "first_author": "Beck M",
+  "n_hits": 1
+ },
+ "E14": {
+  "pmid": "28939178",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "Prostate cancer post-prostatectomy radiotherapy: CT vs MRI for vesico-urethral anastomosis target delineation.",
+  "source": "Radiother Oncol",
+  "pubdate": "2017 Oct",
+  "first_author": "Lim Joon D",
+  "n_hits": 1
+ },
+ "E15": {
+  "pmid": "26105522",
+  "how": "term",
+  "score": 0.996,
+  "pubmed_title": "Post-treated prostate cancer: normal findings and signs of local relapse on multiparametric magnetic resonance imaging.",
+  "source": "Abdom Imaging",
+  "pubdate": "2015 Oct",
+  "first_author": "Lopes Dias J",
+  "n_hits": 1
+ },
+ "E16": {
+  "pmid": "21420244",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Magnetic resonance imaging in postprostatectomy radiotherapy planning.",
+  "source": "Int J Radiat Oncol Biol Phys",
+  "pubdate": "2012 Feb 1",
+  "first_author": "Sefrova J",
+  "n_hits": 1
+ },
+ "E17": {
+  "pmid": "22270169",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Postoperative radiotherapy in prostate cancer: the case of the missing target.",
+  "source": "Int J Radiat Oncol Biol Phys",
+  "pubdate": "2012 Jul 15",
+  "first_author": "Croke J",
+  "n_hits": 1
+ },
+ "E18": {
+  "pmid": "33582104",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Prostate Magnetic Resonance Imaging for Local Recurrence Reporting (PI-RR): International Consensus -based Guidelines on Multiparametric Magnetic Resonance Imaging for Prostate Cancer Recurrence after Radiation Therapy and Radical Prostatectomy.",
+  "source": "Eur Urol Oncol",
+  "pubdate": "2021 Dec",
+  "first_author": "Panebianco V",
+  "n_hits": 1
+ },
+ "E19": {
+  "pmid": "27187164",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Multiparametric Magnetic Resonance Imaging of Recurrent Prostate Cancer.",
+  "source": "Top Magn Reson Imaging",
+  "pubdate": "2016 Jun",
+  "first_author": "Mertan FV",
+  "n_hits": 1
+ },
+ "E20": {
+  "pmid": "28337425",
+  "how": "author+words",
+  "score": 0.993,
+  "pubmed_title": "Post-Prostatectomy Image-Guided Radiotherapy: The Invisible Target Concept.",
+  "source": "Front Oncol",
+  "pubdate": "2017",
+  "first_author": "Vilotte F",
+  "n_hits": 1
+ },
+ "E21": {
+  "pmid": "31668515",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "ESTRO ACROP consensus guideline on the use of image guided radiation therapy for localized prostate cancer.",
+  "source": "Radiother Oncol",
+  "pubdate": "2019 Dec",
+  "first_author": "Ghadjar P",
+  "n_hits": 1
+ },
+ "E22": {
+  "pmid": "24044793",
+  "how": "author+words",
+  "score": 0.87,
+  "pubmed_title": "Endorectal balloons in the post prostatectomy setting: do gains in stability lead to more predictable dosimetry?",
+  "source": "Radiother Oncol",
+  "pubdate": "2013 Dec",
+  "first_author": "Jameson MG",
+  "n_hits": 1
+ },
+ "E23": {
+  "pmid": "21872953",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Endorectal balloon reduces anorectal doses in post-prostatectomy intensity-modulated radiotherapy.",
+  "source": "Radiother Oncol",
+  "pubdate": "2011 Dec",
+  "first_author": "Smeenk RJ",
+  "n_hits": 1
+ },
+ "E24": {
+  "pmid": "25828420",
+  "how": "author+words",
+  "score": 0.996,
+  "pubmed_title": "Superior target volume and organ stability with the use of endorectal balloons in post-prostatectomy radiotherapy.",
+  "source": "J Med Imaging Radiat Oncol",
+  "pubdate": "2015 Aug",
+  "first_author": "de Leon JF",
+  "n_hits": 1
+ },
+ "E25": {
+  "pmid": "20451274",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "Is there a role for endorectal balloons in prostate radiotherapy? A systematic review.",
+  "source": "Radiother Oncol",
+  "pubdate": "2010 Jun",
+  "first_author": "Smeenk RJ",
+  "n_hits": 1
+ },
+ "E26": {
+  "pmid": "26054865",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Hydrogel Spacer Prospective Multicenter Randomized Controlled Pivotal Trial: Dosimetric and Clinical Effects of Perirectal Spacer Application in Men Undergoing Prostate Image Guided Intensity Modulated Radiation Therapy.",
+  "source": "Int J Radiat Oncol Biol Phys",
+  "pubdate": "2015 Aug 1",
+  "first_author": "Mariados N",
+  "n_hits": 1
+ },
+ "E27": {
+  "pmid": "29174940",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Absorbable Hydrogel Spacer Use in Prostate Radiotherapy: A Comprehensive Review of Phase 3 Clinical Trial Published Data.",
+  "source": "Urology",
+  "pubdate": "2018 May",
+  "first_author": "Karsh LI",
+  "n_hits": 1
+ },
+ "E36": {
+  "pmid": "17236961",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Endorectal MRI assessment of local relapse after surgery for prostate cancer: A model to define treatment field guidelines for adjuvant radiotherapy in patients at high risk for local failure.",
+  "source": "Int J Radiat Oncol Biol Phys",
+  "pubdate": "2007 Feb 1",
+  "first_author": "Miralbell R",
+  "n_hits": 1
+ },
+ "E37": {
+  "pmid": "25407875",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Local recurrence map to guide target volume delineation after radical prostatectomy.",
+  "source": "Pract Radiat Oncol",
+  "pubdate": "2014 Nov-Dec",
+  "first_author": "Wang J",
+  "n_hits": 1
+ },
+ "E38": {
+  "pmid": "36759200",
+  "how": "term",
+  "score": 0.968,
+  "pubmed_title": "(68)Ga-PSMA PET/CT-Based Atlas for Prostate Bed Recurrence After Radical Prostatectomy: Clinical Implications for Salvage Radiation Therapy Contouring Guidelines.",
+  "source": "J Nucl Med",
+  "pubdate": "2023 Jun",
+  "first_author": "Sonni I",
+  "n_hits": 1
+ },
+ "E39": {
+  "pmid": "35716849",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Mapping of Local Recurrences After Radical Prostatectomy Using 68-Gallium-Prostate-Specific Membrane Antigen Positron Emission Tomography/Computed Tomography: Implications for Postprostatectomy Radiation Therapy Clinical Target Volumes.",
+  "source": "Int J Radiat Oncol Biol Phys",
+  "pubdate": "2023 Jan 1",
+  "first_author": "Horsley PJ",
+  "n_hits": 1
+ },
+ "E40": {
+  "pmid": "9016212",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "MR imaging evaluation with a transrectal surface coil of local recurrence of prostatic cancer in men who have undergone radical prostatectomy.",
+  "source": "AJR Am J Roentgenol",
+  "pubdate": "1997 Feb",
+  "first_author": "Silverman JM",
+  "n_hits": 1
+ },
+ "E41": {
+  "pmid": "8607239",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Local recurrence after radical prostatectomy: characteristics in size, location, and relationship to prostate-specific antigen and surgical margins.",
+  "source": "Urology",
+  "pubdate": "1996 Feb",
+  "first_author": "Connolly JA",
+  "n_hits": 1
+ },
+ "E42": {
+  "pmid": "33186618",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Prostate Bed Delineation Guidelines for Postoperative Radiation Therapy: On Behalf Of The Francophone Group of Urological Radiation Therapy.",
+  "source": "Int J Radiat Oncol Biol Phys",
+  "pubdate": "2021 Apr 1",
+  "first_author": "Robin S",
+  "n_hits": 1
+ },
+ "S_STAMPEDE": {
+  "pmid": "35671327",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Radiotherapy to the prostate for men with metastatic prostate cancer in the UK and Switzerland: Long-term results from the STAMPEDE randomised controlled trial.",
+  "source": "PLoS Med",
+  "pubdate": "2022 Jun",
+  "first_author": "Parker CC",
+  "n_hits": 1
+ },
+ "S_STOPCAP": {
+  "pmid": "30826218",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Prostate Radiotherapy for Metastatic Hormone-sensitive Prostate Cancer: A STOPCAP Systematic Review and Meta-analysis.",
+  "source": "Eur Urol",
+  "pubdate": "2019 Jul",
+  "first_author": "Burdett S",
+  "n_hits": 1
+ },
+ "S_PEACE1": {
+  "pmid": "39580202",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Efficacy and safety of prostate radiotherapy in de novo metastatic castration-sensitive prostate cancer (PEACE-1): a multicentre, open-label, randomised, phase 3 study with a 2 × 2 factorial design.",
+  "source": "Lancet",
+  "pubdate": "2024 Nov 23",
+  "first_author": "Bossi A",
+  "n_hits": 1
+ },
+ "S_STOMP": {
+  "pmid": "29240541",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Surveillance or Metastasis-Directed Therapy for Oligometastatic Prostate Cancer Recurrence: A Prospective, Randomized, Multicenter Phase II Trial.",
+  "source": "J Clin Oncol",
+  "pubdate": "2018 Feb 10",
+  "first_author": "Ost P",
+  "n_hits": 1
+ },
+ "S_ORIOLE": {
+  "pmid": "32215577",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Outcomes of Observation vs Stereotactic Ablative Radiation for Oligometastatic Prostate Cancer: The ORIOLE Phase 2 Randomized Clinical Trial.",
+  "source": "JAMA Oncol",
+  "pubdate": "2020 May 1",
+  "first_author": "Phillips R",
+  "n_hits": 1
+ },
+ "S_POOLED": {
+  "pmid": "36001857",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Long-Term Outcomes and Genetic Predictors of Response to Metastasis-Directed Therapy Versus Observation in Oligometastatic Prostate Cancer: Analysis of STOMP and ORIOLE Trials.",
+  "source": "J Clin Oncol",
+  "pubdate": "2022 Oct 10",
+  "first_author": "Deek MP",
+  "n_hits": 1
+ },
+ "S_EXTEND": {
+  "pmid": "37022702",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Addition of Metastasis-Directed Therapy to Intermittent Hormone Therapy for Oligometastatic Prostate Cancer: The EXTEND Phase 2 Randomized Clinical Trial.",
+  "source": "JAMA Oncol",
+  "pubdate": "2023 Jun 1",
+  "first_author": "Tang C",
+  "n_hits": 1
+ },
+ "S_ALSYMPCA": {
+  "pmid": "23863050",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Alpha emitter radium-223 and survival in metastatic prostate cancer.",
+  "source": "N Engl J Med",
+  "pubdate": "2013 Jul 18",
+  "first_author": "Parker C",
+  "n_hits": 1
+ },
+ "S_VISION": {
+  "pmid": "34161051",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Lutetium-177-PSMA-617 for Metastatic Castration-Resistant Prostate Cancer.",
+  "source": "N Engl J Med",
+  "pubdate": "2021 Sep 16",
+  "first_author": "Sartor O",
+  "n_hits": 1
+ },
+ "S_RALU": {
+  "pmid": "37827838",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "(177)Lu-Prostate-Specific Membrane Antigen Therapy in Patients with Metastatic Castration-Resistant Prostate Cancer and Prior (223)Ra (RALU Study).",
+  "source": "J Nucl Med",
+  "pubdate": "2023 Dec 1",
+  "first_author": "Rahbar K",
+  "n_hits": 2
+ },
+ "S_CHAARTED": {
+  "pmid": "29384722",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Chemohormonal Therapy in Metastatic Hormone-Sensitive Prostate Cancer: Long-Term Survival Analysis of the Randomized Phase III E3805 CHAARTED Trial.",
+  "source": "J Clin Oncol",
+  "pubdate": "2018 Apr 10",
+  "first_author": "Kyriakopoulos CE",
+  "n_hits": 1
+ }
+}
