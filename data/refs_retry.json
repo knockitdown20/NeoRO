@@ -1,327 +1,44 @@
 {
- "SB21": {
-  "first": "Seymour",
-  "year": "2014",
-  "title": "Dose-volume analysis of urinary toxicity following SBRT monotherapy for prostate cancer"
- },
- "SB22": {
-  "first": "Janowski",
-  "year": "2014",
-  "title": "Stereotactic body radiation therapy (SBRT) for prostate cancer in men with large prostates (\u226550 cm (3))"
- },
- "SB23": {
-  "first": "Brand",
-  "year": "2019",
-  "title": "Intensity-modulated fractionated radiotherapy versus stereotactic body radiotherapy for prostate cancer (PACE-B): acute toxicity findings from an international, randomised, open-label, phase 3, non-inferiority trial"
- },
  "SB24": {
   "first": "Haas",
   "year": "2021",
-  "title": "Stereotactic body radiation therapy for ultra-large (> 100 cc) prostate glands: oncologic, toxicity and patient-reported outcomes"
- },
- "SB27": {
-  "first": "Pepin",
-  "year": "2020",
-  "title": "Urinary morbidity in men treated with stereotactic body radiation therapy (SBRT) for localized prostate cancer following transurethral resection of the prostate (TURP)"
- },
- "SB49": {
-  "first": "Huck",
-  "year": "2023",
-  "title": "Stereotactic body radiation therapy for prostate cancer after surgical treatment of prostatic obstruction: impact on urinary morbidity and mitigation strategies"
- },
- "SB34": {
-  "first": "Alayed",
-  "year": "2020",
-  "title": "Accelerating prostate stereotactic ablative body radiotherapy: efficacy and toxicity of a randomized phase II study of 11 versus 29 days overall treatment time (PATRIOT)"
- },
- "SB66": {
-  "first": "Lovelock",
-  "year": "2015",
-  "title": "Continuous monitoring and intrafraction target position correction during treatment improves target coverage for patients undergoing SBRT prostate therapy"
- },
- "SB67": {
-  "first": "Panizza",
-  "year": "2023",
-  "title": "Treatment optimization in linac-based SBRT for localized prostate cancer: a single-arc versus dual-arc plan comparison"
+  "title": "Stereotactic body radiation therapy for ultra-large (> 100 cc) prostate glands: oncologic, toxicity and patient-reported outcomes",
+  "term": "Haas JA[1au] AND ultra-large[tiab]"
  },
  "SB68": {
   "first": "Efstathiou",
   "year": "2024",
-  "title": "Prostate advanced radiation technologies investigating quality of life (PARTIQoL): phase III randomized clinical trial of proton therapy vs. IMRT for localized prostate cancer"
- },
- "SB69": {
-  "first": "Corrao",
-  "year": "2024",
-  "title": "Photon vs proton hypofractionation in prostate cancer: a systematic review and meta-analysis"
- },
- "SB70": {
-  "first": "Hamstra",
-  "year": "2017",
-  "title": "Continued benefit to rectal separation for prostate radiation therapy: final results of a phase III trial"
- },
- "SB71": {
-  "first": "Hwang",
-  "year": "2019",
-  "title": "Stereotactic body radiotherapy with periprostatic hydrogel spacer for localized prostate cancer: toxicity profile and early oncologic outcomes"
- },
- "SB72": {
-  "first": "Folkert",
-  "year": "2021",
-  "title": "A multi-institutional phase 2 trial of high-dose SAbR for prostate cancer using rectal spacer"
- },
- "SB73": {
-  "first": "Mariados",
-  "year": "2023",
-  "title": "Hyaluronic acid spacer for hypofractionated prostate radiation therapy: a randomized clinical trial"
- },
- "SB74": {
-  "first": "Ellis",
-  "year": "2025",
-  "title": "Primary results from NRG-GU005: a phase III trial of SBRT vs. hypofractionated IMRT for localized intermediate risk prostate cancer"
- },
- "SB75": {
-  "first": "Cirino",
-  "year": "2025",
-  "title": "AAPM-RSS medical physics practice guideline 9.b: SRS-SBRT"
- },
- "SB76": {
-  "first": "Low",
-  "year": "1998",
-  "title": "A technique for the quantitative evaluation of dose distributions"
- },
- "SB77": {
-  "first": "Miften",
-  "year": "2018",
-  "title": "Tolerance limits and methodologies for IMRT measurement-based verification QA: Recommendations of AAPM Task Group No. 218"
- },
- "SB78": {
-  "first": "Ghadjar",
-  "year": "2019",
-  "title": "ESTRO ACROP consensus guideline on the use of image guided radiation therapy for localized prostate cancer"
- },
- "SB79": {
-  "first": "de Crevoisier",
-  "year": "2018",
-  "title": "Daily versus weekly prostate cancer image guided radiation therapy: phase 3 multicenter randomized trial"
- },
- "SB80": {
-  "first": "Deegan",
-  "year": "2015",
-  "title": "Assessment of cone beam CT registration for prostate radiation therapy: fiducial marker and soft tissue methods"
- },
- "SB81": {
-  "first": "Levin-Epstein",
-  "year": "2020",
-  "title": "Clinical assessment of prostate displacement and planning target volume margins for stereotactic body radiotherapy of prostate cancer"
- },
- "SB82": {
-  "first": "Panizza",
-  "year": "2025",
-  "title": "Real-time monitoring and appropriate margin selection in linac-based prostate SBRT: analysis of two different intrafraction motion monitoring systems"
- },
- "SB83": {
-  "first": "Kishan",
-  "year": "2023",
-  "title": "Magnetic resonance imaging\u2013guided vs computed tomography\u2013guided stereotactic body radiotherapy for prostate cancer: the MIRAGE randomized clinical trial"
+  "title": "Prostate advanced radiation technologies investigating quality of life (PARTIQoL): phase III randomized clinical trial of proton therapy vs. IMRT for localized prostate cancer",
+  "term": "Efstathiou JA[1au] AND PARTIQoL[tiab]"
  },
  "SB84": {
   "first": "Colvill",
   "year": "2026",
-  "title": "A dosimetric comparison of real-time adaptive and non-adaptive radiotherapy: a multi-institutional study encompassing robotic, gimbaled, multileaf collimator and couch tracking. 10 C. Draulans et al"
- },
- "SB85": {
-  "first": "Koike",
-  "year": "2018",
-  "title": "Dosimetric impact of intra-fraction prostate motion under a tumour-tracking system in hypofractionated robotic radiosurgery"
+  "title": "A dosimetric comparison of real-time adaptive and non-adaptive radiotherapy: a multi-institutional study encompassing robotic, gimbaled, multileaf collimator and couch tracking. 10 C. Draulans et al",
+  "term": "Colvill E[1au] AND real-time adaptive[tiab]"
  },
  "SB86": {
   "first": "Shimomura",
   "year": "2024",
-  "title": "Monitoring intrafraction motion of the prostate during radiation therapy: suggested practice points from a focused review"
- },
- "SB87": {
-  "first": "T\u00f8ndel",
-  "year": "2018",
-  "title": "Radiotherapy for prostate cancer - does daily image guidance with tighter margins improve patient reported outcomes compared to weekly orthogonal verified irradiation? results from a randomized controlled trial"
- },
- "SB90": {
-  "first": "Glide-Hurst",
-  "year": "2021",
-  "title": "Adaptive radiation therapy (ART) strategies and technical considerations: a state of the ART review from NRG oncology"
- },
- "SB91": {
-  "first": "Bruynzeel",
-  "year": "2019",
-  "title": "A prospective single-arm phase 2 study of stereotactic magnetic resonance guided adaptive radiation therapy for prostate cancer: early toxicity results"
- },
- "SB92": {
-  "first": "Dassen",
-  "year": "2025",
-  "title": "Primary endpoint analysis of the phase 2 Destination-MRL trial for patients with intermediate-risk prostate cancer"
- },
- "SB93": {
-  "first": "Eckl",
-  "year": "2025",
-  "title": "A cone-beam computed tomography based workflow for online adaptive ultra-hypofractionated radiotherapy of prostate cancer"
+  "title": "Monitoring intrafraction motion of the prostate during radiation therapy: suggested practice points from a focused review",
+  "term": "Shimomura A[1au] AND intrafraction[tiab]"
  },
  "SB94": {
   "first": "Osman",
   "year": "2026",
-  "title": "Identifying high-risk components in online adaptive RT through a multi-centre FMEA to inform clinical trial QA needs"
- },
- "SB95": {
-  "first": "Kishan",
-  "year": "2021",
-  "title": "PSA bounce, prognosis, and clues to the radiation response"
- },
- "SB96": {
-  "first": "Caloglu",
-  "year": "2009",
-  "title": "Prostate-specific antigen bounce after prostate brachytherapy: review of a confusing phenomenon"
+  "title": "Identifying high-risk components in online adaptive RT through a multi-centre FMEA to inform clinical trial QA needs",
+  "term": "Osman SO[1au] AND adaptive[tiab]"
  },
  "SB97": {
   "first": "Persson",
   "year": "2025",
-  "title": "Prostate-specific antigen bounce after prostate ultrahypofractionation: associations with 5-year outcomes in the phase 3 trial HYPORT-PC"
- },
- "SB98": {
-  "first": "Darwis",
-  "year": "2020",
-  "title": "Characteristics of PSA bounce after radiotherapy for prostate cancer: a meta-analysis"
- },
- "SB100": {
-  "first": "Draulans",
-  "year": "2019",
-  "title": "Stereotactic body radiation therapy with optional focal lesion ablative microboost in prostate cancer: topical review and multicenter consensus"
- },
- "SB53": {
-  "first": "Achard",
-  "year": "2024",
-  "title": "Urethra-sparing prostate cancer stereotactic body radiation therapy: sexual function and radiation dose to the penile bulb, the crura, and the internal pudendal arteries from a randomized phase 2 trial"
- },
- "FB32": {
-  "first": "Pieters",
-  "year": "2009",
-  "title": "Comparison of three radiotherapy modalities on biochemical control and overall survival for the treatment of prostate cancer: a systematic review"
- },
- "FB33": {
-  "first": "Grimm",
-  "year": "2012",
-  "title": "Comparative analysis of prostate-specific antigen free survival outcomes for patients with low, intermediate and high risk prostate cancer treatment by radical therapy. results from the Prostate Cancer results Study Group"
- },
- "FB34": {
-  "first": "Deutsch",
-  "year": "2010",
-  "title": "Comparison of PSA relapse-free survival in patients treated with ultra-high-dose IMRT versus combination HDR brachytherapy and IMRT"
- },
- "FB35": {
-  "first": "Xiang",
-  "year": "2015",
-  "title": "Significant association of brachytherapy boost with reduced prostate cancer-specific mortality in contemporary patients with localized, unfavorable-risk prostate cancer"
- },
- "FB36": {
-  "first": "Johnson",
-  "year": "2017",
-  "title": "Brachytherapy boost utilization and survival in unfavorable-risk prostate cancer"
- },
- "FB37": {
-  "first": "Smith",
-  "year": "2015",
-  "title": "Brachytherapy improves biochemical failure-free survival in low- and intermediate-risk prostate cancer compared with conventionally fractionated external beam radiation therapy: a propensity score matched analysis"
- },
- "FB38": {
-  "first": "Sanmamed",
-  "year": "2023",
-  "title": "Acute toxicity and health-related quality of life outcomes of localized prostate cancer patients treated with magnetic resonance imaging-guided high-dose-rate brachytherapy: a prospective phase II trial"
- },
- "FB39": {
-  "first": "Gomez-Iturriaga",
-  "year": "2016",
-  "title": "Dose escalation to dominant intraprostatic lesions with MRI-transrectal ultrasound fusion high-dose-rate prostate brachytherapy. Prospective phase II trial"
- },
- "FB40": {
-  "first": "Mason",
-  "year": "2014",
-  "title": "Multiparametric MRI-guided focal tumor boost using HDR prostate brachytherapy: a feasibility study"
- },
- "FB47": {
-  "first": "van As",
-  "year": "2024",
-  "title": "Phase 3 trial of stereotactic body radiotherapy in localized prostate cancer"
- },
- "FB48": {
-  "first": "Poon",
-  "year": "2023",
-  "title": "Magnetic resonance imaging\u2013guided focal boost to intraprostatic lesions using external beam radiotherapy for localized prostate cancer: a systematic review and meta-analysis"
- },
- "FB49": {
-  "first": "Menne Guricova",
-  "year": "2024",
-  "title": "Risk modeling for individualization of the FLAME focal boost approach in external beam radiation therapy for patients with localized prostate cancer"
- },
- "FB50": {
-  "first": "Guricova",
-  "year": "2022",
-  "title": "Who needs a mean dose if you can FLAME?"
- },
- "FB54": {
-  "first": "Weinreb",
-  "year": "2015",
-  "title": "PIRADS prostate imaging - reporting and data system: 2015, version 2"
- },
- "FB55": {
-  "first": "van Houdt",
-  "year": "2020",
-  "title": "Histopathological features of MRI-invisible regions of prostate cancer lesions"
- },
- "FB56": {
-  "first": "Zamboglou",
-  "year": "2022",
-  "title": "PSMA-PET- and MRI-based focal dose escalated radiation therapy of primary prostate cancer: planned safety analysis of a nonrandomized 2-armed phase 2 trial (ARO2020-01)"
- },
- "FB57": {
-  "first": "Emmett",
-  "year": "2022",
-  "title": "The PRIMARY score: using intraprostatic (68)Ga-PSMA PET/CT patterns to optimize prostate cancer diagnosis"
- },
- "FB58": {
-  "first": "Villeirs",
-  "year": "2004",
-  "title": "Magnetic resonance assessment of prostate localization variability in intensity-modulated radiotherapy for prostate cancer"
+  "title": "Prostate-specific antigen bounce after prostate ultrahypofractionation: associations with 5-year outcomes in the phase 3 trial HYPORT-PC",
+  "term": "Persson AE[1au] AND bounce[tiab]"
  },
  "FB77": {
   "first": "Adamson",
   "year": "2009",
-  "title": "Inferences about prostate intrafraction motion from pre- and posttreatment volumetric imaging"
- },
- "FB78": {
-  "first": "Ghadjar",
-  "year": "2019",
-  "title": "ESTRO ACROP consensus guideline on the use of image guided radiation therapy for localized prostate cancer"
- },
- "FB80": {
-  "first": "Lovelock",
-  "year": "2015",
-  "title": "Continuous monitoring and intrafraction target position correction during treatment improves target coverage for patients undergoing SBRT prostate therapy"
- },
- "FB83": {
-  "first": "Sritharan",
-  "year": "2022",
-  "title": "MR-guided radiotherapy for prostate cancer: state of the art and future perspectives"
- },
- "FB84": {
-  "first": "Pathmanathan",
-  "year": "2018",
-  "title": "Magnetic resonance imaging-guided adaptive radiation therapy: a \u201cgame changer\u201d for prostate treatment?"
- },
- "FB85": {
-  "first": "Keall",
-  "year": "2020",
-  "title": "Real-time image guided ablative prostate cancer radiation therapy: results from the TROG 15.01 SPARK trial"
- },
- "FB28": {
-  "first": "Zamboglou",
-  "year": "2021",
-  "title": "PSMA-PET/MRI-based focal dose escalation in patients with primary prostate cancer treated with stereotactic body radiation therapy (HypoFocal-SBRT): study protocol of a randomized, multicentric phase III trial"
+  "title": "Inferences about prostate intrafraction motion from pre- and posttreatment volumetric imaging",
+  "term": "Adamson J[1au] AND intrafraction[tiab] AND volumetric[tiab]"
  }
 }
