@@ -135,6 +135,55 @@ def child_list(title, here):
     return f'<nav class="subpages"><h2>Pages in this section</h2><ul>{items}</ul></nav>'
 
 
+UPDATES = os.path.join(ROOT, "updates")
+SECTION = re.compile(r'<section\b[^>]*\bdata-place="([^"]+)"[^>]*>(.*?)</section>', re.S)
+SUMMARY = re.compile(r'<!--\s*summary:\s*(.*?)\s*-->', re.S)
+UPDATED_ON = re.compile(r'<!--\s*updated:\s*(\d{4}-\d{2}-\d{2})\s*-->')
+
+
+def load_update(path):
+    """Return (summary, date, [(place, html)]) for a page's update file, or None."""
+    f = os.path.join(UPDATES, path + ".html")
+    if not os.path.exists(f):
+        return None
+    with open(f, encoding="utf-8") as fh:
+        text = fh.read()
+    summary = SUMMARY.search(text)
+    date = UPDATED_ON.search(text)
+    blocks = SECTION.findall(text)
+    if not blocks or not date:
+        raise SystemExit(f"{f}: needs an '<!-- updated: YYYY-MM-DD -->' line and at least one <section data-place=...>")
+    return (summary.group(1) if summary else ""), date.group(1), blocks
+
+
+def update_box(inner, date):
+    return (f'<aside class="neoro-update"><div class="neoro-update-label">NeoRO update · {date}</div>'
+            f'{inner}</aside>')
+
+
+def apply_updates(raw, path, upd):
+    """Insert each update box at its place: 'top', or 'after:<heading id>'."""
+    _, date, blocks = upd
+    top = []
+    for place, inner in blocks:
+        box = update_box(inner, date)
+        if place == "top":
+            top.append(box)
+            continue
+        if not place.startswith("after:"):
+            raise SystemExit(f"{path}: unknown place {place!r}")
+        anchor = place[len("after:"):]
+        m = re.search(r'<h([2-6])[^>]*\bid="' + re.escape(anchor) + r'"[^>]*>.*?</h\1>', raw, re.S)
+        if not m:
+            raise SystemExit(f"{path}: no heading with id {anchor!r}")
+        end = m.end()
+        wrapper_close = re.match(r'(?:\s*<span[^>]*mw-editsection.*?</span>)?\s*</div>', raw[end:], re.S)
+        if wrapper_close and "mw-heading" in raw[max(0, m.start() - 80):m.start()]:
+            end += wrapper_close.end()
+        raw = raw[:end] + box + raw[end:]
+    return "".join(top) + raw
+
+
 CSS = """
 body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0;color:#202122;line-height:1.55;background:#fff}
 header.site{background:#123a5c;color:#fff;padding:.6rem 1rem;display:flex;gap:1.2rem;align-items:center;flex-wrap:wrap}
@@ -151,12 +200,24 @@ nav.subpages{border-top:1px solid #a2a9b1;margin-top:2rem}nav.subpages ul{column
 footer.credit{border-top:1px solid #a2a9b1;margin-top:2rem;padding-top:.6rem;font-size:.85rem;color:#54595d}
 #filter{width:100%;max-width:30rem;padding:.4rem;font-size:1rem;margin:.5rem 0 1rem}
 ul.tree ul{margin:0;padding-left:1.2rem}ul.tree{padding-left:1rem}
+.neoro-update{border:1px solid #2e7d32;border-left:6px solid #2e7d32;background:#f1f8f1;padding:.6rem .9rem;margin:1rem 0;border-radius:4px}
+.neoro-update-label{font-weight:700;color:#1b5e20;font-size:.85rem;text-transform:uppercase;letter-spacing:.03em;margin-bottom:.3rem}
+.neoro-update h3,.neoro-update h4{margin:.6rem 0 .3rem}.neoro-update .src{font-size:.85rem;color:#3c4043}
+table.changes td{vertical-align:top;padding:.3rem .6rem;border-bottom:1px solid #eaecf0}
 @media (max-width:700px){.tright,.tleft{float:none}table{display:block;overflow-x:auto}}
 """
 
 
-def shell(title, here, body, footer):
+def shell(title, here, body, footer, updated=False):
     css = rel_plain(here, "neoro.css")
+    book = f'<a href="{WB}/wiki/Radiation_Oncology">Radiation Oncology</a>'
+    if updated:
+        notice = (f"This page has NeoRO updates, shown in green boxes. Everything outside the green boxes is the "
+                  f"unmodified text of the {book} wikibook as copied on {retrieved}, and may be out of date. "
+                  f"For education only; it is not medical advice.")
+    else:
+        notice = (f"{SITE_NAME} is a copy of the {book} wikibook, copied on {retrieved}. This page has not been "
+                  f"updated yet, so some content may be out of date. For education only; it is not medical advice.")
     return f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -165,15 +226,14 @@ def shell(title, here, body, footer):
 <body>
 <header class="site"><a class="name" href="{rel(here, 'index')}">{SITE_NAME}</a>
 <a href="{rel_plain(here, 'contents.html')}">All pages</a>
+<a href="{rel_plain(here, 'changes.html')}">Updates</a>
 <a href="{rel_plain(here, 'credits.html')}">Credits and license</a></header>
-<div class="notice">{SITE_NAME} is an unmodified copy of the
-<a href="{WB}/wiki/Radiation_Oncology">Radiation Oncology</a> wikibook, copied on {retrieved}.
-It has not yet been updated, so some content may be out of date. For education only; it is not medical advice.</div>
+<div class="notice">{notice}</div>
 <main>{body}{footer}</main></body></html>
 """
 
 
-def page_footer(p, here):
+def page_footer(p, here, updated=False):
     c = contributors.get(p["title"], {"users": [], "anonymous_edits": 0})
     n_users = len(c["users"])
     return f"""<footer class="credit">
@@ -183,7 +243,7 @@ retrieved {retrieved}. Authors: {n_users} registered contributors and {c['anonym
 see the <a href="{wiki_url(p['title'], action='history')}">page history</a> and the
 <a href="{rel_plain(here, 'credits.html')}#p{p['pageid']}">credits page</a>.
 Text is available under the <a href="{LICENSE_URL}">Creative Commons Attribution-ShareAlike 4.0 License</a>;
-this copy is shared under the same license. Pictures are shown from Wikimedia Commons and Wikibooks under their own licenses.
+this copy is shared under the same license.{" NeoRO has added the update boxes on this page; the rest is unchanged." if updated else ""} Pictures are shown from Wikimedia Commons and Wikibooks under their own licenses.
 </footer>"""
 
 
@@ -201,15 +261,20 @@ def main():
     write("neoro.css", CSS)
     write(".nojekyll", "")
 
+    changes = []
     for p in pages:
         here = p["path"]
         with open(os.path.join(SRC, "html", here + ".html"), encoding="utf-8") as f:
             raw = f.read()
+        upd = load_update(here)
+        if upd:
+            raw = apply_updates(raw, here, upd)
+            changes.append((upd[1], p, upd[0], len(upd[2])))
         heading = SITE_NAME + " – " + BOOK if p["title"] == BOOK else short_name(p["title"])
         body = (f'<div class="crumbs">{breadcrumbs(p["title"], here)}</div>'
                 f'<h1 class="title">{html.escape(heading)}</h1>'
                 f'<div class="mw-body-content">{rewrite(raw, here)}</div>{child_list(p["title"], here)}')
-        write(out_file(here), shell(p["title"], here, body, page_footer(p, here)))
+        write(out_file(here), shell(p["title"], here, body, page_footer(p, here, bool(upd)), updated=bool(upd)))
 
     # Contents page: the whole page tree, with a filter box.
     def tree(title):
@@ -236,6 +301,26 @@ document.querySelectorAll('ul.tree li').forEach(function(li){li.style.display=li
             f'<ul class="tree"><li><a href="index.html">{BOOK} (cover page)</a>{tree(BOOK)}</li></ul>{orphan_html}{script}')
     write("contents.html", shell("All pages", "contents", body, ""))
 
+    # Updates page: every page NeoRO has changed.
+    known = {(p["path"]) for p in pages}
+    if os.path.isdir(UPDATES):
+        for root, _, files in os.walk(UPDATES):
+            for name in files:
+                rel_path = os.path.relpath(os.path.join(root, name), UPDATES)
+                if name.endswith(".html") and rel_path[:-5] not in known:
+                    raise SystemExit(f"updates/{rel_path} does not match any page in the book")
+    changes.sort(key=lambda c: (c[0], c[1]["title"]), reverse=True)
+    rows = "".join(
+        f'<tr><td>{d}</td><td><a href="{rel("changes", p["path"])}">{html.escape(p["title"][len(BOOK) + 1:] or BOOK)}</a></td>'
+        f'<td>{html.escape(summary)}</td><td>{n}</td></tr>' for d, p, summary, n in changes)
+    body = (f'<h1 class="title">Updates</h1>'
+            f'<p>NeoRO adds updates in green boxes on top of the unmodified wikibook text, so you can always see '
+            f'what came from the wikibook and what was added. Each update gives its sources. '
+            f'{len(changes)} of {len(pages)} pages have updates so far.</p>'
+            + (f'<table class="changes"><tr><th>Date</th><th>Page</th><th>What changed</th><th>Boxes</th></tr>{rows}</table>'
+               if changes else "<p>No pages have been updated yet.</p>"))
+    write("changes.html", shell("Updates", "changes", body, ""))
+
     # Credits page: license, source and contributors for every page.
     rows = []
     for p in pages:
@@ -249,12 +334,13 @@ document.querySelectorAll('ul.tree li').forEach(function(li){li.style.display=li
             f'<p>{SITE_NAME} is a copy of the wikibook <a href="{WB}/wiki/Radiation_Oncology">Radiation Oncology</a> '
             f'by its contributors on Wikibooks, copied through the Wikibooks API on {retrieved}. '
             f'The text is licensed under <a href="{LICENSE_URL}">CC BY-SA 4.0</a>, and this copy is shared under the same license. '
+            f'Text inside the green NeoRO update boxes was added by NeoRO and is shared under the same license. '
             f'Pictures are not copied; they are shown from Wikimedia Commons and Wikibooks, each under its own license '
             f'(follow a picture to its description page to see it).</p>'
             f'<p>Contributor lists below come from the Wikibooks contributors API at the time of copying.</p>'
             + "".join(rows))
     write("credits.html", shell("Credits and license", "credits", body, ""))
-    print(f"Built {len(pages)} pages into {OUT}")
+    print(f"Built {len(pages)} pages into {OUT}; {len(changes)} pages have NeoRO updates")
 
 
 if __name__ == "__main__":
