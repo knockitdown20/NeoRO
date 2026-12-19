@@ -202,6 +202,8 @@ footer.credit{border-top:1px solid #a2a9b1;margin-top:2rem;padding-top:.6rem;fon
 ul.tree ul{margin:0;padding-left:1.2rem}ul.tree{padding-left:1rem}
 .neoro-update{border:1px solid #2e7d32;border-left:6px solid #2e7d32;background:#f1f8f1;padding:.6rem .9rem;margin:1rem 0;border-radius:4px}
 .neoro-update-label{font-weight:700;color:#1b5e20;font-size:.85rem;text-transform:uppercase;letter-spacing:.03em;margin-bottom:.3rem}
+.neoro-tag{display:inline-block;background:#eceff1;border:1px solid #90a4ae;color:#37474f;border-radius:3px;font-size:.75rem;padding:0 .35rem;margin-left:.35rem;font-weight:600}
+.neoro-update li.src{font-size:.85rem;color:#3c4043;list-style:none}
 .neoro-update h3,.neoro-update h4{margin:.6rem 0 .3rem}.neoro-update .src{font-size:.85rem;color:#3c4043}
 table.changes td{vertical-align:top;padding:.3rem .6rem;border-bottom:1px solid #eaecf0}
 @media (max-width:700px){.tright,.tleft{float:none}table{display:block;overflow-x:auto}}
