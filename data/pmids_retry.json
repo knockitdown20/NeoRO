@@ -1,0 +1,112 @@
+{
+ "F18": {
+  "pmid": "30342843",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "Prognostic Value of Biochemical Recurrence Following Treatment with Curative Intent for Prostate Cancer: A Systematic Review.",
+  "source": "Eur Urol",
+  "pubdate": "2019 Jun",
+  "first_author": "Van den Broeck T",
+  "n_hits": 2
+ },
+ "F21": {
+  "pmid": "30929846",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "A Systematic Review on the Role of Imaging in Early Recurrent Prostate Cancer.",
+  "source": "Eur Urol Oncol",
+  "pubdate": "2019 Feb",
+  "first_author": "De Visschere PJL",
+  "n_hits": 1
+ },
+ "F51": {
+  "pmid": "38483412",
+  "how": "term",
+  "score": 0.511,
+  "pubmed_title": "Noninferiority of Hypofractionated vs Conventional Postprostatectomy Radiotherapy for Genitourinary and Gastrointestinal Symptoms: The NRG-GU003 Phase 3 Randomized Clinical Trial.",
+  "source": "JAMA Oncol",
+  "pubdate": "2024 May 1",
+  "first_author": "Buyyounouski MK",
+  "n_hits": 1
+ },
+ "F56": {
+  "pmid": "28146658",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "Radiation with or without Antiandrogen Therapy in Recurrent Prostate Cancer.",
+  "source": "N Engl J Med",
+  "pubdate": "2017 Feb 2",
+  "first_author": "Shipley WU",
+  "n_hits": 1
+ },
+ "F88": {
+  "pmid": "35602546",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "Evaluating the utility of knowledge-based planning for clinical trials using the TROG 08.03 post prostatectomy radiation therapy planning data.",
+  "source": "Phys Imaging Radiat Oncol",
+  "pubdate": "2022 Apr",
+  "first_author": "van Gysen K",
+  "n_hits": 1
+ },
+ "F95": {
+  "pmid": "29905907",
+  "how": "term",
+  "score": 0.994,
+  "pubmed_title": "(68)Ga-PSMA-11 PET/CT in prostate cancer patients with biochemical recurrence after radical prostatectomy and PSA <0.5 ng/ml. Efficacy and impact on treatment strategy.",
+  "source": "Eur J Nucl Med Mol Imaging",
+  "pubdate": "2019 Jan",
+  "first_author": "Farolfi A",
+  "n_hits": 2
+ },
+ "E14": {
+  "pmid": "28939178",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "Prostate cancer post-prostatectomy radiotherapy: CT vs MRI for vesico-urethral anastomosis target delineation.",
+  "source": "Radiother Oncol",
+  "pubdate": "2017 Oct",
+  "first_author": "Lim Joon D",
+  "n_hits": 1
+ },
+ "E15": {
+  "pmid": "26105522",
+  "how": "term",
+  "score": 0.996,
+  "pubmed_title": "Post-treated prostate cancer: normal findings and signs of local relapse on multiparametric magnetic resonance imaging.",
+  "source": "Abdom Imaging",
+  "pubdate": "2015 Oct",
+  "first_author": "Lopes Dias J",
+  "n_hits": 1
+ },
+ "E25": {
+  "pmid": "20451274",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "Is there a role for endorectal balloons in prostate radiotherapy? A systematic review.",
+  "source": "Radiother Oncol",
+  "pubdate": "2010 Jun",
+  "first_author": "Smeenk RJ",
+  "n_hits": 1
+ },
+ "E38": {
+  "pmid": "36759200",
+  "how": "term",
+  "score": 0.968,
+  "pubmed_title": "(68)Ga-PSMA PET/CT-Based Atlas for Prostate Bed Recurrence After Radical Prostatectomy: Clinical Implications for Salvage Radiation Therapy Contouring Guidelines.",
+  "source": "J Nucl Med",
+  "pubdate": "2023 Jun",
+  "first_author": "Sonni I",
+  "n_hits": 1
+ },
+ "S_RALU": {
+  "pmid": "37827838",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "(177)Lu-Prostate-Specific Membrane Antigen Therapy in Patients with Metastatic Castration-Resistant Prostate Cancer and Prior (223)Ra (RALU Study).",
+  "source": "J Nucl Med",
+  "pubdate": "2023 Dec 1",
+  "first_author": "Rahbar K",
+  "n_hits": 2
+ }
+}
