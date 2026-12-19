@@ -137,7 +137,7 @@ def child_list(title, here):
 
 UPDATES = os.path.join(ROOT, "updates")
 SECTION = re.compile(r'<section\b([^>]*\bdata-place="([^"]+)"[^>]*)>(.*?)</section>', re.S)
-ATTR = re.compile(r'\bdata-(kind|label)="([^"]*)"')
+SECTION_ATTR = re.compile(r'\bdata-(kind|label)="([^"]*)"')
 SUMMARY = re.compile(r'<!--\s*summary:\s*(.*?)\s*-->', re.S)
 UPDATED_ON = re.compile(r'<!--\s*updated:\s*(\d{4}-\d{2}-\d{2})\s*-->')
 
@@ -151,7 +151,7 @@ def load_update(path):
         text = fh.read()
     summary = SUMMARY.search(text)
     date = UPDATED_ON.search(text)
-    blocks = [(dict(ATTR.findall(attrs)), place, inner) for attrs, place, inner in SECTION.findall(text)]
+    blocks = [(dict(SECTION_ATTR.findall(attrs)), place, inner) for attrs, place, inner in SECTION.findall(text)]
     if not blocks or not date:
         raise SystemExit(f"{f}: needs an '<!-- updated: YYYY-MM-DD -->' line and at least one <section data-place=...>")
     return (summary.group(1) if summary else ""), date.group(1), blocks
@@ -224,7 +224,8 @@ def shell(title, here, body, footer, updated=False):
     css = rel_plain(here, "neoro.css")
     book = f'<a href="{WB}/wiki/Radiation_Oncology">Radiation Oncology</a>'
     if updated:
-        notice = (f"This page has NeoRO updates, shown in green boxes. Everything outside the green boxes is the "
+        notice = (f"This page has NeoRO updates: green boxes for newer evidence, orange boxes for guideline recommendations. "
+                  f"Everything outside the coloured boxes is the "
                   f"unmodified text of the {book} wikibook as copied on {retrieved}, and may be out of date. "
                   f"For education only; it is not medical advice.")
     else:
@@ -326,7 +327,7 @@ document.querySelectorAll('ul.tree li').forEach(function(li){li.style.display=li
         f'<tr><td>{d}</td><td><a href="{rel("changes", p["path"])}">{html.escape(p["title"][len(BOOK) + 1:] or BOOK)}</a></td>'
         f'<td>{html.escape(summary)}</td><td>{n}</td></tr>' for d, p, summary, n in changes)
     body = (f'<h1 class="title">Updates</h1>'
-            f'<p>NeoRO adds updates in green boxes on top of the unmodified wikibook text, so you can always see '
+            f'<p>NeoRO adds newer evidence in green boxes and guideline recommendations in orange boxes, on top of the unmodified wikibook text, so you can always see '
             f'what came from the wikibook and what was added. Each update gives its sources. '
             f'{len(changes)} of {len(pages)} pages have updates so far.</p>'
             + (f'<table class="changes"><tr><th>Date</th><th>Page</th><th>What changed</th><th>Boxes</th></tr>{rows}</table>'
