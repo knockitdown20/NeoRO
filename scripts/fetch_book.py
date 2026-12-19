@@ -25,7 +25,10 @@ from datetime import datetime, timezone
 API = "https://en.wikibooks.org/w/api.php"
 BOOK = "Radiation Oncology"
 OUT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "original")
-UA = "NeoRO-static-mirror/1.0 (non-commercial CC BY-SA mirror built with GitHub Actions)"
+# Wikimedia asks automated tools to say who they are, with a way to make contact:
+# https://foundation.wikimedia.org/wiki/Policy:Wikimedia_Foundation_User-Agent_Policy
+_REPO = os.environ.get("GITHUB_SERVER_URL", "https://github.com") + "/" + os.environ.get("GITHUB_REPOSITORY", "")
+UA = f"NeoRO-mirror/1.1 ({_REPO}; CC BY-SA copy of the Radiation Oncology wikibook) python-urllib"
 PAUSE = 1.0  # seconds between requests, to stay well inside Wikimedia rate limits
 
 
@@ -106,8 +109,8 @@ def main():
     # 2. Source text, revision ids and dates, 50 titles per request.
     print("Downloading page source...")
     pages = []
-    for i in range(0, len(titles), 20):
-        batch = titles[i:i + 20]
+    for i in range(0, len(titles), 50):
+        batch = titles[i:i + 50]
         data = api({"action": "query", "prop": "revisions|info", "titles": "|".join(batch),
                     "rvprop": "ids|timestamp|content|size", "rvslots": "main"})
         for p in data["query"]["pages"]:

@@ -34,7 +34,7 @@ jobs:
         if: ${{ inputs.refetch || hashFiles('original/pages.json') == '' }}
         run: |
           rm -rf original
-          python3 scripts/fetch_book.py
+          python3 -u scripts/fetch_book.py
           echo "fetched=true" >> "$GITHUB_OUTPUT"
 
       - name: Save the copy in the repository
