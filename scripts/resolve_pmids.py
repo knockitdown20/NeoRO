@@ -44,7 +44,9 @@ def main():
     out = {}
     for key, r in refs.items():
         ids, how = [], ""
-        if r.get("doi"):
+        if r.get("term"):
+            ids, how = search(r["term"]), "term"
+        if not ids and r.get("doi"):
             ids, how = search(f'{r["doi"]}[aid]'), "doi"
         title = r.get("title", "")
         if not ids and title and len(title) > 15:
@@ -58,7 +60,7 @@ def main():
         sums = summary(ids)
         best = None
         for pmid, s in sums.items():
-            score = sim(title, s.get("title", "")) if title else 1.0
+            score = sim(title, s.get("title", "")) if title and title != "RALU" else 1.0
             if best is None or score > best[1]:
                 best = (pmid, score, s)
         if best:

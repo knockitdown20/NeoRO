@@ -1,0 +1,78 @@
+{
+ "F18": {
+  "first": "Van",
+  "title": "Prognostic value of biochemical recurrence following treatment with curative intent for prostate cancer: a systematic review",
+  "year": "2019",
+  "raw": "Van den Broeck T, van den Bergh RCN, Arfi N, Gross T, Moris L, Briers E, et al. Prognostic value of biochemical recurrence following treatment with curative intent for prostate cancer: a systematic review. Eur Urol 2019 Jun;75:967\u201387.",
+  "term": "\"Van den Broeck T\"[1au] AND 2019[dp] AND biochemical[ti] AND recurrence[ti] AND prognostic[ti]"
+ },
+ "F21": {
+  "first": "De",
+  "title": "A systematic review on the role of imaging in early recurrent prostate cancer",
+  "year": "2019",
+  "raw": "De Visschere PJL, Standaert C, F\u00fctterer JJ, Villeirs GM, Panebianco V, Walz J, et al. A systematic review on the role of imaging in early recurrent prostate cancer. Eur Urol Oncol 2019 Feb;2:47\u201376.",
+  "term": "\"De Visschere PJL\"[1au] AND 2019[dp] AND imaging[ti]"
+ },
+ "F51": {
+  "first": "Buyyounouski",
+  "title": "Primary endpoint analysis of a randomized phase III trial of hypofractionated vs. conventional post-prostatectomy radiotherapy: NRG oncology GU003",
+  "year": "2021",
+  "raw": "Buyyounouski MK, Pugh S, Chen RC, Mann M, Kudchadker R, Konski AA, et al. Primary endpoint analysis of a randomized phase III trial of hypofractionated vs. conventional post-prostatectomy radiotherapy: NRG oncology GU003. Int J Radiat Oncol Biol Phys 2021 Nov 1;111:S2\u20133.",
+  "term": "Buyyounouski MK[1au] AND hypofractionated[ti] AND GU003[ti]"
+ },
+ "F56": {
+  "first": "Shipley",
+  "title": "Radiation with or without antiandrogen therapy in recurrent prostate cancer",
+  "year": "2017",
+  "raw": "Shipley WU, Seiferheld W, Lukka HR, Major PP, Heney NM, Grignon DJ, et al. Radiation with or without antiandrogen therapy in recurrent prostate cancer. N Engl J Med 2017 Feb 2;376:417\u201328.",
+  "term": "Shipley WU[1au] AND 2017[dp] AND antiandrogen[ti]"
+ },
+ "F88": {
+  "first": "van",
+  "title": "Evaluating the utility of knowledge-based planning for clinical trials using the TROG 08.03 post prostatectomy radiation therapy planning data",
+  "year": "2022",
+  "raw": "van Gysen K, Kneebone A, Le A, Wu K, Haworth A, Bromley R, et al. Evaluating the utility of knowledge-based planning for clinical trials using the TROG 08.03 post prostatectomy radiation therapy planning data. Phys Imaging Radiat Oncol 2022 Apr;1:91\u20137.",
+  "term": "\"van Gysen K\"[1au] AND knowledge-based[ti]"
+ },
+ "F95": {
+  "first": "Farolfi",
+  "title": "68GaPSMA-11 PET/CT in prostate cancer patients with biochemical recurrence after radical prostatectomy and PSA <0.5 ng/ml. efficacy and impact on treatment strategy",
+  "year": "2019",
+  "raw": "Farolfi A, Ceci F, Castellucci P, Graziani T, Siepe G, Lambertini A, et al. 68GaPSMA-11 PET/CT in prostate cancer patients with biochemical recurrence after radical prostatectomy and PSA <0.5 ng/ml. efficacy and impact on treatment strategy. Eur J Nucl Med Mol Imaging 2019 Jan;46:11\u20139.",
+  "term": "Farolfi A[1au] AND 2019[dp] AND PSMA[ti] AND prostatectomy[ti]"
+ },
+ "E14": {
+  "first": "Lim",
+  "title": "Prostate cancer post-prostatectomy radiotherapy: CT vs MRI for vesico-urethral anastomosis target delineation",
+  "year": "2017",
+  "raw": "Lim Joon D, Lim A, Schneider M, Hiew C-Y, Lawrentschuk N, Sengupta S, et al. Prostate cancer post-prostatectomy radiotherapy: CT vs MRI for vesico-urethral anastomosis target delineation. Radiother Oncol 2017;125(1):113\u20137.",
+  "term": "\"Lim Joon D\"[1au] AND 2017[dp] AND anastomosis[ti]"
+ },
+ "E15": {
+  "first": "Lopes",
+  "title": "Posttreated prostate cancer: normal findings and signs of local relapse on multiparametric magnetic resonance imaging",
+  "year": "2015",
+  "raw": "Lopes Dias J, Lucas R, Magalha\u0303es Pina J, Joa\u0303o R, Costa NV, Leal C, et al. Posttreated prostate cancer: normal findings and signs of local relapse on multiparametric magnetic resonance imaging. Abdom Imaging 2015;40(7): 2814\u201338.",
+  "term": "\"Lopes Dias J\"[1au] AND relapse[ti]"
+ },
+ "E25": {
+  "first": "Smeenk",
+  "title": "Is there a role for endorectal balloons in prostate radiotherapy? A systematic review",
+  "year": "2010",
+  "raw": "Smeenk RJ, Teh BS, Butler EB, van Lin EN, Kaanders JH. Is there a role for endorectal balloons in prostate radiotherapy? A systematic review. Radiother Oncol 2010;95(3):277\u201382.",
+  "term": "Smeenk RJ[1au] AND 2010[dp] AND endorectal[ti] AND balloons[ti]"
+ },
+ "E38": {
+  "first": "Sonni",
+  "title": "PSMA PET/CTbased Atlas for Prostatic Bed Recurrence after Radical Prostatectomy: Clinical Implications for Salvage Radiation Therapy Contouring Guidelines",
+  "year": "2023",
+  "raw": "Sonni I, Dal Pra A, O\u2019Connell DP, Ells Z, Benz M, Nguyen K, et al. PSMA PET/CTbased Atlas for Prostatic Bed Recurrence after Radical Prostatectomy: Clinical Implications for Salvage Radiation Therapy Contouring Guidelines. J Nucl Med 2023.",
+  "term": "Sonni I[1au] AND atlas[ti] AND PSMA[ti]"
+ },
+ "S_RALU": {
+  "first": "Rahbar",
+  "year": "2023",
+  "title": "RALU",
+  "term": "Rahbar K[1au] AND 2023[dp] AND radium[tiab] AND lutetium[tiab]"
+ }
+}

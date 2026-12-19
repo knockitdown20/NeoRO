@@ -136,7 +136,8 @@ def child_list(title, here):
 
 
 UPDATES = os.path.join(ROOT, "updates")
-SECTION = re.compile(r'<section\b[^>]*\bdata-place="([^"]+)"[^>]*>(.*?)</section>', re.S)
+SECTION = re.compile(r'<section\b([^>]*\bdata-place="([^"]+)"[^>]*)>(.*?)</section>', re.S)
+ATTR = re.compile(r'\bdata-(kind|label)="([^"]*)"')
 SUMMARY = re.compile(r'<!--\s*summary:\s*(.*?)\s*-->', re.S)
 UPDATED_ON = re.compile(r'<!--\s*updated:\s*(\d{4}-\d{2}-\d{2})\s*-->')
 
@@ -150,13 +151,19 @@ def load_update(path):
         text = fh.read()
     summary = SUMMARY.search(text)
     date = UPDATED_ON.search(text)
-    blocks = SECTION.findall(text)
+    blocks = [(dict(ATTR.findall(attrs)), place, inner) for attrs, place, inner in SECTION.findall(text)]
     if not blocks or not date:
         raise SystemExit(f"{f}: needs an '<!-- updated: YYYY-MM-DD -->' line and at least one <section data-place=...>")
     return (summary.group(1) if summary else ""), date.group(1), blocks
 
 
-def update_box(inner, date):
+def update_box(inner, date, attrs=None):
+    """A green evidence box, or an orange box for guideline recommendations (data-kind="guideline")."""
+    attrs = attrs or {}
+    if attrs.get("kind") == "guideline":
+        label = attrs.get("label") or "Guideline recommendations"
+        return (f'<aside class="neoro-update neoro-guideline"><div class="neoro-update-label">{label} · added {date}</div>'
+                f'{inner}</aside>')
     return (f'<aside class="neoro-update"><div class="neoro-update-label">NeoRO update · {date}</div>'
             f'{inner}</aside>')
 
@@ -165,8 +172,8 @@ def apply_updates(raw, path, upd):
     """Insert each update box at its place: 'top', or 'after:<heading id>'."""
     _, date, blocks = upd
     top = []
-    for place, inner in blocks:
-        box = update_box(inner, date)
+    for attrs, place, inner in blocks:
+        box = update_box(inner, date, attrs)
         if place == "top":
             top.append(box)
             continue
@@ -202,6 +209,9 @@ footer.credit{border-top:1px solid #a2a9b1;margin-top:2rem;padding-top:.6rem;fon
 ul.tree ul{margin:0;padding-left:1.2rem}ul.tree{padding-left:1rem}
 .neoro-update{border:1px solid #2e7d32;border-left:6px solid #2e7d32;background:#f1f8f1;padding:.6rem .9rem;margin:1rem 0;border-radius:4px}
 .neoro-update-label{font-weight:700;color:#1b5e20;font-size:.85rem;text-transform:uppercase;letter-spacing:.03em;margin-bottom:.3rem}
+.neoro-guideline{border-color:#e65100;border-left-color:#e65100;background:#fff3e0}.neoro-guideline .neoro-update-label{color:#bf360c}
+.neoro-guideline .rec{margin:.35rem 0}.neoro-guideline .lvl{font-size:.8rem;color:#6d4c41;font-weight:600}
+.gl-refs,.gl-refs a,.gl-refs a:visited{color:#00838f}.gl-refs{font-size:.88rem;margin:.1rem 0 .5rem 1.2rem}
 .neoro-tag{display:inline-block;background:#eceff1;border:1px solid #90a4ae;color:#37474f;border-radius:3px;font-size:.75rem;padding:0 .35rem;margin-left:.35rem;font-weight:600}
 .neoro-update li.src{font-size:.85rem;color:#3c4043;list-style:none}
 .neoro-update h3,.neoro-update h4{margin:.6rem 0 .3rem}.neoro-update .src{font-size:.85rem;color:#3c4043}
