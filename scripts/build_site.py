@@ -158,8 +158,12 @@ def load_update(path):
 
 
 def update_box(inner, date, attrs=None):
-    """A green evidence box, or an orange box for guideline recommendations (data-kind="guideline")."""
+    """A green evidence box, an orange box for guideline recommendations (data-kind="guideline"), or a yellow box for quoted ASTRO recommendations (data-kind="astro")."""
     attrs = attrs or {}
+    if attrs.get("kind") == "astro":
+        label = attrs.get("label") or "ASTRO guideline recommendations"
+        return (f'<aside class="neoro-update neoro-astro"><div class="neoro-update-label">{label} · added {date}</div>'
+                f'{inner}</aside>')
     if attrs.get("kind") == "guideline":
         label = attrs.get("label") or "Guideline recommendations"
         return (f'<aside class="neoro-update neoro-guideline"><div class="neoro-update-label">{label} · added {date}</div>'
@@ -211,6 +215,8 @@ ul.tree ul{margin:0;padding-left:1.2rem}ul.tree{padding-left:1rem}
 .neoro-update-label{font-weight:700;color:#1b5e20;font-size:.85rem;text-transform:uppercase;letter-spacing:.03em;margin-bottom:.3rem}
 .neoro-guideline{border-color:#e65100;border-left-color:#e65100;background:#fff3e0}.neoro-guideline .neoro-update-label{color:#bf360c}
 .neoro-guideline .rec{margin:.35rem 0}.neoro-guideline .lvl{font-size:.8rem;color:#6d4c41;font-weight:600}
+.neoro-astro{border-color:#f9a825;border-left-color:#f9a825;background:#fffde7}.neoro-astro .neoro-update-label{color:#8a6a00}
+.neoro-astro .rec{margin:.35rem 0}.neoro-astro .lvl{font-size:.8rem;color:#7a5c00;font-weight:600}
 .gl-refs,.gl-refs a,.gl-refs a:visited{color:#00838f}.gl-refs{font-size:.88rem;margin:.1rem 0 .5rem 1.2rem}
 .neoro-tag{display:inline-block;background:#eceff1;border:1px solid #90a4ae;color:#37474f;border-radius:3px;font-size:.75rem;padding:0 .35rem;margin-left:.35rem;font-weight:600}
 .neoro-update li.src{font-size:.85rem;color:#3c4043;list-style:none}
@@ -224,7 +230,7 @@ def shell(title, here, body, footer, updated=False):
     css = rel_plain(here, "neoro.css")
     book = f'<a href="{WB}/wiki/Radiation_Oncology">Radiation Oncology</a>'
     if updated:
-        notice = (f"This page has NeoRO updates: green boxes for newer evidence, orange boxes for guideline recommendations. "
+        notice = (f"This page has NeoRO updates: green boxes for newer evidence, orange boxes for guideline recommendations, yellow boxes for quoted ASTRO guideline recommendations. "
                   f"Everything outside the coloured boxes is the "
                   f"unmodified text of the {book} wikibook as copied on {retrieved}, and may be out of date. "
                   f"For education only; it is not medical advice.")
@@ -327,7 +333,7 @@ document.querySelectorAll('ul.tree li').forEach(function(li){li.style.display=li
         f'<tr><td>{d}</td><td><a href="{rel("changes", p["path"])}">{html.escape(p["title"][len(BOOK) + 1:] or BOOK)}</a></td>'
         f'<td>{html.escape(summary)}</td><td>{n}</td></tr>' for d, p, summary, n in changes)
     body = (f'<h1 class="title">Updates</h1>'
-            f'<p>NeoRO adds newer evidence in green boxes and guideline recommendations in orange boxes, on top of the unmodified wikibook text, so you can always see '
+            f'<p>NeoRO adds newer evidence in green boxes and guideline recommendations in orange and yellow boxes, on top of the unmodified wikibook text, so you can always see '
             f'what came from the wikibook and what was added. Each update gives its sources. '
             f'{len(changes)} of {len(pages)} pages have updates so far.</p>'
             + (f'<table class="changes"><tr><th>Date</th><th>Page</th><th>What changed</th><th>Boxes</th></tr>{rows}</table>'
