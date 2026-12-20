@@ -439,18 +439,32 @@ def adjuvant():
 <li><b>Added treatments:</b> only TTFields during maintenance temozolomide (EF-14) improved overall survival in a phase III trial; starting TTFields with chemoradiation (TRIDENT, 2026) added nothing. Dose-dense temozolomide, bevacizumab, cilengitide, nivolumab and several targeted drugs did not improve survival. Lomustine-temozolomide (CeTeG) gave a borderline survival gain in MGMT-methylated tumours in a small trial.</li>
 <li><b>RT dose escalation</b> did not help: a spectroscopy-guided 72 Gy boost (SPECTRO GLIO), an intraoperative boost (INTRAGO II) and 75 Gy photons (NRG BN001). 75 Gy with protons met a phase II signal and will go to phase III.</li>
 <li><b>Older or frail patients:</b> 40 Gy in 15 fractions with temozolomide (CE.6), or short-course RT or temozolomide alone chosen by MGMT status.</li>
-<li>Guidelines: ESTRO-EANO 2023 (target delineation), ASTRO 2025 (replacing ASTRO 2016), EANO 2021 and ASCO-SNO 2022, summarised in orange boxes.</li>
+<li>Guidelines: ASTRO 2025 (replacing ASTRO 2016; Tables 3-5 summarised under Radiation), ESTRO-EANO 2023 (target delineation), EANO 2021 and ASCO-SNO 2022, summarised in orange boxes.</li>
 </ul>""")
-    guide_main = G("after:Radiation", "Guidelines for newly diagnosed glioblastoma (ASTRO 2025, EANO 2021, ASCO-SNO 2022)", [
-        ("ASTRO 2025: who gets what", "Age under 70 with KPS 60 or more: partial-brain 60 Gy in 30 fractions with concurrent and adjuvant temozolomide (strong, high quality). Age 70 or more with KPS 50 or more: 40.05 Gy in 15 fractions with temozolomide (conditional, moderate). Frail: RT alone, 34 Gy in 10 or 25 Gy in 5 (conditional, low). Very frail or KPS 40 or less: supportive care (conditional, expert opinion).", ""),
-        ("ASTRO 2025: technique", "IMRT preferred over 3D conformal RT (strong, moderate). Cone-down or single-phase volumes defined on MRI (strong, low); volumetric MRI within 14 days before RT; daily image guidance. TTFields at least 18 hours a day from mid-adjuvant temozolomide for supratentorial tumours (conditional, moderate).", ""),
+    ASTRO_SRC = ("From: Yeboa DN, Braunstein SE, Cabrera A, et al. Radiation therapy for WHO grade 4 adult-type diffuse glioma: an ASTRO clinical practice guideline. "
+                 "Pract Radiat Oncol 2025;15(5):451-471 (" + doi("10.1016/j.prro.2025.05.014") + ", " + pm(40578479) + "). It replaces the 2016 ASTRO glioblastoma guideline and is endorsed by ESTRO, RANZCR and SNO. "
+                 "Grades: strength (strong or conditional) and quality of evidence (high, moderate, low or expert opinion); consensus needed 75% agreement or more (90% for expert opinion). "
+                 "Summarised in NeoRO's words from the full guideline; the table numbers are the guideline's. ASTRO reserves all rights in the guideline, so its tables and figures are not reproduced here.")
+    guide_astro = G("after:Radiation", "ASTRO 2025 guideline: newly diagnosed WHO grade 4 diffuse glioma", [
+        ("Table 3, rec 1", "Fractionated RT after biopsy or resection.", "Strong; high"),
+        ("Table 3, rec 2", "Concurrent temozolomide with RT, then adjuvant temozolomide. Concurrent 75 mg/m2 7 days a week during RT; adjuvant 150-200 mg/m2 on 5 days of each 28-day cycle for 6 cycles.", "Strong; high"),
+        ("Table 3, rec 3", "Supratentorial tumours after chemoradiation: alternating electric field therapy (TTFields) for 18 hours a day or more, starting during adjuvant temozolomide.", "Conditional; moderate"),
+        ("Table 4, rec 1", "Age under 70 and KPS 60 or more: partial-brain RT 60 Gy in 30 fractions with concurrent and adjuvant temozolomide.", "Strong; high"),
+        ("Table 4, rec 2", "Age 70 or more and KPS 50 or more: partial-brain RT 40.05 Gy in 15 fractions with concurrent and adjuvant temozolomide.", "Conditional; moderate"),
+        ("Table 4, rec 3", "Frail patients: partial-brain RT alone, 34 Gy in 10 fractions or 25 Gy in 5. Frailty means reduced physiological reserve and greater vulnerability to adverse outcomes.", "Conditional; low"),
+        ("Table 4, rec 4", "Very frail, or KPS 40 or less: supportive care instead of RT and/or systemic therapy.", "Conditional; expert opinion"),
+        ("Figure 2 (management algorithm), in words", "KPS 40 or less: supportive care. KPS 50 or more: assess frailty. Frail: 34 Gy in 10 or 25 Gy in 5 fractions. Not frail and 70 or older: 40.05 Gy in 15 with concurrent and adjuvant temozolomide. Not frail, under 70, KPS 60 or more: 60 Gy in 30 with concurrent and adjuvant temozolomide, with or without TTFields (supratentorial tumours). Not frail, under 70, KPS 50: 40.05 Gy in 15 with or without concurrent and adjuvant temozolomide is an optional path, by task force consensus rather than a formal recommendation, because such patients were poorly represented in trials. The text adds that temozolomide alone may be considered for older patients with MGMT-methylated tumours who cannot have combined treatment or RT.", "Consensus for the KPS 50 path"),
+        ("Table 5, rec 1", "IMRT (including VMAT) rather than 3D conformal RT, to reduce toxicity.", "Strong; moderate"),
+        ("Table 5, rec 2: with a cone-down or boost", "GTV1 = resection cavity, residual enhancement on postoperative T1 contrast and T2/FLAIR change (non-enhancing tumour). GTV2 = resection cavity and residual enhancement. CTV1/2 = GTV1/2 + 10-20 mm, trimmed at natural barriers (bone, dura). PTV1/2 = CTV1/2 + 3-5 mm.", "Strong; low"),
+        ("Table 5, rec 3: single phase", "GTV = resection cavity and residual enhancement on T1 contrast. CTV = GTV + 10-20 mm, expanded further as needed to cover T2/FLAIR change (non-enhancing tumour), trimmed at natural barriers. PTV = CTV + 3-5 mm.", "Strong; low"),
+        ("Table 5, rec 4", "Volumetric brain MRI with and without contrast for planning, preferably 14 days or less before RT starts.", "Strong; expert opinion"),
+        ("Table 5, rec 5", "Daily image guidance, to allow smaller CTV-to-PTV margins.", "Strong; expert opinion"),
+        ("Text, no graded recommendation", "Start RT about 3-6 weeks after surgery (expert opinion), sooner (under 3 weeks from final pathology) after needle biopsy alone. Up to 12 adjuvant cycles may be an option, but may not improve outcomes and may raise haematological toxicity. There is no consensus to prefer protons over IMRT. The text reviews bevacizumab, nivolumab and lomustine-temozolomide without recommending them.", ""),
+    ], ASTRO_SRC)
+    guide_main = G("after:Radiation", "EANO 2021 and ASCO-SNO 2022: newly diagnosed glioblastoma", [
         ("EANO 2021", "Under 70 with KPS over 70: resection or biopsy, then involved-field RT (60 Gy in 1.8-2 Gy fractions) with concomitant and 6 cycles of maintenance temozolomide (class I, level A). CTV margin 1.0-2.0 cm. Benefit of temozolomide in MGMT-unmethylated tumours probably marginal (class II, level B). TTFields remain controversial.", ""),
         ("ASCO-SNO 2022", "Offer concurrent temozolomide with RT (rec 2.2) and 6 months of adjuvant temozolomide (rec 2.3) (moderate, strong). TTFields may be added to adjuvant temozolomide (rec 2.4; moderate, weak). Bevacizumab not recommended for newly diagnosed disease (rec 2.5). No recommendation on lomustine-temozolomide.", ""),
-    ], "From: Yeboa DN, Braunstein SE, Cabrera A, et al. Radiation therapy for WHO grade 4 adult-type diffuse glioma: an ASTRO clinical practice guideline. Pract Radiat Oncol 2025;15(5):451-471 ("
-       + doi("10.1016/j.prro.2025.05.014") + "; replaces Cabrera AR et al. Pract Radiat Oncol 2016;6(4):217-225), read through summaries by "
-       + a("https://www.cancernetwork.com/view/new-astro-guidelines-highlight-rt-in-who-grade-4-adult-type-diffuse-glioma", "CancerNetwork") + " and "
-       + a("https://ascopost.com/articles/2025/06-june/astro-updates-guideline-on-radiation-therapy-for-high-grade-diffuse-glioma/", "ASCO Post")
-       + " (full guideline not opened); Weller M et al. Nat Rev Clin Oncol 2021;18(3):170-186 (" + doi("10.1038/s41571-020-00447-z") + "); Mohile NA et al. Neuro Oncol 2022;24(3):358-383 ("
+    ], "From: Weller M et al. Nat Rev Clin Oncol 2021;18(3):170-186 (" + doi("10.1038/s41571-020-00447-z") + "); Mohile NA et al. Neuro Oncol 2022;24(3):358-383 ("
        + doi("10.1093/neuonc/noab279") + "). Summarised in NeoRO's words.")
     guide_estro = G("after:WBRT_vs._Limited-Volume_RT", "ESTRO-EANO 2023: target delineation for glioblastoma", [
         ("GTV", "All postoperative contrast-enhancing areas (resection cavity and residual enhancing tumour). Non-enhancing T2/FLAIR areas judged to be tumour may be included.", ""),
@@ -462,15 +476,15 @@ def adjuvant():
     ], "From: Niyazi M, Andratschke N, Bendszus M, et al. ESTRO-EANO guideline on target delineation and radiotherapy details for glioblastoma. Radiother Oncol 2023;184:109663 ("
        + doi("10.1016/j.radonc.2023.109663") + ", " + pm(37059335) + "; read at " + a("https://eprints.gla.ac.uk/297382/1/297382.pdf", "University of Glasgow") + "). Modified Delphi consensus. Summarised in NeoRO's words.")
     guide_elderly = G("after:Elderly_Patients", "Guidelines for older and frail patients with glioblastoma", [
-        ("ASTRO 2025", "Age 70 or more, KPS 50 or more: 40.05 Gy in 15 fractions with concurrent and adjuvant temozolomide (conditional, moderate). Frail: 34 Gy in 10 or 25 Gy in 5 alone (conditional, low). Very frail or KPS 40 or less: supportive care.", ""),
+        ("ASTRO 2025", "Age 70 or more with KPS 50 or more: 40.05 Gy in 15 fractions with concurrent and adjuvant temozolomide (conditional, moderate). Frail: 34 Gy in 10 or 25 Gy in 5 alone (conditional, low). Very frail or KPS 40 or less: supportive care (conditional, expert opinion). Not frail, under 70, KPS 50: 40.05 Gy in 15 with or without temozolomide is an optional path by consensus (Figure 2).", ""),
         ("EANO 2021", "Older patients not fit for combined treatment should be treated by MGMT status, with RT (for example 15 x 2.66 Gy) or temozolomide alone.", "Class II, level B"),
         ("ASCO-SNO 2022", "Hypofractionated RT with temozolomide (for example 40.05 Gy in 15) is a reasonable alternative when a 6-week course may not be worth it (rec 2.6; moderate, weak). Older or poor performance status: supportive care alone, hypofractionated RT alone (MGMT unmethylated) or temozolomide alone (MGMT methylated) (rec 2.7; low, weak).", ""),
-    ], "From the ASTRO 2025, EANO 2021 and ASCO-SNO 2022 guidelines cited in the guideline box under Radiation. Summarised in NeoRO's words.")
+    ], "From the ASTRO 2025, EANO 2021 and ASCO-SNO 2022 guidelines cited in the guideline boxes under Radiation (ASTRO 2025 read in full). Summarised in NeoRO's words.")
     jcog = HTML("after:Elderly_Patients", "<p>Ongoing: <b>JCOG1910</b> (Japan) compares 25 Gy in 5 fractions with 40 Gy in 15 fractions, both with temozolomide, in patients aged 71 or more (phase III non-inferiority; Arakawa Y et al. BMC Cancer 2021;21:1105, "
                 + doi("10.1186/s12885-021-08834-0") + "). No results found by December 2026.</p>")
     write("CNS/High_grade_glioma/Adjuvant_therapy",
           "Glioblastoma adjuvant therapy: EORTC/NCIC 5-year, RTOG 0525, CeTeG, GEINO 14-01, AVAglio, RTOG 0825, EF-14, TRIDENT, SPECTRO GLIO, INTRAGO II, NRG BN001, MD Anderson protons, fractionation and volume trials, failed phase III trials, elderly trials (ANOCEF to CE.6) and meta-analyses; ASTRO 2025, ESTRO-EANO 2023, EANO and ASCO-SNO guidelines",
-          D, [top, guide_main,
+          D, [top, guide_astro, guide_main,
               S("after:WBRT_vs._Limited-Volume_RT", "Target volume", [KUMAR]), guide_estro,
               S("after:Dose_Determination", "Dose escalation", [SPECTRO, INTRAGO, BN001]),
               S("after:Hypofractionated_RT", "Hypofractionation in fit adults", [HART, ZHONG]),
@@ -508,11 +522,15 @@ def recurrence():
         ("Targets", "GTV = enhancing lesion plus new or growing T2/FLAIR change plus amino acid PET-avid areas. CTV margin not required (optional 3-5 mm); PTV 3 mm at most.", "ESTRO/EANO, strong, expert opinion"),
         ("Dose", "EQD2 of 36 Gy or more (strong, moderate), for example 35 Gy in 10 fractions or 27-30 Gy in 3-5 fractions; single-fraction radiosurgery for small lesions (up to about 3 cm). Sum cumulative doses as EQD2 with an alpha/beta of 3 Gy.", "ESTRO/EANO"),
         ("Follow-up", "MRI every 3 months and a clinical toxicity check at 6 weeks.", "ESTRO/EANO, strong, moderate"),
-        ("ASTRO 2025", "Re-irradiation is conditionally recommended after standard first-line treatment for KPS 70 or more, with 6 months or more since RT and/or a focal tumour of 6 cm or less, after multidisciplinary discussion; concomitant bevacizumab to reduce toxicity (conditional, moderate).", ""),
+        ("ASTRO 2025, Table 6, rec 1", "Confirm suspected recurrence by pathology or advanced imaging (MR perfusion, spectroscopy or PET).", "ASTRO: conditional; low"),
+        ("ASTRO 2025, Table 6, rec 2", "Re-irradiation for KPS 70 or more, an in-field interval of 6 months or more and/or a focal tumour of 6 cm or less in maximum diameter, after a multidisciplinary, patient-centred discussion. Enrolment in trials or multi-institution registries is encouraged.", "ASTRO: conditional; moderate"),
+        ("ASTRO 2025, Table 6, rec 3", "Options: conventionally fractionated RT, hypofractionated RT, radiosurgery, fractionated stereotactic RT or brachytherapy.", "ASTRO: conditional; moderate"),
+        ("ASTRO 2025, Table 6, rec 4", "GTV = contrast-enhancing tumour, non-enhancing tumour and/or resection cavity on MRI.", "ASTRO: conditional; moderate"),
+        ("ASTRO 2025, Table 6, rec 5", "Concomitant bevacizumab to reduce toxicity (it appears to lower the risk of radiation necrosis).", "ASTRO: conditional; moderate"),
         ("Definition", "The 2022 ESTRO-EORTC consensus defines re-irradiation as a new course of RT that overlaps previously irradiated volumes, or that does not overlap but raises concern about cumulative-dose toxicity.", ""),
     ], "From: Andratschke N, et al. ESTRO/EANO recommendation on reirradiation of glioblastoma. Radiother Oncol 2025;204:110696 (" + doi("10.1016/j.radonc.2024.110696") + "; read at "
        + a("https://pure.amsterdamumc.nl/ws/files/138869928/Estroeano-recommendation-on-reirradiation-of-glioblastoma.pdf", "Amsterdam UMC") + "); Yeboa DN et al. Pract Radiat Oncol 2025;15(5):451-471 ("
-       + doi("10.1016/j.prro.2025.05.014") + ", read through a summary); Andratschke N, Willmann J, Appelt AL, et al. Lancet Oncol 2022;23(10):e469-e478 (" + doi("10.1016/S1470-2045(22)00447-8") + "). Summarised in NeoRO's words.")
+       + doi("10.1016/j.prro.2025.05.014") + ", read in full; table numbers are the guideline's, and its tables are not reproduced because ASTRO reserves all rights); Andratschke N, Willmann J, Appelt AL, et al. Lancet Oncol 2022;23(10):e469-e478 (" + doi("10.1016/S1470-2045(22)00447-8") + "). Summarised in NeoRO's words.")
     chemo = [
         E("EORTC 26101", "lomustine with or without bevacizumab, first progression", [
             "Phase III, 437 patients randomised 2:1. Wick W, Gorlia T, Bendszus M, et al. N Engl J Med 2017;377(20):1954-1963. " + doi("10.1056/NEJMoa1707358") + ".",
