@@ -70,6 +70,9 @@ def resolve_title(raw):
 def fix_url(url, here):
     if url.startswith("#") or url.startswith("mailto:"):
         return url
+    if url.startswith("asset:"):
+        # NeoRO's own figures, kept in assets/ and copied into site/assets/
+        return rel_plain(here, "assets/" + url[len("asset:"):])
     if url.startswith("//"):
         return "https:" + url
     if url.startswith("/wiki/"):
@@ -136,6 +139,7 @@ def child_list(title, here):
 
 
 UPDATES = os.path.join(ROOT, "updates")
+ASSETS = os.path.join(ROOT, "assets")
 SECTION = re.compile(r'<section\b([^>]*\bdata-place="([^"]+)"[^>]*)>(.*?)</section>', re.S)
 SECTION_ATTR = re.compile(r'\bdata-(kind|label)="([^"]*)"')
 SUMMARY = re.compile(r'<!--\s*summary:\s*(.*?)\s*-->', re.S)
@@ -160,6 +164,10 @@ def load_update(path):
 def update_box(inner, date, attrs=None):
     """A green evidence box, an orange box for guideline recommendations (data-kind="guideline"), or a yellow box for quoted ASTRO recommendations (data-kind="astro")."""
     attrs = attrs or {}
+    if attrs.get("kind") == "figure":
+        label = attrs.get("label") or "NeoRO figure"
+        return (f'<aside class="neoro-update neoro-figure"><div class="neoro-update-label">{label} · added {date}</div>'
+                f'{inner}</aside>')
     if attrs.get("kind") == "astro":
         label = attrs.get("label") or "ASTRO guideline recommendations"
         return (f'<aside class="neoro-update neoro-astro"><div class="neoro-update-label">{label} · added {date}</div>'
@@ -217,6 +225,9 @@ ul.tree ul{margin:0;padding-left:1.2rem}ul.tree{padding-left:1rem}
 .neoro-guideline .rec{margin:.35rem 0}.neoro-guideline .lvl{font-size:.8rem;color:#6d4c41;font-weight:600}
 .neoro-astro{border-color:#f9a825;border-left-color:#f9a825;background:#fffde7}.neoro-astro .neoro-update-label{color:#8a6a00}
 .neoro-astro .rec{margin:.35rem 0}.neoro-astro .lvl{font-size:.8rem;color:#7a5c00;font-weight:600}
+.neoro-figure{border-color:#455a64;border-left-color:#455a64;background:#f5f7f8}.neoro-figure .neoro-update-label{color:#37474f}
+.neoro-figure figure{margin:.3rem 0}.neoro-figure img{max-width:100%;height:auto;border:1px solid #cfd8dc;background:#fff}
+.neoro-figure figcaption{font-size:.85rem;color:#3c4043;margin-top:.35rem}
 .gl-refs,.gl-refs a,.gl-refs a:visited{color:#00838f}.gl-refs{font-size:.88rem;margin:.1rem 0 .5rem 1.2rem}
 .neoro-tag{display:inline-block;background:#eceff1;border:1px solid #90a4ae;color:#37474f;border-radius:3px;font-size:.75rem;padding:0 .35rem;margin-left:.35rem;font-weight:600}
 .neoro-update li.src{font-size:.85rem;color:#3c4043;list-style:none}
@@ -230,7 +241,7 @@ def shell(title, here, body, footer, updated=False):
     css = rel_plain(here, "neoro.css")
     book = f'<a href="{WB}/wiki/Radiation_Oncology">Radiation Oncology</a>'
     if updated:
-        notice = (f"This page has NeoRO updates: green boxes for newer evidence, orange boxes for guideline recommendations, yellow boxes for quoted ASTRO guideline recommendations. "
+        notice = (f"This page has NeoRO updates: green boxes for newer evidence, orange boxes for guideline recommendations, yellow boxes for quoted ASTRO guideline recommendations, grey boxes for figures added by NeoRO. "
                   f"Everything outside the coloured boxes is the "
                   f"unmodified text of the {book} wikibook as copied on {retrieved}, and may be out of date. "
                   f"For education only; it is not medical advice.")
@@ -279,6 +290,8 @@ def main():
     os.makedirs(OUT)
     write("neoro.css", CSS)
     write(".nojekyll", "")
+    if os.path.isdir(ASSETS):
+        shutil.copytree(ASSETS, os.path.join(OUT, "assets"))
 
     changes = []
     for p in pages:
@@ -354,6 +367,7 @@ document.querySelectorAll('ul.tree li').forEach(function(li){li.style.display=li
             f'by its contributors on Wikibooks, copied through the Wikibooks API on {retrieved}. '
             f'The text is licensed under <a href="{LICENSE_URL}">CC BY-SA 4.0</a>, and this copy is shared under the same license. '
             f'Text inside the green NeoRO update boxes was added by NeoRO and is shared under the same license. '
+            f'Figures in grey NeoRO figure boxes are not part of the wikibook; each caption names its source. '
             f'Pictures are not copied; they are shown from Wikimedia Commons and Wikibooks, each under its own license '
             f'(follow a picture to its description page to see it).</p>'
             f'<p>Contributor lists below come from the Wikibooks contributors API at the time of copying.</p>'

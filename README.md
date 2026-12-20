@@ -13,6 +13,9 @@ At this stage it is an **unmodified copy**. Updates to bring chapters in line wi
   - `redirects.json`, `images.json`, `contributors.json`, `FETCH_INFO.json`
 - `scripts/fetch_book.py` – downloads the copy (run by GitHub Actions)
 - `scripts/build_site.py` – turns the copy into the website in `site/`
+- `updates/` – NeoRO's additions, one file per updated page, inserted into the page as marked boxes
+- `assets/` – NeoRO's own figures, copied into `site/assets/`; an update file shows one with `src="asset:<file name>"`
+- `scripts/neoro_lib.py`, `scripts/gen_cns_glioma.py`, `scripts/gen_cns_other.py` – write the CNS update files
 - `.github/workflows/publish.yml` – copies the book if no copy is saved yet, then builds and publishes the site. Run it by hand with **refetch** ticked to take a fresh copy.
 
 ## License and credit
