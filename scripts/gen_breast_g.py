@@ -43,9 +43,11 @@ PMRT_SRC = ("From: " + PMRT_CITE + ". Published 16 September 2025; developed wit
                  ("PubMed search", "https://pubmed.ncbi.nlm.nih.gov/?term=Postmastectomy+Radiation+Therapy+ASTRO-ASCO-SSO+Clinical+Practice+Guideline+Jimenez")))
 
 PBI_CITE = ("Shaitelman SF, Anderson BM, Arthur DW, et al. Partial Breast Irradiation for Patients With Early-Stage Invasive "
-            "Breast Cancer or Ductal Carcinoma In Situ: An ASTRO Clinical Practice Guideline. Pract Radiat Oncol 2024;14 "
-            "(issue and pages not read; online 14 November 2023) (" + doi("10.1016/j.prro.2023.11.001") + ", " + pm(37977261) + ")")
-PBI_SRC = ("From: " + PBI_CITE + ". Based on an AHRQ systematic review (literature to 30 June 2022); developed with ASCO and "
+            "Breast Cancer or Ductal Carcinoma In Situ: An ASTRO Clinical Practice Guideline. Pract Radiat Oncol 2024;14(2):112-132 "
+            "(published 1 March 2024; online 14 November 2023) (" + doi("10.1016/j.prro.2023.11.001") + ", " + pm(37977261) + ")")
+PBI_SRC = ("From: " + PBI_CITE + ". Based on an AHRQ systematic review (literature to 30 June 2022), published as Shumway DA et al. "
+           "J Natl Cancer Inst 2023;115(9):1011-1019 (" + pm(37289549) + "; summarised under " + wiki("Breast/Partial_breast_irradiation#Meta-Analysis", "Meta-Analysis")
+           + " on the Partial breast irradiation page); developed with ASCO and "
            "SSO; endorsed by CARO, ESTRO, RANZCR and SSO. It replaces the 2009 ASTRO APBI statement, its 2016 update (summarised "
            "in the book below) and the 2017 IORT update. <b>From a summary:</b> the full text could not be read; the "
            "recommendations were read from Guideline Central's excerpt of the guideline tables, with strength and quality as "
@@ -55,6 +57,8 @@ PBI_SRC = ("From: " + PBI_CITE + ". Based on an AHRQ systematic review (literatu
                 ("EurekAlert release", "https://www.eurekalert.org/news-releases/1008219"),
                 ("breastcancer.org", "https://www.breastcancer.org/research-news/partial-breast-radiation-guidelines-2023-update"),
                 ("FLORE record", "https://flore.unifi.it/handle/2158/1400268"),
+                ("McMaster Experts record", "https://experts.mcmaster.ca/display/publication3316449"),
+                ("MD Anderson record", "https://mdanderson.elsevierpure.com/en/publications/partial-breast-irradiation-for-patients-with-early-stage-invasive"),
                 ("ASTRO page", "https://www.astro.org/provider-resources/guidelines/clinical-practice-guidelines/pbi-guideline-replacement")))
 
 SLNB_SRC = ("From: Park KU, Somerfield MR, Anne N, et al. Sentinel lymph node biopsy in early-stage breast cancer: ASCO "
@@ -182,17 +186,37 @@ ESMO_UHF = G("after:Ultrahypofractionation_(&gt;3_Gy/fx)", "ESMO 2024: hypofract
      "reconstruction) irradiation\"." + refs(FF + " (named in the guideline text)"), "[I, A]"),
 ], ESMO_SRC)
 
-ESTRO22 = G("after:Ultrahypofractionation_(&gt;3_Gy/fx)", "ESTRO-ACROP 2022: dose-fractionation (abstract only)", [
-    ("Headline", "Moderate hypofractionation can be offered to any patient for whole breast, chest wall (with or without "
-     "reconstruction) and nodal volumes. Ultrafractionation (5 fractions) can be offered for non-nodal breast or chest wall "
-     "(without reconstruction) RT, as standard of care or within a trial or prospective cohort. The statement was prompted "
-     "by FAST-Forward and COVID-19.", "Agreement levels not read"),
+ESTRO22 = G("after:Ultrahypofractionation_(&gt;3_Gy/fx)", "ESTRO-ACROP 2022: patient selection and dose-fractionation", [
+    ("WBI, moderate hypofractionation", "40-42.56 Gy in 15-16 fractions should be offered regardless of age, stage, tumour "
+     "biology, margins, boost, breast size, DCIS, oncoplastic surgery or systemic therapy.", "Round 1; 91.3-100% by factor"),
+    ("WBI, 26 Gy in 5 fractions", "Can be offered as standard of care or within a trial or prospective registry.",
+     "Round 2; 86.9%"),
+    ("Chest wall without reconstruction, moderate hypofractionation", "Can be offered.", "95.6%"),
+    ("Chest wall with reconstruction, moderate hypofractionation", "Can be offered regardless of the timing or type of "
+     "reconstruction.", "86.9%"),
+    ("Chest wall without reconstruction, 26 Gy in 5 fractions", "Can be offered as standard of care or within a trial or "
+     "prospective registry.", "Round 2; 78.3%"),
+    ("Chest wall after reconstruction, 26 Gy in 5 fractions", "Only within a randomised trial or prospective registry.",
+     "Round 3; 90.5%"),
+    ("Nodal RT", "Moderate hypofractionation should be offered. 26 Gy in 5 fractions should not be offered until trial "
+     "results are reported.", "82.6% (moderate hypofractionation); percentage for the 5-fraction statement not read"),
+    ("Partial breast RT, selection", "Low-risk features (luminal-like, 3 cm or less, grade 1-2, age 50 or over, unifocal, "
+     "node-negative) reached consensus; margins, isolated tumour cells in the nodes and no primary systemic therapy reached "
+     "only a majority (65-74%), not consensus. Full PBI entries: " + wiki("Breast/Partial_breast_irradiation",
+                                                                         "Partial breast irradiation") + ".",
+     "78.2-100%"),
+    ("Partial breast RT, schedules", "External beam PBI with 40 Gy in 15 fractions or 26-30 Gy in 5 fractions is acceptable "
+     "(final percentage not read); twice-daily PBI as in RAPID should not be offered.", "86.9% (twice-daily statement)"),
 ], "From: Meattini I, Becherini C, Boersma L, Kaidar-Person O, Marta GN, Montero A, et al. European Society for Radiotherapy "
    "and Oncology Advisory Committee in Radiation Oncology Practice consensus recommendations on patient selection and dose "
    "and fractionation for external beam radiotherapy in early breast cancer. Lancet Oncol 2022;23(1):e21-e31 ("
-   + doi("10.1016/S1470-2045(21)00539-8") + ", " + pm(34973228) + "; PMID taken from a search-result address). "
-   "<b>Abstract only</b>: the full text could not be read, so individual statements and agreement levels are not given. "
-   + ra(("Keele repository", "https://eprints.keele.ac.uk/10563/"), ("LMU repository", "https://epub.ub.uni-muenchen.de/112493"),
+   + doi("10.1016/S1470-2045(21)00539-8") + ", " + pm(34973228) + "; PMID taken from a search-result address). Modified "
+   "Delphi, 23 panellists, 3 rounds; consensus means 75% agreement or more (75-89% support, 90-99% strong, 100% "
+   "unanimous). Statements are closely paraphrased from the full text (repository copy); levels are the voting round and "
+   "agreement as described in the text, because the final panel tables (Panels 1-2) were not read. The statement was "
+   "prompted by FAST-Forward and COVID-19. "
+   + ra(("full text (Antwerp repository)", "https://repository.uantwerpen.be/docstore/d:irua:13667"),
+        ("Keele repository", "https://eprints.keele.ac.uk/10563/"), ("LMU repository", "https://epub.ub.uni-muenchen.de/112493"),
         ("Cambridge repository", "https://www.repository.cam.ac.uk/handle/1810/331959?show=full")))
 
 RCR21 = G("after:Ultrahypofractionation_(&gt;3_Gy/fx)", "RCR 2021 consensus: 26 Gy in 5 fractions after surgery", [
@@ -449,8 +473,8 @@ add("Breast/Neoadjuvant_chemotherapy", "Guidelines: ASTRO-ASCO-SSO 2025 PMRT aft
 # ================================================================== Breast/Partial_breast_irradiation
 PBI_MAIN = G("after:Consensus_Statements",
              "ASTRO 2023/2024: partial breast irradiation, invasive cancer, techniques and dose (replaces the 2016 update below)", [
-    ("Invasive: recommended", "The guideline defines early-stage invasive cancer as an invasive tumour 3 cm or less with 0-3 "
-     "positive nodes. PBI is recommended as an alternative to WBI when all of these apply: grade 1-2 (S, H); ER-positive "
+    ("Invasive: recommended", "The summary read gives the scope as invasive tumours 3 cm or less with 0-3 positive nodes "
+     "(as printed; positive nodes are \"not recommended\" below). PBI is recommended as an alternative to WBI when all of these apply: grade 1-2 (S, H); ER-positive "
      "(S, H); age 50 or over (S, H) or age 40-49 (S, M); tumour 2 cm or less (S, M).", "Strong; quality as listed"),
     ("Invasive: conditionally recommended", "Grade 3, ER-negative, or tumour over 2 cm up to 3 cm; PBI may not be "
      "appropriate if several of these are present.", "C, L"),
@@ -485,19 +509,21 @@ PBI_IORT = G("after:APBI-Intraoperative_RT", "ASTRO 2023/2024 and NICE NG101: in
     ("NICE 1.13.24", "Intrabeam is not recommended for routine commissioning.", "[2018]"),
 ], PBI_SRC + " " + NICE_SRC.replace("From:", "And:", 1))
 
-PREOP = G("after:APBI-Preoperative_RT", "ESTRO 2025: preoperative RT in breast cancer (abstract only)", [
+PREOP = G("after:APBI-Preoperative_RT", "ESTRO 2026: preoperative RT in breast cancer (abstract only)", [
     ("Content", "Perspectives rather than formal guidelines: the authors state there are too few clinical data to support "
      "formal guidelines. They reviewed 27 phase I-II studies published since 2000, in four working groups (early low-risk "
      "disease, high-risk disease, indication for mastectomy, cross-cutting issues). Preoperative RT remains investigational "
      "(news summary).", ""),
 ], "From: Zamagni A, Montero Luis A, Mjaaland I, et al. ESTRO recommendations on preoperative radiation therapy in breast "
-   "cancer: current and future perspectives. Radiother Oncol 2025; article 111236 (online 27 October 2025; DOI and PMID not "
-   "read). Endorsed by ASTRO (2025). <b>Abstract only</b>, plus a news summary. "
-   + ra(("ICR repository abstract", "https://repository.icr.ac.uk/items/9671e7d0-978f-4d3e-8a35-ae16a8a07d28"),
+   "cancer: current and future perspectives. Radiother Oncol 2026;214:111236 (online 27 October 2025; "
+   + doi("10.1016/j.radonc.2025.111236") + "; PMID not read). Endorsed by ASTRO (2025). <b>Abstract only</b>, plus a news "
+   "summary. "
+   + ra(("FAU CRIS abstract", "https://cris.fau.de/publications/353524539"),
+        ("ICR repository abstract", "https://repository.icr.ac.uk/items/9671e7d0-978f-4d3e-8a35-ae16a8a07d28"),
         ("OncoDaily summary", "https://oncodaily.com/radiotherapy/radiotherapy-of-breast-cancer_rt")))
 
 add("Breast/Partial_breast_irradiation",
-    "Guidelines: ASTRO 2023/2024 PBI (replaces 2016 update), ESMO 2024, NICE NG101, ESTRO 2025 preoperative RT (abstract)",
+    "Guidelines: ASTRO 2023/2024 PBI (replaces 2016 update), ESMO 2024, NICE NG101, ESTRO 2026 preoperative RT (abstract)",
     PBI_MAIN, PBI_OTHER, PBI_IORT, PREOP)
 
 
@@ -721,7 +747,7 @@ TOP = HTML("top", "<h3>Guidelines read for the December 2026 update</h3>\n"
                  "Recht A et al. Ann Surg Oncol 2016 (" + doi("10.1245/s10434-016-5558-8") + "); J Clin Oncol " + pm(27646947) + ".",
                  "full text", PMRT)
            + _li("ASTRO 2023/2024, partial breast irradiation",
-                 "Shaitelman SF et al. Pract Radiat Oncol 2024 (" + doi("10.1016/j.prro.2023.11.001") + ", " + pm(37977261)
+                 "Shaitelman SF et al. Pract Radiat Oncol 2024;14(2):112-132 (" + doi("10.1016/j.prro.2023.11.001") + ", " + pm(37977261)
                  + "). Replaces the 2009 statement, the 2016 update and the 2017 IORT update.",
                  "summary only (Guideline Central excerpt of the tables and press releases); full text not readable",
                  PBI + ", " + DCIS)
@@ -736,20 +762,47 @@ TOP = HTML("top", "<h3>Guidelines read for the December 2026 update</h3>\n"
                  a("https://www.nice.org.uk/guidance/ng101/chapter/Recommendations", "NICE NG101 recommendations") + ".",
                  "full recommendations page (evidence reviews not read)",
                  BCT + ", " + PMRT + ", " + PBI + ", " + LN + ", " + DCIS + ", " + TECH)
-           + _li("ESTRO-ACROP 2022, dose-fractionation",
+           + _li("ESTRO-ACROP 2022, patient selection and dose-fractionation",
                  "Meattini I et al. Lancet Oncol 2022;23(1):e21-e31 (" + doi("10.1016/S1470-2045(21)00539-8") + ").",
-                 "abstract only", BCT)
+                 "full text (repository copy); the final panel tables were not read", BCT)
+           + _li("GEC-ESTRO Breast Cancer Working Group 2026, patient selection for APBI",
+                 "Polgar C et al. Clin Transl Radiat Oncol 2026;59:101170 (" + doi("10.1016/j.ctro.2026.101170") + "). "
+                 "Replaces the GEC-ESTRO 2010 selection criteria; no formal evidence grades assigned.",
+                 "abstract only", PBI)
+           + _li("ESTRO-ACROP 2023, positioning, immobilisation and setup verification",
+                 "Mast ME et al. Tech Innov Patient Support Radiat Oncol 2023;28:100219 (" + doi("10.1016/j.tipsro.2023.100219")
+                 + ", " + pm(37745181) + ").", "full text (PMC); no grades listed", TECH)
            + _li("ESTRO 2015 and version 1.1 (2016), delineation for elective breast RT",
                  "Offersen BV et al. Radiother Oncol 2015;114(1):3-10 (" + doi("10.1016/j.radonc.2014.11.030") + ").",
                  "abstract only", TECH)
            + _li("ESTRO-ACROP 2019, delineation after implant-based reconstruction",
                  "Kaidar-Person O et al. Radiother Oncol 2019;137:159-166 (" + doi("10.1016/j.radonc.2019.04.010") + ").",
                  "abstract and part of the text", TECH)
-           + _li("ESTRO 2025, preoperative RT (ASTRO-endorsed)",
-                 "Zamagni A et al. Radiother Oncol 2025; article 111236.", "abstract only, plus a news summary", PBI)
+           + _li("ESTRO 2026, preoperative RT (ASTRO-endorsed)",
+                 "Zamagni A et al. Radiother Oncol 2026;214:111236 (" + doi("10.1016/j.radonc.2025.111236") + ").",
+                 "abstract only, plus a news summary", PBI + ", " + wiki("Breast/Advanced_breast", "Advanced breast"))
            + _li("ESTRO-endorsed international consensus 2024, RT with new systemic treatments",
                  "Meattini I et al. Lancet Oncol 2024;25(2):e73-e83. The 2025 ESMO-ESTRO follow-on statements were read only "
                  "in a news summary.", "full text", CHEMO)
+           + _li("ASCO/ASTRO/SSO 2020, management of hereditary breast cancer",
+                 "Tung NM et al. J Clin Oncol 2020;38(18):2080-2106 (" + doi("10.1200/JCO.20.00299") + ", " + pm(32243226) + ").",
+                 "ASTRO's summary table of recommendations; full text not read", BCT)
+           + _li("Ontario Health (CCO)/ASCO 2021, management of the axilla",
+                 "Brackstone M et al. J Clin Oncol 2021;39(27):3056-3082 (" + doi("10.1200/JCO.21.00934") + ", " + pm(34279999)
+                 + "). Parts taken from the ASCO SLNB guideline are superseded by the ASCO 2025 SLNB update.",
+                 "summary only (ASCO Post report); evidence and strength labels not read", LN)
+           + _li("MASCC 2023, prevention and management of acute radiation dermatitis",
+                 "Behroozian T et al. Lancet Oncol 2023;24(4):e172-e185 (" + doi("10.1016/S1470-2045(23)00067-0") + ", "
+                 + pm(36990615) + "); systematic review (part 1): eClinicalMedicine 2023;58:101886 (" + pm(37181415) + ").",
+                 "abstract only for the recommendations", wiki("Breast/Randomized", "Randomized") + ", "
+                 + wiki("Breast/RT_toxicity", "RT toxicity"))
+           + _li("USPSTF 2024, screening for breast cancer",
+                 "Nicholson WK et al. JAMA 2024;331(22):1918-1930 (" + doi("10.1001/jama.2024.5534") + "). Replaces the "
+                 "2009 statement cited in the book.", "final recommendation statement",
+                 wiki("Breast/Breast_overview", "Breast overview"))
+           + _li("Italian Sarcoma Group 2024, localised angiosarcoma (consensus)",
+                 "Palassini E et al. Cancer Treat Rev 2024;126:102722 (" + doi("10.1016/j.ctrv.2024.102722") + ").",
+                 "full text; no levels of evidence assigned", wiki("Sarcoma/Breast_sarcoma", "Breast sarcoma"))
            + _li("RCR 2021 hypofractionation consensus statements",
                  a("https://www.rcr.ac.uk/media/g2qg4yra/rcr-publications_postoperative-radiotherapy-for-breast-cancer-hypofractionation-rcr-consensus-statements_may-2021.pdf",
                    "RCR, May 2021") + ".", "full text", BCT + ", " + DCIS)
@@ -765,11 +818,10 @@ TOP = HTML("top", "<h3>Guidelines read for the December 2026 update</h3>\n"
            + _li("AGO Breast 2026, adjuvant radiotherapy chapter (with DEGRO)",
                  a("https://www.ago-online.de/fileadmin/ago-online/Empfehlungen_2026/Englisch/AGO_2026E_13_Adjuvant_Radiotherapy.pdf",
                    "AGO 2026 chapter 13") + ".", "slides, through a tool summary; grades to be checked against the slides", HERE)
-           + "</ul>\n<p>Not read in this update: the ASCO/ASTRO/SSO guideline on hereditary breast cancer (2020); ESTRO or "
-           "GEC-ESTRO PBI recommendations from 2022-2024; ESTRO-ACROP guidance on tumour bed and boost delineation and on "
-           "delineation after neoadjuvant therapy; ESTRO DCIS and neoadjuvant-setting consensus documents; the Ontario "
-           "Health/ASCO 2021 axilla guideline. ESMO living-guideline updates after 2024 were not checked.</p>")
+           + "</ul>\n<p>Searched for but not found as stand-alone documents (December 2026): an ESTRO-ACROP guideline on "
+           "tumour bed and boost delineation for external beam RT, an ESTRO-ACROP consensus on RT after neoadjuvant "
+           "systemic therapy, and an ESTRO DCIS consensus. ESMO living-guideline updates after 2024 were not checked.</p>")
 
 add("Breast/Guidelines",
-    "Guidelines read Dec 2026 (ASTRO 2018 WBI, ASTRO-ASCO-SSO 2025 PMRT, ASTRO 2023/2024 PBI, ASCO 2025 SLNB, Delphi 2026 recurrence, ESMO 2024, NICE NG101, ESTRO, RCR, St Gallen 2023/2025, AGO 2026)",
+    "Guidelines read Dec 2026 (ASTRO 2018 WBI, ASTRO-ASCO-SSO 2025 PMRT, ASTRO 2023/2024 PBI, ASCO 2025 SLNB, Delphi 2026 recurrence, ESMO 2024, NICE NG101, ESTRO, GEC-ESTRO 2026, RCR, St Gallen 2023/2025, AGO 2026, Tung 2020, Brackstone 2021, MASCC 2023, USPSTF 2024)",
     TOP, ESMO_GEN, STG25, STG23, AGO)

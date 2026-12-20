@@ -9,7 +9,7 @@ import os
 
 import breast_common as bc
 from neoro_lib import ROOT, write
-import gen_breast_a, gen_breast_b, gen_breast_c, gen_breast_d, gen_breast_e, gen_breast_f, gen_breast_g, gen_breast_x  # noqa: F401
+import gen_breast_a, gen_breast_b, gen_breast_c, gen_breast_i, gen_breast_d, gen_breast_e, gen_breast_f, gen_breast_g, gen_breast_h, gen_breast_j, gen_breast_x  # noqa: F401
 
 
 def main():

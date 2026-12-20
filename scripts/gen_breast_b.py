@@ -4,6 +4,9 @@ Covers external beam PBI (IMPORT LOW, RAPID, NSABP B-39/RTOG 0413, Florence, DBC
 multicatheter brachytherapy (GEC-ESTRO) and intraoperative RT (TARGIT-A long-term reports, ELIOT long-term, TARGIT-B).
 Numbers were read at the sources in each entry's "Read at" line during the December 2026 research session
 (notes: /home/claude/work/notes/B_partial_breast.md). Guidelines are left to topic G.
+Second pass (20 December 2026): the meta-analysis entries other than Pan 2016 (Shumway/AHRQ 2023, Cochrane 2021, Ravani 2024,
+Haussmann 2020, 2021 and 2023, Xiang 2021, Shah 2021, Viani 2020, Korzets 2019, Liu 2017, Marta 2015, Ning 2024) and the
+meta-analysis bullet of the top box were written from /home/claude/work/notes/I_axilla_pbi_meta.md.
 """
 from neoro_lib import E, S, HTML, G, pm, doi, a, wiki, tag  # noqa: F401
 from breast_common import add, GR, refs  # noqa: F401
@@ -253,6 +256,195 @@ PAN_2016 = E("Pan 2016 (Oncotarget)", "second cancers after partial vs whole bre
     "non-breast second cancer OR 0.91 (0.49-1.67). Few studies, high risk of bias.",
 ], read=[("full text (PMC)", "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5342135/")])
 
+ABS = "Numbers from the abstract only"
+
+RAVANI_2024 = E("Ravani 2024 (US and others)", "PBI and IORT vs WBI: meta-analysis of reconstructed individual patient data", [
+    "Ravani LV, Calomeni P, Wang M, et al. Comparison of partial-breast irradiation and intraoperative radiation to whole-breast irradiation in "
+    "early-stage breast cancer patients: a Kaplan-Meier-derived patient data meta-analysis. Breast Cancer Res Treat 2024;203:1-12 (online "
+    "22 September 2023). " + doi("10.1007/s10549-023-07112-w") + ". 11 randomised phase III trials, 15,460 patients (WBI 7,675; PBI 5,413; "
+    "IORT 2,372); individual patient data reconstructed from Kaplan-Meier curves; median follow-up 9 years.",
+    "PBI vs WBI: ipsilateral breast tumour recurrence (IBTR) HR 1.20 (95% CI 0.95-1.52), p=0.12; OS 1.02 (0.90-1.16), p=0.70; distant DFS "
+    "1.15 (0.81-1.64), p=0.43. IORT vs WBI: IBTR 1.46 (1.23-1.72), p&lt;0.01; OS 0.98 (0.84-1.14), p=0.81; distant DFS 0.91 (0.76-1.09), "
+    "p=0.31. Toxicity and cosmesis not read.",
+    "Conclusion: PBI showed no difference in IBTR from WBI, while IORT was inferior for IBTR.",
+], read=[("full text (Springer PDF)", "https://link.springer.com/content/pdf/10.1007/s10549-023-07112-w.pdf")])
+
+SHUMWAY_2023 = E("Shumway 2023 (AHRQ systematic review, US)", "PBI vs WBI and IORT vs WBI: systematic review and meta-analysis", [
+    "Shumway DA, Corbin KS, Farah MH, et al. Partial breast irradiation compared with whole breast irradiation: a systematic review and "
+    "meta-analysis. J Natl Cancer Inst 2023;115(9):1011-1019. " + doi("10.1093/jnci/djad100") + ", " + pm(37289549) + ". The journal version "
+    "of the AHRQ evidence review behind the ASTRO 2023/2024 PBI guideline. 14 randomised trials and 6 comparative observational studies, "
+    "17,234 patients; literature to 30 June 2022; strength of evidence (SOE) graded.",
+    "Ipsilateral breast recurrence (IBR), PBI vs WBI: 5 years RR 1.34 (95% CI 0.83-2.18; 8 trials, 5,998 patients; high SOE); 10 years RR 1.29 "
+    "(0.87-1.91; 4 trials, 7,129; high SOE); beyond 10 years insufficient SOE; any follow-up RR 1.27 (0.97-1.65; 9 trials, 10,214). 3D-CRT, "
+    "IMRT and multicatheter brachytherapy each showed no significant IBR difference (RRs by technique in a supplement, not read); single-entry "
+    "brachytherapy and protons were not meta-analysed. No significant differences in cancer-free survival, distant metastasis or OS.",
+    "IORT vs WBI (high SOE): IBR at 5 years RR 3.92 (2.44-6.32; I2 74%; 2 trials, 4,756); at 10 years RR 7.61 (3.48-16.60; 1 trial, 1,305); "
+    "beyond 10 years RR 4.40 (2.58-7.48; 1 trial, 1,305). No significant difference in cancer-free survival, mastectomy-free survival or OS.",
+    "Cosmesis: no apparent difference at 5 and 10 years (insufficient SOE). Beyond 10 years: PBI overall, provider-rated, RR 0.56 (0.37-0.85; "
+    "1 trial, 258; low SOE; read as the risk of adverse cosmesis); 3D-CRT worse, provider-rated RR 2.14 (1.74-2.61) and patient-rated RR 2.32 "
+    "(1.84-2.91; 1 trial, 2,135; moderate SOE); IMRT, patient-reported, RR 0.05 (0.01-0.22; 1 trial, 520; low SOE).",
+    "Toxicity: acute adverse events IRR 0.53 (0.31-0.92); acute grade 2 or worse IRR 0.21 (0.07-0.62); no significant difference in late "
+    "adverse events. IORT had fewer acute and late grade 2 or worse events (no estimates in the text).",
+    "Conclusion: IBR did not differ significantly between PBI and WBI, and acute adverse events were less frequent with PBI; the evidence "
+    "supports PBI for selected early-stage, favourable-risk patients similar to trial participants; IORT had significantly higher IBR than WBI.",
+], read=[("full text (PMC)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC10483267")])
+
+HAUSSMANN_2023 = E("Haussmann 2023 (Dusseldorf, Germany)", "PBI vs WBI: cosmesis, toxicity and quality of life", [
+    "Haussmann J, Budach W, Corradini S, et al. Comparison of adverse events in partial- or whole breast radiotherapy: investigation of cosmesis, "
+    "toxicities and quality of life in a meta-analysis of randomized trials. Radiat Oncol 2023;18:181. " + doi("10.1186/s13014-023-02365-7")
+    + ", " + pm(37919752) + ". 16 randomised trials, 19,085 patients; median follow-up for the primary endpoints 8.6 years; aggregate published data.",
+    "Acute, PBI vs WBI (OR): any acute toxicity grade 1 or worse 0.12 (95% CI 0.09-0.18), p&lt;0.001; grade 2 or worse acute skin toxicity "
+    "0.16 (0.07-0.41), p&lt;0.001 (5.5% vs 29.5%); pneumonitis 0.26 (0.06-1.06), p=0.060; grade 2 or worse breast pain 0.92 (0.65-1.30); breast "
+    "oedema (RAPID only) 0.68 (0.49-0.95), p=0.023; fatigue 0.90 (0.71-1.16).",
+    "Late: no significant overall difference in any late toxicity, skin, subcutaneous tissue or fibrosis, telangiectasia, breast pain, fat "
+    "necrosis or lung (estimates not in the text); late chest wall pain was higher with PBI; late subcutaneous toxicity overall OR 2.00 "
+    "(0.89-4.51), p=0.094, and with brachytherapy alone OR 1.66 (1.03-2.67), p=0.037.",
+    "Unfavourable cosmesis, clinician-rated: no overall difference at 1, 3, 5 or 10 years; by technique, twice-daily external beam or "
+    "brachytherapy OR 2.14 (1.41-3.24), p&lt;0.001 (n=604; the printed rates, 25.9% PBI vs 30.9% WBI, do not fit the direction of the OR); "
+    "once-daily external beam OR 0.60 (0.45-0.79), p&lt;0.001 (n=2,071; 7.7% vs 14.7%); IORT numerically better. Patient-rated: no overall "
+    "difference; twice-daily external beam or brachytherapy OR 1.63 (1.14-2.34), p=0.007; twice-daily external beam OR 2.08 (1.22-3.54), "
+    "p=0.007; IORT OR 0.24 (0.06-0.95), p=0.042 (n=68).",
+    "Quality of life: no difference on QLQ-C30. On QLQ-BR23 symptom scales, weighted mean differences (PBI minus WBI) were systemic therapy "
+    "side effects -3.4 (p=0.031), breast symptoms -6.6 (-11.4 to -1.9; p=0.007) and arm symptoms -5.9 (-8.5 to -3.3; p&lt;0.001).",
+    "Conclusion: PBI reduces acute (especially skin) toxicity and improves breast-specific symptoms, with late toxicity and overall cosmesis "
+    "similar to WBI; twice-daily external beam PBI was associated with more fibrosis and worse cosmesis. Most WBI comparators were "
+    "conventionally fractionated, which biases the comparison toward PBI.",
+], read=[("full text (PMC)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC10623828/")])
+
+COCHRANE_2021 = E("Cochrane review (Hickey 2021, second update)", "partial breast or accelerated partial breast RT vs whole breast RT", [
+    "Hickey BE, Lehman M. Partial breast irradiation versus whole breast radiotherapy for early breast cancer. Cochrane Database Syst Rev "
+    "2021, Issue 8, CD007077. " + doi("10.1002/14651858.CD007077.pub4") + ". Search date 27 August 2020. 9 randomised trials, 15,187 women "
+    "(invasive cancer or DCIS [6.3%], T1-2 N0-1 M0, grade I-II, unifocal, negative margins after breast-conserving surgery). All techniques "
+    "are pooled, IORT and twice-daily RAPID included.",
+    "PBI/APBI vs WBRT (GRADE certainty): local recurrence-free survival HR 1.21 (95% CI 1.03-1.42; 8 trials, 13,168 women; moderate), "
+    "about 3 fewer per 1,000 free of local recurrence; worse physician- or nurse-rated cosmesis OR 1.57 (1.31-1.87; 6 trials, 3,652; "
+    "moderate), 63 more per 1,000; OS HR 0.99 (0.88-1.12; 8 trials, 13,175; high); late subcutaneous fibrosis OR 5.07 (3.81-6.74; 2 trials, "
+    "3,011; moderate); cause-specific survival HR 1.06 (0.83-1.36; 7 trials; moderate); distant metastasis-free survival HR 0.95 "
+    "(0.80-1.13; 7 trials; moderate); subsequent mastectomy OR 0.98 (0.78-1.23; 3 trials; high).",
+    "Conclusion: local recurrence-free survival is probably worse with PBI/APBI, but the difference is small; OS is similar, with little or "
+    "no difference in other oncological outcomes; subcutaneous fibrosis may be worse and cosmesis is probably worse; data are too limited "
+    "for definitive conclusions on efficacy, safety or delivery methods.",
+    "The search predates the 10-year Florence, IMPORT LOW and GEC-ESTRO reports and the IRMA and DBCG PBI reports.",
+], read=[("abstract (Cochrane Library PDF)", "https://cochranelibrary.com/cdsr/doi/10.1002/14651858.CD007077.pub4/pdf/CDSR/CD007077/CD007077_abstract.pdf")],
+   tags=[ABS])
+
+XIANG_2021 = E("Xiang 2021 (China)", "APBI vs WBI: meta-analysis of randomised trials", [
+    "Xiang X, Ding Z, Feng L, Li N. A meta-analysis of the efficacy and safety of accelerated partial breast irradiation versus whole-breast "
+    "irradiation for early-stage breast cancer. Radiat Oncol 2021;16 (article number not read; published 2 February 2021). "
+    + doi("10.1186/s13014-021-01752-2") + ". 10 randomised trials (14 publications), 15,500 patients (7,758 APBI, 7,742 WBI).",
+    "APBI vs WBI: local recurrence HR 1.46 (95% CI 1.20-1.79), p=0.0002, I2 33%; regional recurrence HR 1.84 (0.94-3.63), p=0.08; distant "
+    "metastasis HR 1.17 (0.96-1.43), p=0.11; OS HR 1.11 (0.98-1.27), p=0.09; DFS HR 1.11 (0.99-1.24), p=0.09; breast cancer death OR 1.12 "
+    "(0.88-1.42), p=0.36; contralateral breast cancer OR 0.82 (0.46-1.23), p=0.10 (as printed).",
+    "Local recurrence by technique: without a treatment planning system (3 trials, mainly IORT) HR 2.50 (1.69-3.68), p&lt;0.00001; planned "
+    "techniques (3D-CRT, IMRT, brachytherapy; 7 trials) HR 1.20 (0.95-1.52), p=0.13; p=0.002 for the difference between subgroups.",
+    "Toxicity and cosmesis were not pooled; the authors describe no significant difference in late toxicity, cosmesis or quality of life, "
+    "and less grade 2 or worse acute skin toxicity with APBI.",
+    "Conclusion: APBI had significantly more local recurrence but no difference in distant metastasis, breast cancer death, DFS or OS; the "
+    "authors favour external beam APBI for selected low-risk patients, brachytherapy in experienced centres, and IORT only with caution.",
+], read=[("full text (PMC)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC7856797/")])
+
+HAUSSMANN_2021 = E("Haussmann 2021 (Dusseldorf, Germany)", "PBI vs WBI: local and systemic control", [
+    "Haussmann J, Budach W, Strnad V, et al. Comparing local and systemic control between partial- and whole-breast radiotherapy in low-risk "
+    "breast cancer: a meta-analysis of randomized trials. Cancers (Basel) 2021;13(12):2967. " + doi("10.3390/cancers13122967") + ", "
+    + pm(34199281) + ". 13 randomised trials, 15,561 patients.",
+    "PBI vs WBI (OR, 95% CI): ipsilateral breast tumour recurrence (IBTR) 1.66 (1.07-2.58), p=0.024 (3.4% vs 2.05%); IBTR at the primary "
+    "site 1.01 (0.65-1.59), p=0.951; IBTR elsewhere in the breast 2.21 (1.53-3.20), p&lt;0.001 (1.17% vs 0.53%); IORT subgroup IBTR 3.67 "
+    "(2.28-5.90), p&lt;0.001. Regional recurrence 1.75 (1.07-2.88) (0.58% vs 0.33%; the printed p value, &lt;0.001, does not fit this CI).",
+    "Distant metastasis-free interval 1.08 (0.89-1.30), p=0.475; DFS 1.16 (1.05-1.28), p=0.003 in the text (1.14, 1.02-1.27, in the "
+    "abstract); contralateral breast cancer 0.81 (0.65-1.01), p=0.067; second primary cancer 1.09 (0.85-1.40), p=0.481.",
+    "Conclusion: with appropriate patient selection and technique, PBI gives oncological outcomes equivalent to WBI; absolute differences "
+    "were small, and the excess IBTR came mostly from IORT and from recurrences elsewhere in the breast.",
+], read=[("full text (PMC)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC8231985")])
+
+SHAH_2021 = E("Shah 2021 (US)", "PBI vs WBI, IORT excluded: Bayesian meta-analysis of randomised trials", [
+    "Shah C, Jia X, Hobbs BP, et al. Outcomes with partial breast irradiation vs. whole breast irradiation: a meta-analysis. Ann Surg Oncol "
+    "2021;28(9):4985-4994. " + doi("10.1245/s10434-020-09447-w") + ", " + pm(33393051) + ". MEDLINE 2005-2020; 7 randomised trials, 9,758 "
+    "patients (4,918 PBI, 4,840 WBI); IORT excluded; Bayesian logistic regression; primary outcome 5-year IBTR.",
+    "5-year IBTR 1.8% (95% highest posterior density 0.68-3.2%) with PBI vs 1.7% (0.92-2.4%) with WBI, not significant; by technique, external "
+    "beam 1.7% and brachytherapy 2.2%. Grade 2 or worse acute toxicity 7.1% vs 47.5%. Late grade 2 and grade 3 toxicity 0% and 0% with PBI vs "
+    "1.0% and 0% with WBI.",
+    "Conclusion: IBTR was similar, with no difference by technique, and acute toxicity was lower with PBI; inconsistent toxicity reporting "
+    "precludes firm conclusions on late toxicity.",
+], read=[("abstract (MSK repository)", "https://synapse.mskcc.org/synapse/works/186095")], tags=[ABS])
+
+HAUSSMANN_2020 = E("Haussmann 2020 (Dusseldorf, Germany)", "PBI vs WBI: overall and non-breast-cancer mortality", [
+    "Haussmann J, Budach W, Corradini S, et al. No difference in overall survival and non-breast cancer deaths after partial breast "
+    "radiotherapy compared to whole breast radiotherapy: a meta-analysis of randomized trials. Cancers (Basel) 2020;12(8):2309. "
+    + doi("10.3390/cancers12082309") + ". 11 randomised trials, 15,438 patients; median follow-up 2.4-10.5 years.",
+    "PBI vs WBI: OS HR 1.02 (95% CI 0.89-1.16), p=0.81 (n=14,070), I2 0; OS risk difference -0.001 (-0.008 to 0.006), p=0.785 (alive 93.17% "
+    "vs 93.40%); breast cancer-specific survival risk difference 0.001 (-0.002 to 0.005), p=0.463 (breast cancer deaths 2.0% vs 1.9%); "
+    "non-breast-cancer death risk difference -0.003 (-0.010 to 0.003), p=0.349 (4.8% vs 4.7%). Cardiac death (3 trials) risk difference "
+    "-0.003 (-0.006 to -0.001), p=0.020, which the authors treat with caution. No significant differences in any technique subgroup.",
+    "Conclusion: PBI did not differ from WBI in overall or non-breast-cancer mortality, unlike the Vaidya 2016 meta-analysis above, which "
+    "reported lower mortality with PBI.",
+], read=[("full text (PMC)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC7464494")])
+
+VIANI_2020 = E("Viani 2020 (Brazil)", "PBI vs WBRT: updated meta-analysis of randomised trials", [
+    "Viani GA, Arruda CV, Faustino AC, De Fendi LI. Partial-breast irradiation versus whole-breast radiotherapy for early breast cancer: a "
+    "systematic review and update meta-analysis. Brachytherapy 2020;19(4):491-498 (often cited as 2019). " + doi("10.1016/j.brachy.2020.03.003")
+    + ". 11 randomised trials to December 2019, 14,436 patients (7,186 PBI, 7,250 WBRT); local recurrence (LR), overall mortality and "
+    "non-breast-cancer mortality at 5, 7 and 10 years; subgroups by technique.",
+    "5-year LR OR 1.46 (95% CI 1.15-2), p=0.024, higher with PBI. By technique: brachytherapy p=0.51, external beam p=0.25, mixed p=0.89 "
+    "(all not significant); IORT OR 3.1 (1.2-7.6), p=0.014. No significant LR difference at 7 or 10 years. Overall mortality did not differ "
+    "at 5, 7 or 10 years; non-breast-cancer mortality OR 1.24 (0.98-1.57), p=0.07. Cardiac death, contralateral breast cancer and second "
+    "tumours did not differ significantly.",
+    "Conclusion: with longer follow-up, LR after PBI was low and similar to WBRT in selected early breast cancer; IORT had significantly higher LR.",
+], read=[("abstract (UNESP repository)", "https://repositorio.unesp.br/handle/11449/198764")], tags=[ABS])
+
+KORZETS_2019 = E("Korzets 2019 (Toronto and Israel)", "PBI vs WBI: toxicity and clinical outcomes", [
+    "Korzets Y, Fyles A, Shepshelovich D, Amir E, Goldvaser H. Toxicity and clinical outcomes of partial breast irradiation compared to whole "
+    "breast irradiation for early-stage breast cancer: a systematic review and meta-analysis. Breast Cancer Res Treat 2019;175(3) (pages not "
+    "read; online 30 March 2019). " + doi("10.1007/s10549-019-05209-9") + ". 9 randomised trials, 14,514 patients with early invasive cancer; "
+    "odds ratios; subgroups by modality (external beam, IORT, brachytherapy); meta-regression.",
+    "PBI vs WBI: local recurrence OR 1.69, p&lt;0.001; death without breast cancer recurrence OR 0.55, p&lt;0.001; OS OR 0.84, p=0.06; fat "
+    "necrosis OR 1.72, p=0.002; worse cosmesis OR 1.23, p=0.06 (95% CIs not read). The odds of local recurrence differed by modality and "
+    "were least raised with external beam (figures not read); nodal involvement was associated with more local recurrence (meta-regression).",
+    "Conclusion: PBI has higher odds of local recurrence and toxicity but fewer deaths without recurrence; the benefit-risk balance was best "
+    "for smaller, HR-positive, node-negative tumours treated with external beam PBI.",
+], read=[("abstract (SpringerMedizin)", "https://www.springermedizin.de/toxicity-and-clinical-outcomes-of-partial-breast-irradiation-com/16586580")],
+   tags=[ABS, "95% CIs not read"])
+
+LIU_2017 = E("Liu 2017 (China)", "APBI vs WBI: meta-analysis of randomised trials", [
+    "Liu G, Dong Z, Huang B, et al. Efficacy and safety of accelerated partial breast irradiation: a meta-analysis of published randomized "
+    "studies. Oncotarget 2017 (online 13 July 2017; volume and pages not read). " + doi("10.18632/oncotarget.19225") + ". 7 randomised "
+    "trials, 7,452 patients (5 trials and 6,486 patients for 5-year local recurrence).",
+    "5-year local recurrence is given three ways: HR 4.54 (1.78-11.61) in the abstract (identical to Marta 2015), 2.26 (1.52-3.37) in the "
+    "results and 2.33 (1.45-3.74) in the discussion. 7-year local recurrence HR 1.91 (1.31-2.78), p=0.0008; non-breast-cancer death HR 0.61 "
+    "(0.39-0.94), p=0.02; nodal recurrence HR 1.71 (0.90-3.25); systemic recurrence HR 1.08 (0.73-1.58); mortality HR 0.79 (0.61-1.03), "
+    "p=0.08. The local recurrence difference disappeared in trials using planned techniques (figures not read).",
+], read=[("full text (PMC)", "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5601757/")], tags=["Figures internally inconsistent"])
+
+MARTA_2015 = E("Marta 2015 (Brazil)", "APBI vs WBI: meta-analysis of randomised trials", [
+    "Marta GN, Macedo CR, Carvalho HA, et al. Accelerated partial irradiation for breast cancer: systematic review and meta-analysis of 8653 "
+    "women in eight randomized trials. Radiother Oncol 2015;114(1):42-49. " + doi("10.1016/j.radonc.2014.11.014") + ". 8 randomised trials, "
+    "8,653 patients; 6 reported local recurrence. Published before the mature trial reports.",
+    "5-year local recurrence higher with APBI: HR 4.54 (95% CI 1.78-11.61), p=0.002, from only 2 trials (1,407 participants); analyses by "
+    "follow-up time also favoured WBI. No differences in nodal recurrence, systemic recurrence, OS or mortality (figures not in the abstract).",
+    "Conclusion: APBI was associated with more local recurrence than WBI without compromising other clinical outcomes.",
+], read=[("abstract (HCU Hamburg catalogue)", "https://katalog.hcu-hamburg.de/vufind/Search2Record/ELV012792292"),
+         ("abstract (Jio Institute catalogue)", "https://searchworks.jioinstitute.edu.in/articles/edsair__edsair.doi.dedup.....bade0449f1739ef82cbfc8bf7eb28544")],
+   tags=[ABS])
+
+NING_2024 = E("Ning 2024 (China)", "network meta-analysis of PBI techniques (trials and observational studies)", [
+    "Ning J, Cheng G, Wu N. A systematic review on the techniques, long-term outcomes, and complications of partial breast irradiation after "
+    "breast-conserving surgery for early-stage breast cancer. Sci Rep 2024;14(1):22283. " + doi("10.1038/s41598-024-73627-x") + ", "
+    + pm(39333210) + ". 51 studies (clinical trials and observational studies), 7,708 patients, to September 2023; network meta-analysis of "
+    "interstitial brachytherapy, balloon brachytherapy, IORT and 3D-CRT, giving SUCRA rankings only (no comparison with WBI).",
+    "Best-ranked technique (SUCRA): local recurrence, interstitial brachytherapy (73.8%); distant metastasis, 3D-CRT (52.5%); 5-year OS, IORT "
+    "(90%); fat necrosis, interstitial brachytherapy (72.5%); infection, interstitial brachytherapy (78.3%); breast pain, interstitial "
+    "brachytherapy (86.2%); fibrosis, balloon brachytherapy (76.9%); hyperpigmentation, balloon brachytherapy (66.7%); telangiectasia, 3D-CRT "
+    "(56.7%); cosmesis, 3D-CRT (85%).",
+], read=[("abstract (TMC Digital Commons)", "https://digitalcommons.library.tmc.edu/uthgsbs_docs/1777"),
+         ("abstract (DOAJ)", "https://doaj.org/article/177b9148a7df459a849b7fa56877f838")],
+   tags=["Includes non-randomised studies", ABS])
+
+MA_INTRO = ("Newest first. Overall pooled estimates found more local recurrence with partial breast RT in several analyses (Marta 2015, "
+            "Korzets 2019, Viani 2020, Xiang 2021, Cochrane 2021, Haussmann 2021); where IORT was analysed separately, the excess came "
+            "mainly from IORT (Viani 2020, Xiang 2021, Haussmann 2021, Shumway 2023, Ravani 2024). Haussmann 2020 and Ravani 2024 found no "
+            "difference in overall survival, unlike Vaidya 2016 above. No meta-analysis of randomised trials that includes the 2025-2026 "
+            "reports (IRMA primary endpoint, Florence 15-year, IMPORT LOW 10-year) was found. Liu 2017 is listed for completeness; its "
+            "figures are internally inconsistent.")
+
 # ------------------------------------------------------------------ short entries for the Randomized page
 def short(name, comp, text, read):
     return E(name, comp, [text, "Full entry on the " + PBI_LINK + " page."], read=read)
@@ -302,6 +494,11 @@ TOP = HTML("top", "<h3>Where the evidence stands now (December 2026)</h3>\n<ul>\
     "with fewer grade 3 late effects.</li>\n"
     "<li><b>Intraoperative RT:</b> TARGIT-A IORT during lumpectomy stayed within its non-inferiority margin at 5 years (2.11% vs 0.95%); delayed IORT did not. "
     "With electron IORT, ELIOT recurrence was 12.6% vs 2.4% at 15 years.</li>\n"
+    "<li><b>Meta-analyses:</b> the AHRQ review behind the ASTRO 2023/2024 guideline (Shumway 2023; 14 randomised and 6 observational studies) "
+    "found no significant difference in ipsilateral breast recurrence between PBI and WBI (10-year RR 1.29, 95% CI 0.87-1.91) and fewer acute "
+    "adverse events with PBI, but more recurrence with IORT (5-year RR 3.92). The 2021 Cochrane review, pooling all techniques, found "
+    "local recurrence-free survival slightly worse (HR 1.21, 1.03-1.42) and cosmesis worse with PBI, with the same overall survival. "
+    "Other analyses found the excess recurrence mainly with IORT, and no difference in overall survival (Haussmann 2020, Ravani 2024).</li>\n"
     "</ul>\n<p>Details are in the green boxes under \"Ongoing\", \"Meta-Analysis\" and each \"Randomized\" heading below. Short versions are on the "
     + wiki(RND, "Breast randomized trials") + " page; IORT long-term results are also on " + wiki(BCT, "Breast conserving therapy") + ".</p>")
 
@@ -313,11 +510,15 @@ ONGOING_NOTE = HTML("after:Ongoing",
 
 # ------------------------------------------------------------------ registration
 add(PBI, "Partial breast irradiation: IMPORT LOW, RAPID, NSABP B-39, Florence, DBCG PBI, IRMA, HYPAB, Barcelona, OPAR, GEC-ESTRO, "
-         "TARGIT-A long-term, ELIOT long-term, TARGIT-B; second-cancer meta-analysis",
+         "TARGIT-A long-term, ELIOT long-term, TARGIT-B; meta-analyses (Shumway/AHRQ 2023, Cochrane 2021, Ravani 2024, Haussmann 2020-2023, "
+         "Xiang 2021, Shah 2021, Viani 2020, Korzets 2019, Liu 2017, Marta 2015, Pan 2016, Ning 2024)",
     TOP,
     ONGOING_NOTE,
-    S("after:Meta-Analysis", "Later meta-analysis", [PAN_2016],
-      intro="Other later meta-analyses, not summarised here: Marta 2015 (Radiother Oncol), Xiang 2021 (Radiat Oncol), Shumway 2023 (J Natl Cancer Inst)."),
+    S("after:Meta-Analysis", "Later meta-analyses of partial vs whole breast RT (randomised trials)",
+      [RAVANI_2024, SHUMWAY_2023, HAUSSMANN_2023, COCHRANE_2021, XIANG_2021, HAUSSMANN_2021, SHAH_2021, HAUSSMANN_2020, VIANI_2020,
+       KORZETS_2019, LIU_2017, MARTA_2015], intro=MA_INTRO),
+    S("after:Meta-Analysis", "Other later meta-analyses: second cancers, and a network analysis of techniques", [PAN_2016, NING_2024],
+      intro="Ning 2024 mixes randomised and observational studies and is not level 1 evidence."),
     S("after:Randomized", "Intraoperative RT: long-term results and a related boost trial", [TARGIT_A, ELIOT, TARGIT_B]),
     S("after:Randomized_2", "Multicatheter brachytherapy: GEC-ESTRO trial", [GEC_ESTRO]),
     S("after:Randomized_3", "External beam PBI, once daily or 15 fractions", [IMPORT_LOW, DBCG_PBI, FLORENCE]),

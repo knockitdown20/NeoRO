@@ -26,9 +26,14 @@ INDEX = HTML("top", (
     "<li><b>Systemic therapy:</b> " + L("Breast/Breast_chemotherapy", "Breast chemotherapy") + ", "
     + L("Breast/Breast_hormonal_therapy", "Breast hormonal therapy") + " (landmark trials since about 2015, not every trial)</li>"
     "<li><b>Trial lists and guidelines:</b> " + L("Breast/Randomized", "Randomized") + ", " + L("Breast/RT_technique", "RT technique")
-    + ", " + L("Breast/Guidelines", "Guidelines") + "</li></ul>"
-    "<p>Not yet updated: Staging, Breast overview, NSABP trials, Pagets, Benign, Van Nuys. Technique trials (prone, breath hold, "
-    "skin care) and proton trials are still to be researched.</p>"))
+    + " (IMRT, prone position, breath hold, protons), " + L("Breast/Guidelines", "Guidelines") + ", "
+    + L("Breast/NSABP_trials", "NSABP trials") + "</li>"
+    "<li><b>Toxicity:</b> " + L("Breast/RT_toxicity", "RT toxicity") + " (skin care for radiation dermatitis, MASCC 2023), "
+    + L("Toxicity/Breast", "Breast toxicity") + "</li>"
+    "<li><b>Background:</b> " + L("Breast/Staging", "Staging") + " (AJCC 8th edition and Version 9), "
+    + L("Breast/Breast_overview", "Breast overview") + " (epidemiology, screening), " + L("Breast/DCIS/Van_Nuys", "Van Nuys")
+    + ", " + L("Breast/Advanced_breast", "Advanced breast") + ", " + L("Sarcoma/Breast_sarcoma", "Breast sarcoma") + "</li></ul>"
+    "<p>Not updated: Pagets and Benign, where no newer randomised evidence or guideline was found.</p>"))
 
 RAND = HTML("top", (
     "<h3>NeoRO updates on this page (December 2026)</h3>"
@@ -36,15 +41,17 @@ RAND = HTML("top", (
     "that holds the full entry: " + L("Breast/Early_breast/BCT", "Breast conserving therapy") + ", "
     + L("Breast/Partial_breast_irradiation", "Partial breast irradiation") + ", " + L("Breast/Regional_Lymphatics", "Regional lymphatics")
     + ", " + L("Breast/Post_mastectomy", "Post mastectomy") + ", " + L("Breast/DCIS", "DCIS") + ", "
-    + L("Breast/Metastatic", "Metastatic") + ", " + L("Breast/Recurrence", "Recurrence") + " and "
-    + L("Breast/Breast_hormonal_therapy", "Breast hormonal therapy") + ".</p>"))
+    + L("Breast/Metastatic", "Metastatic") + ", " + L("Breast/Recurrence", "Recurrence") + ", "
+    + L("Breast/RT_technique", "RT technique") + " (technique and proton trials), " + L("Breast/RT_toxicity", "RT toxicity")
+    + " (skin care trials) and " + L("Breast/Breast_hormonal_therapy", "Breast hormonal therapy") + ".</p>"))
 
 TECH = HTML("top", (
     "<h3>NeoRO updates on this page (December 2026)</h3>"
     "<p>Orange boxes below add guideline recommendations on target volumes and technique, and short green boxes point to "
     "trials of RT with breast reconstruction and internal mammary node RT on " + L("Breast/Post_mastectomy", "Post mastectomy")
-    + " and " + L("Breast/Regional_Lymphatics", "Regional lymphatics") + ". Randomised trials of technique (prone position, "
-    "breath hold, skin care) and of protons have not yet been added.</p>"))
+    + " and " + L("Breast/Regional_Lymphatics", "Regional lymphatics") + ". Green boxes also add randomised trials of technique: "
+    "IMRT (Canadian trial at 10 years), prone vs supine position (new box under Whole Breast RT), breath hold (HeartSpare) and "
+    "protons vs photons (RADCOMP, early quality-of-life results; MC1635). Skin care trials are on " + L("Breast/RT_toxicity", "RT toxicity") + ".</p>"))
 
 add("Breast", "Chapter guide to the December 2026 breast updates", INDEX)
 add("Breast/Randomized", "", RAND)

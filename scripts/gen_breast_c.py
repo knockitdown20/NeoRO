@@ -4,6 +4,9 @@ with breast reconstruction (December 2026).
 
 Numbers were read at the sources in each entry's "Read at" line during the December 2026 research session
 (notes: /home/claude/work/notes/C_nodes_pmrt.md). Nothing here was added from memory.
+Second pass (20 December 2026): the SINODAR-ONE and OTOASOR entries, the AMAROS 10-year note and the axillary lines of the
+Regional Lymphatics top box were rewritten from /home/claude/work/notes/I_axilla_pbi_meta.md; POSNOC, BOOG 2013-08 and the
+second INSEMA randomisation are in gen_breast_i.py.
 """
 from neoro_lib import E, S, HTML, G, pm, doi, a, wiki, tag
 from breast_common import add, GR, refs
@@ -144,10 +147,37 @@ SENOMAC = E("SENOMAC (Sweden, Denmark, Germany, Greece, Italy)", "completion axi
          ("ASCO 2026 report (ASCO Post)", "https://ascopost.com/articles/2026/06-june/senomac-trial-omission-of-completion-axillary-dissection-is-oncologically-safe-in-expanded-breast-cancer-population/")],
    tags=["Overall survival results: " + CONG])
 
-SINODAR = E("SINODAR-ONE (Italy)", "axillary dissection vs sentinel node biopsy alone for 1-2 sentinel node macrometastases (breast-conserving surgery or mastectomy)", [
-    "2022 -- Tinterri C, Gentile D, Gatzemeier W, et al. Ann Surg Oncol 2022;29:5732-5744 (citation as given in a 2026 review).",
-    "Figures not read in this update. The review states that 3-year recurrence-free and overall survival were nearly identical between arms.",
-], read=[("2026 review (PMC)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC13452871/")], tags=["Figures not read; from a review"])
+SINODAR = E("SINODAR-ONE (Italy, multicentre)",
+            "completion ALND vs sentinel node biopsy alone for 1-2 sentinel node macrometastases, T1-2, breast-conserving surgery or mastectomy", [
+    "Prospective randomised 1:1 non-inferiority trial. Standard arm: removal of at least 10 level I/II non-sentinel nodes plus adjuvant therapy; "
+    "experimental arm: no further axillary treatment. Primary endpoint overall survival. Planned 2,000 patients (as given in the mastectomy sub-analysis); "
+    "889 enrolled April 2015 to April 2020, when enrolment stopped for low accrual and fewer events than expected. Non-inferiority margin, "
+    "share of mastectomy and RT fields not read for the main report.",
+    ("2022 -- Tinterri C, Gentile D, Gatzemeier W, et al. Ann Surg Oncol 2022;29(9):5732-5744. " + doi("10.1245/s10434-022-11866-w") + ", "
+     + pm(35552930) + ". Median follow-up 34.0 months.", [
+        "ALND vs SLNB alone: deaths 4 vs 4; 5-year OS 98.9% vs 98.8% (p=0.936); recurrences 11 vs 15; axillary recurrence 1 vs 1. The abstract "
+        "also prints 5-year cumulative mortality 5.8% vs 2.1% (p=0.984) and cumulative recurrence 6.9% vs 3.3% (p=0.444), which do not fit the "
+        "survival figures. The 2026 INSEMA paper quotes per-protocol figures (n=822): 5-year OS 99.2% vs 98.7%, recurrence-free survival 95.6% vs 96.4%.",
+        "Conclusion: survival and relapse with SLNB alone plus adjuvant therapy were not inferior to ALND, and the results do not support routine "
+        "ALND (the abstract conclusion refers to 3-year rates while the results are 5-year estimates).",
+    ]),
+    ("2023 -- mastectomy sub-analysis: Tinterri C, Canavese G, Gatzemeier W, et al. Br J Surg 2023;110(9):1143 (later pages not read; "
+     "published 20 July 2023). " + doi("10.1093/bjs/znad215") + ". 218 patients (111 ALND, 107 SLNB alone), all with final mastectomy "
+     "(8.3% converted from breast-conserving surgery). Median follow-up 33.0 months (IQR 19.1-45.4).", [
+        "RT in 27% (30/111) of the ALND arm vs 8% (8/107) with SLNB alone; chemotherapy 53.2%, endocrine therapy 89.9%. Further positive "
+        "non-sentinel nodes at ALND 47.8% (53/111).",
+        "Intention to treat: deaths 2 vs 1; 5-year OS 97.8% vs 98.7% (p=0.597); recurrences 5 vs 5, no axillary recurrences; 5-year "
+        "recurrence-free survival 95.7% vs 94.1% (p=0.821). Per protocol (n=200): OS 98.8% vs 98.6% (p=0.959); recurrence-free survival "
+        "96.5% vs 93.6% (p=0.581).",
+        "Conclusion: SLNB alone was not inferior in this small subgroup, but there is \"no certainty\" that omitting ALND extends to mastectomy; "
+        "enrolment of mastectomy patients was reopened in June 2022 as a single-arm SLNB-only cohort (target 400).",
+    ]),
+], read=[("2022 paper (Springer PDF)", "https://link.springer.com/content/pdf/10.1245/s10434-022-11866-w.pdf"),
+         ("2022 record (University of Modena)", "https://iris.unimore.it/handle/11380/1281623"),
+         ("INSEMA 2026 paper (PMC)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC12855813"),
+         ("2023 sub-analysis (PMC)", "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10492188/"),
+         ("2023 sub-analysis (University of Insubria)", "https://irinsubria.uninsubria.it/retrieve/f54eff88-83cb-492a-a71e-4174046ec30b/sinodar.pdf")],
+   tags=["2022 figures from the abstract only", "Under-accrued; short follow-up"])
 
 SOUND = E("SOUND (Italy, Spain, Switzerland, Chile)", "sentinel node biopsy vs no axillary surgery, small tumours with negative axillary ultrasound", [
     "Randomised, non-inferiority, phase III, 18 hospitals. Invasive cancer 2 cm or less, cN0, negative axillary ultrasound, planned breast-conserving surgery and RT. "
@@ -164,6 +194,8 @@ SOUND = E("SOUND (Italy, Spain, Switzerland, Chile)", "sentinel node biopsy vs n
     "when nodal information would not change adjuvant treatment.",
 ], read=[("full text (PMC)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC10514873/")])
 
+P_SLN_I = wiki("Breast/Regional_Lymphatics#SLN+:_completion_ALND_vs_no_further_dissection", "SLN+: completion ALND vs no further dissection")
+
 INSEMA = E("INSEMA (Germany, Austria)", "no axillary surgery vs sentinel node biopsy (randomised 1:4), cN0 T1-2 with breast-conserving surgery", [
     "Prospective randomised non-inferiority trial. cN0 invasive cancer up to 5 cm, planned breast-conserving surgery with whole-breast RT; HER2-positive and triple-negative "
     "tumours excluded (mostly HR-positive/HER2-negative; grade 3 about 3.6%). 5,502 enrolled 2015-2019; per-protocol 4,858. Primary endpoint 5-year invasive DFS; "
@@ -173,19 +205,37 @@ INSEMA = E("INSEMA (Germany, Austria)", "no axillary surgery vs sentinel node bi
     "Axillary recurrence 1.0% vs 0.3%. Mortality 1.4% vs 2.4% (news report; formal overall survival figures not read).",
     "Less lymphoedema, better arm mobility and less movement-related pain without axillary surgery (figures not read).",
     "Conclusion: omitting axillary surgery was non-inferior to SLNB for invasive DFS in clinically node-negative T1-2 HR-positive/HER2-negative disease treated with "
-    "breast-conserving surgery. The second INSEMA randomisation (positive sentinel node: ALND vs none) is not reported here.",
+    "breast-conserving surgery. The second INSEMA randomisation (positive sentinel node: ALND vs none) is under " + P_SLN_I + " above.",
 ], read=[("ASCO Post", "https://ascopost.com/articles/2025/01-january/therapeutic-de-escalation-in-breast-cancer-can-omitting-axillary-surgery-match-survival-while-improving-patient-outcomes/"),
          ("citation (PMC)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC12014572/")],
    tags=[NEWS])
 
-OTOASOR = E("OTOASOR (Hungary)", "axillary dissection vs regional nodal RT for positive sentinel node (cN0)", [
-    "2017 -- Savolt A, Peley G, Polgar C, et al. Eur J Surg Oncol 2017;43:672-679, 8-year results (citation as given in a 2026 review).",
-    "Figures not read in this update. The review states no significant difference in DFS, overall survival or axillary recurrence, with lower morbidity after RT.",
-], read=[("2026 review (PMC)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC13452871/")], tags=["Figures not read; from a review"])
+OTOASOR = E("OTOASOR (National Institute of Oncology, Budapest, Hungary)",
+            "completion ALND vs regional nodal RT for a positive sentinel node (cN0, cT 3 cm or less)", [
+    "Randomised, single-centre, phase III, non-inferiority. Primary invasive cancer, cN0, cT 3 cm or less, stage I-II; randomised before surgery "
+    "(August 2002 to June 2009: 1,054 completion ALND, 1,052 regional nodal RT). Sentinel nodes examined in 2,073 (serial 0.5 mm sections, H&amp;E); "
+    "526 (25.4%) were sentinel node positive and 474 evaluable (244 ALND, 230 RT). RT 50 Gy to the regional nodes in place of ALND (fields and "
+    "fractionation not read). In the ALND arm 38.5% (94/244) had further positive nodes. Primary endpoint axillary recurrence; secondary OS and DFS.",
+    ("2017 -- 8-year results: Savolt A, Peley G, Polgar C, et al. Eur J Surg Oncol 2017;43(4):672-679. " + doi("10.1016/j.ejso.2016.12.011") + ", "
+     + pm(28139362) + ". Mean follow-up 97 months (Q1-Q3 80-120).", [
+        "ALND vs regional nodal RT: axillary recurrence 2.0% vs 1.7% (p=1.00); 8-year OS 77.9% vs 84.8% (p=0.060); DFS 72.1% vs 77.4% (p=0.51). "
+        "Lymphoedema and other morbidity are not in the abstract (not read).",
+        "Conclusion: regional nodal RT was statistically non-inferior to ALND and did not increase axillary failure in selected patients "
+        "(cT 3 cm or less, cN0, pN1(sn)); axillary RT may be an alternative.",
+    ]),
+], read=[("abstract (Hungarian Academy of Sciences repository)", "https://real.mtak.hu/80747/"),
+         ("abstract (BVS)", "https://pesquisa.bvsalud.org/brasil/resource/en/mdl-28139362")],
+   tags=["Numbers from the abstract only", "Single centre"])
 
-AMAROS_NOTE = ("<b>AMAROS citation update:</b> the 10-year AMAROS report listed below as \"online ahead of print\" was published as Bartels SA, Donker M, "
-               "Poncet C, et al. J Clin Oncol 2023;41:2159-2165. A 2026 review gives 10-year axillary recurrence of 1.82% after axillary RT vs 0.93% after ALND. "
-               "No newer AMAROS report was found. Read at: " + a("https://pmc.ncbi.nlm.nih.gov/articles/PMC13452871/", "2026 review (PMC)") + ".")
+AMAROS_NOTE = ("<b>AMAROS 10-year report, citation and figures:</b> the 10-year AMAROS report listed below as \"online ahead of print\" was published as "
+               "Bartels SAL, Donker M, Poncet C, et al. Radiotherapy or surgery of the axilla after a positive sentinel node in breast cancer: 10-year results "
+               "of the randomized controlled EORTC 10981-22023 AMAROS Trial. J Clin Oncol 2023;41(12):2159-2165 (" + doi("10.1200/JCO.22.01565") + ", "
+               + pm(36383926) + "). 10-year axillary recurrence (intention to treat) 0.93% (95% CI 0.18-1.68; 7 events) after ALND vs 1.82% (0.74-2.94; "
+               "11 events) after axillary RT, HR 1.71 (0.67-4.39); OS HR 1.17 (0.89-1.52); DFS HR 1.19 (0.97-1.46). Updated 5-year lymphoedema 24.5% "
+               "(ALND) vs 11.9% (axillary RT), p&lt;0.001; quality of life did not differ up to 5 years. Exploratory 10-year second primary cancers "
+               "12.1% (9.6-14.9) after axillary RT vs 8.3% (6.3-10.7) after ALND. No newer AMAROS report was found. Read at: "
+               + a("https://scholarlypublications.universiteitleiden.nl/handle/1887/4301977", "Leiden University repository") + "; "
+               + a("https://pure.eur.nl/en/publications/radiotherapy-or-surgery-of-the-axilla-after-a-positive-sentinel-n/", "Erasmus University repository") + ".")
 
 # ===================================================================== post-mastectomy RT
 SUPREMO = E("SUPREMO (BIG 2-04 / MRC / EORTC; UK-led, international)", "chest wall RT vs no RT after mastectomy, intermediate risk", [
@@ -387,22 +437,23 @@ TOP_RL = HTML("top", f"""<h3>Where the evidence stands now (December 2026)</h3>
 <ul>
 <li><b>Regional nodal RT:</b> the EBCTCG 2023 meta-analysis (14,324 women, 16 trials) found that in trials started 1989-2008 nodal RT reduced breast cancer mortality (RR 0.87) and all-cause mortality (RR 0.90); trials started 1961-1978 showed no such gain and more non-breast-cancer deaths.</li>
 <li><b>Internal mammary and medial supraclavicular RT:</b> at 20 years EORTC 22922/10925 found lower breast cancer mortality (18.6% vs 22.4%) but more deaths from other causes, and no overall survival difference (61.0% vs 61.8%; congress abstract). KROG 08-06 found no significant DFS gain from adding IMN RT (HR 0.80, 0.57-1.14). The non-randomised DBCG-IMN cohort reported better 15-year survival with IMN RT (60.1% vs 55.4%).</li>
-<li><b>Completion axillary dissection:</b> SENOMAC (1-2 sentinel node macrometastases, about 36% mastectomy, most had nodal RT) found 5-year overall survival non-inferior without ALND (congress report). Ten-year reports of Z0011 and IBCSG 23-01 showed no loss of survival or DFS without ALND.</li>
-<li><b>Omitting sentinel node biopsy:</b> SOUND and INSEMA found no axillary surgery non-inferior to SLNB in small clinically node-negative tumours treated with breast-conserving surgery and RT.</li>
+<li><b>Completion axillary dissection:</b> SENOMAC (1-2 sentinel node macrometastases, about 36% mastectomy, most had nodal RT) found 5-year overall survival non-inferior without ALND (congress report). Ten-year reports of Z0011 and IBCSG 23-01 showed no loss of survival or DFS without ALND. The smaller SINODAR-ONE (889 patients, stopped early) and the second INSEMA randomisation (386 per protocol, underpowered; invasive DFS HR 1.69, 0.98-2.94) found no significant differences without ALND.</li>
+<li><b>Axillary RT, or no axillary treatment:</b> at 10 years AMAROS found axillary recurrence 0.93% after ALND vs 1.82% after axillary RT (HR 1.71, 0.67-4.39) with less lymphoedema (5-year 24.5% vs 11.9%); OTOASOR found 2.0% vs 1.7% at 8 years. POSNOC (1-2 macrometastases; control arm mostly axillary RT) found 5-year axillary recurrence 1.7% without vs 0.6% with axillary treatment, missing non-inferiority per protocol (met in the intention-to-treat analysis), with less lymphoedema (13.5% vs 22.9%) and no significant difference in distant disease or survival (congress report).</li>
+<li><b>Omitting sentinel node biopsy:</b> SOUND and INSEMA found no axillary surgery non-inferior to SLNB in small clinically node-negative tumours treated with breast-conserving surgery and RT. BOOG 2013-08 found 5-year regional recurrence 1.2% without vs 0.5% with SLNB, within its 5% margin (congress report).</li>
 <li><b>Hypofractionated nodal RT:</b> HypoG-01, DBCG Skagen 1 and the FAST-Forward nodal sub-study found no more arm lymphoedema with 3-week (or 1-week) schedules; details are on {P_HYPO}.</li>
 </ul>
-<p>Details are in the boxes under "SLN+: completion ALND vs no further dissection", "Surgery vs Radiotherapy", "Surgery vs. Observation", "Randomized trials" and "Prospective (non-randomized) studies" below. RT after neoadjuvant chemotherapy (NSABP B-51) is on {P_B51}; post-mastectomy chest wall RT (SUPREMO) is on {P_SUPREMO}. The American Society of Breast Surgeons updated its resource guide on axillary management in February 2026. Results awaited: POTENTIAL (IMN RT), POSNOC, BOOG 2013-08, NAUTILUS and Alliance A011202. A grey tag marks congress-only or second-hand figures.</p>""")
+<p>Details are in the boxes under "SLN+: completion ALND vs no further dissection", "Surgery vs Radiotherapy", "Surgery vs. Observation", "Randomized trials" and "Prospective (non-randomized) studies" below. RT after neoadjuvant chemotherapy (NSABP B-51) is on {P_B51}; post-mastectomy chest wall RT (SUPREMO) is on {P_SUPREMO}. The American Society of Breast Surgeons updated its resource guide on axillary management in February 2026. Results awaited: POTENTIAL (IMN RT), NAUTILUS, SERC, TAXIS and Alliance A011202. A grey tag marks congress-only or second-hand figures.</p>""")
 
 add(L_RL, "Regional nodes: EBCTCG 2023 nodal RT meta-analysis; EORTC 22922 15- and 20-year reports; KROG 08-06; DBCG-IMN 15-year; "
-          "Z0011 and IBCSG 23-01 10-year; SENOMAC, SINODAR-ONE, SOUND, INSEMA; AMAROS citation update; OTOASOR",
+          "Z0011 and IBCSG 23-01 10-year; SENOMAC, SINODAR-ONE, SOUND, INSEMA; AMAROS 10-year figures; OTOASOR 8-year",
     TOP_RL,
     S("after:SLN+:_completion_ALND_vs_no_further_dissection", "Newer randomised evidence: omitting completion axillary dissection",
       [Z0011, IBCSG2301, SENOMAC, SINODAR],
       intro="Z0011 and IBCSG 23-01 are in the book above with their earlier reports; these are their 10-year reports. "
-            "Awaited: POSNOC (systemic therapy alone vs added axillary treatment for 1-2 sentinel node macrometastases) and the second INSEMA randomisation."),
+            "POSNOC (systemic therapy alone vs added axillary treatment for 1-2 sentinel node macrometastases) and the second INSEMA randomisation are in the other box under this heading."),
     S("after:Surgery_vs_Radiotherapy", "Newer reports: axillary RT vs dissection", [OTOASOR], intro=AMAROS_NOTE),
     S("after:Surgery_vs._Observation", "Newer randomised evidence: sentinel node biopsy vs no axillary surgery", [SOUND, INSEMA],
-      intro="Awaited: BOOG 2013-08 (Netherlands) and NAUTILUS (Korea)."),
+      intro="BOOG 2013-08 (Netherlands) is in the other box under this heading. Awaited: NAUTILUS (Korea)."),
     S("after:Randomized_trials", "Newer reports: regional nodal RT", [EORTC22922, EBCTCG_RNI],
       intro="MA.20 is above with its 10-year report; no later MA.20 report was looked for in this update."),
     S("after:Randomized_trials_2", "Newer randomised evidence: internal mammary node irradiation", [KROG0806],
