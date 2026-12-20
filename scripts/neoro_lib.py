@@ -80,7 +80,7 @@ def G(place, label, recs, src):
             f'{rows}\n<p class="src">{src}</p>\n</section>')
 
 
-def FIG(place, src, alt, caption, label="Figure: WHO 2021 classification of adult-type diffuse gliomas"):
+def FIG(place, src, alt, caption, label="Figure: WHO 2021 classification of diffuse gliomas"):
     """A grey figure box; src may be 'asset:<file>' for a file in assets/."""
     return (f'<section data-place="{place}" data-kind="figure" data-label="{esc(label)}">\n'
             f'<figure><a href="{esc(src)}"><img src="{esc(src)}" alt="{esc(alt)}" loading="lazy"></a>'
