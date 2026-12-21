@@ -130,7 +130,7 @@ TOP = HTML("top", (
     "<li><b>Treatment Guidelines:</b> EAU-ASCO 2023 (current web version 2026), ESMO-EURACAN 2024, RCR dose fractionation "
     "(4th edition) and NCCN (2013 published version; the current version could not be read) in orange boxes; then evidence on "
     "radiotherapy and chemoradiation to the inguinal and pelvic nodes (InPACT, two EAU panel systematic reviews, the best "
-    "observational data) and on systemic therapy (one randomised trial, four meta-analyses, key single-arm trials).</li>"
+    "observational data), the InPACT target volume definitions, including when one pelvic side is treated alone, and on systemic therapy (one randomised trial, four meta-analyses, key single-arm trials).</li>"
     "<li><b>Surgery vs. RT:</b> the EAU panel systematic review and two meta-analyses of brachytherapy vs penectomy.</li>"
     "<li><b>Brachytherapy:</b> the ABS-GEC-ESTRO 2013 consensus and the French SFRO 2025 update (both read as abstracts only), "
     "and the largest brachytherapy series (408 patients).</li>"
@@ -291,7 +291,7 @@ INPACT = E("InPACT (International Penile Advanced Cancer Trial; ICR-CTSU, UK, an
         "nodes are involved.",
         "Adjuvant: 54 Gy (2.16 Gy per fraction) to high-risk compartments and prepubic fat, 45 Gy to a low-risk contralateral groin, residual "
         "macroscopic disease boosted to 57 Gy.",
-        "Volumes: inguinal vessels expanded 30 mm anteriorly and medially and 10 mm posteriorly, laterally and inferiorly; pelvic vessels "
+        "Volumes (full definitions, including one-sided pelvic treatment, in the next box): inguinal vessels expanded 30 mm anteriorly and medially and 10 mm posteriorly, laterally and inferiorly; pelvic vessels "
         "7 mm; presacral nodes excluded; PTV 5-8 mm. Constraints include rectum V54 under 35%, bladder V54 under 25%, bowel bag V54 under "
         "0.5 cm3, femoral head and neck V50 under 50%.",
     ]),
@@ -376,6 +376,73 @@ NODE_BOX = S("after:Treatment_Guidelines", "Inguinal and pelvic nodes: radiother
                    "effect of adjuvant or neoadjuvant RT or chemoradiation exists: the two EAU panel systematic reviews are narrative. "
                    "Below them, because nothing better exists, are the one prospective chemoradiation study and the largest retrospective "
                    "and registry analyses, each tagged.")
+
+# ================================================================================================= InPACT target volumes
+_CR = 'Cooper S, Nicholson S, Crook J, et al. Int J Radiat Oncol Biol Phys 2025;123(1):171-182'
+def _row(*cells, th=False):
+    t = "th" if th else "td"
+    return "<tr>" + "".join(f"<{t}>{c}</{t}>" for c in cells) + "</tr>"
+INPACT_CTV = HTML("after:Treatment_Guidelines", (
+    "<h4>InPACT radiotherapy target volumes (CTV definitions)</h4>"
+    "<p>" + tag("Trial protocol standard, not outcome data") + " From the InPACT radiotherapy standardisation paper: " + _CR + " ("
+    + P("40180061", "10.1016/j.ijrobp.2025.03.022") + "), an international consensus written for the trial. Doses: 45 Gy, 54 Gy or 57 Gy, "
+    "all in 25 fractions over 5 weeks (1.8, 2.16 and 2.28 Gy per fraction), IMRT or VMAT, weekly cisplatin 40 mg/m2 if GFR over 45 mL/min. "
+    "Wording below is paraphrased except where in quotation marks.</p>"
+    "<p><b>Laterality: one pelvic side can be treated alone.</b> \"Each side of the pelvis should be considered separately\"; the paper "
+    "states that this \"allows for asymmetric nodal volumes\", unlike vulvar and anal cancer, where nodal volumes are symmetrical. Its "
+    "example: \"if the left groin is node negative, then left-sided pelvic treatment is not indicated\". Right and left pelvic and inguinal "
+    "CTVs are contoured as separate structures (CTV_Pelvis_R/L, CTV_Inguinal_R/L), and each side gets its own dose from Table 1 below. "
+    "The common iliac CTV is a single bilateral volume, treated only when pelvic nodes are involved.</p>"
+    "<ul>"
+    "<li><b>CTV_Pelvis_R / CTV_Pelvis_L</b> (external iliac, internal iliac and obturator nodes): the vessels expanded 7 mm laterally, "
+    "medially, anteriorly and posteriorly, with an extra 10 mm along the iliopsoas for the anterolateral external iliac nodes; external "
+    "and internal iliac regions joined with an 18 mm \"roller ball\" along the lateral pelvis; bone, muscle, bowel and bladder edited out. "
+    "Caudal extent: \"the slice at the top of the femoral heads\". Presacral nodes are not included.</li>"
+    "<li><b>CTV_CommonIliac</b>: one bilateral volume, vessels expanded 7 mm, excluding bone, muscle, bowel and sacral nerve roots.</li>"
+    "<li><b>CTV_Inguinal_R / CTV_Inguinal_L</b>: the main inguinal vessels expanded 30 mm anteriorly and medially and 10 mm posteriorly, "
+    "laterally and inferiorly; \"There should be no expansion superiorly\". Bone, muscle and bladder excluded.</li>"
+    "<li><b>CTV_PrepubicFat</b>: a separate structure between the two inguinal volumes, joining both; when only one groin is treated it "
+    "crosses the midline to 30 mm medial to the contralateral inguinal vessels; \"The anterior border for prepubic fat should be extended "
+    "to the skin\" (an anterior abdominal fat apron is left out). It covers in-transit lymphatics. On the primary site the paper says "
+    "the primary is treated by complete excision with negative margins and that involved penile margins are included in this volume "
+    "(as summarised by the reading tool, not read verbatim).</li>"
+    "<li><b>Cranial and caudal limits</b> for every nodal CTV: at least 2 cm above the most superior and 2 cm below the most inferior "
+    "macroscopic disease.</li>"
+    "<li><b>Macroscopic nodes</b> (GTV_P pelvic, GTV_I inguinal): GTV plus 5 mm, edited to anatomical barriers. <b>PTV</b>: a uniform "
+    "5-8 mm (by institution), not edited.</li>"
+    "</ul>"
+    '<table class="wikitable"><caption>Which volumes are treated, and to what dose (Table 1 of the paper, cell wording paraphrased)</caption>'
+    + _row("Setting", "Pelvic side (each side separately)", "Inguinal side (each side separately)", "Common iliac", "Prepubic fat", th=True)
+    + _row("Neoadjuvant (chemoradiation before inguinal dissection)",
+           "45 Gy if inguinal disease on that side or histology unknown; none if that groin is negative on imaging and histology",
+           "45 Gy if disease present or histology unknown; none if negative", "45 Gy only if pelvic nodes involved", "45 Gy in all",
+           )
+    + _row("Postoperative, no pelvic dissection",
+           "None if that groin is node negative or low risk; 54 Gy if that groin is high risk or there is macroscopic inguinal or "
+           "same-side pelvic disease; macroscopic pelvic nodes boosted (54 Gy)",
+           "None if node negative; 45 Gy if low risk; 54 Gy if high risk; macroscopic disease boosted to 57 Gy",
+           "45 Gy only if pelvic nodes involved", "54 Gy in all (57 Gy if macroscopic disease)")
+    + _row("Postoperative, after pelvic dissection",
+           "None if that side's pelvic dissection is negative; 54 Gy if positive",
+           "None, 45 Gy (low risk) or 54 Gy (high risk); macroscopic disease 57 Gy",
+           "None if pelvic dissection negative; 45 Gy if positive", "54 Gy in all (57 Gy if macroscopic inguinal disease)")
+    + "</table>"
+    "<ul>"
+    "<li><b>Risk of each groin</b> (Table 1): low risk is one positive node without extracapsular spread; high risk is extracapsular "
+    "spread or 2 or more positive nodes (or macroscopic disease). The Methods text defines \"pathological high risk\" for entry to the "
+    "second randomisation (InPACT-pelvis) differently: \"extranodal extension, bilateral nodal involvement, or 3 or more involved nodes\". "
+    "The two thresholds differ within the paper, and the trial protocol itself was not read.</li>"
+    "<li><b>Contralateral groin with contralateral pelvic disease</b> (Table 1 footnote, postoperative without pelvic dissection): if there "
+    "is macroscopic nodal disease in the contralateral pelvis, \"the contralateral inguinal region should be treated to the same dose as "
+    "the contralateral pelvis\" (54 Gy), irrespective of that groin's own status.</li>"
+    "<li>After pelvic dissection, a low-risk groin gets 45 Gy where high-risk disease lies elsewhere in the pelvis.</li>"
+    "<li><b>Organs at risk</b> (optimal, with mandatory limits in brackets where given): rectum V45 under 50% (60%), V54 under 35% (50%); "
+    "bladder V45 under 50%, V54 under 25%; bowel bag V45 under 17 cm3 (110), V54 under 0.5 cm3 (6); femoral head and neck V50 under 50% "
+    "(mandatory). PTV: D95% at least 98%, D2% at most 107%; target dose is not to be compromised to meet organ constraints.</li>"
+    "</ul>"
+    "<p>The paper's nodal contouring atlas is in its supplementary material, which was not read. The paper reports no outcomes.</p>"
+    '<p class="src">Read at: ' + a("https://pmc.ncbi.nlm.nih.gov/articles/PMC12396133/", "full text (PMC)") + "; "
+    + a("https://repository.icr.ac.uk/items/8b8aca1e-06b7-4d57-9e10-c1fbe6528b8f", "ICR repository record") + ".</p>"))
 
 # ================================================================================================= systemic therapy
 TATA = E("Tata Memorial adjuvant chemotherapy trial (India; CTRI/2016/12/007567)",
@@ -540,7 +607,7 @@ def main():
     display = [
         STAGING,
         SLN_GL, SLN_BOX,
-        EAU, ESMO, RCR, NODE_BOX, SYS_BOX,
+        EAU, ESMO, RCR, NODE_BOX, INPACT_CTV, SYS_BOX,
         PRIMARY_BOX,
         BT_GL, BT_BOX,
     ]
