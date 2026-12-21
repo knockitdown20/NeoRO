@@ -1,0 +1,962 @@
+{
+ "mead2011": {
+  "pmid": "21212385",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "Randomized trials in 2466 patients with stage I seminoma: patterns of relapse and follow-up.",
+  "source": "J Natl Cancer Inst",
+  "pubdate": "2011 Feb 2",
+  "first_author": "Mead GM",
+  "n_hits": 1
+ },
+ "trisst": {
+  "pmid": "35298280",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "Imaging Modality and Frequency in Surveillance of Stage I Seminoma Testicular Cancer: Results From a Randomized, Phase III, Noninferiority Trial (TRISST).",
+  "source": "J Clin Oncol",
+  "pubdate": "2022 Aug 1",
+  "first_author": "Joffe JK",
+  "n_hits": 1
+ },
+ "kang2022": {
+  "pmid": "36363471",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Surveillance versus Adjuvant Treatment with Chemotherapy or Radiotherapy for Stage I Seminoma: A Systematic Review and Meta-Analysis According to EAU COVID-19 Recommendations.",
+  "source": "Medicina (Kaunas)",
+  "pubdate": "2022 Oct 24",
+  "first_author": "Kang DH",
+  "n_hits": 1
+ },
+ "ruf2022": {
+  "pmid": "36107211",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "Testicular germ cell tumours' clinical stage I: comparison of surveillance with adjuvant treatment strategies regarding recurrence rates and overall survival-a systematic review.",
+  "source": "World J Urol",
+  "pubdate": "2022 Dec",
+  "first_author": "Ruf CG",
+  "n_hits": 1
+ },
+ "boormans2024": {
+  "pmid": "37951820",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Prognostic Factor Risk Groups for Clinical Stage I Seminoma: An Individual Patient Data Analysis by the European Association of Urology Testicular Cancer Guidelines Panel and Guidelines Office.",
+  "source": "Eur Urol Oncol",
+  "pubdate": "2024 Jun",
+  "first_author": "Boormans JL",
+  "n_hits": 1
+ },
+ "boormans2018": {
+  "pmid": "29100813",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Testicular Tumour Size and Rete Testis Invasion as Prognostic Factors for the Risk of Relapse of Clinical Stage I Seminoma Testis Patients Under Surveillance: a Systematic Review by the Testicular Cancer Guidelines Panel.",
+  "source": "Eur Urol",
+  "pubdate": "2018 Mar",
+  "first_author": "Boormans JL",
+  "n_hits": 1
+ },
+ "zengerling2018": {
+  "pmid": "28712790",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Prognostic factors for tumor recurrence in patients with clinical stage I seminoma undergoing surveillance-A systematic review.",
+  "source": "Urol Oncol",
+  "pubdate": "2018 Oct",
+  "first_author": "Zengerling F",
+  "n_hits": 1
+ },
+ "chung2015": {
+  "pmid": "25236854",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "Evaluation of a prognostic model for risk of relapse in stage I seminoma surveillance.",
+  "source": "Cancer Med",
+  "pubdate": "2015 Jan",
+  "first_author": "Chung P",
+  "n_hits": 1
+ },
+ "aparicio2014": {
+  "pmid": "25210015",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "Prognostic factors for relapse in stage I seminoma: a new nomogram derived from three consecutive, risk-adapted studies from the Spanish Germ Cell Cancer Group (SGCCG).",
+  "source": "Ann Oncol",
+  "pubdate": "2014 Nov",
+  "first_author": "Aparicio J",
+  "n_hits": 1
+ },
+ "tandstad2016": {
+  "pmid": "27052649",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "Treatment of stage I seminoma, with one course of adjuvant carboplatin or surveillance, risk-adapted recommendations implementing patient autonomy: a report from the Swedish and Norwegian Testicular Cancer Group (SWENOTECA).",
+  "source": "Ann Oncol",
+  "pubdate": "2016 Jul",
+  "first_author": "Tandstad T",
+  "n_hits": 1
+ },
+ "aparicio2018": {
+  "pmid": "29587278",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "A Risk-Adapted Approach to Patients with Stage I Seminoma according to the Status of Rete Testis: The Fourth Spanish Germ Cell Cancer Group Study.",
+  "source": "Oncology",
+  "pubdate": "2018",
+  "first_author": "Aparicio J",
+  "n_hits": 1
+ },
+ "dieckmann2016": {
+  "pmid": "27116691",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Testicular seminoma clinical stage 1: treatment outcome on a routine care level.",
+  "source": "J Cancer Res Clin Oncol",
+  "pubdate": "2016 Jul",
+  "first_author": "Dieckmann KP",
+  "n_hits": 1
+ },
+ "mortensen2014": {
+  "pmid": "25064686",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "A nationwide cohort study of stage I seminoma patients followed on a surveillance program.",
+  "source": "Eur Urol",
+  "pubdate": "2014 Dec",
+  "first_author": "Mortensen MS",
+  "n_hits": 1
+ },
+ "lindahl2025": {
+  "pmid": "39886914",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "Relapse detection in the Danish surveillance program of patients with clinical stage I seminoma: a nationwide study.",
+  "source": "Acta Oncol",
+  "pubdate": "2025 Jan 31",
+  "first_author": "Lindahl NB",
+  "n_hits": 1
+ },
+ "rohozneanu2023": {
+  "pmid": "37241148",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "A Systematic Review Investigating the Difference between 1 Cycle versus 2 Cycles of Adjuvant Chemotherapy in Stage I Testicular Germ Cell Cancers.",
+  "source": "Medicina (Kaunas)",
+  "pubdate": "2023 May 10",
+  "first_author": "Rohozneanu EF",
+  "n_hits": 1
+ },
+ "fischer2017": {
+  "pmid": "27893332",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "Outcome of Men With Relapse After Adjuvant Carboplatin for Clinical Stage I Seminoma.",
+  "source": "J Clin Oncol",
+  "pubdate": "2017 Jan 10",
+  "first_author": "Fischer S",
+  "n_hits": 1
+ },
+ "chau2015": {
+  "pmid": "26037797",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "Treatment outcome and patterns of relapse following adjuvant carboplatin for stage I testicular seminomatous germ-cell tumour: results from a 17-year UK experience.",
+  "source": "Ann Oncol",
+  "pubdate": "2015 Sep",
+  "first_author": "Chau C",
+  "n_hits": 1
+ },
+ "powles2008": {
+  "pmid": "18048383",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "The long-term risks of adjuvant carboplatin treatment for stage I seminoma of the testis.",
+  "source": "Ann Oncol",
+  "pubdate": "2008 Mar",
+  "first_author": "Powles T",
+  "n_hits": 1
+ },
+ "mousa2025": {
+  "pmid": "40221864",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Secondary malignancies after treatment of testicular germ cell tumors: a systematic review and meta-analysis.",
+  "source": "J Natl Cancer Inst",
+  "pubdate": "2025 Dec 1",
+  "first_author": "Mousa A",
+  "n_hits": 1
+ },
+ "horwich2014": {
+  "pmid": "24263066",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "Second cancer risk and mortality in men treated with radiotherapy for stage I seminoma.",
+  "source": "Br J Cancer",
+  "pubdate": "2014 Jan 7",
+  "first_author": "Horwich A",
+  "n_hits": 1
+ },
+ "hellesnes2020": {
+  "pmid": "31597192",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "Continuing increased risk of second cancer in long-term testicular cancer survivors after treatment in the cisplatin era.",
+  "source": "Int J Cancer",
+  "pubdate": "2020 Jul 1",
+  "first_author": "Hellesnes R",
+  "n_hits": 1
+ },
+ "hellesnes2021": {
+  "pmid": "34388002",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "Testicular Cancer in the Cisplatin Era: Causes of Death and Mortality Rates in a Population-Based Cohort.",
+  "source": "J Clin Oncol",
+  "pubdate": "2021 Nov 10",
+  "first_author": "Hellesnes R",
+  "n_hits": 1
+ },
+ "groot2018": {
+  "pmid": "29989856",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "Risk of Solid Cancer After Treatment of Testicular Germ Cell Cancer in the Platinum Era.",
+  "source": "J Clin Oncol",
+  "pubdate": "2018 Aug 20",
+  "first_author": "Groot HJ",
+  "n_hits": 1
+ },
+ "travis2005": {
+  "pmid": "16174857",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "Second cancers among 40,576 testicular cancer patients: focus on long-term survivors.",
+  "source": "J Natl Cancer Inst",
+  "pubdate": "2005 Sep 21",
+  "first_author": "Travis LB",
+  "n_hits": 1
+ },
+ "vdbelt2007": {
+  "pmid": "17906202",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "Treatment-specific risks of second malignancies and cardiovascular disease in 5-year survivors of testicular cancer.",
+  "source": "J Clin Oncol",
+  "pubdate": "2007 Oct 1",
+  "first_author": "van den Belt-Dusebout AW",
+  "n_hits": 1
+ },
+ "vdbelt2006": {
+  "pmid": "16421423",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "Long-term risk of cardiovascular disease in 5-year survivors of testicular cancer.",
+  "source": "J Clin Oncol",
+  "pubdate": "2006 Jan 20",
+  "first_author": "van den Belt-Dusebout AW",
+  "n_hits": 1
+ },
+ "hauptmann2015": {
+  "pmid": "25349972",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Increased stomach cancer risk following radiotherapy for testicular cancer.",
+  "source": "Br J Cancer",
+  "pubdate": "2015 Jan 6",
+  "first_author": "Hauptmann M",
+  "n_hits": 1
+ },
+ "hauptmann2016": {
+  "pmid": "27599043",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "Increased pancreatic cancer risk following radiotherapy for testicular cancer.",
+  "source": "Br J Cancer",
+  "pubdate": "2016 Sep 27",
+  "first_author": "Hauptmann M",
+  "n_hits": 1
+ },
+ "gilbert2017": {
+  "pmid": "28118119",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "Stomach Cancer Following Hodgkin Lymphoma, Testicular Cancer and Cervical Cancer: A Pooled Analysis of Three International Studies with a Focus on Radiation Effects.",
+  "source": "Radiat Res",
+  "pubdate": "2017 Feb",
+  "first_author": "Gilbert ES",
+  "n_hits": 1
+ },
+ "kier2016": {
+  "pmid": "27711914",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "Second Malignant Neoplasms and Cause of Death in Patients With Germ Cell Cancer: A Danish Nationwide Cohort Study.",
+  "source": "JAMA Oncol",
+  "pubdate": "2016 Dec 1",
+  "first_author": "Kier MG",
+  "n_hits": 1
+ },
+ "haugnes2010": {
+  "pmid": "20855830",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "Cardiovascular risk factors and morbidity in long-term survivors of testicular cancer: a 20-year follow-up study.",
+  "source": "J Clin Oncol",
+  "pubdate": "2010 Oct 20",
+  "first_author": "Haugnes HS",
+  "n_hits": 1
+ },
+ "huddart2003": {
+  "pmid": "12697875",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Cardiovascular disease as a long-term complication of treatment for testicular cancer.",
+  "source": "J Clin Oncol",
+  "pubdate": "2003 Apr 15",
+  "first_author": "Huddart RA",
+  "n_hits": 1
+ },
+ "heemsbergen2025": {
+  "pmid": "40419115",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Second primary cancer risks in seminoma patients treated with current and previous radiotherapy protocols: a systematic literature review.",
+  "source": "Radiother Oncol",
+  "pubdate": "2025 Aug",
+  "first_author": "Heemsbergen WD",
+  "n_hits": 1
+ },
+ "rajpert2022": {
+  "pmid": "35575005",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "Optimized detection of germ cell neoplasia in situ in contralateral biopsy reduces the risk of second testis cancer.",
+  "source": "BJU Int",
+  "pubdate": "2022 Nov",
+  "first_author": "Rajpert-De Meyts E",
+  "n_hits": 1
+ },
+ "dieckmann2023": {
+  "pmid": "36441172",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "Testicular germ cell tumour arising 15 years after radiotherapy with 18 Gy for germ cell neoplasia in situ.",
+  "source": "Strahlenther Onkol",
+  "pubdate": "2023 Mar",
+  "first_author": "Dieckmann KP",
+  "n_hits": 1
+ },
+ "giannatempo2015": {
+  "pmid": "25214543",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "Radiotherapy or chemotherapy for clinical stage IIA and IIB seminoma: a systematic review and meta-analysis of patient outcomes.",
+  "source": "Ann Oncol",
+  "pubdate": "2015 Apr",
+  "first_author": "Giannatempo P",
+  "n_hits": 1
+ },
+ "heinzelbecker2022": {
+  "pmid": "34779882",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "Therapy of clinical stage IIA and IIB seminoma: a systematic review.",
+  "source": "World J Urol",
+  "pubdate": "2022 Dec",
+  "first_author": "Heinzelbecker J",
+  "n_hits": 1
+ },
+ "melao2024": {
+  "pmid": "38701185",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "Primary Retroperitoneal Lymph Node Dissection for Clinical Stage II A/B Seminomas: A Systematic Review and Meta-Analysis.",
+  "source": "Int Braz J Urol",
+  "pubdate": "2024 Jul-Aug",
+  "first_author": "Melão BVLA",
+  "n_hits": 1
+ },
+ "glaser2016": {
+  "pmid": "27146264",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "Stage II Testicular Seminoma: Patterns of Care and Survival by Treatment Strategy.",
+  "source": "Clin Oncol (R Coll Radiol)",
+  "pubdate": "2016 Aug",
+  "first_author": "Glaser SM",
+  "n_hits": 1
+ },
+ "paly2016": {
+  "pmid": "27345128",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "Management and outcomes of clinical stage IIA/B seminoma: Results from the National Cancer Data Base 1998-2012.",
+  "source": "Pract Radiat Oncol",
+  "pubdate": "2016 Nov-Dec",
+  "first_author": "Paly JJ",
+  "n_hits": 1
+ },
+ "tandstad2011": {
+  "pmid": "21205748",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "Management of seminomatous testicular cancer: a binational prospective population-based study from the Swedish norwegian testicular cancer study group.",
+  "source": "J Clin Oncol",
+  "pubdate": "2011 Feb 20",
+  "first_author": "Tandstad T",
+  "n_hits": 1
+ },
+ "sakk0110": {
+  "pmid": "36228644",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "Single-dose carboplatin followed by involved-node radiotherapy for stage IIA and stage IIB seminoma (SAKK 01/10): a single-arm, multicentre, phase 2 trial.",
+  "source": "Lancet Oncol",
+  "pubdate": "2022 Nov",
+  "first_author": "Papachristofilou A",
+  "n_hits": 1
+ },
+ "primetest": {
+  "pmid": "36372627",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "Phase 2 Single-arm Trial of Primary Retroperitoneal Lymph Node Dissection in Patients with Seminomatous Testicular Germ Cell Tumors with Clinical Stage IIA/B (PRIMETEST).",
+  "source": "Eur Urol",
+  "pubdate": "2023 Jul",
+  "first_author": "Hiester A",
+  "n_hits": 1
+ },
+ "sems": {
+  "pmid": "36913642",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "Surgery in Early Metastatic Seminoma: A Phase II Trial of Retroperitoneal Lymph Node Dissection for Testicular Seminoma With Limited Retroperitoneal Lymphadenopathy.",
+  "source": "J Clin Oncol",
+  "pubdate": "2023 Jun 1",
+  "first_author": "Daneshmand S",
+  "n_hits": 1
+ },
+ "cotrims": {
+  "pmid": "37438222",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Retroperitoneal Lymph Node Dissection in Clinical Stage IIA/B Metastatic Seminoma: Results of the COlogne Trial of Retroperitoneal Lymphadenectomy In Metastatic Seminoma (COTRIMS).",
+  "source": "Eur Urol Oncol",
+  "pubdate": "2024 Feb",
+  "first_author": "Heidenreich A",
+  "n_hits": 1
+ },
+ "horwich2013": {
+  "pmid": "23592702",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "Neoadjuvant carboplatin before radiotherapy in stage IIA and IIB seminoma.",
+  "source": "Ann Oncol",
+  "pubdate": "2013 Aug",
+  "first_author": "Horwich A",
+  "n_hits": 1
+ },
+ "horwich2000": {
+  "pmid": "11104556",
+  "how": "term",
+  "score": 0.882,
+  "pubmed_title": "A medical research council randomized trial of single agent carboplatin versus etoposide and cisplatin for advanced metastatic seminoma. MRC Testicular Tumour Working Party.",
+  "source": "Br J Cancer",
+  "pubdate": "2000 Dec",
+  "first_author": "Horwich A",
+  "n_hits": 1
+ },
+ "bokemeyer2004": {
+  "pmid": "15266338",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "Metastatic seminoma treated with either single agent carboplatin or cisplatin-based combination chemotherapy: a pooled analysis of two randomised trials.",
+  "source": "Br J Cancer",
+  "pubdate": "2004 Aug 16",
+  "first_author": "Bokemeyer C",
+  "n_hits": 1
+ },
+ "beyer2021": {
+  "pmid": "33729863",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "Survival and New Prognosticators in Metastatic Seminoma: Results From the IGCCCG-Update Consortium.",
+  "source": "J Clin Oncol",
+  "pubdate": "2021 May 10",
+  "first_author": "Beyer J",
+  "n_hits": 1
+ },
+ "semitep": {
+  "pmid": "35599187",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "The GETUG SEMITEP Trial: De-escalating Chemotherapy in Good-prognosis Seminoma Based on Fluorodeoxyglucose Positron Emission Tomography/Computed Tomography.",
+  "source": "Eur Urol",
+  "pubdate": "2022 Aug",
+  "first_author": "Loriot Y",
+  "n_hits": 1
+ },
+ "sempet": {
+  "pmid": "15020605",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "2-18fluoro-deoxy-D-glucose positron emission tomography is a reliable predictor for viable tumor in postchemotherapy seminoma: an update of the prospective multicentric SEMPET trial.",
+  "source": "J Clin Oncol",
+  "pubdate": "2004 Mar 15",
+  "first_author": "De Santis M",
+  "n_hits": 1
+ },
+ "bachner2012": {
+  "pmid": "21460378",
+  "how": "term",
+  "score": 0.994,
+  "pubmed_title": "2-¹⁸fluoro-deoxy-D-glucose positron emission tomography (FDG-PET) for postchemotherapy seminoma residual lesions: a retrospective validation of the SEMPET trial.",
+  "source": "Ann Oncol",
+  "pubdate": "2012 Jan",
+  "first_author": "Bachner M",
+  "n_hits": 1
+ },
+ "cathomas2018": {
+  "pmid": "30285559",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "Questioning the Value of Fluorodeoxyglucose Positron Emission Tomography for Residual Lesions After Chemotherapy for Metastatic Seminoma: Results of an International Global Germ Cell Cancer Group Registry.",
+  "source": "J Clin Oncol",
+  "pubdate": "2018 Oct 4",
+  "first_author": "Cathomas R",
+  "n_hits": 1
+ },
+ "treglia2014": {
+  "pmid": "24963486",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "Diagnostic performance of fluorine-18-fluorodeoxyglucose positron emission tomography in the postchemotherapy management of patients with seminoma: systematic review and meta-analysis.",
+  "source": "Biomed Res Int",
+  "pubdate": "2014",
+  "first_author": "Treglia G",
+  "n_hits": 1
+ },
+ "duchesne1997": {
+  "pmid": "9291801",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "Radiotherapy after chemotherapy for metastatic seminoma--a diminishing role. MRC Testicular Tumour Working Party.",
+  "source": "Eur J Cancer",
+  "pubdate": "1997 May",
+  "first_author": "Duchesne GM",
+  "n_hits": 1
+ },
+ "wilder2012": {
+  "pmid": "22436787",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "Radiotherapy treatment planning for testicular seminoma.",
+  "source": "Int J Radiat Oncol Biol Phys",
+  "pubdate": "2012 Jul 15",
+  "first_author": "Wilder RB",
+  "n_hits": 1
+ },
+ "paly2013": {
+  "pmid": "23321493",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "Mapping patterns of nodal metastases in seminoma: rethinking radiotherapy fields.",
+  "source": "Radiother Oncol",
+  "pubdate": "2013 Jan",
+  "first_author": "Paly JJ",
+  "n_hits": 1
+ },
+ "sfro2025": {
+  "pmid": "40934604",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "Role of radiotherapy in the management of testicular cancer: Recommendations from the French society for radiation oncology.",
+  "source": "Cancer Radiother",
+  "pubdate": "2025 Nov-Dec",
+  "first_author": "Raynaud C",
+  "n_hits": 1
+ },
+ "ronde2025": {
+  "pmid": "40995990",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Clinical implementation of intensity modulated proton therapy for testicular seminoma.",
+  "source": "Acta Oncol",
+  "pubdate": "2025 Sep 25",
+  "first_author": "Rønde HS",
+  "n_hits": 1
+ },
+ "eau2026": {
+  "pmid": "42049597",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "European Association of Urology Guidelines on Testicular Cancer: Summary of the 2026 Guidelines.",
+  "source": "Eur Urol",
+  "pubdate": "2026 Aug",
+  "first_author": "Patrikidou A",
+  "n_hits": 1
+ },
+ "esmo2022": {
+  "pmid": "35065204",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "Testicular seminoma and non-seminoma: ESMO-EURACAN Clinical Practice Guideline for diagnosis, treatment and follow-up.",
+  "source": "Ann Oncol",
+  "pubdate": "2022 Apr",
+  "first_author": "Oldenburg J",
+  "n_hits": 1
+ },
+ "cua2022": {
+  "pmid": "35623007",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "Canadian Urological Association consensus guideline: Management of testicular germ cell cancer.",
+  "source": "Can Urol Assoc J",
+  "pubdate": "2022 Jun",
+  "first_author": "Hamilton RJ",
+  "n_hits": 1
+ },
+ "honecker2018": {
+  "pmid": "30113631",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "ESMO Consensus Conference on testicular germ cell cancer: diagnosis, treatment and follow-up.",
+  "source": "Ann Oncol",
+  "pubdate": "2018 Aug 1",
+  "first_author": "Honecker F",
+  "n_hits": 1
+ },
+ "nccn2025": {
+  "pmid": "40203876",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "NCCN Guidelines® Insights: Testicular Cancer, Version 2.2025.",
+  "source": "J Natl Compr Canc Netw",
+  "pubdate": "2025 Apr",
+  "first_author": "Gilligan T",
+  "n_hits": 1
+ },
+ "fontes2020": {
+  "pmid": "32819326",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "Clinical implications of the American Joint Committee on Cancer (AJCC) 8th edition update in seminoma pT1 subclassification.",
+  "source": "BMC Urol",
+  "pubdate": "2020 Aug 20",
+  "first_author": "Fontes-Sousa M",
+  "n_hits": 1
+ },
+ "scandura2021": {
+  "pmid": "33319858",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "Pathological predictors of metastatic disease in testicular non-seminomatous germ cell tumors: which tumor-node-metastasis staging system?",
+  "source": "Mod Pathol",
+  "pubdate": "2021 Apr",
+  "first_author": "Scandura G",
+  "n_hits": 1
+ },
+ "albers2008": {
+  "pmid": "18458040",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "Randomized phase III trial comparing retroperitoneal lymph node dissection with one course of bleomycin and etoposide plus cisplatin chemotherapy in the adjuvant treatment of clinical stage I Nonseminomatous testicular germ cell tumors: AUO trial AH 01/94 by the German Testicular Cancer Study Group.",
+  "source": "J Clin Oncol",
+  "pubdate": "2008 Jun 20",
+  "first_author": "Albers P",
+  "n_hits": 1
+ },
+ "hiester2021": {
+  "pmid": "34371444",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "Late toxicities and recurrences in patients with clinical stage I non-seminomatous germ cell tumours after 1 cycle of adjuvant bleomycin, etoposide and cisplatin versus primary retroperitoneal lymph node dissection - A 13-year follow-up analysis of a phase III trial cohort.",
+  "source": "Eur J Cancer",
+  "pubdate": "2021 Sep",
+  "first_author": "Hiester A",
+  "n_hits": 1
+ },
+ "tandstad2014": {
+  "pmid": "25114021",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "One course of adjuvant BEP in clinical stage I nonseminoma mature and expanded results from the SWENOTECA group.",
+  "source": "Ann Oncol",
+  "pubdate": "2014 Nov",
+  "first_author": "Tandstad T",
+  "n_hits": 1
+ },
+ "tandstad2009": {
+  "pmid": "19307506",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "Risk-adapted treatment in clinical stage I nonseminomatous germ cell testicular cancer: the SWENOTECA management program.",
+  "source": "J Clin Oncol",
+  "pubdate": "2009 May 1",
+  "first_author": "Tandstad T",
+  "n_hits": 1
+ },
+ "cullen2020": {
+  "pmid": "31901440",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "The 111 Study: A Single-arm, Phase 3 Trial Evaluating One Cycle of Bleomycin, Etoposide, and Cisplatin as Adjuvant Chemotherapy in High-risk, Stage 1 Nonseminomatous or Combined Germ Cell Tumours of the Testis.",
+  "source": "Eur Urol",
+  "pubdate": "2020 Mar",
+  "first_author": "Cullen M",
+  "n_hits": 1
+ },
+ "blok2020": {
+  "pmid": "31797520",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "Lymphovascular invasion and presence of embryonal carcinoma as risk factors for occult metastatic disease in clinical stage I nonseminomatous germ cell tumour: a systematic review and meta-analysis.",
+  "source": "BJU Int",
+  "pubdate": "2020 Mar",
+  "first_author": "Blok JM",
+  "n_hits": 1
+ },
+ "huddart2018": {
+  "pmid": "29808086",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "Adjuvant Therapy for Stage IB Germ Cell Tumors: One versus Two Cycles of BEP.",
+  "source": "Adv Urol",
+  "pubdate": "2018",
+  "first_author": "Huddart RA",
+  "n_hits": 1
+ },
+ "williams1987": {
+  "pmid": "2446132",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "Immediate adjuvant chemotherapy versus observation with treatment at relapse in pathological stage II testicular cancer.",
+  "source": "N Engl J Med",
+  "pubdate": "1987 Dec 3",
+  "first_author": "Williams SD",
+  "n_hits": 1
+ },
+ "weissbach2000": {
+  "pmid": "10765098",
+  "how": "term",
+  "score": 0.683,
+  "pubmed_title": "RPLND or primary chemotherapy in clinical stage IIA/B nonseminomatous germ cell tumors? Results of a prospective multicenter trial including quality of life assessment.",
+  "source": "Eur Urol",
+  "pubdate": "2000 May",
+  "first_author": "Weissbach L",
+  "n_hits": 1
+ },
+ "einhorn1989": {
+  "pmid": "2465391",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "Evaluation of optimal duration of chemotherapy in favorable-prognosis disseminated germ cell tumors: a Southeastern Cancer Study Group protocol.",
+  "source": "J Clin Oncol",
+  "pubdate": "1989 Mar",
+  "first_author": "Einhorn LH",
+  "n_hits": 1
+ },
+ "saxman1998": {
+  "pmid": "9469360",
+  "how": "term",
+  "score": 0.997,
+  "pubmed_title": "Long-term follow-up of a phase III study of three versus four cycles of bleomycin, etoposide, and cisplatin in favorable-prognosis germ-cell tumors: the Indian University experience.",
+  "source": "J Clin Oncol",
+  "pubdate": "1998 Feb",
+  "first_author": "Saxman SB",
+  "n_hits": 1
+ },
+ "dewit2001": {
+  "pmid": "11250991",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "Equivalence of three or four cycles of bleomycin, etoposide, and cisplatin chemotherapy and of a 3- or 5-day schedule in good-prognosis germ cell cancer: a randomized study of the European Organization for Research and Treatment of Cancer Genitourinary Tract Cancer Cooperative Group and the Medical Research Council.",
+  "source": "J Clin Oncol",
+  "pubdate": "2001 Mar 15",
+  "first_author": "de Wit R",
+  "n_hits": 1
+ },
+ "dewit1997": {
+  "pmid": "9164193",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "Importance of bleomycin in combination chemotherapy for good-prognosis testicular nonseminoma: a randomized study of the European Organization for Research and Treatment of Cancer Genitourinary Tract Cancer Cooperative Group.",
+  "source": "J Clin Oncol",
+  "pubdate": "1997 May",
+  "first_author": "de Wit R",
+  "n_hits": 1
+ },
+ "horwich1997": {
+  "pmid": "9164194",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "Randomized trial of bleomycin, etoposide, and cisplatin compared with bleomycin, etoposide, and carboplatin in good-prognosis metastatic nonseminomatous germ cell cancer: a Multiinstitutional Medical Research Council/European Organization for Research and Treatment of Cancer Trial.",
+  "source": "J Clin Oncol",
+  "pubdate": "1997 May",
+  "first_author": "Horwich A",
+  "n_hits": 1
+ },
+ "loehrer1995": {
+  "pmid": "7531223",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Importance of bleomycin in favorable-prognosis disseminated germ cell tumors: an Eastern Cooperative Oncology Group trial.",
+  "source": "J Clin Oncol",
+  "pubdate": "1995 Feb",
+  "first_author": "Loehrer PJ Sr",
+  "n_hits": 1
+ },
+ "nichols1998": {
+  "pmid": "9552027",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Randomized comparison of cisplatin and etoposide and either bleomycin or ifosfamide in treatment of advanced disseminated germ cell tumors: an Eastern Cooperative Oncology Group, Southwest Oncology Group, and Cancer and Leukemia Group B Study.",
+  "source": "J Clin Oncol",
+  "pubdate": "1998 Apr",
+  "first_author": "Nichols CR",
+  "n_hits": 1
+ },
+ "dewit1998": {
+  "pmid": "9743309",
+  "how": "term",
+  "score": 0.867,
+  "pubmed_title": "Four cycles of BEP vs four cycles of VIP in patients with intermediate-prognosis metastatic testicular non-seminoma: a randomized study of the EORTC Genitourinary Tract Cancer Cooperative Group. European Organization for Research and Treatment of Cancer.",
+  "source": "Br J Cancer",
+  "pubdate": "1998 Sep",
+  "first_author": "de Wit R",
+  "n_hits": 1
+ },
+ "kaye1998": {
+  "pmid": "9469359",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "Intensive induction-sequential chemotherapy with BOP/VIP-B compared with treatment with BEP/EP for poor-prognosis metastatic nonseminomatous germ cell tumor: a Randomized Medical Research Council/European Organization for Research and Treatment of Cancer study.",
+  "source": "J Clin Oncol",
+  "pubdate": "1998 Feb",
+  "first_author": "Kaye SB",
+  "n_hits": 1
+ },
+ "dewit1995": {
+  "pmid": "7540039",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Four cycles of BEP versus an alternating regime of PVB and BEP in patients with poor-prognosis metastatic testicular non-seminoma; a randomised study of the EORTC Genitourinary Tract Cancer Cooperative Group.",
+  "source": "Br J Cancer",
+  "pubdate": "1995 Jun",
+  "first_author": "de Wit R",
+  "n_hits": 1
+ },
+ "culine2007": {
+  "pmid": "17351252",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "Refining the optimal chemotherapy regimen for good-risk metastatic nonseminomatous germ-cell tumors: a randomized trial of the Genito-Urinary Group of the French Federation of Cancer Centers (GETUG T93BP).",
+  "source": "Ann Oncol",
+  "pubdate": "2007 May",
+  "first_author": "Culine S",
+  "n_hits": 1
+ },
+ "fizazi2014": {
+  "pmid": "25456363",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "Personalised chemotherapy based on tumour marker decline in poor prognosis germ-cell tumours (GETUG 13): a phase 3, multicentre, randomised trial.",
+  "source": "Lancet Oncol",
+  "pubdate": "2014 Dec",
+  "first_author": "Fizazi K",
+  "n_hits": 1
+ },
+ "fizazi2024": {
+  "pmid": "39167741",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Personalized Chemotherapy on the Basis of Tumor Marker Decline in Poor-Prognosis Germ-Cell Tumors: Updated Analysis of the GETUG-13 Phase III Trial.",
+  "source": "J Clin Oncol",
+  "pubdate": "2024 Oct",
+  "first_author": "Fizazi K",
+  "n_hits": 1
+ },
+ "motzer2007": {
+  "pmid": "17235042",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "Phase III randomized trial of conventional-dose chemotherapy with or without high-dose chemotherapy and autologous hematopoietic stem-cell rescue as first-line treatment for patients with poor-prognosis metastatic germ cell tumors.",
+  "source": "J Clin Oncol",
+  "pubdate": "2007 Jan 20",
+  "first_author": "Motzer RJ",
+  "n_hits": 1
+ },
+ "daugaard2011": {
+  "pmid": "21059637",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "A randomized phase III study comparing standard dose BEP with sequential high-dose cisplatin, etoposide, and ifosfamide (VIP) plus stem-cell support in males with poor-prognosis germ-cell cancer. An intergroup study of EORTC, GTCSG, and Grupo Germinal (EORTC 30974).",
+  "source": "Ann Oncol",
+  "pubdate": "2011 May",
+  "first_author": "Daugaard G",
+  "n_hits": 1
+ },
+ "grimison2010": {
+  "pmid": "20631341",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Comparison of two standard chemotherapy regimens for good-prognosis germ cell tumors: updated analysis of a randomized trial.",
+  "source": "J Natl Cancer Inst",
+  "pubdate": "2010 Aug 18",
+  "first_author": "Grimison PS",
+  "n_hits": 1
+ },
+ "pico2005": {
+  "pmid": "15928070",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "A randomised trial of high-dose chemotherapy in the salvage treatment of patients failing first-line platinum chemotherapy for advanced germ cell tumours.",
+  "source": "Ann Oncol",
+  "pubdate": "2005 Jul",
+  "first_author": "Pico JL",
+  "n_hits": 1
+ },
+ "briones2024": {
+  "pmid": "39411122",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "High-dose chemotherapy as initial salvage chemotherapy in patients with relapsed or refractory testicular cancer: a systematic review and meta-analysis.",
+  "source": "Front Oncol",
+  "pubdate": "2024",
+  "first_author": "Briones J",
+  "n_hits": 1
+ },
+ "gillessen2021": {
+  "pmid": "33822655",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "Predicting Outcomes in Men With Metastatic Nonseminomatous Germ Cell Tumors (NSGCT): Results From the IGCCCG Update Consortium.",
+  "source": "J Clin Oncol",
+  "pubdate": "2021 May 10",
+  "first_author": "Gillessen S",
+  "n_hits": 1
+ },
+ "feldman2016": {
+  "pmid": "26460295",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "Brain Metastases in Patients With Germ Cell Tumors: Prognostic Factors and Treatment Options--An Analysis From the Global Germ Cell Cancer Group.",
+  "source": "J Clin Oncol",
+  "pubdate": "2016 Feb 1",
+  "first_author": "Feldman DR",
+  "n_hits": 1
+ },
+ "casey2019": {
+  "pmid": "30771201",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "High-dose radiation therapy is needed for intracranial control and long-term survival in patients with non-seminomatous germ cell tumor brain metastases.",
+  "source": "J Neurooncol",
+  "pubdate": "2019 May",
+  "first_author": "Casey DL",
+  "n_hits": 1
+ }
+}
