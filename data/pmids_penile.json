@@ -1,0 +1,62 @@
+{
+ "de Crevoisier_2009_Long-term results of brachytherapy for c": {
+  "pmid": "19395183",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Long-term results of brachytherapy for carcinoma of the penis confined to the glans (N- or NX).",
+  "source": "Int J Radiat Oncol Biol Phys",
+  "pubdate": "2009 Jul 15",
+  "first_author": "de Crevoisier R",
+  "n_hits": 1
+ },
+ "Cordoba_2016_Low-dose brachytherapy for early stage p": {
+  "pmid": "27464910",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Low-dose brachytherapy for early stage penile cancer: a 20-year single-institution study (73 patients).",
+  "source": "Radiat Oncol",
+  "pubdate": "2016 Jul 27",
+  "first_author": "Cordoba A",
+  "n_hits": 2
+ },
+ "Azrif_2006_External-beam radiotherapy in T1-2 N0 pe": {
+  "pmid": "16703750",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "External-beam radiotherapy in T1-2 N0 penile carcinoma.",
+  "source": "Clin Oncol (R Coll Radiol)",
+  "pubdate": "2006 May",
+  "first_author": "Azrif M",
+  "n_hits": 1
+ },
+ "Robinson_2018_Risks and Benefits of Adjuvant Radiother": {
+  "pmid": "29703686",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Risks and Benefits of Adjuvant Radiotherapy After Inguinal Lymphadenectomy in Node-positive Penile Cancer: A Systematic Review by the European Association of Urology Penile Cancer Guidelines Panel.",
+  "source": "Eur Urol",
+  "pubdate": "2018 Jul",
+  "first_author": "Robinson R",
+  "n_hits": 1
+ },
+ "Ager_2021_Long-term multicentre experience of adju": {
+  "pmid": "33249744",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Long-term multicentre experience of adjuvant radiotherapy for pN3 squamous cell carcinoma of the penis.",
+  "source": "BJU Int",
+  "pubdate": "2021 Oct",
+  "first_author": "Ager M",
+  "n_hits": 1
+ },
+ "Jaipuria_2020_Adjuvant radiation compares favorably to": {
+  "pmid": "32334927",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Adjuvant radiation compares favorably to chemotherapy in patients with carcinoma penis and nodal positivity restricted to groin.",
+  "source": "Urol Oncol",
+  "pubdate": "2020 Jul",
+  "first_author": "Jaipuria J",
+  "n_hits": 1
+ }
+}
