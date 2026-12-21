@@ -15,7 +15,7 @@ At this stage it is an **unmodified copy**. Updates to bring chapters in line wi
 - `scripts/build_site.py` – turns the copy into the website in `site/`
 - `updates/` – NeoRO's additions, one file per updated page, inserted into the page as marked boxes
 - `assets/` – NeoRO's own figures, copied into `site/assets/`; an update file shows one with `src="asset:<file name>"`
-- `scripts/neoro_lib.py`, `scripts/gen_cns_glioma.py`, `scripts/gen_cns_other.py` – write the CNS update files
+- `scripts/neoro_lib.py`, `scripts/gen_cns_glioma.py`, `scripts/gen_cns_other.py`, `scripts/gen_cns_pcnsl.py` – write the CNS update files
 - `scripts/gen_breast.py` with `scripts/breast_common.py` and `scripts/gen_breast_a.py` to `gen_breast_x.py` – write the breast update files (one module per topic); `scripts/check_breast.py` checks each module's pages and heading ids
 - `.github/workflows/publish.yml` – copies the book if no copy is saved yet, then builds and publishes the site. Run it by hand with **refetch** ticked to take a fresh copy.
 

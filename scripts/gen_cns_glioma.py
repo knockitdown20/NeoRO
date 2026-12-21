@@ -3,6 +3,10 @@
 
 Numbers were read at the sources linked in each entry's "Read at" line during the
 December 2026 research session. Run: python3 scripts/gen_cns_glioma.py
+
+Caution: commit df28b20 added ASTRO 2025 figure boxes by hand to the update files for
+CNS/High_grade_glioma/Overview, Adjuvant_therapy and Recurrence. Running this script
+overwrites them; restore those boxes (git diff) before committing a regenerated file.
 """
 from neoro_lib import E, S, G, HTML, FIG, write, pm, doi, a, wiki
 
@@ -621,7 +625,7 @@ def cns_index():
 <li>Other tumours: """ + wiki("CNS/Meningioma", "Meningioma") + ", " + wiki("CNS/Ependymoma", "Ependymoma") + ", " + wiki("Brainstem_Glioma", "Brainstem glioma") + ", "
                + wiki("CNS/Germinoma", "Germinoma") + ", " + wiki("Craniopharyngioma", "Craniopharyngioma") + ", " + wiki("CNS/Pituitary_adenoma", "Pituitary adenoma") + ", "
                + wiki("CNS/Acoustic_neuroma", "Acoustic neuroma") + ", " + wiki("CNS/Arteriovenous_malformation", "Arteriovenous malformation") + ", "
-               + wiki("CNS/Trigeminal_neuralgia/Treatment", "Trigeminal neuralgia treatment") + """</li>
+               + wiki("CNS/Trigeminal_neuralgia/Treatment", "Trigeminal neuralgia treatment") + ", " + wiki("Primary_CNS_Lymphoma", "Primary CNS lymphoma") + """</li>
 </ul>
 <p>The 2007 WHO classification below has been replaced by the 2021 WHO classification of CNS tumours (CNS5), which combines histology with molecular markers. The figure under the classification heading shows how CNS5 sorts diffuse gliomas.</p>""")
     write("CNS", "CNS chapter: list of updated pages; WHO 2021 diffuse glioma figure", D,
