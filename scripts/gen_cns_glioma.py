@@ -625,7 +625,13 @@ def cns_index():
 <li>Other tumours: """ + wiki("CNS/Meningioma", "Meningioma") + ", " + wiki("CNS/Ependymoma", "Ependymoma") + ", " + wiki("Brainstem_Glioma", "Brainstem glioma") + ", "
                + wiki("CNS/Germinoma", "Germinoma") + ", " + wiki("Craniopharyngioma", "Craniopharyngioma") + ", " + wiki("CNS/Pituitary_adenoma", "Pituitary adenoma") + ", "
                + wiki("CNS/Acoustic_neuroma", "Acoustic neuroma") + ", " + wiki("CNS/Arteriovenous_malformation", "Arteriovenous malformation") + ", "
-               + wiki("CNS/Trigeminal_neuralgia/Treatment", "Trigeminal neuralgia treatment") + ", " + wiki("Primary_CNS_Lymphoma", "Primary CNS lymphoma") + """</li>
+               + wiki("CNS/Trigeminal_neuralgia/Treatment", "Trigeminal neuralgia treatment") + ", " + wiki("Primary_CNS_Lymphoma", "Primary CNS lymphoma") + ", " + wiki("Chordoma", "Chordoma") + ", " + wiki("Sarcoma/Chondrosarcoma", "Chondrosarcoma") + ", "
+               + wiki("Paraganglioma", "Paraganglioma") + ", " + wiki("Sarcoma/Hemangiopericytoma", "Hemangiopericytoma (solitary fibrous tumour)") + ", " + wiki("CNS/CSF_involvement", "CSF involvement") + """</li>
+<li>Children: """ + wiki("Medulloblastoma/Randomized", "Medulloblastoma") + ", " + wiki("Peds/CNS_PNET", "CNS PNET") + ", " + wiki("CNS/Pineal", "Pineal tumours") + ", " + wiki("Peds/ATRT", "ATRT") + ", "
+               + wiki("CNS/NGGCT", "NGGCT") + ", " + wiki("CNS/Choroid_Plexus", "Choroid plexus tumours") + ", " + wiki("Pilocytic_Astrocytoma", "Pilocytic astrocytoma") + ", " + wiki("Optic_Pathway_Glioma", "Optic pathway glioma") + ", " + wiki("Retinoblastoma", "Retinoblastoma") + """</li>
+<li>Metastases: """ + wiki("Palliation/Brain_Metastases/Randomized", "Brain metastases") + " (all subpages), " + wiki("Palliation/Spinal_Cord_Compression", "Spinal cord compression") + ", " + wiki("Spinal_radiosurgery", "Spinal radiosurgery") + """</li>
+<li>Benign and functional conditions, toxicity: """ + wiki("CNS/Cavernous_malformation", "Cavernous malformation") + ", " + wiki("Epilepsy", "Epilepsy") + ", " + wiki("CNS/Cluster_Headaches", "Cluster headaches") + ", "
+               + wiki("CNS/Trigeminal_neuralgia/Overview", "Trigeminal neuralgia") + ", " + wiki("Toxicity/Brain", "Brain toxicity") + ", " + wiki("Toxicity/Brainstem", "Brainstem toxicity") + ", " + wiki("CNS/RTOG_Brain", "RTOG brain trials") + """</li>
 </ul>
 <p>The 2007 WHO classification below has been replaced by the 2021 WHO classification of CNS tumours (CNS5), which combines histology with molecular markers. The figure under the classification heading shows how CNS5 sorts diffuse gliomas.</p>""")
     write("CNS", "CNS chapter: list of updated pages; WHO 2021 diffuse glioma figure", D,
