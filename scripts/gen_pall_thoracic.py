@@ -91,17 +91,19 @@ NAWROCKI = E("Poland (Nawrocki 2010)", "palliative RT 30 Gy in 10 fractions alon
 
 # ================================================================ endobronchial brachytherapy
 
-COCHRANE22 = E("Cochrane review (Reveiz 2022)", "palliative endobronchial brachytherapy (EBB) for NSCLC", [
-    "Systematic review of 14 RCTs, 953 participants; update of the 2008 review (the 2012 version is superseded).",
-    "Reveiz L, Rueda J-R, Cardona AF. Palliative endobronchial brachytherapy for non-small cell lung cancer. Cochrane Database Syst Rev 2022, Issue 3 (published 1 April 2022). " + doi("10.1002/14651858.CD004284.pub3") + ".",
-    ("Findings (summary page; no effect estimates were read):", [
-        "External beam RT alone was more effective for palliation than EBB alone (small, heterogeneous trials).",
-        "Adding EBB to external beam RT was not conclusively better for symptom relief.",
+COCHRANE12 = E("Cochrane review (Reveiz 2012)", "palliative endobronchial brachytherapy (EBB) for NSCLC", [
+    "Systematic review of 14 RCTs, 953 patients; update of the 2008 review.",
+    "Reveiz L, Rueda JR, Cardona AF. Palliative endobronchial brachytherapy for non-small cell lung cancer. Cochrane Database Syst Rev 2012;(12):CD004284. " + doi("10.1002/14651858.CD004284.pub3")
+    + ". Correction: NeoRO's first December 2026 version dated this review 2022; the abstract PDF prints 2012, Issue 12.",
+    ("Findings (abstract; it gives no pooled effect estimates):", [
+        "External beam RT alone was more effective for symptom palliation than EBB alone (small, heterogeneous trials).",
+        "It is inconclusive whether adding EBB to external beam RT improves symptom relief over external beam RT alone.",
         "No survival benefit for EBB vs external beam RT, EBB vs Nd-YAG laser, or EBB plus chemotherapy.",
-        "In one trial (Niemoeller, below), 7.2-7.4 Gy twice was better than 3.8 Gy four times for time to local control; fatal haemoptysis as an adverse event of EBB did not differ significantly.",
+        "In one trial, twice-weekly 7.4 Gy was better than four-times-weekly 3.8 Gy for time to local control and fatal haemoptysis (the abstract's wording; see the Munich trial below); fatal haemoptysis as an adverse event of EBB did not differ significantly overall.",
     ]),
-    "Conclusion: external beam RT alone is more effective than EBB alone; EBB may be considered for selected patients with symptomatic recurrent central airway obstruction after previous external beam RT.",
-], read=[("summary (Cochrane)", "https://www.cochrane.org/CD004284")], tags=["Meta-analysis", "Summary page only"])
+    "Conclusion: the evidence is insufficient to recommend EBB with external beam RT, or EBB over external beam RT; EBB may be considered for selected previously irradiated patients with symptomatic recurrent central endobronchial obstruction.",
+], read=[("abstract (Cochrane Library PDF)", "https://cochranelibrary.com/cdsr/doi/10.1002/14651858.CD004284.pub3/pdf/CDSR/CD004284/CD004284_abstract.pdf"),
+         ("summary (Cochrane)", "https://www.cochrane.org/CD004284")], tags=["Meta-analysis", "Abstract only"])
 
 NIEMOELLER = E("Munich (Niemoeller 2013)", "endobronchial HDR brachytherapy 3.8 Gy x4 weekly vs 7.2 Gy x2 three weeks apart", [
     "Randomised (by coin flip), 142 patients (60 vs 82; the imbalance arose because the date randomisation stopped is unknown, so selection bias is possible). Malignant lung tumours with substantial luminal occlusion and no other options. Doses prescribed at 1 cm. Primary endpoint: survival.",
@@ -120,6 +122,73 @@ BJHM = E("Literature review (Br J Hosp Med 2019)", "RT for bleeding from primary
     "PRISMA-based review of 78 articles: external beam RT more effective than EBB, with no evidence for combining them; different doses and fractionations similarly effective (higher doses with a possible survival gain in fit patients); external beam RT first line, EBB if it fails. No response rates were given in the abstract. See also " + HEMO + ".",
 ], read=[("abstract (BVS)", "https://pesquisa.bvsalud.org/portal/resource/e/mdl-30951418")], tags=["Abstract only", "Not a meta-analysis"])
 
+# ================================================================ landmark MRC dose trials and technique (second pass)
+
+MRC91 = E("MRC Lung Cancer Working Party 1991 (UK, 14 centres)", "17 Gy in 2 fractions one week apart vs 30 Gy in 10 or 27 Gy in 6 fractions, inoperable NSCLC with intrathoracic symptoms", [
+    "Randomised (minimisation by histology and radiotherapist), March 1985-February 1988; 374 randomised, 369 analysed (17 Gy in 2: 184; multifraction: 185). Previously untreated inoperable NSCLC too advanced for curative or long-term palliative RT, life expectancy of 1 month or more. Endpoints: clinician-assessed palliation and its duration, performance status, patient diary cards, toxicity and survival.",
+    "Medical Research Council Lung Cancer Working Party. Inoperable non-small-cell lung cancer (NSCLC): a Medical Research Council randomised trial of palliative radiotherapy with two fractions or ten fractions. Br J Cancer 1991;63:265-270. " + doi("10.1038/bjc.1991.62") + ".",
+    ("Outcomes (17 Gy in 2 vs multifraction):", [
+        "Palliation of cough 65% vs 56%, haemoptysis 81% vs 86%, chest pain 75% vs 80%, anorexia 68% vs 64%; median duration of palliation 50% or more of survival for all main symptoms.",
+        "Complete response 7% vs 5%, partial response 22% vs 25%.",
+        "Median survival 179 vs 177 days (log-rank p=0.8); 12-month survival 20% vs 23%.",
+    ]),
+    "Toxicity: patient-recorded grade 3 or worse dysphagia rose from about 5% to about 40% during treatment and resolved in about 2 weeks; one suspected radiation myelopathy after 17 Gy in 2 (estimated cord dose about 20 Gy).",
+    "Conclusion: 17 Gy in 2 fractions gave equivalent palliation and survival with fewer visits. This adds the figures read at source to the wikibook's summary above.",
+], read=[("full text (PMC)", "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1971762/")])
+
+MRC92 = E("MRC Lung Cancer Working Party 1992 (UK)", "10 Gy in 1 fraction vs 17 Gy in 2 fractions, inoperable NSCLC with poor performance status", [
+    "Randomised, multicentre; 235 entered, 233 analysed (17 Gy in 2: 117; 10 Gy x1: 118). Poor performance status, inoperable NSCLC with intrathoracic symptoms. Endpoints: palliation of five symptoms (clinician and diary cards), its duration, and survival.",
+    "Medical Research Council Lung Cancer Working Party. A Medical Research Council (MRC) randomised trial of palliative radiotherapy with two fractions or a single fraction in patients with inoperable non-small-cell lung cancer (NSCLC) and poor performance status. Br J Cancer 1992;65(6):934-941. "
+    + doi("10.1038/bjc.1992.196") + ", " + pm(1377484) + ".",
+    "Clinician-assessed palliation from 48% (cough) to 75% (haemoptysis) with 17 Gy in 2, and from 55% (anorexia) to 72% (haemoptysis and chest pain) with 10 Gy x1. Median survival 100 days (17 Gy in 2) vs 122 days (10 Gy x1).",
+    "Toxicity: patient-recorded dysphagia 56% (17 Gy in 2) vs 23% (10 Gy x1), difference 33% (95% CI 17-48%).",
+    "Conclusion: a single 10 Gy fraction is recommended for poor performance status (one visit, less dysphagia, no loss of palliation).",
+], read=[("abstract (PMC)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC1977779/")], tags=["Abstract only"])
+
+PROACTIVE = E("PROACTIVE (Canada, 6 centres; NCT02752126)", "oesophagus-sparing IMRT vs standard palliative thoracic RT (20 Gy in 5 or 30 Gy in 10 fractions)", [
+    "Multicentre open-label phase III, 1:1, stratified by intended dose, June 2016-March 2019; 90 patients (45 per arm), 80 analysable for the primary endpoint. Stage III-IV NSCLC not eligible for curative treatment, ECOG 0-3, life expectancy of 3 months or more, 5 cm or more of oesophagus in the standard field. In the oesophagus-sparing arm target coverage was compromised so that the oesophageal maximum dose was 80% of the prescription or less. Intended dose 20 Gy in 5 (40%) or 30 Gy in 10 fractions (60%). Primary endpoint: FACT-E oesophageal cancer subscale (ECS) 2 weeks after RT.",
+    "Louie AV, Granton PV, Fairchild A, et al. Palliative radiation for advanced central lung tumors with intentional avoidance of the esophagus (PROACTIVE): a phase 3 randomized clinical trial. JAMA Oncol 2022;8(4):1-7 (as printed on PMC). "
+    + doi("10.1001/jamaoncol.2021.7664") + ", " + pm(35201290) + ". Follow-up up to 1 year (median not given in the text read).",
+    ("Outcomes:", [
+        "ECS at 2 weeks 50.5 (standard) vs 54.3 (oesophagus-sparing), difference 3.8 (95% CI -0.2 to 7.8), p=0.06 (not significant). Post hoc: 30 Gy 51.1 vs 56.4 (p=0.06); 20 Gy 49.7 vs 50.9 (p=0.68).",
+        "No differences in FACT-G, FACT-L or EQ-5D-5L. Median overall survival 8.6 months (95% CI 5.7-15.6) vs 8.7 months (5.1-10.2), p=0.62.",
+    ]),
+    "Toxicity: symptomatic (grade 2 or worse) oesophagitis 24% (11/45) standard vs 2% (1/45) oesophagus-sparing, p=0.002; post hoc 30 Gy 30% vs 0 (p=0.004), 20 Gy 17% vs 6% (p=0.60).",
+    "Conclusion: oesophagus-sparing IMRT did not significantly improve oesophageal quality of life (the primary endpoint) but reduced symptomatic oesophagitis, mainly with 30 Gy in 10 fractions (post hoc).",
+], read=[("full text (PMC)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC8874872/")], tags=["Primary endpoint not met"])
+
+# ================================================================ thoracic RT with chemo-immunotherapy, ES-SCLC (second pass)
+
+RT_SYS = wiki("Palliation/Radiotherapy_with_systemic_therapy", "Radiotherapy with systemic therapy")
+
+TRIPLEX = E("TRIPLEX (Norway-led; Norway, Sweden, Estonia, Iceland, Netherlands; NCT05223647)", "concurrent thoracic RT 30 Gy in 10 fractions with carboplatin, etoposide and durvalumab vs chemo-immunotherapy alone, extensive-stage SCLC", [
+    "Randomised 1:1 phase III, stratified by liver and brain metastases; 20 hospitals (one report says 23). ES-SCLC (stage III-IV not eligible for curative chemoradiotherapy), ECOG 0-1. All patients: carboplatin AUC 5, etoposide and durvalumab 1500 mg every 3 weeks x4, then durvalumab 1500 mg every 4 weeks. RT arm: 30 Gy in 10 fractions starting on day 21-28 after cycle 1 (between cycles 2 and 3). PCI considered for responders in both arms. 228 randomised (115 RT, 113 control) of 302 planned, January 2022-September 2025; stopped early on the independent data monitoring committee's advice (no survival signal, safety concern). Median age 68; 96.1% stage IV; 91.3% of the RT arm received RT. Primary endpoint: overall survival.",
+    "Grønberg BH, et al. J Clin Oncol 2026;44(17 suppl):LBA8005 (ASCO 2026 Annual Meeting, late-breaking oral). No journal paper was found.",
+    ("Outcomes (RT vs control), as given by the two news reports that agree with each other:", [
+        "Median overall survival 10.0 vs 11.8 months, HR 1.14 (95% CI 0.84-1.56), p=0.40.",
+        "Median PFS 5.1 vs 5.0 months, HR 1.10 (0.84-1.45), p=0.49. Objective response 79.1% vs 84.1% (p=0.34).",
+        "No subgroup benefited, including patients who completed 4 cycles and patients without brain or liver metastases.",
+        "Conflicting figures: a third news report gave a different control-arm median survival, hazard ratios, response and grade 3-4 rates. NeoRO lists only the figures on which two reports agree; they should be checked against the abstract or paper when available.",
+    ]),
+    "Toxicity (RT vs control): any adverse event 87.8% vs 69.9% (p=0.007); oesophagitis 47.8% vs under 1%; grade 3-4 events 40.9% vs 33.6% (p=0.26); grade 5 events 14.7% vs 3.5% (p=0.014). Non-SCLC deaths 14.8% vs 3.5% (p=0.003), or 9.6% vs 3.5% (p=0.067) after excluding deaths before RT was due. Deaths on treatment 15 vs 2 (6 of the 15 before RT was given), from causes including pneumonitis, encephalitis, infection, heart failure and intestinal perforation.",
+    "Conclusion: concurrent thoracic RT added to first-line chemo-immunotherapy did not improve overall or progression-free survival and increased toxicity and non-cancer deaths; the investigators advise against routine use.",
+], read=[("Targeted Oncology report", "https://www.targetedonc.com/view/adding-thoracic-radiotherapy-to-chemo-immunotherapy-fails-in-sclc"),
+         ("HealthTalk report", "https://www.healthtalk.no/lungekreft/triplex-concurrent-thoracic-radiotherapy-should-not-be-used-routinely-with-chemoimmunotherapy-in-es-sclc/211875"),
+         ("OncoDaily report (conflicting figures)", "https://oncodaily.com/radiotherapy/thoracic-radiotherapy-sclc")],
+   tags=["Congress report only", "Numbers from a news report", "Stopped early"])
+
+TREASURE = E("TREASURE (AIO-TRK-0320; Germany and Austria)", "consolidative thoracic RT 30 Gy in 10 fractions with atezolizumab maintenance vs atezolizumab maintenance alone, extensive-stage SCLC", [
+    "Randomised 1:1 multicentre phase II; 68 patients with ES-SCLC and at least stable disease after induction carboplatin, etoposide and atezolizumab; thoracic RT 30 Gy in 10 fractions during maintenance atezolizumab. Primary endpoint: overall survival from randomisation. Recruitment was stopped early for safety. Arm sizes were not stated (the safety percentages imply about 31 vs 33).",
+    "Bozorgmehr F, et al. Consolidative thoracic radiotherapy with atezolizumab maintenance in extensive-stage small cell lung cancer. JAMA Oncol 2026 (published online 9 July 2026). " + doi("10.1001/jamaoncol.2026.2330") + ".",
+    ("Outcomes (RT vs control):", [
+        "Median overall survival 6.7 vs 13.4 months, HR 1.55, p=0.34. Median PFS 2.4 vs 2.6 months, HR 0.92, p=0.85. 95% confidence intervals were not in the source read.",
+    ]),
+    "Toxicity: severe adverse events 19 (61.3%) vs 6 (18.2%), p<0.001; fatal events 6 (19.4%) vs 1 (3.0%), p=0.04, mainly infections and respiratory events; associated with radiation-induced lymphocyte depletion and lower baseline DLCO in the patients who died.",
+    "Conclusion: in unselected patients, consolidative thoracic RT added to immunotherapy maintenance increased toxicity without survival benefit; the authors do not recommend it outside trials.",
+], read=[("ASCO Post summary", "https://ascopost.com/articles/2026/07-july/can-consolidative-thoracic-radiotherapy-improve-outcomes-during-immunotherapy-maintenance-in-extensive-stage-sclc/"),
+         ("JAMA press page (no figures)", "https://media.jamanetwork.com/10.1001/jamaoncol.2026.2330")],
+   tags=["Randomised phase II", "Stopped early", "Numbers from a news report"])
+
 # ================================================================ thoracic guidelines
 
 ASTRO18 = G("top", "ASTRO 2018 update (and 2011 guideline): palliative thoracic RT for NSCLC", [
@@ -129,7 +198,7 @@ ASTRO18 = G("top", "ASTRO 2018 update (and 2011 guideline): palliative thoracic 
     ("2011: dose", "Higher-dose regimens (30 Gy in 10 fractions or equivalent and above) may modestly improve survival and total symptom scores, mainly in good-PS patients, at the cost of more oesophagitis. Shorter courses (20 Gy in 5, 17 Gy in 2 weekly, 10 Gy x1) give good symptom control with fewer side effects and suit poor PS or patients who prefer a short course.", ""),
     ("2011: endobronchial brachytherapy", "No randomised or meta-analytic evidence supports routine first-line EBB for endobronchial obstruction; EBB with external beam RT may be considered for lung collapse from central endobronchial disease; EBB is reasonable for obstruction or haemoptysis after previous thoracic external beam RT.", ""),
 ], "From: Moeller B, Balagamwala EH, Chen A, Creach KM, Giaccone G, Koshy M, Zaky S, Rodrigues G. Palliative thoracic radiation therapy for non-small cell lung cancer: 2018 update of an American Society for Radiation Oncology (ASTRO) evidence-based guideline. Pract Radiat Oncol 2018;8(4):245-250 ("
-   + doi("10.1016/j.prro.2018.02.009") + ", " + pm(29625898) + "; read in the abstract, the "
+   + doi("10.1016/j.prro.2018.02.009") + ", " + pm(29625898) + "; read in the " + a("https://mdanderson.elsevierpure.com/en/publications/palliative-thoracic-radiation-therapy-for-non-small-cell-lung-can", "abstract") + ", the "
    + a("https://www.eurekalert.org/news-releases/890066", "press release") + " and the " + a("https://guidelinecentral.com/guideline/8721", "Guideline Central summary") + " (strength and quality labels); full text not read). "
    + "Rodrigues G, Videtic GMM, Sur R, et al. Pract Radiat Oncol 2011;1(2):60-71 (" + doi("10.1016/j.prro.2011.01.005") + ", " + pm(25740118) + ", "
    + a("https://pmc.ncbi.nlm.nih.gov/articles/PMC3808743", "full text") + "). NeoRO found no ASTRO update from 2023-2026. Summarised in NeoRO's words.")
@@ -304,6 +373,49 @@ JIPMER = E("JIPMER, India (ESTRO 2026 abstract 663)", "hypofractionated palliati
 ], read=[("abstract book p. S544", "https://online.flippingbook.com/view/701322381/552/"), ("title page", "https://online.flippingbook.com/view/701322381/551/")],
    tags=["Congress report only", "Abstract only"])
 
+CHAKRABARTI = E("King George's Medical University, Lucknow, India (Chakrabarti 2022)", "20 Gy in 5 fractions (1 week) vs 30 Gy in 10 fractions (2 weeks), advanced non-metastatic HNSCC with poor performance status", [
+    "Randomised, single centre; 110 randomised, 95 analysed (30 Gy in 10: 49; 20 Gy in 5: 46). Stage IVA-B non-metastatic HNSCC, WHO performance status 2 or more. Primary endpoint: EORTC QLQ-C30 global health status; secondary endpoints functional and symptom scores, response and acute toxicity.",
+    "Chakrabarti D, Kumar R, Bhatt MLB, et al. Palliative radiotherapy: a one-week course in advanced head and neck cancer - quality of life outcomes. BMJ Support Palliat Care, published online 15 April 2022 (bmjspcare-2021-002908). Volume, pages, DOI and the full author list were not seen.",
+    "Global health status no different (p=0.82); functional and symptom scores improved in both arms (no significant difference). Treatment time shorter (p<0.01) and financial difficulty lower (p<0.001) with 20 Gy in 5. Median overall survival 7 months and median PFS 5 months overall, with no difference between arms.",
+    "Toxicity: no figures in the text read.",
+    "Conclusion: one-week 20 Gy in 5 fractions gives similar quality of life and clinical outcomes with less treatment time and financial toxicity.",
+], read=[("abstract (BMJ Support Palliat Care)", "https://spcare.bmj.com/content/early/2022/04/14/bmjspcare-2021-002908.full"),
+         ("article information", "https://spcare.bmj.com/content/early/2022/04/14/bmjspcare-2021-002908.info")],
+   tags=["Abstract only", "Small single-centre randomised trial"])
+
+APJCC = E("India (Asian Pac J Cancer Care 2023)", "40 Gy in 16 fractions vs 30 Gy in 10 fractions, locally advanced inoperable HNSCC", [
+    "Prospective randomised 1:1, 62 patients; arm A 40 Gy in 16 fractions, arm B 30 Gy in 10 fractions. Endpoints: subjective response of pain, dysphagia and bleeding.",
+    "A comparison of the subjective responses to two hypofractionated palliative radiotherapy regimens in patients with locally advanced inoperable head and neck cancer. Asian Pac J Cancer Care, June 2023. Authors and DOI were not shown on the page read.",
+    "Mean pain score at the end of RT 4.69 (40 Gy in 16) vs 3.65 (30 Gy in 10), p<0.001; at 3 months 2.39 vs 3.61, p<0.001. Dysphagia scores at completion 1.95 vs 2.03 (not significant); bleeding not significantly different.",
+    "Conclusion: 30 Gy in 10 fractions gave faster pain relief and 40 Gy in 16 more durable pain relief; dysphagia improved with both. The abstract is not internally consistent on dysphagia.",
+], read=[("abstract (DOAJ)", "https://doaj.org/article/fb81d272d6134be5b655211e1c2ccb48")], tags=["Abstract only", "Small single-centre randomised trial"])
+
+CORRY = E("Peter MacCallum (Corry 2005)", "QUAD SHOT: 3.5 Gy twice daily on 2 days per cycle, up to 3 cycles, incurable head and neck cancer", [
+    "Single-arm phase II, 30 patients, all SCC, median age 73; 2D RT at 3.5 Gy per fraction, 2 fractions a day on 2 days per cycle, up to 3 cycles, with the spinal cord excluded or limited to 28 Gy in 8 fractions.",
+    "Corry J, Peters LJ, D'Costa I, Milner AD, Fawns H, Rischin D, et al. The 'QUAD SHOT' - a phase II study of palliative radiotherapy for incurable head and neck cancer. Radiother Oncol 2005;77(2):137-142. " + doi("10.1016/j.radonc.2005.10.008") + ".",
+    "Cycles completed: 1 (20%), 2 (27%), 3 (53%). Objective tumour response 53% (16 patients); symptom response 56%. Median overall survival 5.7 months, median PFS 3.1 months.",
+    "Toxicity: grade 2 salivary toxicity 37%, no grade 3.",
+    "Comparison series (same source): Toya R, Saito T, Yamaguchi K, et al. Radiat Oncol 2020;15:123, " + doi("10.1186/s13014-020-01548-w") + ": retrospective, 34 patients, VMAT 3.7 Gy twice daily on 2 days (14.8 Gy per cycle), up to 3 cycles (44.4 Gy); tumour response 85%, symptom relief 77%, overall response 94%; median overall survival 5.7 months, PFS 4.4 months; grade 2 acute toxicity 12%, no grade 3 or worse.",
+], read=[("figures from Table 4 of Toya 2020 (PMC)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC7251877/")],
+   tags=["Not randomised", "Figures from a later paper; primary abstract not read"])
+
+PATIL = E("Tata Memorial, India (Patil 2026)", "physician's choice therapy (mostly triple metronomic chemotherapy) vs best supportive care, platinum-refractory recurrent or metastatic HNSCC with ECOG 2-3", [
+    "Open-label phase III, 2:1, stratified by site and ECOG; 66 patients (physician's choice 44: 42 triple metronomic, i.e. weekly methotrexate, celecoxib twice daily and daily erlotinib, 2 docetaxel; best supportive care 22). Primary endpoint: overall survival. Not an RT trial; listed as systemic-therapy context for poor-performance-status patients.",
+    "Patil V, Noronha V, Karpe A, Shetake A, Banavali S, Prabhash K. Phase III randomized study of physician's choice therapy versus best supportive care in second-line or later head and neck cancer with poor performance status. JCO Glob Oncol 2026;12:e2600167. " + doi("10.1200/GO-26-00167") + ".",
+    "Median overall survival 223.0 days (95% CI 129-283) vs 77.5 days (58-110), p<0.01; HR 0.333 (0.187-0.593); 6-month overall survival 53.8% vs 9.09%.",
+    "Toxicity: adverse events (any grade) 143 vs 18; grade 3 or worse 18 vs 3 (reported as not significant).",
+    "Conclusion: low-cost metronomic therapy improved overall survival over best supportive care in poor-performance-status, platinum-refractory HNSCC.",
+], read=[("journal page (JCO Global Oncology)", "https://ascopubs.org/doi/10.1200/GO-26-00167")], tags=["Abstract only", "Small open-label trial", "Not RT"])
+
+HN_REIRR_G = G("top", "ReCOG, ESTRO re-irradiation focus group and ASTRO 2026: statements relevant to palliation (head and neck re-irradiation consensus)", [
+    ("Early recurrence", "Avoid re-irradiation for a recurrence within 6 months of the first course except for urgent palliation; between 6 and 12 months, only in highly selected cases.", "High agreement, 100% and 88%"),
+    ("SBRT dose", "SBRT of about 40 Gy in 5 fractions is generally recommended where SBRT is used for re-irradiation.", "Moderate agreement, 76%"),
+    ("Carotid blowout", "Risk is higher with carotid encasement of more than 180 degrees and prior ulceration; avoid a cumulative carotid dose above 120-125 Gy EQD2 (alpha/beta 2) where feasible.", "High agreement, 100% and 94%"),
+    ("Not addressed", "Palliative re-irradiation schedules such as the QUAD shot are not addressed in the text NeoRO read. The full set of statements, with cumulative dose limits, is on " + wiki("Reirradiation", "Reirradiation") + ".", ""),
+], "From: Biau J, Beddok A, Sharma M, et al.; ReCOG and ESTRO Reirradiation Focus Group. Reirradiation for recurrent head and neck squamous cell carcinoma: international expert consensus recommendations endorsed by the Reirradiation Collaborative Group, the ESTRO Reirradiation Focus Group, and the American Society for Radiation Oncology. Lancet Oncol 2026;27(7):e350-e361 ("
+   + doi("10.1016/S1470-2045(26)00174-9") + "; " + a("https://escholarship.org/content/qt4kq0x28z/qt4kq0x28z.pdf", "full text, author repository")
+   + "). Structured expert consensus; labels are the agreement level and percentage as given. The consensus addresses mainly curative-intent re-irradiation. Summarised in NeoRO's words.")
+
 VIANI = E("Meta-analysis (Viani 2023)", "palliative RT schedules for locally advanced HNSCC", [
     "Systematic review and meta-analysis, searches to July 2020: 28 studies, 1986 patients (30 arms); only 2 randomised studies (80 patients).",
     "Viani GA, Gouveia AG, Matsuura FK, Neves LVF, Marta GN, Chua MLK, Moraes FY. Assessing the efficacy of palliative radiation treatment schemes for locally advanced squamous cell carcinoma of the head and neck: a meta-analysis. Rep Pract Oncol Radiother 2023;28(2):137-146. " + doi("10.5603/RPOR.a2023.0021") + ".",
@@ -449,25 +561,27 @@ ROSENBLATT = E("IAEA (Rosenblatt 2010)", "HDR brachytherapy alone vs HDR brachyt
 
 TROG0301 = E("TROG 03.01 / NCIC CTG ES.2 (Australia, New Zealand, Canada, UK; 22 hospitals)", "palliative RT alone vs chemoradiotherapy for dysphagia", [
     "Phase III, July 2003-March 2012; 220 randomised (111 chemoradiation, 109 RT); stratified by hospital, Mellow dysphagia score and metastases. RT 35 Gy in 15 fractions over 3 weeks (Australia and New Zealand) or 30 Gy in 10 fractions over 2 weeks (Canada and UK); chemoradiation added one cycle of cisplatin (80 mg/m2 day 1 or 20 mg/m2/day days 1-4) and 5-FU 800 mg/m2/day days 1-4 in week 1. Primary endpoint: dysphagia relief (1-point or greater Mellow improvement at 9 weeks, maintained 4 weeks later).",
-    "Penniment MG, Harvey JA, Wong R, et al. Palliative chemoradiotherapy versus radiotherapy alone for dysphagia in advanced oesophageal cancer: a multicentre randomised controlled trial (TROG 03.01). Lancet Gastroenterol Hepatol 2018 (print; volume and pages not read; author list from a search result). " + pm(29248399) + ".",
+    "Penniment MG, De Ieso PB, Harvey JA, Stephens S, Au HJ, O'Callaghan CJ, Kneebone A, Ngan SY, Ward IG, Roy R, Smith JG, Nijjar T, Biagi JJ, Mulroy LA, Wong R. Palliative chemoradiotherapy versus radiotherapy alone for dysphagia in advanced oesophageal cancer: a multicentre randomised controlled trial (TROG 03.01). Lancet Gastroenterol Hepatol 2018;3:114-124 (year, volume and pages from the Canadian Cancer Trials Group page). DOI not seen; NeoRO's first December 2026 version linked a PubMed number that could not be verified, so it has been removed.",
     "Dysphagia relief 45% (95% CI 36-55) chemoradiation vs 35% (26-44) RT; difference 10.6% (-2 to 23), p=0.13. Median dysphagia progression-free survival 4.1 vs 3.4 months, p=0.58. Median overall survival 6.9 vs 6.7 months, p=0.88.",
     "Toxicity: acute grade 3-4 36% vs 16%, p=0.0017 (more anaemia, thrombocytopenia, neutropenia, oesophagitis, diarrhoea, nausea and vomiting, and mucositis with chemoradiation).",
     "Conclusion: chemoradiation gave a modest, non-significant gain in dysphagia relief, little survival gain and more toxicity; short-course RT alone is a safe, well-tolerated option.",
-], read=[("abstract (INCa)", "https://www.cancer.fr/professionnels-de-sante/veille/nota-bene-cancer/bulletin-n-359/lut101/palliative-chemoradiotherapy-versus-radiotherapy-alone-for-dysphagia-in-advanced-oesophageal-cancer-a-multicentre-randomised-controlled-trial-tro")],
+], read=[("abstract (INCa)", "https://www.cancer.fr/professionnels-de-sante/veille/nota-bene-cancer/bulletin-n-359/lut101/palliative-chemoradiotherapy-versus-radiotherapy-alone-for-dysphagia-in-advanced-oesophageal-cancer-a-multicentre-randomised-controlled-trial-tro"),
+         ("citation (Canadian Cancer Trials Group)", "https://www.ctg.queensu.ca/node/714")],
    tags=["Abstract only"])
 
-COCHRANE14 = E("Cochrane review (CD005048.pub4, 2014)", "interventions for dysphagia in oesophageal cancer", [
-    "Systematic review of 53 RCTs, 3684 patients, searches to January 2014 (update of the 2009 version). Interventions: rigid plastic tubes, SEMS, brachytherapy, EBRT, chemotherapy, bypass surgery, chemical and thermal ablation.",
-    "Interventions for dysphagia in oesophageal cancer. Cochrane Database Syst Rev 2014;(10):CD005048. " + doi("10.1002/14651858.CD005048.pub4") + ", " + pm(25354795)
-    + ". Authors as listed on cochrane.org: Yang C, Li J, Fu W, Xu W, Yang S; the review is also cited under the first author Dai, and NeoRO did not check the author list on the Cochrane Library.",
-    ("Findings (abstract; no effect sizes given):", [
+COCHRANE14 = E("Cochrane review (Yang 2014)", "interventions for dysphagia in oesophageal cancer", [
+    "Systematic review of 53 RCTs, 3684 patients, searches to January 2014 (update of the 2009 version); last edited 2021 with no change to the conclusions. Interventions: rigid plastic tubes, SEMS, brachytherapy, EBRT, chemotherapy, bypass surgery, chemical and thermal ablation.",
+    "Yang C, Li J, Fu W, Xu W, Yang S. Interventions for dysphagia in oesophageal cancer. Cochrane Database Syst Rev 2014;(10):CD005048. " + doi("10.1002/14651858.CD005048.pub4") + ", " + pm(25354795)
+    + ". Correction: NeoRO's first December 2026 version said the review is also cited under the first author Dai; the Cochrane Library abstract names Yang C et al.",
+    ("Findings (abstract; it gives no pooled effect sizes, only qualitative results):", [
         "SEMS are safer and more effective than rigid plastic tubes.",
-        "Brachytherapy may be a suitable alternative to SEMS, with a possible survival advantage and better quality of life, and may give better results combined with argon plasma coagulation or EBRT.",
-        "Anti-reflux stents give comparable palliation; double-layered Niti-S stents are preferable to single-layered ones; thermal and chemical ablation give comparable palliation but more re-interventions and adverse effects.",
+        "High-dose intraluminal brachytherapy is a suitable alternative to SEMS, with a possible survival advantage and possibly better quality of life; brachytherapy combined with SEMS or EBRT is preferred to reduce re-interventions.",
+        "Anti-reflux stents give comparable palliation, and some reduce reflux or complications; double-layered Niti-S stents are preferred (longer survival, fewer complications); thermal and chemical ablation give comparable palliation but more re-interventions and adverse effects.",
     ]),
-    "Conclusion: SEMS are safe, effective and quicker; high-dose intraluminal brachytherapy is a suitable alternative that may add survival benefit and quality of life; combinations of brachytherapy with SEMS or RT are preferable (fewer re-interventions); rigid tubes, dilatation alone and chemotherapy alone are not recommended.",
-], read=[("abstract (PubMed)", "https://pubmed.ncbi.nlm.nih.gov/25354795/"), ("summary (Cochrane)", "https://www.cochrane.org/CD005048")],
-   tags=["Meta-analysis", "Abstract only"])
+    "Conclusion: SEMS are safe, effective and quicker; high-dose intraluminal brachytherapy is a suitable alternative that may add survival benefit and quality of life; rigid plastic tubes, dilatation alone or combined, and chemotherapy alone are not recommended.",
+], read=[("abstract (Cochrane Library PDF)", "https://cochranelibrary.com/cdsr/doi/10.1002/14651858.CD005048.pub4/pdf/CDSR/CD005048/CD005048_abstract.pdf"),
+         ("summary (Cochrane)", "https://www.cochrane.org/CD005048")],
+   tags=["Meta-analysis", "Abstract only", "Forest-plot estimates not read"])
 
 XU = E("Meta-analysis (Xu 2022)", "RT plus stent vs stent alone", [
     "9 studies (3 RCTs: ROCS, Javed and Chen; 6 observational), 851 patients (439 RT plus stent, 412 stent alone).",
@@ -524,15 +638,18 @@ ESMO22_HTML = HTML("top", "<p><b>ESMO 2022 oesophageal cancer guideline</b>: Obe
 def lung_tumor():
     top = HTML("top", """<h3>Where the evidence stands now (December 2026)</h3>
 <ul>
-<li><b>Dose:</b> the 2015 Cochrane review (14 RCTs, 3708 patients) found that palliative thoracic RT relieves symptoms but no regimen palliates better than another; higher doses gave a small 1-year survival gain (RR 0.95, 95% CI 0.90-1.00), with more oesophagitis. The 2008 Fairchild review found 1-year survival 26.5% vs 21.7% with higher doses, and more dysphagia.</li>
+<li><b>Dose:</b> the 2015 Cochrane review (14 RCTs, 3708 patients) found that palliative thoracic RT relieves symptoms but no regimen palliates better than another; higher doses gave a small 1-year survival gain (RR 0.95, 95% CI 0.90-1.00), with more oesophagitis. The 2008 Fairchild review found 1-year survival 26.5% vs 21.7% with higher doses, and more dysphagia. The landmark MRC trials (17 Gy in 2 vs 30 Gy in 10; 10 Gy x1 vs 17 Gy in 2 for poor performance status) are listed with their figures on """ + NSCLC_PALL + """.</li>
 <li><b>Adding chemotherapy:</b> in poor-prognosis stage III NSCLC, chemoradiation (42 Gy in 15 fractions) gave longer survival than chemotherapy alone (median 12.6 vs 9.7 months, Strøm 2013); in TROG 11.03 adding chemotherapy to palliative RT did not improve symptom relief. ASTRO 2018 recommends a concurrent platinum doublet with moderately hypofractionated RT for fit patients with incurable stage III disease.</li>
-<li><b>Endobronchial brachytherapy:</b> the 2022 Cochrane review found external beam RT alone more effective than brachytherapy alone; brachytherapy is mainly for recurrent central obstruction after previous external beam RT.</li>
+<li><b>Thoracic RT with chemo-immunotherapy (extensive-stage SCLC):</b> two 2026 randomised trials were negative and harmful. In TRIPLEX (phase III, ASCO 2026 congress report) concurrent 30 Gy in 10 fractions did not improve survival (median 10.0 vs 11.8 months, HR 1.14) and grade 5 events were more frequent (14.7% vs 3.5%); in TREASURE (randomised phase II) consolidative thoracic RT during atezolizumab maintenance increased fatal events (19.4% vs 3.0%). Box below; see also """ + RT_SYS + """.</li>
+<li><b>Technique and endobronchial brachytherapy:</b> oesophagus-sparing IMRT (PROACTIVE) reduced symptomatic oesophagitis (2% vs 24%) without a significant gain in oesophageal quality of life. The 2012 Cochrane review found external beam RT alone more effective than brachytherapy alone; brachytherapy is mainly for recurrent central obstruction after previous external beam RT.</li>
 <li><b>Guidelines:</b> ESMO 2023 states that high-dose RT does not give greater palliation [II, D]; the RCR 4th edition (2024) lists 39 Gy in 13 to 20 Gy in 5 fractions for good performance status and 17 Gy in 2 or 10 Gy in 1 for poor performance status. See """ + LUNG_G + """ and the overview at """ + PALL_G + """.</li>
-<li>The trials are listed on """ + NSCLC_PALL + """; see also """ + SVC + """, """ + LUNGMET + """ and """ + REIRR + """.</li>
+<li>The trials are listed on """ + NSCLC_PALL + """; see also """ + SVC + """, """ + LUNGMET + """ and """ + REIRR + """ (ESTRO 2026 and American Radium Society 2025 re-irradiation guidance).</li>
 </ul>""")
+    sclc = S("top", "Thoracic RT with chemo-immunotherapy in extensive-stage SCLC", [TRIPLEX, TREASURE],
+             intro="Both trials stopped early. They test thoracic RT added to first-line or maintenance immunotherapy and are listed as context for thoracic RT in metastatic disease; RT combined with systemic therapy more broadly is on " + RT_SYS + ".")
     write("Palliation/Lung_tumor",
-          "Palliative thoracic RT: summary of Cochrane 2015 (Stevens), Fairchild 2008, Strøm 2013, TROG 11.03, Cochrane 2022 endobronchial brachytherapy, and ASTRO 2018, ESMO 2023, NICE NG122 and RCR 2024 guidance",
-          D, [top])
+          "Palliative thoracic RT: summary of Cochrane 2015 (Stevens), Fairchild 2008, MRC 1991/1992, Strøm 2013, TROG 11.03, PROACTIVE, Cochrane 2012 endobronchial brachytherapy; TRIPLEX (ASCO 2026) and TREASURE (JAMA Oncol 2026) in ES-SCLC; ASTRO 2018, ESMO 2023, NICE NG122 and RCR 2024 guidance",
+          D, [top, sclc])
 
 
 def lung_tumor_guidelines():
@@ -542,10 +659,10 @@ def lung_tumor_guidelines():
 <li><b>ESMO 2023</b>: external beam RT for haemoptysis and airway obstruction [III, B]; high-dose RT does not give greater palliation [II, D]; endobronchial brachytherapy only for selected recurrent central obstruction after external beam RT [III, C].</li>
 <li><b>NICE NG122</b>: palliative RT as symptoms arise or straight away; external beam RT and/or endobronchial debulking or stenting for impending obstruction.</li>
 <li><b>RCR 4th edition (2024)</b>: 39 Gy in 13, 36 Gy in 12, 30 Gy in 10 or 20 Gy in 5 fractions for good performance status; 17 Gy in 2 or 10 Gy in 1 for poor performance status (all Grade A). An RCR palliative guidance document is out as a consultation draft only.</li>
-<li>Re-irradiation: see """ + REIRR + """. Trials: """ + NSCLC_PALL + """. All palliative guidelines: """ + PALL_G + """.</li>
+<li><b>Re-irradiation:</b> the ESTRO 2026 guideline on high-dose thoracic re-irradiation (42 statements; palliative re-irradiation generally safe for symptom control) and the American Radium Society 2025 appropriate use criteria, with composite EQD2 limits, are summarised on """ + REIRR + """. Trials: """ + NSCLC_PALL + """. All palliative guidelines: """ + PALL_G + """.</li>
 </ul>""")
     write("Palliation/Lung_tumor/Guidelines",
-          "Palliative lung guidelines: ASTRO 2018 update (with 2011), NICE NG122, ESMO 2023 metastatic NSCLC, RCR dose fractionation 4th edition (2024), RCR palliative guidance consultation draft",
+          "Palliative lung guidelines: ASTRO 2018 update (with 2011), NICE NG122, ESMO 2023 metastatic NSCLC, RCR dose fractionation 4th edition (2024), RCR palliative guidance consultation draft; pointer to ESTRO 2026 and ARS 2025 thoracic re-irradiation guidance",
           D, [top, ASTRO18, ESMO23, NICE122, RCR_LUNG, RCR_DRAFT_LUNG])
 
 
@@ -553,21 +670,25 @@ def nsclc_palliation():
     top = HTML("top", """<h3>Where the evidence stands now (December 2026)</h3>
 <ul>
 <li><b>Dose:</b> the 2015 Cochrane review (Stevens; 14 RCTs, 3708 patients) replaces the 2006 version listed under RT: no regimen palliated better, and higher doses gave a small 1-year survival gain (RR 0.95, 0.90-1.00) mainly relevant to fit patients. The 2008 Fairchild review found the same direction, with more dysphagia after higher doses.</li>
+<li><b>Landmark MRC trials, figures read at source:</b> 17 Gy in 2 fractions palliated as well as 30 Gy in 10 or 27 Gy in 6 (median survival 179 vs 177 days); for poor performance status, 10 Gy x1 gave similar palliation to 17 Gy in 2 with less dysphagia (23% vs 56%). Box under RT.</li>
 <li><b>Chemoradiation:</b> Strøm 2013 (poor-prognosis stage III) found longer survival with chemotherapy plus 42 Gy in 15 fractions than with chemotherapy alone; TROG 11.03 found no better symptom relief from adding chemotherapy to palliative RT. Both closed early. These are in a box under RT.</li>
-<li><b>Endobronchial brachytherapy:</b> the 2022 Cochrane review favours external beam RT over brachytherapy alone; in a Munich trial 7.2 Gy x2 gave better local control than 3.8 Gy x4 (box under RT Technique).</li>
-<li>Guidelines are summarised on """ + LUNG_G + """; SBRT for oligometastatic disease is covered on """ + OLIGO + """ and """ + LUNGMET + """.</li>
+<li><b>Technique:</b> in PROACTIVE (phase III, 90 patients) oesophagus-sparing IMRT did not significantly improve oesophageal quality of life at 2 weeks (p=0.06) but reduced symptomatic oesophagitis (2% vs 24%). The 2012 Cochrane review favours external beam RT over endobronchial brachytherapy alone; in a Munich trial 7.2 Gy x2 gave better local control than 3.8 Gy x4. Boxes under RT Technique.</li>
+<li>Thoracic RT added to chemo-immunotherapy in extensive-stage SCLC (TRIPLEX, TREASURE; both negative) is on """ + LUNG_T + """. Guidelines are summarised on """ + LUNG_G + """; SBRT for oligometastatic disease is covered on """ + OLIGO + """ and """ + LUNGMET + """.</li>
 </ul>""")
     ma = S("after:RT", "Meta-analyses of palliative thoracic RT dose", [COCHRANE15, FAIRCHILD],
            intro="The 2015 Cochrane review replaces the 2006 version (Lester) listed below.")
+    mrc = S("after:RT", "Landmark MRC dose trials: figures read at source", [MRC91, MRC92],
+            intro="Both trials are listed in the wikibook text below; these entries add the figures NeoRO read in the papers.")
     crt = S("after:RT", "Palliative thoracic RT with concurrent chemotherapy", [STROM, TROG1103, NAWROCKI],
             intro="ASTRO 2018 recommends a concurrent platinum doublet with moderately hypofractionated thoracic RT for fit patients with incurable stage III NSCLC (see " + LUNG_G + ").")
-    ebb = S("after:RT_Technique", "Endobronchial brachytherapy and haemoptysis", [COCHRANE22, NIEMOELLER, BJHM])
+    ebb = S("after:RT_Technique", "Endobronchial brachytherapy and haemoptysis", [COCHRANE12, NIEMOELLER, BJHM])
+    tech = S("after:RT_Technique", "Oesophagus-sparing technique", [PROACTIVE])
     sbrt = HTML("after:SBRT_in_Advanced_Disease", "<p>Randomised trials of SBRT and local consolidative therapy for oligometastatic disease are collected on " + OLIGO
-                + "; SABR fractionation for lung metastases (SAFRON II) is on " + LUNGMET + "; thoracic re-irradiation is on " + REIRR + ".</p>")
+                + "; SABR fractionation for lung metastases (SAFRON II) is on " + LUNGMET + "; thoracic re-irradiation is on " + REIRR + "; RT combined with immunotherapy or targeted therapy is on " + RT_SYS + ".</p>")
     # Boxes with the same anchor appear in reverse order of listing, so the list is written bottom-up.
     write("NSCLC/Palliation",
-          "NSCLC palliation: Cochrane 2015 (Stevens) and Fairchild 2008 meta-analyses; Strøm 2013, TROG 11.03 and Nawrocki 2010 (chemoradiation); Cochrane 2022 endobronchial brachytherapy, Niemoeller 2013, 2019 bleeding review",
-          D, [top, crt, ma, ebb, sbrt])
+          "NSCLC palliation: Cochrane 2015 (Stevens) and Fairchild 2008 meta-analyses; MRC 1991 and 1992 trials (figures at source); Strøm 2013, TROG 11.03 and Nawrocki 2010 (chemoradiation); PROACTIVE (oesophagus-sparing IMRT); Cochrane 2012 endobronchial brachytherapy, Niemoeller 2013, 2019 bleeding review",
+          D, [top, crt, mrc, ma, ebb, tech, sbrt])
 
 
 def lung_metastases():
@@ -603,19 +724,21 @@ def svc():
 def head_neck():
     top = HTML("top", """<h3>Where the evidence stands now (December 2026)</h3>
 <ul>
-<li><b>Schedules:</b> the only phase III trial (Al-Mamgani 2020, closed after 34 of 300 patients) found less grade 3 toxicity with 36 Gy in 6 twice-weekly fractions than with 50 Gy in 16 fractions (17% vs 57%) and no significant difference in locoregional control. A small Indian trial (Malik 2025) found that QUAD shot, 50 Gy in 16 fractions and a 20 Gy in 5 split course all improved quality of life.</li>
-<li><b>Adding chemotherapy:</b> two small randomised trials found no gain: weekly cisplatin with 40 Gy in 10 fractions (Uttam 2023) added mucositis, and capecitabine with 52.5 Gy in 15 fractions (JIPMER, ESTRO 2026 abstract) did not improve progression-free or overall survival.</li>
+<li><b>Schedules:</b> the only phase III trial (Al-Mamgani 2020, closed after 34 of 300 patients) found less grade 3 toxicity with 36 Gy in 6 twice-weekly fractions than with 50 Gy in 16 fractions (17% vs 57%) and no significant difference in locoregional control. Small Indian randomised trials found that 20 Gy in 5 fractions gave the same quality of life as 30 Gy in 10 in poor-performance-status patients (Chakrabarti 2022), that 30 Gy in 10 relieved pain faster and 40 Gy in 16 more durably (Asian Pac J Cancer Care 2023), and that QUAD shot, 50 Gy in 16 and a 20 Gy in 5 split course all improved quality of life (Malik 2025).</li>
+<li><b>Adding chemotherapy:</b> two small randomised trials found no gain: weekly cisplatin with 40 Gy in 10 fractions (Uttam 2023) added mucositis, and capecitabine with 52.5 Gy in 15 fractions (JIPMER, ESTRO 2026 abstract) did not improve progression-free or overall survival. As systemic context, a Tata Memorial phase III trial found longer survival with metronomic chemotherapy than with supportive care in poor-performance-status, platinum-refractory disease (median 223 vs 77.5 days).</li>
 <li><b>Meta-analysis:</b> Viani 2023 (28 studies, mostly non-randomised) found response 72% overall and higher with BED above 60 Gy10; median survival about 6.5 months.</li>
-<li><b>Guidance:</b> no society guideline on palliative head and neck RT was found; the RCR 4th edition (2024) lists example schedules from 8 Gy x1 to 40 Gy in 10 fractions split course and QUAD shot, with no schedule shown to be best.</li>
-<li>For frail older patients treated with curative intent, ELAN-RT compared a split course of 55 Gy in 20 fractions with 70 Gy in 35 (context box at the end).</li>
+<li><b>Guidance:</b> no society guideline on palliative head and neck RT was found; the RCR 4th edition (2024) lists example schedules from 8 Gy x1 to 40 Gy in 10 fractions split course and QUAD shot, with no schedule shown to be best. The 2026 ReCOG/ESTRO/ASTRO re-irradiation consensus advises against re-irradiation within 6 months of the first course except for urgent palliation (box below; full statements on """ + wiki("Reirradiation", "Reirradiation") + """).</li>
+<li><b>QUAD shot:</b> the original phase II study (Corry 2005, 30 patients; figures from a later paper) reported tumour response in 53% and symptom response in 56%; later series are in the context box at the end, with ELAN-RT for frail older patients treated with curative intent.</li>
 </ul>""")
-    trials = S("top", "Randomised trials", [ALMAMGANI, MALIK, UTTAM, JIPMER])
+    trials = S("top", "Randomised trials", [ALMAMGANI, CHAKRABARTI, APJCC, MALIK, UTTAM, JIPMER])
     meta = S("top", "Meta-analyses and systematic reviews", [VIANI, IQBAL, FABIAN])
-    ctx = S("top", "Context: QUAD shot series and frail older patients", [QUAD24, LOK, ELAN],
-            intro="Not level 1 evidence for palliation: two QUAD shot series, and a randomised trial in frail older patients treated with curative intent.")
+    syst = S("top", "Systemic-therapy context for poor performance status", [PATIL],
+             intro="Not an RT trial: listed because it defines what systemic therapy offers patients who are often referred for palliative RT.")
+    ctx = S("top", "Context: QUAD shot studies and frail older patients", [CORRY, QUAD24, LOK, ELAN],
+            intro="Not level 1 evidence for palliation: the original QUAD shot phase II study and later series, and a randomised trial in frail older patients treated with curative intent.")
     write("Head_&_Neck/Palliation",
-          "Head and neck palliation: Al-Mamgani 2020, Malik 2025, Uttam 2023 and JIPMER (ESTRO 2026 abstract) randomised trials; Viani 2023 meta-analysis, Shahid Iqbal 2018 and Fabian 2021 reviews; QUAD shot series, ELAN-RT; RCR 4th edition palliative schedules",
-          D, [top, trials, meta, RCR_HN, ctx])
+          "Head and neck palliation: Al-Mamgani 2020, Chakrabarti 2022, Asian Pac J Cancer Care 2023, Malik 2025, Uttam 2023 and JIPMER (ESTRO 2026 abstract) randomised trials; Tata Memorial metronomic chemotherapy phase III (context); Viani 2023 meta-analysis, Shahid Iqbal 2018 and Fabian 2021 reviews; Corry 2005 QUAD shot and later series, ELAN-RT; RCR 4th edition; ReCOG/ESTRO/ASTRO 2026 re-irradiation consensus (palliative points)",
+          D, [top, trials, meta, syst, RCR_HN, HN_REIRR_G, ctx])
 
 
 def dysphagia():
@@ -629,6 +752,7 @@ def dysphagia():
 <li><b>Adding EBRT to brachytherapy</b> improved dysphagia relief in an IAEA trial (absolute benefit 18% at 200 days); 6 Gy x3 and 8 Gy x2 worked equally as sole brachytherapy.</li>
 <li><b>Chemoradiation vs RT:</b> in TROG 03.01 adding cisplatin and 5-FU gave a non-significant gain in dysphagia relief (45% vs 35%) with more grade 3-4 toxicity (36% vs 16%).</li>
 <li><b>Doses:</b> the RCR 4th edition (2024) lists brachytherapy 12 Gy x1 or 12-16 Gy in 2 (Grade B) and EBRT 30 Gy in 10, 35 Gy in 15 or 20 Gy in 5 fractions (Grade C).</li>
+<li><b>Meta-analyses:</b> the 2014 Cochrane review (Yang et al.; 53 RCTs, 3684 patients) gives no pooled effect sizes in its abstract, but judges high-dose intraluminal brachytherapy a suitable alternative to SEMS and prefers brachytherapy combined with a stent or EBRT to reduce re-interventions. A NeoRO second pass in December 2026 corrected its author list and the TROG 03.01 citation (Lancet Gastroenterol Hepatol 2018;3:114-124).</li>
 </ul>""")
     parts = [
         intro, top,
@@ -649,7 +773,7 @@ def dysphagia():
         "<ul><li>" + ESO_ADV + "</li><li>" + HEMO + "</li><li>" + PALL_G + "</li></ul>",
     ]
     write_page("Palliation/Dysphagia", "Radiation Oncology/Palliation/Dysphagia",
-               "Palliation of malignant dysphagia (new page): ROCS, Javed 2012, SIREC, Bergquist 2005, Amdal 2013, Zhu 2014, IAEA trials (Rosenblatt 2010, Sur 2002), TROG 03.01; Cochrane 2014, Xu 2022 and Doosti-Irani 2017 meta-analyses; ESGE 2021, NICE NG83, RCR 2024 guidance",
+               "Palliation of malignant dysphagia (new page): ROCS, Javed 2012, SIREC, Bergquist 2005, Amdal 2013, Zhu 2014, IAEA trials (Rosenblatt 2010, Sur 2002), TROG 03.01; Cochrane 2014 (Yang), Xu 2022 and Doosti-Irani 2017 meta-analyses; ESGE 2021, NICE NG83, RCR 2024 guidance (second pass: Cochrane authors and TROG 03.01 citation corrected)",
                D, parts)
 
 

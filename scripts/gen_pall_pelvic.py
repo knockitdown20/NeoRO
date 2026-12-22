@@ -159,15 +159,18 @@ ESGO_MET = G("after:Definitive_Treatment_in_Metastatic_Setting", "ESGO/ESTRO/ESP
     ("Nodal recurrence outside previous fields", "Localised para-aortic, mediastinal and/or periclavicular recurrence outside previous fields: radical external beam RT with or without chemotherapy.", "IV, C"),
 ], ESGO_SRC)
 
-ASTRO_BLADDER = G("after:Palliation_of_Pelvic_Malignancies", "ASTRO 2026 bladder cancer guideline: non-curative RT (from a news summary)", [
-    ("Bladder-directed RT", "Strongly recommended for high-burden metastatic disease that is locally symptomatic, and for locoregional disease managed with non-curative intent, for local control and/or palliation.", "Strong"),
-    ("Dose-fractionation options", "21 Gy in 3 fractions on alternate days; 34.5-36 Gy in 6 weekly fractions; shorter schedules: single 6-8 Gy, 20 Gy in 5 or 30 Gy in 10 fractions. This list was taken from a news summary of the guideline, not the guideline itself.", ""),
-    ("Metastatic disease", "Consolidative bladder-directed RT is conditionally recommended for low-burden metastatic disease (5 or fewer sites) responding to systemic therapy, and ablative metastasis-directed therapy for oligometastatic or oligoprogressive disease is conditional; consolidative bladder RT is not recommended for asymptomatic high-burden disease (5 or more metastases).", "Conditional"),
-], "From: Ballas LK, Solanki AA, Baumann BC, et al. Radiation therapy for bladder cancer: an ASTRO clinical practice guideline. Pract Radiat Oncol 2026 (online 15 September 2026); "
-   + doi("10.1016/j.prro.2026.09.001") + ". Key question 4 covers RT to the bladder or metastatic sites with non-curative intent. Read in a "
-   + a("https://www.cancernetwork.com/view/astro-issues-first-clinical-practice-guideline-on-radiation-for-bladder-cancer", "CancerNetwork news summary") + " and the "
-   + a("https://www.urotoday.com/recent-abstracts/urologic-oncology/bladder-cancer/171882-radiation-therapy-for-bladder-cancer-an-astro-clinical-practice-guideline.html", "abstract")
-   + "; the full text was not opened, so quality-of-evidence labels are not given. Summarised in NeoRO's words.")
+ASTRO_BLADDER = G("after:Palliation_of_Pelvic_Malignancies", "ASTRO 2026 bladder cancer guideline: non-curative RT (from the press release and news summaries)", [
+    ("Bladder-directed RT", "Recommended for local control and/or palliation (bleeding, pain) in high-burden metastatic disease and in locally symptomatic disease. A CancerNetwork summary describes this as a strong recommendation; the ASTRO press release says only \"recommended\".", "Recommended (press release)"),
+    ("Symptomatic metastatic sites", "Palliative RT is recommended for metastatic sites that are symptomatic or likely to become so.", "Recommended (press release)"),
+    ("Low-burden metastatic disease", "Bladder RT is conditionally recommended for low-burden metastatic disease (5 or fewer sites, per CancerNetwork) responding to systemic therapy; RT to a limited number of metastatic sites may be considered.", "Conditionally recommended; may be considered (press release)"),
+    ("Asymptomatic high-burden disease", "Bladder RT is not recommended for asymptomatic high-burden metastatic disease.", "Not recommended (press release)"),
+    ("Dose-fractionation", "The guideline gives curative and palliative schedules. A CancerNetwork news summary listed 21 Gy in 3 fractions on alternate days, 34.5-36 Gy in 6 weekly fractions, and shorter options of a single 6-8 Gy, 20 Gy in 5 or 30 Gy in 10 fractions; NeoRO did not read these in the guideline itself.", ""),
+], "From: Ballas LK, Solanki AA, Baumann BC, Dirix P, Hassanzadeh C, Zaorsky NG, et al. Radiation therapy for bladder cancer: an ASTRO clinical practice guideline. Pract Radiat Oncol, epub 15 September 2026 (volume and pages not seen; DOI "
+   + doi("10.1016/j.prro.2026.09.001", "10.1016/j.prro.2026.09.001") + " as given in a news summary, not confirmed on the journal page). Key question 4 covers RT for metastatic or symptomatic disease with non-curative intent. Read in the "
+   + a("https://www.astro.org/news-and-publications/news-and-media-center/news-releases/2026/astro-issues-its-first-clinical-guideline-on-radiation-therapy-for-bladder-cancer", "ASTRO press release") + ", the "
+   + a("https://www.urotoday.com/recent-abstracts/urologic-oncology/bladder-cancer/171882-radiation-therapy-for-bladder-cancer-an-astro-clinical-practice-guideline.html", "abstract") + " and a "
+   + a("https://www.cancernetwork.com/view/astro-issues-first-clinical-practice-guideline-on-radiation-for-bladder-cancer", "CancerNetwork news summary")
+   + "; the full text was not opened, so the strength labels are the press release's words and quality-of-evidence labels are not given. Correction: NeoRO's first December 2026 version labelled the bladder-directed RT statement \"Strong\" from the news summary alone. Summarised in NeoRO's words.")
 
 RCR_NOTE = HTML("after:Palliation_of_Pelvic_Malignancies",
                 "<p><b>Forthcoming UK guidance:</b> the Royal College of Radiologists has put a palliative radiotherapy guidance document out for consultation in 2026. The draft says it must not be cited or implemented, so NeoRO does not summarise its recommendations here; it will be added once it is published. Other palliative RT guidelines are collected on "
@@ -178,7 +181,8 @@ RCR_NOTE = HTML("after:Palliation_of_Pelvic_Malignancies",
 
 HE1 = E("CCTG HE.1 (Canada, 9 centres; NCT02511522)", "single 8 Gy liver RT plus best supportive care vs best supportive care alone for painful hepatic cancer", [
     "Multicentre, open-label, randomised 1:1 phase III; 66 patients (33 per arm) randomised July 2015 to June 2022. Hepatocellular carcinoma or liver metastases refractory to standard treatment, worst pain or discomfort in the past 24 hours 4/10 or more on the Brief Pain Inventory (BPI), stable after up to 7 days of analgesia optimisation. RT arm: single 8 Gy to the liver, with ondansetron 8 mg (or equivalent) and dexamethasone 4 mg 1-2 hours before RT. Supportive care arm: non-opioid or opioid analgesia, dexamethasone, or both. Primary endpoint: improvement of 2 or more points in BPI worst pain at 1 month.",
-    "Dawson LA, Ringash J, Fairchild A, et al. Palliative radiotherapy versus best supportive care in patients with painful hepatic cancer (CCTG HE1): a multicentre, open-label, randomised, controlled, phase 3 study. Lancet Oncol 2024;25(10):1337-1346 (PII S1470-2045(24)00438-8). Data cut-off September 2022; median follow-up 3.2 months (95% CI 3.0-3.4).",
+    "Dawson LA, Ringash J, Fairchild A, Stos P, Dennis K, Mahmud A, Stuckless TL, Vincent F, Roberge D, Follwell M, Wong RKW, Jonker DJ, Knox JJ, Zimmermann C, Wong P, Barry AS, Gaudet M, Wong RKS, Purdie TG, Tu D, O'Callaghan CJ. Palliative radiotherapy versus best supportive care in patients with painful hepatic cancer (CCTG HE1): a multicentre, open-label, randomised, controlled, phase 3 study. Lancet Oncol 2024;25:1337-1346 (online 5 September 2024). "
+    + doi("10.1016/S1470-2045(24)00438-8") + ", " + pm(39245060) + ". Data cut-off 8 September 2022; median follow-up 3.2 months (95% CI 3.0-3.4). Median age 65; 65% liver metastases, 35% HCC; minimisation by centre and cancer type; ECOG 0-3 and life expectancy over 3 months required.",
     ("Outcomes:", [
         "Baseline and 1-month pain assessments were available for 24 of 33 (73%) RT patients and 18 of 33 (55%) supportive care patients.",
         "Pain improvement at 1 month 67% (16/24) with RT vs 22% (4/18), p=0.0042.",
@@ -187,6 +191,8 @@ HE1 = E("CCTG HE.1 (Canada, 9 centres; NCT02511522)", "single 8 Gy liver RT plus
     "Toxicity: grade 2 or worse adverse events within 1 month 58% vs 33% (p=0.08); grade 3-4 18% vs 12%, most often abdominal pain (9% vs 3%) and ascites (6% vs 3%) in the RT arm. No serious adverse events or treatment-related deaths.",
     "Conclusion: single-fraction RT with supportive care improved pain compared with supportive care alone and could be considered a standard palliative option for painful hepatic cancer. A small trial, with the analysis limited to patients with both pain assessments.",
 ], read=[("abstract (University College Cork)", "https://research.ucc.ie/en/publications/palliative-radiotherapy-versus-best-supportive-care-in-patients-w/"),
+         ("abstract (BVS)", "https://pesquisa.bvsalud.org/ses/resource/pt/mdl-39245060"),
+         ("citation details (Wong 2025, Transl Gastroenterol Hepatol)", "https://tgh.amegroups.org/article/view/9600/html"),
          ("ASCO Post report", "https://ascopost.com/articles/2024/09-september/addition-of-palliative-radiotherapy-to-best-supportive-care-in-painful-hepatic-cancer/")],
    tags=["Abstract and news report only", "Small trial: 66 patients"])
 
@@ -210,13 +216,15 @@ COLLISION_XL = E("COLLISION-XL (Netherlands; NCT04081168)", "SBRT vs microwave a
     + doi("10.1007/s00270-023-03498-8") + ", " + pm(37430016) + ". No results were found.",
 ], read=[("full text (PMC)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC10382334/")], tags=["Protocol only / ongoing"])
 
-ISRS = E("Meta-analysis with ISRS practice guidelines (Franzese 2024)", "SBRT for liver metastases", [
+ISRS = E("Meta-analysis with ISRS practice guidelines (Franzese 2025)", "SBRT for liver metastases", [
     "PRISMA systematic review and meta-analysis: 33 studies, 3,101 patients, 4,437 liver metastases.",
     "Franzese C, Louie AV, Kotecha R, Zhang Z, Guckenberger M, Kim MS, Tree AC, Slotman BJ, Sahgal A, Scorsetti M. Stereotactic body radiation therapy for liver metastases: systematic review and meta-analysis with International Stereotactic Radiosurgery Society (ISRS) practice guidelines. Pract Radiat Oncol 2025;15(2):e172-e188 (online 2024). "
     + doi("10.1016/j.prro.2024.09.011") + ", " + pm(39419281) + ".",
-    "Pooled local control 85% at 1 year, 75% at 2 years and 68% at 3 years; overall survival 79%, 54% and 37%. Histology, lesion characteristics and dose predicted outcome. Grade 3-4 toxicity 3%. Confidence intervals, the dose threshold and the ISRS recommendations themselves were not read.",
-], read=[("abstract (Amsterdam UMC)", "https://pure.amsterdamumc.nl/en/publications/stereotactic-body-radiation-therapy-for-liver-metastases-systemat/")],
-   tags=["Meta-analysis", "Abstract only"])
+    "Pooled local control 85% at 1 year, 75% at 2 years and 68% at 3 years; overall survival 79%, 54% and 37%. Primary histology, lesion characteristics and dose predicted outcome (no BED threshold or confidence intervals in the abstract). Grade 3-4 toxicity in 3% of patients.",
+    "The graded ISRS recommendations, confidence intervals and any BED threshold were not read (summary paywalled; repository copies had no file or refused). The pooled studies are mostly non-randomised. NeoRO's first December 2026 version dated this paper 2024 (its online date); the print citation is 2025.",
+], read=[("abstract (Amsterdam UMC)", "https://pure.amsterdamumc.nl/en/publications/stereotactic-body-radiation-therapy-for-liver-metastases-systemat/"),
+         ("abstract (Medthority)", "https://www.medthority.com/guidelines/cancer-of-liver-and-bile-duct/stereotactic-body-radiation-therapy-for-liver-metastases-systematic-review-and-meta-analysis-with-international-stereotactic-radiosurgery-society-isrs-practice-guidelines/")],
+   tags=["Meta-analysis", "Mostly non-randomised studies", "Abstract only"])
 
 FOXFIRE = E("FOXFIRE, SIRFLOX and FOXFIRE-Global, combined analysis", "first-line SIRT (yttrium-90 resin microspheres) plus FOLFOX vs FOLFOX for colorectal liver metastases", [
     "Combined analysis of three multicentre randomised phase III trials; 1,103 randomised (554 FOLFOX plus SIRT, 549 FOLFOX).",
@@ -230,17 +238,18 @@ FOXFIRE = E("FOXFIRE, SIRFLOX and FOXFIRE-Global, combined analysis", "first-lin
     "Conclusion: no overall survival benefit; early SIRT with first-line chemotherapy in unselected patients cannot be recommended.",
 ], read=[("full text (PMC)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC5593813")])
 
-EPOCH = E("EPOCH (international)", "TARE (yttrium-90 glass microspheres) plus second-line chemotherapy vs chemotherapy alone for colorectal liver metastases", [
-    "Open-label phase III; 428 patients progressing on first-line oxaliplatin- or irinotecan-based chemotherapy, May 2012 to August 2020. TARE (whole-liver or unilobar, planned 120 Gy plus or minus 10%) before second-line chemotherapy (215; 187 received TARE) vs chemotherapy alone (213). Co-primary endpoints: PFS and hepatic PFS by blinded central review (intention to treat).",
-    "Mulcahy MF, Mahvash A, Pracht M, et al. Radioembolization with chemotherapy for colorectal liver metastases: a randomized, open-label, international, multicenter, phase III trial. J Clin Oncol 2021. " + doi("10.1200/JCO.21.01839") + ". Title as reported in the news report; volume, pages and the full author list were not confirmed.",
-    ("Outcomes:", [
-        "Median PFS 8.0 vs 7.2 months, HR 0.69 (0.54-0.88), p=0.0013; median hepatic PFS 9.1 vs 7.2 months, HR 0.59 (0.46-0.77), p<0.0001.",
-        "Median overall survival 14.0 vs 14.4 months, HR 1.07 (0.86-1.32), p=0.72. Objective response 34.0% vs 21.1% (p=0.0019).",
+EPOCH = E("EPOCH (international, 95 centres; NCT01483027)", "TARE (yttrium-90 glass microspheres) plus second-line chemotherapy vs chemotherapy alone for colorectal liver metastases", [
+    "Open-label phase III; 428 patients (215 TARE plus chemotherapy, 213 chemotherapy), May 2012 to August 2020. Unresectable, liver-dominant colorectal liver metastases progressing on first-line oxaliplatin- or irinotecan-based chemotherapy; performance status 0-1, bilirubin 1.2 x ULN or less, albumin 3.0 g/dl or more; no previous liver-directed therapy, ascites or confirmed extrahepatic disease. TheraSphere planned 120 Gy plus or minus 10% (single-compartment dosimetry), whole-liver or unilobar, before second-line chemotherapy. Imaging every 8 weeks. Co-primary endpoints: PFS and hepatic PFS by blinded central review (intention to treat).",
+    "Mulcahy MF, Mahvash A, Pracht M, Montazeri AH, Bandula S, Martin RCG 2nd, Herrmann K, Brown E, Zuckerman D, Wilson G, Kim TY, Weaver A, Ross P, Harris WP, Graham J, Mills J, Esteban AY, Johnson MS, Sofocleous CT, Padia SA, Lewandowski RJ, Garin E, Sinclair P, Salem R; EPOCH Investigators. Radioembolization with chemotherapy for colorectal liver metastases: a randomized, open-label, international, multicenter, phase III trial. J Clin Oncol 2021;39(35):3897-3907. "
+    + doi("10.1200/JCO.21.01839") + ", " + pm(34541864) + ". Median follow-up 36.0 months (TARE) and 42.3 months (chemotherapy), reverse Kaplan-Meier.",
+    ("Outcomes (TARE vs chemotherapy alone):", [
+        "Median PFS 8.0 vs 7.2 months, HR 0.69 (95% CI 0.54-0.88), one-sided p=0.0013; median hepatic PFS 9.1 (7.8-9.7) vs 7.2 (5.7-7.6) months, HR 0.59 (0.46-0.77), one-sided p<0.0001.",
+        "Objective response 34.0% vs 21.1% (one-sided p=0.0019). Median overall survival 14.0 vs 14.4 months, HR 1.07 (0.86-1.32), one-sided p=0.7229; the trial was not powered for overall survival.",
+        "KRAS-mutant tumours (about 47%): PFS HR 0.57 (0.40-0.80); KRAS wild-type HR 0.79.",
     ]),
-    "Toxicity: grade 3 or worse adverse events 68.4% vs 49.3%; grade 5 events 8 vs 4.",
-    "Conclusion: TARE added to second-line chemotherapy prolonged PFS and hepatic PFS, with no difference in overall survival.",
-], read=[("ASCO Post report", "https://ascopost.com/articles/2021/10-october/radioembolization-plus-second-line-chemotherapy-for-colorectal-liver-metastases/")],
-   tags=["Numbers from a news report"])
+    "Toxicity (safety cohort 394: 187 vs 207): grade 3 or worse adverse events 68.4% vs 49.3%; grade 5 events 8 vs 4.",
+    "Conclusion: TARE added to second-line chemotherapy improved PFS and hepatic PFS, not overall survival. NeoRO's first December 2026 version took these figures from a news report; they are now checked against the full text.",
+], read=[("full text (PMC)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC8660005"), ("citation (MSKCC)", "https://synapse.mskcc.org/synapse/works/191864")])
 
 ASTRO_LIVER_SRC = ("From: Apisarnthanarax S, Barry A, Cao M, et al. External beam radiation therapy for primary liver cancers: an ASTRO clinical practice guideline. Pract Radiat Oncol 2022;12:28-51. Read in an "
                    + a("https://ascopost.com/articles/2022/02-february/astro-issues-clinical-guideline-on-external-beam-radiation-therapy-for-primary-liver-cancers/", "ASCO Post summary")
@@ -266,11 +275,13 @@ ESTRO_EORTC = G("after:General", "ESTRO-EORTC 2022 consensus on re-irradiation: 
     ("Dose accumulation", "Use alpha/beta values established for primary irradiation (S10, 82%); serial organs by maximum dose, parallel organs by irradiated volume (S11, 94%). Full previous treatment information is strongly recommended for high-dose re-irradiation (S12, 76%); if the previous dose distribution is unavailable, assume the prescription dose was given homogeneously (S13, 76%); a 3D overlay is mandatory when the previous dose distribution is available electronically (S15, 88%); sum plans as biologically equieffective doses, EQD2 or BED (S16, 82%).", ""),
     ("Priorities and safety", "Prioritise target vs organs at risk by life expectancy, accepted risk and goal (S17, 94%). If organ-at-risk constraints are not exceeded on summation, re-irradiation can be considered safe (S19, 88%). Reliable recommendations on tissue recovery (dose discounting) exist only for the CNS and spinal cord (S20, 82%).", ""),
     ("Follow-up", "After high-dose re-irradiation, follow up every 3-4 months in the first year, then yearly (S22).", "100% agreement"),
-], "From: Andratschke N, Willmann J, Appelt AL, et al. European Society for Radiotherapy and Oncology and European Organisation for Research and Treatment of Cancer consensus on re-irradiation: definition, reporting, and clinical decision making. Lancet Oncol 2022;23(10):e469-e478 ("
+    ("Method and the literature it reviewed", "17 panellists; baseline assessment and 3 Delphi rounds; consensus was 75% or more agree or strongly agree on a 5-point scale. The PRISMA review of PubMed 2000-2020 (493 studies) found that organ-at-risk constraints were reported in 14% of studies, cumulative organ-at-risk dose-volume data in 17%, cumulative target data in 8% and quality of life in 8%; 79% were retrospective and 61% had 50 patients or fewer; head and neck (32%) and brain (24%) were the most common sites.", ""),
+], "From: Andratschke N, Willmann J, Appelt AL, Alyamani N, Balermpas P, Baumert BG, Hurkmans C, Hoyer M, Langendijk JA, Kaidar-Person O, van der Linden Y, Meattini I, Niyazi M, Reynaert N, De Ruysscher D, Tanadini-Lang S, Hoskin P, Poortmans P, Nieder C. European Society for Radiotherapy and Oncology and European Organisation for Research and Treatment of Cancer consensus on re-irradiation: definition, reporting, and clinical decision making. Lancet Oncol 2022;23(10):e469-e478 ("
    + doi("10.1016/S1470-2045(22)00447-8") + "; " + a("https://pure.eur.nl/en/publications/european-society-for-radiotherapy-and-oncology-and-european-organ/", "abstract") + ", "
-   + a("https://eprints.whiterose.ac.uk/192998/6/Re-irradiation%20Consensus%20-%20Tables.pdf", "author-accepted tables")
-   + "). Adapted Delphi process with a PRISMA-guided systematic review; endorsed by ESTRO and EORTC. The definitions were read in a secondary source (Lee and Hoskin, Ann Palliat Med 2024;13(4):1150-1153, "
-   + doi("10.21037/apm-24-4") + ", " + a("https://apm.amegroups.org/article/view/124890/html", "full text") + "); the consensus full text was not opened. Percentages are panel agreement. Summarised in NeoRO's words.")
+   + a("https://eprints.whiterose.ac.uk/192998/6/Re-irradiation%20Consensus%20-%20Tables.pdf", "author-accepted tables") + ", "
+   + a("https://eprints.whiterose.ac.uk/id/eprint/192998/1/Re-irradiation%20Consensus%20-%20Manuscript.pdf", "accepted manuscript")
+   + "). Adapted Delphi process with a PRISMA-guided systematic review; endorsed by ESTRO and EORTC. The definitions were first read in a secondary source (Lee and Hoskin, Ann Palliat Med 2024;13(4):1150-1153, "
+   + doi("10.21037/apm-24-4") + ", " + a("https://apm.amegroups.org/article/view/124890/html", "full text") + ") and checked in the second pass against the accepted manuscript (not the typeset version). The final list of 41 graded reporting items (Table 1) was not read in full. Percentages are panel agreement. Summarised in NeoRO's words.")
 
 RCR = G("after:General", "Royal College of Radiologists (UK) 2024: principles of re-irradiation", [
     ("Decision", "Discuss every case at the tumour-site MDT and at a separate multidisciplinary RT forum. Ideally 6 months or more after primary treatment and ECOG performance status 2 or better. Re-irradiation is likely inappropriate after long-standing severe late toxicity or non-haematological grade 4 toxicity in an organ that would receive significant dose.", ""),
@@ -304,9 +315,22 @@ NIVO = E("CA209-9KY (USA, 3 institutions; NCT03521570)", "IMRT re-irradiation 60
 ], read=[("abstract (ASCO)", "https://ace.asco.org/content/368132/abstract/207070")], tags=["Congress report only", "Not randomised"])
 
 HN_CONSENSUS = G("after:General", "ReCOG, ESTRO re-irradiation focus group and ASTRO 2026: re-irradiation for recurrent head and neck SCC", [
-    ("Scope", "Structured international expert consensus with formal agreement assessment, covering patient selection and outcomes, delineation and doses, workflow and dose accumulation, and toxicity and organ-at-risk constraints. NeoRO read only the abstract, so the individual recommendations are not given here.", ""),
-], "From: Biau J, Beddok A, Sharma M, et al. Reirradiation for recurrent head and neck squamous cell carcinoma: international expert consensus recommendations endorsed by the Reirradiation Collaborative Group, the ESTRO Reirradiation Focus Group, and ASTRO. Lancet Oncol 2026;27(7):e350-e361 ("
-   + doi("10.1016/s1470-2045(26)00174-9") + "; " + a("https://escholarship.org/uc/item/4kq0x28z", "abstract") + "). Abstract only. See also " + HN_REC + ".")
+    ("Patient selection", "Review the previous plan to separate in-field from marginal failure (high, 100%). Avoid re-irradiation for recurrence within 6 months except for urgent palliation (high, 100%); at 6-12 months only in highly selected cases (high, 88%). Postoperative re-irradiation for RPA class I (resected recurrence more than 2 years after the first RT) with positive margins or extracapsular extension (high, 100%); consider it when R0 resection is unlikely even without clearly positive margins (moderate, 82%). Generally no curative-intent re-irradiation for RPA class III (moderate, 76%).", ""),
+    ("Volumes", "Definitive CTV = GTV + 5 mm (high, 94%); postoperative high-risk CTV as in primary RT (moderate, 82%); no elective nodal irradiation (high, 100%).", ""),
+    ("Dose", "Conventional IMRT: 66 Gy definitive is commonly used (moderate, 82%), 60 Gy postoperative (high, 94%); hyperfractionation is an option but not clearly superior (moderate, 76%). SBRT about 40 Gy in 5 fractions generally recommended (moderate, 76%). Protons can be considered in selected cases (high, 88%); brachytherapy for small (under 25 cc), well-delineated oral cavity or oropharynx tumours (high, 88%).", ""),
+    ("Technique", "Postoperative re-irradiation preferably with IMRT rather than SBRT (high, 94%). RPA class II tumours of 25 cc or less: IMRT or SBRT similar (high, 88%); over 25 cc: IMRT appears superior to SBRT (high, 88%). SBRT for unresected laryngeal or hypopharyngeal recurrence only with caution (high, 94%).", ""),
+    ("Systemic therapy", "Concomitant chemotherapy case by case, especially for large tumours in fit patients (high, 88%). There is no numbered statement on immunotherapy sequencing.", ""),
+    ("Cumulative EQD2 limits", "Carotid: avoid more than 120-125 Gy (alpha/beta 2) where feasible (high, 94%); blowout risk is higher with encasement of more than 180 degrees and prior ulceration (high, 100%). Mandible: osteoradionecrosis risk rises above 114-119 Gy (high, 100%). Spinal cord D0.1cc 50 Gy or less and brainstem 55 Gy or less (moderate, 70%); cord and brainstem surface about 60 Gy case by case (high, 94%). Recovery factors (10-25%) used cautiously and documented (high, 88%).", ""),
+    ("Palliation", "Palliative re-irradiation schedules (for example the QUAD shot) are not addressed in the text NeoRO read.", ""),
+], "From: Biau J, Beddok A, Sharma M, Malik N, Ghosh Laskar S, Cacicedo J, Embring A, Nuyts S, Mayo C, Paradis KC, Ward MC, Bonomo P, Gan GN, Bahl A, Balermpas P, Chua MLK, Popovtzer A, Simone CB, Vasquez Osorio E, Yom SS, Blanchard P; ReCOG and ESTRO Reirradiation Focus Group. Reirradiation for recurrent head and neck squamous cell carcinoma: international expert consensus recommendations endorsed by the Reirradiation Collaborative Group, the ESTRO Reirradiation Focus Group, and the American Society for Radiation Oncology. Lancet Oncol 2026;27(7):e350-e361 ("
+   + doi("10.1016/S1470-2045(26)00174-9") + "; " + a("https://escholarship.org/content/qt4kq0x28z/qt4kq0x28z.pdf", "full text, author repository") + ", " + a("https://escholarship.org/uc/item/4kq0x28z", "record")
+   + "). Structured expert consensus with formal agreement levels; the level (high or moderate) and percentage agreement are given in brackets as in the paper. NeoRO's first December 2026 version had the abstract only. Summarised in NeoRO's words. See also " + HN_REC + " and " + wiki("Head_%26_Neck/Palliation", "Head and neck palliation") + ".")
+
+SOAR = E("SOAR-HN (MD Anderson)", "SBRT vs conventionally fractionated re-irradiation, recurrent previously irradiated head and neck SCC not suitable for surgery", [
+    "Randomised phase II (number of patients not stated in the source read). ASTRO 2026 Annual Meeting abstract (Phan J; abstract number not seen).",
+    "As reported: at 2 years grade 3 or worse radiation toxicity was significantly higher with conventional re-irradiation, with no significant difference in overall survival; the SBRT course took about 2 weeks against several weeks. No figures were given in the source read.",
+], read=[("MD Anderson report", "https://www.mdanderson.org/cancerwise/2026/09/astro-2026--top-4-abstracts-advancing-radiation-therapies.html")],
+   tags=["Congress report only", "Randomised phase II", "No figures available"])
 
 # ================================================================ lung re-irradiation
 
@@ -318,9 +342,31 @@ ESTRO_LUNG = G("after:External_Beam_Reirradiation", "ESTRO 2026 guideline: high-
     ("Technique", "PTV margins 5 mm or less (Rec 20; expert opinion, strong, 100%); VMAT or IMRT (Rec 26; expert opinion, strong, 96.0%); type B or C dose algorithms (Rec 28; moderate, strong, 88.0%); daily online imaging (Rec 30; expert opinion, strong, 84.0%); rigid registration first, with patient-specific QA, for dose accumulation (Rec 33; expert opinion, strong, 96.0%). EQD2 is the preferred accumulation metric. No numerical cumulative organ-at-risk constraints are given; the guideline refers to the ARS consensus.", ""),
     ("Systemic therapy", "Concurrent chemotherapy may improve local control but increases toxicity (oesophagitis), mainly for nodal recurrence (Rec 34; moderate, conditional, 95.8%). Immunotherapy sequentially rather than concurrently, preferably in trials (Rec 35; expert opinion, conditional, 80.0%).", ""),
     ("Follow-up", "Early review at 4-6 weeks (Rec 40; expert opinion, strong, 92.0%); chest CT every 3-4 months for 2 years, then 6-monthly to 5 years (Rec 41; expert opinion, strong, 95.7%).", ""),
-], "From: Andratschke N, Willmann J, Ippolito E, Greco C, Rulach R, et al. ESTRO clinical practice guideline on high-dose thoracic reirradiation for non-small cell lung cancer. Radiother Oncol 2026;222:111707, online 17 July 2026 ("
+], "From: Andratschke N, Willmann J, Ippolito E, Greco C, Rulach R, Vasquez Osorio E, Rimner A, Le Pechoux C, Belderbos J, Dahele M, Guckenberger M, Hanna G, Van Houtte P, Lievens Y, Nestle U, Palma DA, Pottgen C, Ramella S, Salem A, Grimes H, Schytte T, Nuyttens JJ, Chan C, Harrow S, Simone CB 2nd, Ricardi U. ESTRO clinical practice guideline on high-dose thoracic reirradiation for non-small cell lung cancer. Radiother Oncol 2026;222:111707, online 17 July 2026 ("
    + doi("10.1016/j.radonc.2026.111707") + "; " + a("https://eprints.gla.ac.uk/391587/", "abstract") + ", " + a("https://eprints.gla.ac.uk/391587/1/391587.pdf", "accepted manuscript")
-   + "). Modified Delphi; 42 recommendations and statements across 8 key questions. Labels are quality of evidence, strength and agreement as given in the guideline tables. Summarised in NeoRO's words.")
+   + "). Modified Delphi with 25 experts; 42 recommendations and statements across 8 key questions; built on the American Radium Society systematic review (below) rather than a new review. Labels are quality of evidence, strength and agreement as given in the guideline tables. Summarised in NeoRO's words.")
+
+ARS_LUNG = G("after:External_Beam_Reirradiation", "American Radium Society 2025: appropriate use criteria for re-irradiation of NSCLC", [
+    ("Evidence base", "PRISMA review to May 2020: 52 studies (3 prospective); no meta-analysis because of heterogeneity. Across individual studies of definitive re-irradiation: grade 3 or worse oesophageal toxicity 0-9%, pulmonary 0-21%; grade 5 pulmonary 0-3.6%; delayed fatal great-vessel haemorrhage 0-12%.", ""),
+    ("Key recommendations", "Definitive thoracic re-irradiation can improve outcomes in selected locoregional recurrences. SBRT is effective, especially after conventional RT, but riskier centrally and not for nodal targets. Concurrent chemotherapy may improve control (nodal disease) but adds toxicity. Image-guided IMRT or protons preferred over 3D conformal RT for central or nodal disease. Insufficient data to recommend hyperfractionation.", ""),
+    ("Recurrence after SBRT", "Primary recurrence: SBRT and IMRT usually appropriate; conventional fractionation and IMPT may be appropriate; hyperfractionation and 3D conformal RT usually not appropriate. Nodal recurrence: conventional fractionation, IMRT and IMPT usually appropriate, SBRT usually not; concurrent chemoradiation usually appropriate, sequential may be appropriate, RT alone usually not.", "A / M / U as given"),
+    ("Recurrence after definitive chemoradiation", "Primary recurrence: conventional fractionation and IMRT usually appropriate; SBRT, hyperfractionation and IMPT may be appropriate; RT alone usually appropriate, with concurrent or sequential chemotherapy may be appropriate. Nodal, or primary plus nodal, recurrence: conventional fractionation, IMRT and IMPT usually appropriate, SBRT usually not; concurrent chemoradiation usually appropriate (RT alone may be appropriate for primary plus nodal).", "A / M / U as given"),
+    ("Composite EQD2 constraints", "Oesophagus V60 under 40%, Dmax under 100 Gy; lung V20 under 40%; heart V40 under 50% (mean as low as reasonably achievable); aorta and great vessels Dmax under 120 Gy; trachea and proximal bronchi Dmax under 110 Gy; spinal cord Dmax under 57 Gy; brachial plexus Dmax under 85 Gy.", ""),
+], "From: Simone CB, Amini A, Chetty IJ, et al. American Radium Society appropriate use criteria systematic review and guidelines on reirradiation for non-small cell lung cancer: executive summary. Int J Radiat Oncol Biol Phys 2025;123(1):204-220 ("
+   + doi("10.1016/j.ijrobp.2025.03.056") + "; " + a("https://pure.amsterdamumc.nl/ws/files/141994921/American-radium-society-appropriate-use-criteria-systematic-review-and-guidelines-on-reirradiation-for-non-small-cell-lu.pdf", "accepted manuscript")
+   + "). A = usually appropriate, M = may be appropriate, U = usually not appropriate. The ESTRO 2026 guideline refers to these constraints. Summarised in NeoRO's words.")
+
+RULACH = E("Systematic review with pooled dose-toxicity modelling (Rulach 2026)", "cumulative oesophageal dose and grade 3 or worse toxicity in thoracic re-irradiation", [
+    "Systematic review and pooled logistic regression: 21 studies, 505 patients, 49 grade 3 or worse events (about 43 from studies of recurrent oesophageal cancer).",
+    "Rulach R, Harrow S, Chalmers AJ, Fenwick J. Cumulative oesophageal dose and risk of high-grade toxicity in thoracic re-irradiation: a dose/toxicity analysis. Clin Transl Radiat Oncol 2026;57:101108. " + doi("10.1016/j.ctro.2026.101108") + ".",
+    ("Findings:", [
+        "Median cumulative oesophageal Dmax 84.8 Gy3 EQD2 (range 3.7-220.6); median interval between courses 15.5 months.",
+        "Concurrent chemotherapy and cumulative Dmax predicted toxicity (p<0.001); the interval did not (p=0.991).",
+        "Dose for a 5% risk of grade 3 or worse toxicity: 94.2 Gy3 without chemotherapy (95% CI 79.6-142.8) and 43.0 Gy3 with chemotherapy (-18.5 to 108.8). In a 144-patient subset, toxicity was 46.6% above vs 7% below 94.2 Gy3.",
+    ]),
+    "Conclusion: the authors propose a cumulative oesophageal Dmax under 95 Gy3 EQD2 to keep grade 3 or worse toxicity under 5%, consistent with the American Radium Society limit; concurrent chemotherapy raises the risk substantially. The data are retrospective and heterogeneous.",
+], read=[("full text (UCL Discovery)", "https://discovery.ucl.ac.uk/id/eprint/10220869/1/Fenwick_1-s2.0-S2405630826000030-main.pdf")],
+   tags=["Systematic review", "Pooled modelling of retrospective data"])
 
 LUNG_PLAN = G("after:External_Beam_Reirradiation", "ESTRO re-irradiation and lung focus groups with ReCOG 2026: how to plan and deliver lung cancer re-irradiation", [
     ("Workflow", "Expert panel from 14 centres. Retrieve previous treatment data, positioning and motion management; accumulate the previous dose on an equieffective basis by deformable registration or organ-at-risk-focused rigid registration; include the previous dose explicitly in optimisation; use daily online volumetric imaging; document the process.", ""),
@@ -423,12 +469,12 @@ SR_BLEED = E("Systematic review (2023, PMID 37355413)", "palliative RT for bleed
     "Conclusion: palliative RT helps manage bleeding; treatment should be individualised, and prospective dose studies are needed.",
 ], read=[("abstract (PubMed)", "https://www.pubmed.gov/37355413/")], tags=["Systematic review", "Abstract only"])
 
-ASTRO_GASTRIC = G("after:hemo-guidelines", "ASTRO 2026 gastric cancer guideline: palliation (from news summaries)", [
-    ("Palliative RT", "Palliative RT is recommended for unresectable locally advanced or metastatic gastric cancer to relieve bleeding, pain, obstruction and other symptoms.", ""),
+ASTRO_GASTRIC = G("after:hemo-guidelines", "ASTRO 2026 gastric cancer guideline: palliation (from the press release and news summaries)", [
+    ("Palliative RT", "Palliative RT is recommended for unresectable locally advanced or metastatic gastric cancer to relieve bleeding, pain, obstruction and other symptoms.", "Recommended (press release; quality of evidence not stated)"),
     ("Re-irradiation", "Re-irradiation may be considered in the palliative setting for selected patients.", ""),
-    ("Limited metastatic sites", "RT or surgery to all visible metastases, with systemic therapy, is conditionally recommended.", "Conditional"),
-], "From: Anker CJ, Arshad J, Cellini F, et al., Willett CG. Radiation therapy for gastric cancer: an ASTRO clinical practice guideline. Pract Radiat Oncol 2026;16(2):119-141 ("
-   + doi("10.1016/j.prro.2025.10.010") + "), web-posted November 2025; endorsed by ARS, ESTRO, RANZCR and SSO. Read in the "
+    ("Limited metastatic sites", "RT or surgery to all visible metastases, with systemic therapy, is conditionally recommended.", "Conditionally recommended (press release)"),
+], "From: Anker CJ, Arshad J, Cellini F, Dehal A, Dolan J, Gillett SR, Haddock MG, Haustermans K, Hong TS, Howell KJ, Jabbour SK, Kitano M, Lin C, Lloyd S, Peterson J, Roeder F, Smith GL, Stewart J, Tchelebi LT, Bradfield L, Willett CG. Radiation therapy for gastric cancer: an ASTRO clinical practice guideline. Pract Radiat Oncol 2026;16(2):119-141 ("
+   + doi("10.1016/j.prro.2025.10.010") + ", " + pm(41317985) + "), web-posted November 2025; endorsed by ARS, ESTRO, RANZCR and SSO. Key question 2 covers unresectable locoregional disease, oligometastases and palliation. Strength labels are the press release's words. Read in the "
    + a("https://www.astro.org/news-and-publications/news-and-media-center/news-releases/2025/astro-publishes-first-clinical-guideline-on-radiation-therapy-for-gastric-cancer", "ASTRO news release") + ", an "
    + a("https://ascopost.com/articles/2025/11-november/astro-publishes-first-clinical-guideline-on-radiation-therapy-for-gastric-cancer/", "ASCO Post summary") + " and a truncated "
    + a("https://scholars.duke.edu/publication/1696123", "abstract")
@@ -443,18 +489,25 @@ def esgo_bleed(place):
 
 # ================================================================ visceral pain
 
-CELIAC = E("Coeliac plexus radiosurgery phase II (Israel-led, 8 sites in Israel, Poland, Canada, USA and Portugal; Lawrence, Lancet Oncol 2024)", "single 25 Gy to the coeliac plexus for retroperitoneal pain syndrome", [
-    "Single-arm phase II, no comparator; 125 enrolled January 2018 to December 2021, 90 evaluable for efficacy (92% pancreatic cancer, 86% metastatic). Retroperitoneal pain syndrome from pancreatic or other tumour involving the coeliac axis, baseline average BPI-SF pain 5-10. Single 25 Gy photon fraction to the coeliac plexus. Primary endpoint: reduction of 2 or more points in BPI-SF average pain at 3 weeks.",
-    "Lawrence YR, et al. (corresponding author Yaacov R. Lawrence, Sheba Medical Center). Lancet Oncol 2024; PII S1470-2045(24)00223-7. Title, volume and pages were not seen.",
+CELIAC = E("Coeliac plexus radiosurgery (8 hospitals in Israel, Poland, Canada, USA and Portugal; NCT03323489)", "single 25 Gy to the coeliac plexus for retroperitoneal pain (single-arm phase II, no comparator)", [
+    "Single-arm phase II, not randomised and not level 1 evidence. 125 treated January 2018 to December 2021, 90 evaluable for efficacy (92% pancreatic cancer, 86% metastatic; median baseline pain 6). Age 18 or over, BPI-SF average pain 5-10, ECOG 0-2, pancreatic cancer or another tumour involving the coeliac axis. Single 25 Gy photon fraction to the coeliac plexus. Primary endpoint: reduction of 2 or more points in BPI-SF average pain at 3 weeks.",
+    "Lawrence YR, Miszczyk M, Dawson LA, Diaz Pardo DA, Aguiar A, Limon D, Pfeffer RM, Buckstein M, Barry AS, Meron T, Dicker AP, Wydmanski J, Zimmermann C, Margalit O, Hausner D, Morag O, Golan T, Jacobson G, Dubinski S, Stanescu T, Fluss R, Freedman LS, Ben-Ayun M, Symon Z. Celiac plexus radiosurgery for pain management in advanced cancer: a multicentre, single-arm, phase 2 trial. Lancet Oncol 2024;25(8):1070-1079. "
+    + doi("10.1016/S1470-2045(24)00223-7") + ".",
     ("Outcomes:", [
-        "Baseline median average pain 6 (IQR 5-7). Partial or better response at 3 weeks 53% (48/90; 95% CI 42-64%).",
-        "Median average pain fell by 2.5 points at 3 weeks and 3.2 at 6 weeks; mean change in worst pain -2.5 at 3 weeks and -3.4 at 6 weeks.",
-        "84 patients were on opioids at baseline (median 30.9 mg intravenous morphine equivalent per day); at 3 weeks the mean change was -5.3 mg in responders and +5.4 mg in non-responders.",
+        "Partial or better pain response at 3 weeks 53% (48/90; 95% CI 42-64%).",
+        "From a news report of the paper: median average pain fell by 2.5 points at 3 weeks and 3.2 at 6 weeks; mean change in worst pain -2.5 at 3 weeks and -3.4 at 6 weeks; 84 patients were on opioids at baseline (median 30.9 mg intravenous morphine equivalent per day), and at 3 weeks the mean change was -5.3 mg in responders and +5.4 mg in non-responders.",
     ]),
-    "Toxicity (125 treated): most common grade 3-4 events abdominal pain 28%, fatigue 18%, nausea 4%. Possibly or probably related serious grade 3 or worse events: abdominal pain (3), duodenal haemorrhage (2), nausea (1), bilirubin rise (1) and grade 5 gastrointestinal bleeding (1).",
-    "Conclusion: could be a non-invasive palliative option; a randomised comparison with conventional block or neurolysis is needed. A long-term efficacy abstract (J Clin Oncol 2026;44(2 suppl):714) and a quality-of-life analysis (eClinicalMedicine 2026, " + pm(42163973) + ") exist but could not be read.",
-], read=[("ASCO Post report", "https://ascopost.com/articles/2024/07-july/pancreatic-cancer-celiac-plexus-radiosurgery-for-retroperitoneal-pain-syndrome/")],
-   tags=["Not randomised", "Numbers from a news report"])
+    "Toxicity (125 treated): grade 3-4 events regardless of attribution: abdominal pain 28%, fatigue 18%. 11 serious grade 3 or worse events: 2 grade 3 events probably treatment-related (abdominal pain, nausea) and 9 possibly related, including 2 duodenal haemorrhages and 2 grade 5 events (gastrointestinal bleeding from suspected varices on day 24; progressive pancreatic cancer on day 89).",
+    ("Quality-of-life follow-up (pre-specified secondary analysis):", [
+        "Barry AS, Fluss R, Dawson LA, et al., Lawrence YR. Celiac plexus radiosurgery for retroperitoneal pain in advanced cancer: a pre-specified secondary analysis of health-related quality of life in a phase II single-arm trial. eClinicalMedicine 2026;95:103968. " + doi("10.1016/j.eclinm.2026.103968") + ", " + pm(42163973) + ".",
+        "FACT-Hep available in 51 patients (57%) at 3 weeks and 44 (49%) at 6 weeks. Mean FACT-Hep total +9.3 at 3 weeks (p=0.0017) and +19.6 at 6 weeks (95% CI 13-26.3, p<0.0001), a 22% improvement, clinically significant at 6 weeks; mean daily intravenous morphine equivalent 35.9 mg. (Percentages are of the 90 evaluable patients.)",
+    ]),
+    "Conclusion: the authors see a possible non-invasive palliative option and recommend a randomised comparison with coeliac block or neurolysis. A long-term efficacy abstract (J Clin Oncol 2026;44(2 suppl):714, ASCO GI 2026) exists, but its results could not be read. NeoRO's first December 2026 version took the main figures from a news report; the design, citation and toxicity are now from the abstract.",
+], read=[("abstract (University College Cork)", "https://research.ucc.ie/en/publications/celiac-plexus-radiosurgery-for-pain-management-in-advanced-cancer-2/"),
+         ("citation with DOI (library record)", "https://bvbvf1.bib-bvb.de/vufind/PrimoRecord/cdi_proquest_miscellaneous_3082834053"),
+         ("quality-of-life analysis (Jefferson)", "https://jdc.jefferson.edu/radoncfp/235"),
+         ("ASCO Post report", "https://ascopost.com/articles/2024/07-july/pancreatic-cancer-celiac-plexus-radiosurgery-for-retroperitoneal-pain-syndrome/")],
+   tags=["Single-arm phase II", "Not randomised", "Abstract only"])
 
 BUWENGE22 = E("Systematic review (Buwenge 2022, Bologna)", "pain relief after SBRT for pancreatic adenocarcinoma (update)", [
     "19 papers, 615 patients (296 with pain before SBRT); risk of bias (ROBINS-I) mostly serious or critical; GRADE certainty mostly low or very low.",
@@ -485,7 +538,7 @@ def pelvic():
 <li><b>Bladder:</b> in the MRC BA09 randomised trial (500 patients), 21 Gy in 3 fractions palliated about as well as 35 Gy in 10 fractions (symptomatic improvement 64% vs 71%, survival HR 0.99). A 2021 meta-analysis found that higher doses did not improve haematuria response but made it last longer.</li>
 <li><b>Rectal and prostate:</b> systematic reviews of mostly retrospective series report symptom responses of about 70-75%, with no clear dose-response; no randomised trial of schedules was found.</li>
 <li><b>Gynaecological:</b> a small randomised trial from PGIMER (congress abstract only) found monthly single 8 Gy fractions comparable to 30 Gy in 10 fractions; systematic reviews show no proven advantage for higher, more fractionated doses. The Norwegian PallSoft trial (8 Gy x1 vs 25 Gy in 5) is recruiting.</li>
-<li><b>Guidelines:</b> ASTRO 2026 strongly recommends bladder-directed RT for symptomatic disease (dose list from a news summary); ESGO/ESTRO/ESP 2023 supports palliative RT for painful pelvic progression and vaginal bleeding. UK RCR guidance is forthcoming. See also """ + GUIDE + " and " + HEMO + """.</li>
+<li><b>Guidelines:</b> ASTRO 2026 recommends bladder-directed RT for local control and palliation of high-burden metastatic or locally symptomatic bladder cancer, conditionally recommends it for low-burden metastatic disease responding to systemic therapy, and does not recommend it for asymptomatic high-burden disease (press-release wording; strength and quality labels in the guideline itself not read); ESGO/ESTRO/ESP 2023 supports palliative RT for painful pelvic progression and vaginal bleeding. UK RCR guidance is forthcoming. See also """ + GUIDE + " and " + HEMO + """.</li>
 <li><b>Metastatic cervical cancer:</b> a 2023 systematic review of retrospective cohorts suggests longer survival with definitive pelvic RT, but the evidence is of low quality (under Definitive Treatment in Metastatic Setting).</li>
 </ul>""")
     bladder = S("after:Palliation_of_Pelvic_Malignancies", "Bladder cancer", [BA09, TEY21])
@@ -499,7 +552,7 @@ def pelvic():
     met_review = S("after:Definitive_Treatment_in_Metastatic_Setting", "Systematic review", [STAGE4B])
     # Boxes with the same anchor appear in reverse order of listing, so each anchor's list is bottom-up.
     write("Palliation/Pelvic",
-          "Palliative pelvic RT: MRC BA09; meta-analysis and systematic reviews for bladder (Tey 2021), rectal (Cameron 2014, Bisson 2025), prostate (Cameron 2013) and gynaecological cancers (van Lonkhuijzen 2011, Anghel 2024); PGIMER randomised abstract; QUADSHOT cohort; PallSoft (ongoing); stage IVB cervix review; ASTRO 2026 bladder and ESGO/ESTRO/ESP 2023 cervix guidelines",
+          "Palliative pelvic RT: MRC BA09; meta-analysis and systematic reviews for bladder (Tey 2021), rectal (Cameron 2014, Bisson 2025), prostate (Cameron 2013) and gynaecological cancers (van Lonkhuijzen 2011, Anghel 2024); PGIMER randomised abstract; QUADSHOT cohort; PallSoft (ongoing); stage IVB cervix review; ASTRO 2026 bladder guideline (second pass: statements and strengths from the press release) and ESGO/ESTRO/ESP 2023 cervix guidelines",
           D, [top,
               ongoing, gyn, prostate, rectal, bladder, RCR_NOTE, ESGO_PALL, ASTRO_BLADDER,
               met_review, ESGO_MET])
@@ -508,17 +561,17 @@ def pelvic():
 def liver_mets():
     top = HTML("top", """<h3>Where the evidence stands now (December 2026)</h3>
 <ul>
-<li><b>Painful liver metastases:</b> in the CCTG HE.1 randomised trial (66 patients), a single 8 Gy to the liver with supportive care improved pain at 1 month more often than supportive care alone (67% vs 22% of assessable patients). See also """ + VISC + """.</li>
+<li><b>Painful liver metastases:</b> in the CCTG HE.1 randomised phase III trial (66 patients; Lancet Oncol 2024;25:1337-1346), a single 8 Gy to the liver with supportive care improved pain at 1 month more often than supportive care alone (67% vs 22% of assessable patients). See also """ + VISC + """.</li>
 <li><b>SBRT vs ablation:</b> the randomised phase II LAVA-CRLM trial found no difference in local control between SBRT and microwave ablation for small colorectal liver metastases, with less toxicity after SBRT; COLLISION-XL (3-5 cm lesions) is recruiting.</li>
-<li><b>SBRT outcomes:</b> a 2024 meta-analysis with ISRS guidelines (33 studies) reports pooled local control of 85% at 1 year and 68% at 3 years, with grade 3-4 toxicity of 3%.</li>
-<li><b>Radioembolisation:</b> first-line SIRT added to FOLFOX did not improve survival (FOXFIRE/SIRFLOX/FOXFIRE-Global); second-line TARE in EPOCH improved PFS and hepatic PFS without a survival difference.</li>
+<li><b>SBRT outcomes:</b> a meta-analysis of mostly non-randomised studies with ISRS practice guidelines (Franzese, Pract Radiat Oncol 2025; 33 studies, 3,101 patients) reports pooled local control of 85% at 1 year and 68% at 3 years, with grade 3-4 toxicity of 3%; its graded recommendations were not read.</li>
+<li><b>Radioembolisation:</b> first-line SIRT added to FOLFOX did not improve survival (FOXFIRE/SIRFLOX/FOXFIRE-Global); second-line TARE in EPOCH (phase III, 428 patients; figures now checked against the full text) improved PFS (HR 0.69) and hepatic PFS (HR 0.59) without a survival difference (HR 1.07), with more grade 3 or worse events (68.4% vs 49.3%).</li>
 <li>The boxes are under Treatment; see also """ + LIVER_TX + " and " + OLIGO + """.</li>
 </ul>""")
     pall = S("after:Treatment", "Palliative liver RT for pain", [HE1])
     sbrt = S("after:Treatment", "SBRT for liver metastases", [LAVA, COLLISION_XL, ISRS])
     sirt = S("after:Treatment", "Radioembolisation (SIRT/TARE) for colorectal liver metastases", [FOXFIRE, EPOCH])
     write("Liver/Liver_Mets",
-          "Liver metastases: CCTG HE.1 (palliative 8 Gy); LAVA-CRLM (SBRT vs microwave ablation, randomised phase II); COLLISION-XL (protocol); ISRS 2024 meta-analysis; FOXFIRE/SIRFLOX/FOXFIRE-Global combined analysis; EPOCH; ASTRO 2022 primary liver cancer guideline (palliation)",
+          "Liver metastases: CCTG HE.1 (palliative 8 Gy; full citation); LAVA-CRLM (SBRT vs microwave ablation, randomised phase II); COLLISION-XL (protocol); ISRS 2025 meta-analysis (Franzese); FOXFIRE/SIRFLOX/FOXFIRE-Global combined analysis; EPOCH (full-text figures); ASTRO 2022 primary liver cancer guideline (palliation)",
           D, [top, sirt, sbrt, pall, astro_liver("after:Treatment")])
 
 
@@ -528,17 +581,18 @@ def reirradiation():
 <li><b>Definitions and reporting:</b> the ESTRO-EORTC 2022 consensus separates re-irradiation type 1 (overlapping volumes) and type 2 (no overlap but cumulative-dose concern) from repeat organ and repeat irradiation, lists required reporting items, and advises summing doses as EQD2 or BED. A 2026 review of ESTRO 2025 abstracts found that studies reported a median of only 5 of the 10 mandatory items.</li>
 <li><b>UK practice:</b> the RCR 2024 principles ask for MDT and RT-forum review, ideally 6 months or more after the first course, and advise against SABR re-irradiation where tumour infiltrates the lumen of a hollow viscus outside trials.</li>
 <li><b>Palliative intent:</b> with limited life expectancy, re-irradiation for symptom control may be considered despite excessive cumulative doses (ESTRO-EORTC, 76% agreement).</li>
-<li><b>Head and neck:</b> GORTEC 98-03 is the one randomised re-irradiation trial listed here: postoperative re-irradiation with chemotherapy improved disease-free survival but not overall survival, with more late toxicity. A 2026 ReCOG/ESTRO/ASTRO consensus has been published (abstract only). See also """ + HN_REC + """.</li>
-<li>Site guidance: the ESTRO 2026 thoracic guideline on """ + REIRR_LUNG + ", the pelvic SABR Delphi limits on " + REIRR_PELVIS + """.</li>
+<li><b>Head and neck:</b> GORTEC 98-03 is the one randomised phase III re-irradiation trial listed here: postoperative re-irradiation with chemotherapy improved disease-free survival but not overall survival, with more late toxicity. The randomised phase II SOAR-HN trial (ASTRO 2026 congress report, no figures) reported less grade 3 or worse toxicity with SBRT than with conventional re-irradiation and no survival difference.</li>
+<li><b>ReCOG/ESTRO/ASTRO 2026 head and neck consensus:</b> no re-irradiation within 6 months of the first course except for urgent palliation (100% agreement); SBRT about 40 Gy in 5 fractions; IMRT preferred over SBRT for tumours over 25 cc; cumulative carotid dose below 120-125 Gy EQD2 where feasible, cord D0.1cc 50 Gy or less and brainstem 55 Gy or less. See also """ + HN_REC + """.</li>
+<li>Site guidance: the ESTRO 2026 thoracic guideline, the American Radium Society 2025 lung criteria and a 2026 pooled oesophageal dose-toxicity analysis on """ + REIRR_LUNG + ", the pelvic SABR Delphi limits on " + REIRR_PELVIS + """.</li>
 </ul>""")
-    hn = S("after:General", "Head and neck re-irradiation", [GORTEC, NIVO],
-           intro="The phase II nivolumab study is listed for context only. More on " + HN_REC + ".")
+    hn = S("after:General", "Head and neck re-irradiation", [GORTEC, SOAR, NIVO],
+           intro="SOAR-HN is a randomised phase II congress report; the single-arm phase II nivolumab study is listed for context only. More on " + HN_REC + ".")
     report = S("after:General", "Reporting in recent re-irradiation studies", [BEDDOK])
     lung = HTML("after:Lung_Reirradiation", "<p>The <b>ESTRO 2026 clinical practice guideline on high-dose thoracic re-irradiation for NSCLC</b> and the 2026 ESTRO/ReCOG planning consensus are summarised on " + REIRR_LUNG + ".</p>")
     pelvis = HTML("after:Pelvic_Reirradiation", "<p>The <b>2021 international Delphi consensus on pelvic SABR re-irradiation</b>, with cumulative EQD2 limits for the bladder, bowel and sacral plexus, and systematic reviews of rectal re-irradiation are summarised on " + REIRR_PELVIS + ".</p>")
     abd = HTML("after:Abdominal_Reirradiation", "<p>Guideline statements on abdominal re-irradiation (ASTRO 2026 gastric guideline, RCR 2024) are on " + REIRR_ABD + "; haemostatic re-irradiation for gastric bleeding is on " + HEMO + ".</p>")
     write("Reirradiation",
-          "Reirradiation: ESTRO-EORTC 2022 consensus (definitions, reporting, decision statements); RCR 2024 principles; Beddok 2026 reporting review; GORTEC 98-03; nivolumab re-irradiation phase II; ReCOG/ESTRO/ASTRO 2026 head and neck consensus (abstract)",
+          "Reirradiation: ESTRO-EORTC 2022 consensus (definitions, reporting, decision statements; accepted manuscript); RCR 2024 principles; Beddok 2026 reporting review; GORTEC 98-03; SOAR-HN (ASTRO 2026 congress report); nivolumab re-irradiation phase II; ReCOG/ESTRO/ASTRO 2026 head and neck consensus (full statements, agreement levels, cumulative dose limits)",
           D, [top, hn, HN_CONSENSUS, report, RCR, ESTRO_EORTC, abd, lung, pelvis])
 
 
@@ -565,15 +619,18 @@ def reirr_abdomen():
 def reirr_lung():
     top = HTML("top", """<h3>Where the evidence stands now (December 2026)</h3>
 <ul>
-<li>NeoRO found no randomised trial of lung re-irradiation and no recent meta-analysis.</li>
+<li>NeoRO found no randomised trial of lung re-irradiation and no meta-analysis of survival. The American Radium Society 2025 systematic review (52 studies, 3 prospective) did not pool results; across studies of definitive re-irradiation grade 5 pulmonary toxicity was 0-3.6% and fatal great-vessel haemorrhage 0-12%.</li>
 <li>The <b>ESTRO 2026 clinical practice guideline</b> (42 recommendations) supports curative-intent re-irradiation for selected patients: ECOG 0-1, life expectancy 6 months or more, 6 months or more since thoracic RT, no widespread metastases; SBRT with BED10 100 Gy or more for peripheral lesions up to 5 cm; EQD2 dose accumulation.</li>
 <li>It also states that <b>palliative re-irradiation is generally safe for symptom control</b> even when high-dose re-irradiation is not feasible, but gives no palliative schedules.</li>
-<li>A 2026 ESTRO/ReCOG consensus sets out how to plan and deliver lung re-irradiation (abstract only). Both are under External Beam Reirradiation; definitions are on """ + REIRR + """.</li>
+<li><b>Cumulative dose limits:</b> the American Radium Society 2025 criteria give composite EQD2 limits (for example oesophagus Dmax under 100 Gy, aorta and great vessels under 120 Gy, spinal cord under 57 Gy) and appropriateness ratings by recurrence pattern; a 2026 pooled dose-toxicity analysis (Rulach; 21 studies, 505 patients) proposes a cumulative oesophageal Dmax under 95 Gy3 EQD2 without concurrent chemotherapy, with a much lower threshold when chemotherapy is given.</li>
+<li>A 2026 ESTRO/ReCOG consensus sets out how to plan and deliver lung re-irradiation (abstract only). All are under External Beam Reirradiation; definitions are on """ + REIRR + """.</li>
 </ul>""")
     sbrt = HTML("after:SBRT_Reirradiation", "<p><b>ESTRO 2026 guideline, SBRT re-irradiation:</b> for peripheral lesions of 5 cm or less, SBRT with BED10 100 Gy or more; central tumours need individual evaluation (Rec 22; moderate quality, conditional, 91.7% agreement). See the guideline box under External Beam Reirradiation.</p>")
+    pooled = S("after:External_Beam_Reirradiation", "Pooled dose-toxicity analysis", [RULACH],
+               intro="Not randomised evidence: a systematic review with pooled modelling of retrospective series.")
     write("Reirradiation/Lung",
-          "Lung reirradiation: ESTRO 2026 clinical practice guideline on high-dose thoracic re-irradiation for NSCLC; ESTRO/ReCOG 2026 planning and delivery consensus (abstract)",
-          D, [top, LUNG_PLAN, ESTRO_LUNG, sbrt])
+          "Lung reirradiation: ESTRO 2026 clinical practice guideline on high-dose thoracic re-irradiation for NSCLC (full citation); American Radium Society 2025 appropriate use criteria; Rulach 2026 pooled oesophageal dose-toxicity analysis; ESTRO/ReCOG 2026 planning and delivery consensus (abstract)",
+          D, [top, pooled, LUNG_PLAN, ARS_LUNG, ESTRO_LUNG, sbrt])
 
 
 def reirr_pelvis():
@@ -598,7 +655,7 @@ def hemostatic():
 <li><b>No randomised trial of haemostatic RT dose or fractionation was found</b> for gastric, bladder, gynaecological or rectal bleeding; a 2024 review of gastric haemostatic RT says the same. The Norwegian PallSoft trial (8 Gy x1 vs 25 Gy in 5 for pelvic tumours) includes bleeding as a stratum.</li>
 <li><b>Gastric bleeding:</b> two meta-analyses of observational studies report pooled bleeding responses of 74% and 77%; Viani 2020 found lower response below BED10 30 Gy. In the prospective JROSG 17-3 study, BED was not associated with response, and a single 8 Gy was suggested for patients with a poor prognosis.</li>
 <li><b>Bladder, gynaecological and rectal bleeding:</b> pooled responses of about 74% for haematuria, 81-85% for rectal bleeding, and 45-100% for vaginal bleeding across non-randomised series.</li>
-<li><b>Guidelines:</b> ASTRO 2026 recommends palliative RT for bleeding gastric cancer (news summaries only); ESGO/ESTRO/ESP 2023 lists packing, embolisation or RT for vaginal bleeding without preferring one. UK RCR guidance is forthcoming. See also """ + GUIDE + """.</li>
+<li><b>Guidelines:</b> ASTRO 2026 recommends palliative RT for bleeding gastric cancer, and recommends bladder-directed RT for bleeding or pain from bladder cancer (both press-release wording; quality-of-evidence labels not read); ESGO/ESTRO/ESP 2023 lists packing, embolisation or RT for vaginal bleeding without preferring one. UK RCR guidance is forthcoming. See also """ + GUIDE + """.</li>
 </ul>""")
     parts = [intro, top,
              '<h2 id="hemo-guidelines">Guidelines</h2>',
@@ -612,7 +669,7 @@ def hemostatic():
              '<h2 id="hemo-bladder">Bladder (haematuria)</h2>',
              S("after:hemo-bladder", "Meta-analysis", [TEY21]),
              HTML("after:hemo-bladder", "<p><b>MRC BA09</b> (35 Gy in 10 vs 21 Gy in 3 fractions, 500 patients): of 167 patients with significant haematuria at baseline, haematuria resolved in 88% of surviving patients at 3 months, with a median time to deterioration of 9 months, and no significant difference between arms. Full entry on "
-                  + PELVIC + ". The ASTRO 2026 bladder guideline (also on that page) strongly recommends bladder-directed RT for locally symptomatic disease.</p>"),
+                  + PELVIC + ". The ASTRO 2026 bladder guideline (also on that page) recommends bladder-directed RT for local control and/or palliation of bleeding or pain in locally symptomatic or high-burden metastatic disease (press-release wording).</p>"),
              '<h2 id="hemo-gyn">Gynaecological bleeding</h2>',
              HTML("after:hemo-gyn", "<p>In the small randomised <b>PGIMER</b> trial (congress abstract only), vaginal bleeding responded in 96% with either 30 Gy in 10 fractions or monthly single 8 Gy fractions. In a prospective <b>QUADSHOT</b> cohort from Ethiopia (44.4 Gy in 12 fractions), complete bleeding response was 86% at 2 months. Systematic reviews report bleeding responses of 45-100% (Anghel 2024, 31 studies) and variable relief with no evidence that many small fractions do better (van Lonkhuijzen 2011). A 2023 systematic review of bleeding across tumour types found brachytherapy effective, particularly for gynaecological tumours (below). Full entries on "
                   + PELVIC + ".</p>"),
@@ -624,7 +681,7 @@ def hemostatic():
              S("after:hemo-ongoing", "", [PALLSOFT], intro="Stratified by target symptom, pain or bleeding."),
              ]
     write_page("Palliation/Hemostatic_radiotherapy", "Radiation Oncology/Palliation/Hemostatic radiotherapy",
-               "New NeoRO page, hemostatic radiotherapy: meta-analyses Tey 2017 and Viani 2020 (gastric), Tey 2021 (bladder), Cameron 2014 and Bisson 2025 (rectal); Tey 2019 phase II; JROSG 17-3 and secondary analyses; reviews Tanaka 2024, Verschuren 2024 and a 2023 systematic review; PallSoft (ongoing); ASTRO 2026 gastric (news summary) and ESGO/ESTRO/ESP 2023 guidelines",
+               "New NeoRO page, hemostatic radiotherapy: meta-analyses Tey 2017 and Viani 2020 (gastric), Tey 2021 (bladder), Cameron 2014 and Bisson 2025 (rectal); Tey 2019 phase II; JROSG 17-3 and secondary analyses; reviews Tanaka 2024, Verschuren 2024 and a 2023 systematic review; PallSoft (ongoing); ASTRO 2026 gastric (press release; full citation) and ESGO/ESTRO/ESP 2023 guidelines; ASTRO 2026 bladder strengths corrected to press-release wording",
                D, parts)
 
 
@@ -633,11 +690,11 @@ def visceral():
              "The wikibook has no page on this topic; NeoRO wrote this one in December 2026. Bone pain is covered under " + wiki("Palliation/Bone_metastases", "Bone metastases") + ".</p>")
     top = HTML("top", """<h3>Where the evidence stands now (December 2026)</h3>
 <ul>
-<li><b>Liver:</b> CCTG HE.1 is the one randomised trial: a single 8 Gy to the liver improved pain at 1 month more often than supportive care alone (67% vs 22% of assessable patients), with less opioid use. The full entry is on """ + LIVERMETS + """.</li>
-<li><b>Coeliac plexus:</b> in a single-arm international phase II study, a single 25 Gy to the coeliac plexus gave a partial or better pain response at 3 weeks in 53%, but grade 3-4 abdominal pain occurred in 28% and there was one fatal bleed; a randomised comparison is needed.</li>
+<li><b>Liver:</b> CCTG HE.1 (phase III) is the one randomised trial: a single 8 Gy to the liver improved pain at 1 month more often than supportive care alone (67% vs 22% of assessable patients), with less opioid use. The full entry is on """ + LIVERMETS + """.</li>
+<li><b>Coeliac plexus:</b> in a single-arm international phase II study (not randomised; Lancet Oncol 2024), a single 25 Gy to the coeliac plexus gave a partial or better pain response at 3 weeks in 53%; grade 3-4 abdominal pain (any attribution) occurred in 28%, and two grade 5 events (a gastrointestinal bleed and progressive cancer) were judged possibly related. A 2026 quality-of-life analysis found FACT-Hep scores 22% better at 6 weeks in the patients assessed. A randomised comparison with coeliac block or neurolysis is still needed.</li>
 <li><b>Pancreatic SBRT:</b> systematic reviews of non-randomised studies report overall pain responses of 78-85% after SBRT to the pancreas, with higher response at intermediate doses. The randomised MASPAC trial has not reported. See also """ + PANC_UNRES + """.</li>
 </ul>""")
-    he1_short = HTML("after:visc-liver", "<p><b>CCTG HE.1</b> (Canada; Dawson LA et al., Lancet Oncol 2024;25(10):1337-1346): randomised phase III, 66 patients with painful hepatocellular carcinoma or liver metastases. A single 8 Gy to the liver with supportive care vs supportive care alone. Pain improvement of 2 or more points at 1 month in 67% (16/24) vs 22% (4/18) of patients with both assessments, p=0.0042; median opioid use fell by 6.25 mg vs rose by 34.00 mg oral morphine equivalent per day. Grade 3-4 events 18% vs 12%; no treatment-related deaths. Read in the "
+    he1_short = HTML("after:visc-liver", "<p><b>CCTG HE.1</b> (Canada; Dawson LA et al., Lancet Oncol 2024;25:1337-1346, " + doi("10.1016/S1470-2045(24)00438-8") + ", " + pm(39245060) + "): randomised phase III, 66 patients with painful hepatocellular carcinoma or liver metastases. A single 8 Gy to the liver with supportive care vs supportive care alone. Pain improvement of 2 or more points at 1 month in 67% (16/24) vs 22% (4/18) of patients with both assessments, p=0.0042; median opioid use fell by 6.25 mg vs rose by 34.00 mg oral morphine equivalent per day. Grade 3-4 events 18% vs 12%; no treatment-related deaths. Read in the "
                      + a("https://research.ucc.ie/en/publications/palliative-radiotherapy-versus-best-supportive-care-in-patients-w/", "abstract") + " and an "
                      + a("https://ascopost.com/articles/2024/09-september/addition-of-palliative-radiotherapy-to-best-supportive-care-in-painful-hepatic-cancer/", "ASCO Post report")
                      + ". The full entry, with design and toxicity, is on " + LIVERMETS + ".</p>")
@@ -646,14 +703,14 @@ def visceral():
              he1_short,
              astro_liver("after:visc-liver"),
              '<h2 id="visc-pancreas">Pancreatic cancer and coeliac plexus pain</h2>',
-             S("after:visc-pancreas", "Coeliac plexus radiosurgery", [CELIAC]),
+             S("after:visc-pancreas", "Coeliac plexus radiosurgery (single-arm phase II, not randomised)", [CELIAC]),
              S("after:visc-pancreas", "Systematic reviews: SBRT to the pancreas for pain", [BUWENGE22, BUWENGE18],
                intro="A 2025 meta-analysis of coeliac plexus RT for pancreatic pain (Ann Med Surg, " + doi("10.1097/ms9.0000000000004120") + ") could not be read."),
              S("after:visc-pancreas", "Ongoing randomised trials", [MASPAC]),
              "<p>More on RT for unresectable pancreatic cancer: " + PANC_UNRES + ".</p>",
              ]
     write_page("Palliation/Visceral_pain", "Radiation Oncology/Palliation/Visceral pain",
-               "New NeoRO page, visceral pain: CCTG HE.1 (painful liver metastases, summary); coeliac plexus radiosurgery phase II (Lancet Oncol 2024); systematic reviews Buwenge 2018 and 2022; MASPAC (protocol); ASTRO 2022 primary liver cancer guideline (palliation)",
+               "New NeoRO page, visceral pain: CCTG HE.1 (painful liver metastases, summary); coeliac plexus radiosurgery single-arm phase II (Lancet Oncol 2024; full citation, toxicity) and its 2026 quality-of-life analysis (eClinicalMedicine); systematic reviews Buwenge 2018 and 2022; MASPAC (protocol); ASTRO 2022 primary liver cancer guideline (palliation)",
                D, parts)
 
 

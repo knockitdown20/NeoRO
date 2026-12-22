@@ -2,11 +2,14 @@
 """NeoRO update files for metastatic spinal cord compression and spine radiosurgery (December 2026).
 
 Numbers were read at the sources linked in each entry's "Read at" line during the
-December 2026 research session (second CNS sweep). Run: python3 scripts/gen_cns_spine.py
+December 2026 research session (second CNS sweep, 2026-12-21), with the palliative second pass
+(notes research2_R2_bone_cns.md and research2_R1_retry.md, 2026-12-22).
+gen_pall_bone.py imports VERTICAL, ROBOMET, SPRAVE and BONE from here; keep those names.
+Run: python3 scripts/gen_cns_spine.py
 """
 from neoro_lib import E, S, G, HTML, write, pm, doi, a, wiki
 
-D = "2026-12-21"
+D = "2026-12-22"
 
 SRS = wiki("Spinal_radiosurgery", "Spinal radiosurgery")
 MSCC = wiki("Palliation/Spinal_Cord_Compression", "Spinal cord compression")
@@ -66,10 +69,16 @@ COCHRANE = E("Cochrane review (George 2015)", "interventions for metastatic extr
     "Conclusion: in ambulant adults with stable spines and expected survival under 6 months, a single 8 Gy appears about as effective as 16 Gy or 30 Gy for walking and continence; the effect on local recurrence is uncertain, and there were no trials in patients with a good prognosis.",
 ], read=[("full text (PMC)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC6513178/")], tags=["Meta-analysis"])
 
-PREMODE = E("PRE-MODE (Germany, Spain, Slovenia, Georgia; NCT03070431)", "precision RT (mostly VMAT) 5 Gy x5 vs historical 4 Gy x5", [
+PREMODE = E("PRE-MODE (Germany, Spain, Slovenia, Georgia; NCT03070431)", "precision RT (mostly VMAT) 5 Gy x5 vs historical controls (4 Gy x5; long-term analysis vs 10 x 3 Gy)", [
     "40 patients, compared with 664 historical controls given 4 Gy x5. Rades D, Cacicedo J, Conde-Moreno AJ, et al. Int J Radiat Oncol Biol Phys 2020;106(4):780-789.",
     "6-month local progression-free survival 95.0%, 6-month overall survival 42.6%; motor function improved in 60%, 82.5% ambulatory after RT. Local progression-free survival was better than in controls (p=0.026); motor function (p=0.51) and survival (p=0.82) were not different. One grade 3 and three grade 2 events.",
-], read=[("abstract (University of Lübeck)", "https://research.uni-luebeck.de/en/publications/precision-radiation-therapy-for-metastatic-spinal-cord-compressio/")], tags=["Not randomised"])
+    ("Long-term propensity score analysis (Rades D, Lomidze D, Ferrer-Albiach C, Conde-Moreno AJ, Segedin B, Groselj B, Ciérvide Jurio R, López Campos F, Kristiansen C, Dennis K, Cacicedo J. Long-term results of a propensity score analysis comparing 5 x 5 Gy and 10 x 3 Gy of radiotherapy alone for malignant spinal cord compression. J Clin Med 2025;14(24):8741. " + doi("10.3390/jcm14248741") + "):", [
+        "The 40 PRE-MODE patients (5 x 5 Gy) compared with 722 historical controls given 10 x 3 Gy (1992-2022), in propensity score strata.",
+        "No significant difference in local progression-free survival at 12, 18 or 24 months (p=0.198, 0.139 and 0.117), motor function (p=0.393), walking ability (p=0.079), 24-month local control (p=0.655) or 24-month overall survival (p=0.403). No radiation myelopathy.",
+        "Conclusion (authors): 5 x 5 Gy appears preferable in selected patients having RT alone. This remains a comparison with historical controls, not a randomised trial.",
+    ]),
+], read=[("abstract (University of Lübeck)", "https://research.uni-luebeck.de/en/publications/precision-radiation-therapy-for-metastatic-spinal-cord-compressio/"),
+         ("long-term analysis, full text (J Clin Med)", "https://www.mdpi.com/2077-0383/14/24/8741")], tags=["Not randomised"])
 
 RAMSES = E("RAMSES-01 (multinational; NCT04043156)", "higher dose, 15 x 2.633 Gy or 18 x 2.333 Gy, vs historical 10 x 3 Gy", [
     "50 evaluable patients, compared with 266 historical controls. Rades D, Lomidze D, Jankarashvili N, et al. Cancers 2024;16(6):1149.",
@@ -77,8 +86,43 @@ RAMSES = E("RAMSES-01 (multinational; NCT04043156)", "higher dose, 15 x 2.633 Gy
 ], read=[("abstract (DOAJ)", "https://doaj.org/article/0b42d19a584b4eb59a1d627eb4877bb3")], tags=["Not randomised"])
 
 BOOST = E("SBRT boost after urgent 3D-CRT (Int J Radiat Oncol Biol Phys 2025)", "20 Gy in 5 fractions or 8 Gy x1, then SBRT boost 18-24 Gy in 2 fractions within 6 weeks", [
-    "Phase 1 feasibility study: 16 patients accrued 2018-2022, 13 treated (feasibility 0.81); motor function maintained in 76.9%; one grade 3 toxicity. Published online 23 December 2025, " + doi("10.1016/j.ijrobp.2025.12.020") + "; authors and centre were not read.",
+    "Phase 1 feasibility study. Metastatic epidural spinal cord compression with Bilsky grade 1b or higher and Rades motor score 3 or more; urgent 3D-CRT 20 Gy in 5 fractions or 8 Gy x1, then an SBRT boost of 18-24 Gy in 2 fractions within 6 weeks.",
+    "Stereotactic body radiation therapy boost following urgent 3D conformal radiation therapy for metastatic epidural spinal cord compression: a phase 1 feasibility study. Int J Radiat Oncol Biol Phys 2025, published online 23 December 2025. " + doi("10.1016/j.ijrobp.2025.12.020") + ", " + pm(41448499) + ". Authors and centre were not shown on the page read.",
+    ("Outcomes:", [
+        "16 patients accrued 2018-2022, 13 treated: feasibility 0.81 (95% CI 0.57-0.93).",
+        "Motor function maintained in 76.9% at 1 month; ambulation improved in 15.4%, 18.2% and 12.5% at 1, 3 and 6 months.",
+    ]),
+    "Toxicity: one grade 3 event (chest wall pain).",
 ], read=[("abstract (PubMed)", "https://pubmed.ncbi.nlm.nih.gov/41448499/")], tags=["Not randomised", "Phase 1"])
+
+JNS24 = E("Meta-analysis (J Neurosurg Spine 2024)", "treatment of ambulatory patients with metastatic epidural spinal cord compression", [
+    "Systematic review and meta-analysis of 54 papers, 4,101 patients, mostly non-randomised studies.",
+    "Treatment of ambulatory patients with metastatic epidural spinal cord compression: a systematic review and meta-analysis. J Neurosurg Spine 2024;40(2):175-184. " + pm(37890190) + ". Authors and DOI were not shown on the page read.",
+    ("Outcomes:", [
+        "1-year local control SBRT 86% (95% CI 84-88) vs conventional RT 81% (74-86) by random effects (p>0.05); by common effects 85% (82-87) vs 76% (74-78) (p<0.05).",
+        "Surgery plus adjuvant RT vs RT alone: local control OR 0.88 (0.65-1.19) and ambulatory function OR 1.51 (0.83-2.74), neither significant; surgery improved quality of life compared with conventional RT.",
+        "Treatment type did not predict overall survival; full ambulatory status was associated with better survival (HR 0.46-0.52).",
+    ]),
+    "Toxicity: radiation myelopathy after SBRT in 2 patients (0.1%); after surgery, wound complications 10% and hardware failure 1.6%.",
+    "Conclusion: in ambulatory patients, surgery did not improve local control, survival or ambulation but improved quality of life, and SBRT gave durable local control; randomised trials are needed.",
+], read=[("abstract (BVS)", "https://pesquisa.bvsalud.org/bvsiec/resource/pt/mdl-37890190")],
+   tags=["Meta-analysis", "Mostly non-randomised studies", "Abstract only"])
+
+COPENHAGEN = E("Copenhagen (Suppli 2020)", "SBRT 16 Gy x1 vs decompressive surgery plus 30 Gy in 10 fractions for spinal cord compression", [
+    "Single-institution randomised non-inferiority trial; 130 patients planned; primary endpoint ability to walk (EQ-5D-5L).",
+    "Suppli MH, Munck af Rosenschold P, Dahl B, Berthelsen AK, Engelholm SA, Pappot H. Premature termination of a randomized controlled trial on image-guided stereotactic body radiotherapy of metastatic spinal cord compression. Oncologist 2020;25(3). " + doi("10.1634/theoncologist.2019-0672") + ".",
+    "Only 10 patients were accrued in 23 months (6 surgery, 4 SBRT) and the trial was closed for poor accrual. 3 of 4 SBRT patients kept walking; at 6 weeks one patient in each arm was not ambulatory.",
+    "Conclusion: SBRT seemed feasible, but the trial was futile because of accrual, which shows how hard it is to randomise SBRT against surgery.",
+], read=[("abstract (Lund University)", "https://lup.lub.lu.se/record/be7cce25-2d63-42df-92d7-73be8e5ab83d")],
+   tags=["Stopped early: 10 of 130 patients", "Abstract only"])
+
+MSCC_CONSENSUS = E("International Multidisciplinary Consensus Group for MSCC (Lancet Oncol 2026)", "definitions, reporting items and endpoints for trials and audits of metastatic spinal cord compression", [
+    "Delphi consensus after a systematic review of prospective MSCC trials (2003 to February 2024); experts from 20 countries (74 in round 1, 71 in round 2); consensus threshold over 75%; 49 statements agreed.",
+    "Wong HCY, Choi JI, Marta GN, Lee SF, Chan AW, D'Alma Costa Santos M, Leung S, Wong E, Chan S, Hircock C, Raman S, Oldenburger E, Simone CB, Dearnaley D, Maranzano E, Chow E, Rades D, Hoskin P. Lancet Oncol 2026;27(2):e111-e122. " + doi("10.1016/S1470-2045(25)00602-3") + ".",
+    "Content: definitions of clinical, radiological and impending MSCC (the Bilsky scale for radiological and impending compression); baseline and follow-up assessment of pain, motor and sensory function, ambulation and sphincter function; standard functional scales, response criteria, endpoint definitions and timing; core mandatory and secondary endpoints for each clinical scenario; minimum reporting for surgery and for RT toxicity. The wording of the statements and their agreement percentages were not read.",
+    "This is a consensus on definitions and endpoints for research, not a treatment guideline.",
+], read=[("abstract (EM Consulte)", "https://www.em-consulte.com/article/1790829/international-multidisciplinary-consensus-group-fo")],
+   tags=["Consensus, not a treatment guideline", "Abstract only"])
 
 # ---------------------------------------------------------------- spine SBRT trials
 
@@ -92,8 +136,10 @@ SC24 = E("CCTG SC.24 / TROG 17.06 (Canada 13, Australia 5 hospitals)", "SBRT 24 
     ]),
     "Toxicity: grade 3 pain 5% vs 4%; vertebral compression fracture (any grade) 11% (12/110) vs 17% (20/115); one grade 3 fracture after SBRT and one grade 4 after conventional RT; no grade 5 events and no radiation myelopathy.",
     "Conclusion: 24 Gy in 2 fractions gave more complete pain responses than conventional RT and is appropriate for selected patients; conventional RT remains reasonable when expected survival is under 3 months.",
+    "Economic analysis (Kerba M, De Abreu Lourenco R, Sahgal A, et al. An economic analysis of SC24 in Canada: a randomized study of SBRT compared with conventional palliative RT for spinal metastases. Int J Radiat Oncol Biol Phys 2024;119(4):1061-1068. " + doi("10.1016/j.ijrobp.2023.12.052") + "; abstract only): base-case incremental cost-effectiveness ratio CAD 9,040 per QALY gained for SBRT; in sensitivity analyses CAD 5,457-241,051 when the utility of no local failure was varied and CAD 7,345-123,361 when the SBRT cost was varied.",
 ], read=[("full text (University of Toronto)", "https://surgery.utoronto.ca/sites/default/files/assets/news/documents/ATT_1623469388688_1-s2.0-S1470204521001960-main%281%29.pdf"),
-         ("citation (McMaster)", "https://experts.mcmaster.ca/scholarly-works/1983445")], tags=["Randomised phase 2/3"])
+         ("citation (McMaster)", "https://experts.mcmaster.ca/scholarly-works/1983445"),
+         ("economic analysis, abstract (BVB)", "https://bvbvf1.bib-bvb.de/vufind/PrimoRecord/cdi_proquest_miscellaneous_2924999470")], tags=["Randomised phase 2/3"])
 
 RTOG0631 = E("NRG Oncology/RTOG 0631 (USA, Canada; NCT00922974)", "single-fraction SRS 16 or 18 Gy vs conventional 8 Gy x1 for 1-3 localised vertebral metastases", [
     "Phase 3 part of a phase 2/3 trial, randomised 2:1, not blinded. 353 enrolled, 339 analysed (209 SRS, 130 conventional). Solitary metastasis, 2 contiguous levels, or up to 3 separate sites. SRS treated only the involved level(s); conventional RT treated the involved vertebra plus one above and one below. Primary endpoint: pain response at 3 months (improvement of 3 or more points on a 0-10 scale without worsening elsewhere or more analgesics).",
@@ -146,7 +192,34 @@ WONG = E("Meta-analysis (Wong 2023)", "SBRT vs conventional RT for spinal metast
     "Wong HCY, Lee SF, Chan AW, et al. Stereotactic body radiation therapy versus conventional external beam radiotherapy for spinal metastases: a systematic review and meta-analysis of randomized controlled trials. Radiother Oncol 2023;189. 3 RCTs, 642 patients (searches to May 2023).",
     "Overall pain response no different: 3 months RR 1.12 (0.74-1.70), p=0.59; 6 months RR 1.29 (0.97-1.72), p=0.08. Complete pain response (2 trials) favoured SBRT: 3 months RR 2.52 (1.58-4.01), p<0.0001; 6 months RR 2.48 (1.23-4.99), p=0.01. No difference in local progression or overall survival. Less dermatitis with SBRT, RR 0.17 (0.03-0.96).",
     "Conclusion: SBRT is safe and may give more complete pain responses; more trials are needed to find which patients benefit.",
-], read=[("record (Utrecht University)", "https://dspace.library.uu.nl/handle/1874/450642")], tags=["Meta-analysis"])
+    "Update: when the same group added the RTOG 0631 complete-response data and DOSIS (Wong 2025, Ann Palliat Med 2025;14(2):155-159, listed on the " + BONE + " page), the pooled complete pain response at 3 and 6 months was no longer significant; an editorial (Simone CB, Ann Palliat Med 2025;14(3):317-319, " + doi("10.21037/apm-25-49") + ") restates this.",
+], read=[("record (Utrecht University)", "https://dspace.library.uu.nl/handle/1874/450642"), ("Simone 2025 editorial (AME)", "https://apm.amegroups.org/article/view/138687/html")], tags=["Meta-analysis"])
+
+PRO24 = E("Pooled analysis of 4 randomised trials (Pract Radiat Oncol 2024)", "spine SBRT vs conventional RT for painful spinal metastases", [
+    "Pooled comparative analysis of 4 randomised trials published 2018-2024 (Sprave 2018, CCTG SC.24, DOSIS and NRG/RTOG 0631, as listed by the 2026 preprint below), 686 patients (383 SBRT, 303 conventional RT).",
+    "Stereotactic body radiation therapy versus conventional radiation therapy for painful spinal metastases: a comparative analysis of randomized trials and practical considerations. Pract Radiat Oncol 2024, epub 6 July 2024. " + pm(38977158) + ". Authors and volume were not shown on the page read.",
+    ("Outcomes (SBRT vs conventional RT):", [
+        "Overall pain response at 1, 3 and 6 months 53.6%, 52.4% and 58.8% vs 48.4%, 47.9% and 43.8% (p>0.05).",
+        "Complete pain response at 3 months 31.9% vs 14.8%, RR 2.26 (95% CI 1.48-3.45), p<0.001; at 6 months 34.4% vs 16.3%, RR 1.83 (0.74-4.53), p=0.194.",
+        "Median BED10 50 Gy vs 28 Gy; no dose-response with increasing BED.",
+    ]),
+    "Toxicity: vertebral compression fracture 17.3% vs 18.4%.",
+], read=[("abstract (BVS)", "https://pesquisa.bvsalud.org/ses/resource/pt/mdl-38977158")], tags=["Meta-analysis", "Abstract only"])
+
+FAROOQ = E("Farooq 2026 meta-analysis (Research Square preprint)", "spine SBRT vs conventional RT, 4 randomised trials", [
+    "Systematic review and meta-analysis (PROSPERO CRD420261364448), searches to 15 April 2026: Sprave (27 vs 28 patients), SC.24 (114 vs 115), DOSIS (33 vs 30) and RTOG 0631 (209 vs 130).",
+    "Farooq O, Mubarika M, Naveed T, Rafique R, Majeed AG, et al. Stereotactic body radiation therapy versus conventional external beam radiotherapy for spinal metastases: a systematic review and meta-analysis. Research Square, posted December 2026. " + doi("10.21203/rs.3.rs-11839884/v1") + ".",
+    ("Outcomes (SBRT vs conventional RT):", [
+        "Overall pain response at 3 months RR 1.11 (95% CI 0.73-1.68), I2 79%; without RTOG 0631, RR 1.34 (1.07-1.69), I2 0%. At 6 months RR 1.34 (1.05-1.70), p=0.02 (50.2% vs 36.0%).",
+        "Complete pain response at 3 months RR 2.23 (1.46-3.41), p=0.0002; at 6 months RR 1.77 (0.73-4.28).",
+        "Local progression RR 0.53 (0.22-1.24); overall survival HR 0.93 (0.75-1.16); vertebral compression fracture RR 0.95 (0.56-1.62).",
+    ]),
+], read=[("full text (Research Square)", "https://www.researchsquare.com/article/rs-11839884/v1")], tags=["Meta-analysis", "Preprint, not peer reviewed"])
+
+ALLSTAR = E("ALL-STAR (Stanford; NCT06173401)", "spine SRS 22 Gy x1 vs 28 Gy in 2 fractions", [
+    "Randomised phase III, single centre; 1-3 spinal metastases (no more than 2 contiguous levels); primary endpoint 1-year local control (SPINO criteria); 274 patients planned, assuming 1-year local failure of 12.5% vs 5.4%.",
+    "Protocol: Pratapneni A, ..., Pollom EL. Single- versus multi-fraction spine stereotactic radiosurgery (ALL-STAR) for patients with spinal metastases: a randomized phase III trial protocol. BMC Cancer 2025 (21 February 2025). " + doi("10.1186/s12885-025-13655-6") + ".",
+], read=[("protocol (PMC)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC11846292")], tags=["Protocol only / ongoing"])
 
 GUNINSKI = E("Meta-analysis for the ESTRO guideline (Guninski 2023)", "efficacy and safety of spine SBRT", [
     "Guninski RS, Cuccia F, Alongi F, et al. Efficacy and safety of SBRT for spine metastases: a systematic review and meta-analysis for preparation of an ESTRO practice guideline. Radiother Oncol 2023. " + doi("10.1016/j.radonc.2023.109969") + ".",
@@ -171,7 +244,7 @@ NICE = G("after:Guidelines_and_Standards", "NICE NG234 (2023): spinal metastases
     ("Evidence used for RT", "The radiotherapy evidence review included SCORAD III, ICORG 05-03, the Maranzano 2005 and 2009 trials, SCORE-2, SC.24 and Sprave 2018, among others.", ""),
 ], NICE_SRC)
 
-ASTRO_SRC = ("From: Alcorn S, Cortes AA, Bradfield L, et al. External beam radiation therapy for palliation of symptomatic bone metastases: an ASTRO clinical practice guideline. Pract Radiat Oncol 2024;14(5):377-397 ("
+ASTRO_SRC = ("From: Alcorn S, Artal Cortes A, Bradfield L, et al. External beam radiation therapy for palliation of symptomatic bone metastases: an ASTRO clinical practice guideline. Pract Radiat Oncol 2024;14(5):377-397 ("
              + doi("10.1016/j.prro.2024.04.018") + ", " + pm(38788923) + "; read in the abstract and an "
              + a("https://ascopost.com/articles/2024/05-may/astro-releases-updated-clinical-guidelines-on-radiation-therapy-for-patients-with-bone-metastases/", "ASCO Post report")
              + ", full text not opened, so evidence grades are not given). Guckenberger M, Andratschke N, Belka C, et al. ESTRO clinical practice guideline: stereotactic body radiotherapy for spine metastases. Radiother Oncol 2024;190:109966 ("
@@ -199,7 +272,7 @@ ESTRO = G("after:Doses", "ESTRO 2024 clinical practice guideline: SBRT for spine
 OTHER_SBRT_G = G("after:Doses", "ASTRO 2024 and NICE 2023 on spine SBRT", [
     ("ASTRO", "SBRT is conditionally recommended over conventional palliative RT for selected patients with good performance status who are not having surgery and have no neurological symptoms or signs.", ""),
     ("NICE NG234", "SABR may be considered for spinal metastases in people with a good prognosis or with up to 3 oligometastases involving the spine; otherwise a single 8 Gy fraction (1.10.2).", ""),
-], "From: Alcorn S, Cortes AA, Bradfield L, et al. Pract Radiat Oncol 2024;14(5):377-397 (" + doi("10.1016/j.prro.2024.04.018") + ", " + pm(38788923)
+], "From: Alcorn S, Artal Cortes A, Bradfield L, et al. Pract Radiat Oncol 2024;14(5):377-397 (" + doi("10.1016/j.prro.2024.04.018") + ", " + pm(38788923)
    + "; abstract and news report only); NICE guideline NG234, 2023 (" + a("https://www.nice.org.uk/guidance/NG234/chapter/recommendations", "recommendations") + "). Summarised in NeoRO's words.")
 
 
@@ -210,8 +283,9 @@ def scc_main():
 <ul>
 <li><b>Single fraction vs 5 fractions:</b> in SCORAD III (686 eligible patients) a single 8 Gy narrowly missed non-inferiority to 20 Gy in 5 fractions for walking at 8 weeks (69.3% vs 72.7%), with no survival difference. In the smaller ICORG 05-03 trial a single 10 Gy was non-inferior for mobility, but re-treatment was more common (25% vs 5.4%).</li>
 <li><b>Short life expectancy:</b> in Maranzano 2009 a single 8 Gy and 8 Gy x2 worked about equally; the 2015 Cochrane review drew the same conclusion for ambulant patients with expected survival under 6 months.</li>
-<li><b>SBRT:</b> the spine SBRT trials (SC.24, RTOG 0631, DOSIS) excluded symptomatic cord compression, and the ESTRO 2024 guideline recommends against SBRT for it. See """ + SRS + """.</li>
-<li><b>Guidelines:</b> NICE NG234 (2023) recommends a single 8 Gy fraction for most patients; ASTRO 2024 lists 8 Gy x1, 16 Gy in 2, 20 Gy in 5 and 30 Gy in 10 fractions (orange boxes under Guidelines and Standards).</li>
+<li><b>SBRT and dose escalation:</b> the spine SBRT trials (SC.24, RTOG 0631, DOSIS) excluded symptomatic cord compression, and the ESTRO 2024 guideline recommends against SBRT for it (see """ + SRS + """). Higher-dose or boosted schedules (PRE-MODE, RAMSES-01, an SBRT boost phase 1) have only been compared with historical or no controls; in the long-term PRE-MODE analysis 5 x 5 Gy did not differ significantly from 10 x 3 Gy.</li>
+<li><b>Surgery and SBRT in ambulatory patients:</b> a 2024 meta-analysis (54 mostly non-randomised studies, 4,101 patients) found that surgery did not improve local control, walking or survival in patients who could still walk, but improved quality of life; SBRT gave 1-year local control of about 86%. A Copenhagen trial of SBRT vs surgery closed after 10 of 130 patients (see Surgery + RT vs. RT alone).</li>
+<li><b>Guidelines and definitions:</b> NICE NG234 (2023) recommends a single 8 Gy fraction for most patients; ASTRO 2024 lists 8 Gy x1, 16 Gy in 2, 20 Gy in 5 and 30 Gy in 10 fractions. A 2026 international consensus (Lancet Oncol) sets definitions and trial endpoints for spinal cord compression (boxes under Guidelines and Standards).</li>
 </ul>""")
     steroids = HTML("after:Steroids", "<p><b>Cochrane review 2015</b> (George R et al., " + doi("10.1002/14651858.CD006716.pub3") + "): high-dose dexamethasone (96-100 mg) vs moderate dose or none did not clearly improve walking (60% vs 55%) and increased serious adverse events (17% vs 0%, RR 8.02, 1.03-62.37). "
                     "<b>NICE NG234 (2023)</b> recommends 16 mg oral dexamethasone daily for neurological symptoms or signs (see the guideline box under Guidelines and Standards).</p>")
@@ -220,14 +294,17 @@ def scc_main():
     xref = HTML("after:RT_Dose", "<p><b>SBRT for spine metastases:</b> the randomised SBRT trials (CCTG SC.24, NRG/RTOG 0631, DOSIS) excluded patients with neurologically symptomatic cord or cauda equina compression, and the ESTRO 2024 guideline recommends against SBRT for symptomatic compression. These trials are summarised on the "
                 + SRS + " page.</p>")
     retreat = HTML("after:Re-treatment", "<p><b>NICE NG234 (2023)</b>: consider re-irradiation when the first course worked and symptoms come back 3 months or more later, weighing the total biologically equivalent dose, the interval and the volume. In ICORG 05-03, re-treatment at the same site was needed in 25% after a single 10 Gy vs 5.4% after 20 Gy in 5 fractions (see RT Dose).</p>")
+    surgery_new = S("after:Surgery_+_RT_vs._RT_alone", "Newer evidence: ambulatory patients and SBRT vs surgery", [JNS24, COPENHAGEN])
+    consensus = S("after:Guidelines_and_Standards", "Definitions and endpoints for trials (international consensus 2026)", [MSCC_CONSENSUS])
+    # Boxes with the same anchor appear in reverse order of listing.
     write("Palliation/Spinal_Cord_Compression",
-          "Spinal cord compression: SCORAD III, ICORG 05-03, Maranzano 2009 (single vs 2 fractions), Cochrane 2015, PRE-MODE, RAMSES-01, SBRT boost phase 1; NICE NG234 2023, ASTRO 2024 and ESTRO 2024 guidelines",
-          D, [top, steroids, surgery,
+          "Spinal cord compression: SCORAD III, ICORG 05-03, Maranzano 2009 (single vs 2 fractions), Cochrane 2015, PRE-MODE (with 2025 long-term analysis), RAMSES-01, SBRT boost phase 1 (2025 publication); J Neurosurg Spine 2024 meta-analysis (ambulatory patients), Copenhagen SBRT vs surgery trial (stopped early); NICE NG234 2023, ASTRO 2024 and ESTRO 2024 guidelines; 2026 international consensus on definitions and endpoints",
+          D, [top, steroids, surgery_new, surgery,
               xref,
               S("after:RT_Dose", "Dose and fractionation: newer trials", [SCORAD, ICORG, MARANZANO09, COCHRANE, PREMODE, RAMSES, BOOST],
                 intro="Placed above SCORE-2. The non-randomised phase II and phase 1 studies at the end compare with historical or no controls."),
               retreat,
-              ASTRO_SCC, NICE])
+              consensus, ASTRO_SCC, NICE])
 
 
 def scc_randomized():
@@ -235,18 +312,20 @@ def scc_randomized():
 <ul>
 <li>Three more randomised dose trials are now listed under RT Dose: SCORAD III (8 Gy x1 vs 20 Gy in 5), ICORG 05-03 (10 Gy x1 vs 20 Gy in 5) and Maranzano 2009 (8 Gy x1 vs 8 Gy x2), with the 2015 Cochrane review.</li>
 <li>SCORE-2 (4 Gy x5 vs 3 Gy x10, Rades 2016) is summarised on the main """ + MSCC + """ page.</li>
-<li>Steroids and surgery: NeoRO checked in December 2026 and found no new randomised trials; the 2015 Cochrane review pools only the trials already listed here.</li>
+<li>Steroids and surgery: NeoRO checked in December 2026 and found no new completed randomised trials; the 2015 Cochrane review pools only the trials already listed here. A Copenhagen trial of SBRT 16 Gy x1 vs decompressive surgery plus 30 Gy in 10 fractions closed after 10 of 130 planned patients (under Surgery).</li>
 </ul>""")
     write("Palliation/Spinal_Cord_Compression/Randomized",
-          "Spinal cord compression, randomised evidence: SCORAD III, ICORG 05-03, Maranzano 2009, Cochrane 2015",
-          D, [top, S("after:RT_Dose", "Dose and fractionation: newer randomised trials", [SCORAD, ICORG, MARANZANO09, COCHRANE])])
+          "Spinal cord compression, randomised evidence: SCORAD III, ICORG 05-03, Maranzano 2009, Cochrane 2015; Copenhagen SBRT vs surgery trial (stopped early)",
+          D, [top, S("after:Surgery", "SBRT vs surgery: a trial stopped early", [COPENHAGEN]),
+              S("after:RT_Dose", "Dose and fractionation: newer randomised trials", [SCORAD, ICORG, MARANZANO09, COCHRANE])])
 
 
 def spinal_radiosurgery():
     top = HTML("top", """<h3>Where the evidence stands now (December 2026)</h3>
 <ul>
 <li><b>Painful spinal metastases:</b> in CCTG SC.24, SBRT 24 Gy in 2 fractions gave more complete pain responses at 3 months than 20 Gy in 5 fractions (35% vs 14%), and the dose-intensified SBRT in DOSIS improved pain at 6 months; but in NRG/RTOG 0631 a single 16-18 Gy was not better than 8 Gy x1 for pain at 3 months.</li>
-<li>A 2023 meta-analysis of the randomised trials found more complete pain responses with SBRT but no difference in overall pain response or survival.</li>
+<li><b>Pooled trials:</b> a 2024 pooled analysis of the 4 spine trials (686 patients) found no significant gain in overall pain response but more complete responses at 3 months (31.9% vs 14.8%, RR 2.26). The 2023 meta-analysis reached the same conclusion, but its 2025 update with RTOG 0631 and DOSIS added found the complete-response gain no longer significant; a December 2026 preprint meta-analysis (not peer reviewed) again found more complete responses at 3 months (RR 2.23).</li>
+<li><b>Cost and ongoing trials:</b> in Canada, SBRT 24 Gy in 2 fractions in SC.24 cost CAD 9,040 per QALY gained (base case). ALL-STAR (Stanford, phase III) compares 22 Gy x1 with 28 Gy in 2 fractions for local control.</li>
 <li><b>Dose:</b> in a phase 3 trial of oligometastases (most patients with spine lesions), 24 Gy x1 gave better local control than 9 Gy x3.</li>
 <li>The <b>ESTRO 2024</b> guideline recommends SBRT for selected patients and most eligible oligometastatic patients, prefers 12 Gy x2 for painful metastases, and recommends against SBRT for symptomatic cord compression (see """ + MSCC + """).</li>
 </ul>""")
@@ -254,11 +333,13 @@ def spinal_radiosurgery():
                  "ESTRO lists 24 Gy x1, 12 Gy x2, 10 Gy x3 and 7 Gy x5 as examples above its minimum of the equivalent of 18 Gy in 1 fraction.</p>")
     trials = S("after:Doses", "Randomized trials", [SC24, RTOG0631, DOSIS, SPRAVE, ZELEFSKY, VERTICAL, ROBOMET],
                intro="The last two included bone metastases at all sites and are covered more fully under " + BONE + ".")
-    meta = S("after:Doses", "Meta-analyses", [WONG, GUNINSKI])
+    meta = S("after:Doses", "Meta-analyses", [PRO24, FAROOQ, WONG, GUNINSKI],
+             intro="Wong 2025, which updates Wong 2023 with RTOG 0631 and DOSIS, is listed on the " + BONE + " page with the meta-analyses of all bone sites.")
+    ongoing = S("after:Doses", "Ongoing randomised trials", [ALLSTAR])
     # Boxes with the same anchor appear in reverse order of listing, so the list is written bottom-up.
     write("Spinal_radiosurgery",
-          "Spinal radiosurgery: SC.24, RTOG 0631, DOSIS, Heidelberg phase II, MSKCC 24 Gy x1 vs 9 Gy x3, VERTICAL, ROBOMET; meta-analyses (Wong 2023, Guninski 2023); ESTRO 2024, ASTRO 2024 and NICE 2023 guidance; doses",
-          D, [top, OTHER_SBRT_G, ESTRO, meta, trials, doses])
+          "Spinal radiosurgery: SC.24 (with 2024 economic analysis), RTOG 0631, DOSIS, Heidelberg phase II, MSKCC 24 Gy x1 vs 9 Gy x3, VERTICAL, ROBOMET; meta-analyses (Pract Radiat Oncol 2024 pooled analysis of 4 RCTs, Farooq 2026 preprint, Wong 2023, Guninski 2023); ALL-STAR (ongoing); ESTRO 2024, ASTRO 2024 and NICE 2023 guidance; doses",
+          D, [top, OTHER_SBRT_G, ESTRO, meta, ongoing, trials, doses])
 
 
 def main():

@@ -3,8 +3,9 @@
 
 Numbers were read at the sources linked in each entry's "Read at" line during the
 December 2026 palliative research session (notes research_A_bone.md, plus the hemibody and
-RTOG 97-14 entries of research_D_oligomets_general.md). Spine SBRT trial entries (VERTICAL,
-ROBOMET, Heidelberg phase II) are reused from gen_cns_spine.py, which is not modified here.
+RTOG 97-14 entries of research_D_oligomets_general.md), and the second pass of 2026-12-22
+(research2_R2_bone_cns.md, research2_R1_retry.md, research2_R3_new_topics.md). Spine SBRT trial
+entries (VERTICAL, ROBOMET, Heidelberg phase II) are reused from gen_cns_spine.py.
 Run: python3 scripts/gen_pall_bone.py
 """
 from neoro_lib import E, S, G, HTML, write, pm, doi, a, wiki
@@ -25,15 +26,16 @@ ROBOMET_B = ROBOMET.replace(SELF, "")
 
 # ---------------------------------------------------------------- guidelines
 
-ASTRO_SRC = ("From: Alcorn S, Cortés ÁA, Bradfield L, Brennan M, Dennis K, Diaz DA, et al. External beam radiation therapy for palliation of symptomatic bone metastases: an ASTRO clinical practice guideline. "
-             "Pract Radiat Oncol 2024;14(5):377-397 (" + doi("10.1016/j.prro.2024.04.018") + ", " + pm(38788923) + "). Developed with ASCO and the Musculoskeletal Tumor Society; based on an AHRQ systematic review of the literature to January 2023 plus RTOG 0631; replaces the 2017 update. "
+ASTRO_SRC = ("From: Alcorn S, Artal Cortes A, Bradfield L, Brennan M, Dennis K, Diaz DA, Doung Y, Elmore S, Hertan L, Johnstone C, Jones J, Larrier N, Lo SS, Nguyen Q, Tseng YD, Yerramilli D, Zaky S, Balboni T. External beam radiation therapy for palliation of symptomatic bone metastases: an ASTRO clinical practice guideline. "
+             "Pract Radiat Oncol 2024;14(5):377-397 (" + doi("10.1016/j.prro.2024.04.018") + ", " + pm(38788923) + "). Developed with ASCO and the Musculoskeletal Tumor Society and endorsed by CARO, ESTRO, MSTS and RANZCR; based on an AHRQ systematic review of the literature to January 2023 plus RTOG 0631; 5 key questions; replaces the 2017 update. "
              "The journal's full text refused access, so the recommendations and their strength and quality labels were read in the "
              + a("https://assets.ctfassets.net/07cwnclyy106/1Srxu0Ev30olVrPXlaAwWT/6a3d37cb3148eaee996a6eeb346d0067/EGT-727.v2_Download.pdf", "ECRI Guidelines Trust summary")
              + " (a secondary summary; consensus percentages were not given there), with the "
              + a("https://scholars.duke.edu/publication/1634048", "abstract") + ", the "
              + a("https://www.astro.org/news-and-publications/news-and-media-center/news-releases/2024/astro-clinical-guideline-on-radiation-therapy-for-bone-metastases-emphasizes-patient-centered-care", "ASTRO press release")
              + " and a " + a("https://www.healio.com/news/hematology-oncology/20240726/astro-issues-updated-guideline-for-symptomatic-bone-metastases", "Healio report")
-             + ". Labels are strength; quality of evidence. Summarised in NeoRO's words.")
+             + ". A second attempt in December 2026 still could not open the journal's full text, so these labels remain unverified against the journal; a "
+             + a("https://scholar.rochesterregional.org/rrhpubs/2479", "repository abstract") + " confirms the content of the recommendations. Labels are strength; quality of evidence. Summarised in NeoRO's words.")
 
 ASTRO = G("after:Guidelines", "ASTRO 2024 (with ASCO and MSTS): EBRT for symptomatic bone metastases, all key questions", [
     ("KQ1.1 Pain", "RT is recommended to reduce pain from symptomatic bone metastases.", "Strong; High (overall pain), Moderate (neuropathic pain)"),
@@ -131,7 +133,22 @@ DOSE_TABLE = HTML("after:Guidelines", """<h4>Dose schedules in current guideline
 
 # ---------------------------------------------------------------- endpoints
 
-CONSENSUS12 = E("International Bone Metastases Consensus Working Party (2012 update)", "palliative RT endpoints for trials in bone metastases", [
+CONSENSUS26 = E("International Bone Metastases Consensus Working Party (second update, 2026)", "palliative RT endpoints for future trials in bone metastases; supersedes the 2012 update", [
+    "Modified two-phase Delphi: 125 invited, 58 took part in phase I and 44 in phase II; consensus threshold 75%. Consensus on 38 of 49 statements (78%), 18 of them new or revised (journal abstract; the ASTRO 2025 congress abstract gave 37 of 48 and 16).",
+    "International consensus on palliative radiotherapy endpoints for future clinical trials in bone metastases: a second update. Radiother Oncol 2026;214:111300 (online 22 November 2025). Authors per the ASTRO 2025 abstract: Oldenburger ESA, Jomy J, van der Velden JM, Lee SF, Wong HY, Spalek M, Marta GN, Simone CB II, Rembielak A, Hoskin P, van der Linden Y, Navarro Domènech I, Rades D, Chow E, Wong P, Raman S (author order of the journal paper not verified; DOI not shown).",
+    ("Key points (ASTRO 2025 abstract):", [
+        "Use the ESTRO-ACROP definitions of uncomplicated and complicated bone metastases; minimum baseline pain 2/10.",
+        "Pain on a 0-10 scale with a body diagram; analgesics as oral morphine equivalents, recording adjuvant analgesics and steroids.",
+        "Net pain relief introduced as an endpoint; quality of life and skeletal-related events as endpoints in all trials; stratify by tumour type and include all ages.",
+        "Highly conformal techniques allowed, with the CTV limited to the affected bone or a GTV expansion.",
+        "Pain flare assessed at 7-10 days; pain response at 1, 2 and 3 months; follow-up de-intensified after 6 months.",
+        "Unresolved: the pre-treatment assessment window, the timing of the first assessment after RT (3 vs 7 days), and worst vs mean pain.",
+    ]),
+], read=[("abstract (UMC Utrecht)", "https://researchinformation.umcutrecht.nl/en/publications/international-consensus-on-palliative-radiotherapy-endpoints-for-/"),
+         ("ASTRO 2025 abstract", "https://am25.astro.org/sessions/pqa-08-21641/international-consensus-on-palliative-radiotherapy-endpoints-for-bone-metastases-trials-secon-108340")],
+   tags=["Consensus, not level 1", "Abstract only"])
+
+CONSENSUS12 = E("International Bone Metastases Consensus Working Party (2012 update)", "palliative RT endpoints for trials in bone metastases; superseded by the 2026 second update above", [
     "Two-phase survey of 49 experts from ASTRO, ESTRO, the RANZCR Faculty of Radiation Oncology and CARO; consensus on response definitions, eligibility, re-irradiation, changes in systemic therapy and follow-up. Updates the 2002 consensus listed below.",
     "Chow E, Hoskin P, Mitera G, Zeng L, Lutz S, Roos D, et al. Update of the international consensus on palliative radiotherapy endpoints for future clinical trials in bone metastases. Int J Radiat Oncol Biol Phys 2012;82(5):1730-1737. " + doi("10.1016/j.ijrobp.2011.02.008") + ".",
 ], read=[("abstract (Duke)", "https://scholars.duke.edu/publication/744202")], tags=["Abstract only"])
@@ -219,6 +236,13 @@ SAITO = E("Saito 2019 (Adv Radiat Oncol)", "single vs multiple fractions in non-
     "Outcomes: overall response 67% (884/1321) single fraction vs 70% (953/1360), OR 0.85 (95% CI 0.66-1.08); complete response (5 studies) 26% vs 35%, OR 0.89 (0.70-1.13). All studies at serious risk of bias; the result was inconclusive.",
 ], read=[("full text (PMC)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC6817531/")], tags=["Meta-analysis", "Non-randomised studies"])
 
+BOMBOKA = E("Bomboka 2024 (J Med Imaging Radiat Oncol)", "palliative RT for painful bone metastases in low- and middle-income countries", [
+    "Systematic review without meta-analysis (heterogeneity and risk of bias): 11 studies, 860 patients (6 randomised trials, 4 prospective non-randomised, 1 retrospective). GRADE certainty moderate in 1, low in 9, very low in 1.",
+    "Bomboka VK, Galietta E, Donati CM, et al. Assessing the effectiveness of palliative radiotherapy for painful bone metastases in low- and middle-income countries: a systematic review. J Med Imaging Radiat Oncol 2024. " + doi("10.1111/1754-9485.13647") + ".",
+    "Findings (medians of study-level rates): single fraction (8 Gy or 8-10 Gy x1) complete response 22% (11.5-37.1), partial 53.8%, overall about 75.8%; multiple fractions (30 Gy/10, 20 Gy/5, 27 Gy/3) complete response 19% (0-35.1), partial 65%, overall about 84%. The four randomised trials of single vs multiple fractions from these countries (each under 100 patients) found no significant difference in pain relief.",
+], read=[("full text (University of Bologna)", "https://cris.unibo.it/retrieve/e11950fb-4cab-4af5-918b-eff7f13bbf76/J%20Med%20Imag%20Rad%20Onc%20-%202024%20-%20Kaganda%20Bomboka%20-%20Assessing%20the%20effectiveness%20of%20palliative%20radiotherapy%20for%20painful%20bone.pdf")],
+   tags=["Systematic review, no pooling"])
+
 BEHROOZIAN = E("Behroozian 2022 (Radiother Oncol)", "update of the systematic review and meta-analysis (editorial)", [
     "Behroozian T, Navarro I, Hoskin P, et al. Update on the systematic review/meta-analysis of uncomplicated bone metastases treated with external beam radiation. Radiother Oncol 2022;174:109-110. " + doi("10.1016/j.radonc.2022.07.010") + ", " + pm(35850265) + ". An editorial; no numbers were read. The RCR cites it as Level 1a support for 8 Gy.",
 ], read=[("record (MSKCC)", "https://synapse.mskcc.org/synapse/works/197180"), ("record (Utrecht University)", "https://dspace.library.uu.nl/handle/1874/448091")], tags=["Editorial"])
@@ -275,6 +299,44 @@ RTOG9714V = E("RTOG 97-14 vertebral subset (Howell 2013)", "8 Gy/1 vs 30 Gy/10 f
     "Howell DD, James JL, Hartsell WF, et al. Cancer 2013;119(4):888-896. " + doi("10.1002/cncr.27616") + ".",
     "Outcomes: pain response at 3 months 70% vs 62% (p=0.59); acute grade 2-4 toxicity 10% vs 20% (p=0.01); re-treatment at 3 years 15% vs 5% (p=0.01); no myelopathy; median overall survival 9.3 vs 10.6 months (p=0.51).",
 ], read=[("full text (PMC)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC5746185"), ("record (Penn State)", "https://pure.psu.edu/en/publications/single-fraction-radiotherapy-versus-multifraction-radiotherapy-fo/")])
+
+RTOG9714C = E("RTOG 97-14 (NCT00003162; Hartsell 2005)", "8 Gy/1 vs 30 Gy/10: full citation and figures the wikibook entry lacks", [
+    "Already listed below. Phase III; breast or prostate cancer with 1-3 painful sites and moderate to severe pain; 455 patients 8 Gy x1 vs 443 30 Gy in 10 fractions; Brief Pain Inventory at 3 months.",
+    "Hartsell WF, Scott CB, Bruner DW, Scarantino CW, Ivker RA, Roach M 3rd, Suh JH, Demas WF, Movsas B, Petersen IA, Konski AA, Cleeland CS, Janjan NA, DeSilvio M. Randomized trial of short- versus long-course radiotherapy for palliation of painful bone metastases. J Natl Cancer Inst 2005;97(11):798-804. " + doi("10.1093/jnci/dji139") + ", " + pm(15928300) + ".",
+    "Outcomes: overall response 66%; complete response 15% vs 18% and partial 50% vs 48% (p=0.6); 33% off narcotics at 3 months; pathological fracture 5% vs 4%; re-treatment 18% vs 9% (p<0.001).",
+    "Toxicity: acute grade 2-4 toxicity 10% vs 17% (difference 7%, 95% CI 3-12%; p=0.002); late toxicity 4% in both arms.",
+], read=[("abstract (Mayo Clinic)", "https://mayoclinic.elsevierpure.com/en/publications/randomized-trial-of-short-versus-long-course-radiotherapy-for-pal"),
+         ("citation (UCSF)", "https://cancer.ucsf.edu/node/213621"), ("record with DOI (Jio Institute)", "https://searchworks.jioinstitute.edu.in/articles/cmedm__15928300")],
+   tags=["Abstract only"])
+
+SHARON = E("SHARON Bone (Italy, 4 centres; NCT03503682)", "accelerated 20 Gy in 4 fractions (5 Gy twice daily over 2 days) vs 30 Gy in 10 fractions for complicated bone metastases", [
+    "Open-label randomised phase III non-inferiority trial, February 2018 - November 2021; 83 patients (42 SHARON, 41 standard). Painful complicated bone metastases (neuraxis involvement, pathological fracture and/or soft-tissue component), NRS 2 or more, ECOG under 4, no previous RT to the site. Primary endpoint: pain response at 1 month (NRS; complete = 0, partial = fall of 2 or more); non-inferiority margin 13% (absolute, from an expected 65%), one-sided alpha 0.05, power 65%.",
+    "Zamagni A, Siepe G, Gibertoni D, Donati CM, Cellini F, Fiorica F, Pezzulla D, Deodato F, Candoli F, Bisello S, Scirocco E, Manfrida S, Gabbani M, Cilla S, Macchia G, Morganti AG. Accelerated radiotherapy for complicated bone metastases: SHARON Bone randomized phase III trial shows non-inferiority compared to standard palliative fractionation (NCT03503682). Cancers (Basel) 2025;17(12):2000. " + doi("10.3390/cancers17122000") + ". Visits at 1, 2, 3, 6 and 12 months.",
+    ("Outcomes (SHARON vs 30 Gy/10):", [
+        "Overall pain response, intention to treat, 71.4% vs 63.4% (p=0.436); per protocol 78.9% vs 74.3% (p=0.638). Complete response 26.2% vs 19.5%. Response including the analgesic score 61.9% vs 46.3% (p=0.155). No confidence intervals reported.",
+        "RT not completed 0% vs 12.2% (p=0.026). Re-treatment 7.1% vs 14.6% (p=0.313). Overall survival no different (log-rank p=0.335; about half the patients had died by about 6 months).",
+    ]),
+    "Toxicity: any acute toxicity 31.0% vs 43.9% (p=0.190); grade 3 events 4.8% with SHARON; grade 4 vertebral fractures 4.8% in the standard arm, judged unlikely to be RT-related; no late toxicity. Quality of life to be published separately.",
+    "Conclusion: the 2-day schedule was non-inferior for pain response at 1 month, safe and had fewer interruptions; the trial was small, had low power (65%) and high attrition.",
+], read=[("full text (PMC)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC12190215")], tags=["Phase III, small and underpowered"])
+
+LIAKOULI = E("Athens (Liakouli 2024)", "8 Gy/1 vs 20 Gy/5 vs 30 Gy/10 for osteolytic bone metastases: remineralisation", [
+    "Randomised, 3 arms; 93 patients randomised (28, 33 and 32 analysed). Endpoints: bone density on CT (relative electron density), quality of life (QLQ-C30), pain and symptoms.",
+    "Liakouli Z, Zygogianni A, Georgakopoulos I, Mystakidou K, Kouvaris J, Antypas C, Nikoloudi M, Kouloulias V. Osteolytic bone metastasis: different radiotherapy fractionation schedules compared clinically and radiographically. Curr Oncol 2024;31(6):3064-3072. " + doi("10.3390/curroncol31060233") + ".",
+    "Outcomes: relative electron density at 3 months higher after 30 Gy/10 than after 8 Gy/1 (p=0.014; overall Kruskal-Wallis p=0.047). Quality of life and symptom scores improved in all groups (p<0.001), with no between-group difference reported.",
+], read=[("full text (MDPI)", "https://mdpi.com/1718-7729/31/6/233")], tags=["Small randomised trial", "Patient numbers do not reconcile in the source"])
+
+RIB = E("RIB (UK, 58 centres; ISRCTN86185157)", "single-dose ibandronate 6 mg IV vs 8 Gy x1 for localised metastatic bone pain in prostate cancer", [
+    "Open-label randomised phase III non-inferiority trial, April 2003 - November 2009; 470 men with prostate cancer (235 per arm) referred for palliative RT for localised bone pain, life expectancy over 3 months (breast and lung cancer were recruited at first, then excluded for poor accrual). 8 Gy x1 vs ibandronate 6 mg IV over 15 minutes. Primary endpoint: pain response at 4 weeks (WHO analgesic ladder and Effective Analgesic Score); non-inferiority margin 15% (90% CI). Sample size reduced from 580 to 470 after an interim analysis.",
+    "Hoskin P, Sundar S, Reczko K, Forsyth S, Mithal N, Sizer B, Bloomfield D, Upadhyay S, Wilson P, Kirkwood A, Stratford M, Jitlal M, Hackshaw A. A multicenter randomized trial of ibandronate compared with single-dose radiotherapy for localized metastatic bone pain in prostate cancer. J Natl Cancer Inst 2015;107(10):djv197. " + doi("10.1093/jnci/djv197") + ". Median follow-up 11.7 months; 84% had died by June 2012.",
+    ("Outcomes (ibandronate vs RT, worst pain, intention to treat):", [
+        "WHO response at 4 weeks 49.5% vs 53.1%, difference -3.7% (90% CI -12.4 to 5.0), p=0.49; at 12 weeks 56.1% vs 49.4%, +6.7% (-2.6 to 16.0); at 26 weeks 48.8% vs 52.8% (p=0.53).",
+        "Effective Analgesic Score response at 4 weeks 52.7% vs 60.2%, -7.5% (-15.7 to 0.7), p=0.14, the lower bound just outside the margin; at 12 weeks 56.7% vs 60.2%. RT relieved pain faster in the first 4 weeks (p=0.04).",
+        "Crossover or re-treatment 31% after starting ibandronate vs 24% after starting RT. Overall survival median 12.9 vs 12.2 months, HR 0.89 (95% CI 0.73-1.09), p=0.25.",
+    ]),
+    "Toxicity: diarrhoea 6% vs 12% (p=0.014); nausea 18% vs 26% (p=0.058); other toxicities 19% vs 9% (p=0.001); any 39% vs 41%. Quality of life no different except social well-being at 12 weeks.",
+    "Conclusion: a single ibandronate infusion gave outcomes similar to 8 Gy x1, RT may relieve pain faster in the first 4 weeks, and ibandronate could be considered where RT is not available.",
+], read=[("author accepted manuscript (UCL Discovery)", "https://discovery.ucl.ac.uk/10204827/1/Hackshaw_Hoskin%2014-0207%20trk%20chg%201.pdf"), ("record (UCL Discovery)", "https://discovery.ucl.ac.uk/id/eprint/10204827")])
 
 # ---------------------------------------------------------------- prophylactic RT
 
@@ -372,6 +434,22 @@ WANG = E("Wang 2022 meta-analysis (Front Oncol)", "SBRT vs conventional RT, 4 ra
     "Conclusion: better pain relief at 3 months with SBRT without more adverse events; the evidence base is small.",
 ], read=[("full text (PMC)", "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9627033/")], tags=["Meta-analysis"])
 
+APPRAISAL = ("Figures from a critical appraisal of the four 2022-2023 meta-analyses (Wong HCY, Chan AW, Johnstone P, et al. Ann Palliat Med 2023;12(6):1318-1330, "
+             + doi("10.21037/apm-23-218") + "), not read in the meta-analysis itself. The appraisal found that the four (Ito, Lee, Song, Wang) drew on 7 randomised trials and that 3-month pain response was better with SBRT in Song and Wang but not in Ito or Lee.")
+APPRAISAL_LINK = ("critical appraisal (AME)", "https://apm.amegroups.org/article/view/114330/html")
+
+LEE22 = E("Lee 2022 meta-analysis (Crit Rev Oncol Hematol)", "SBRT vs conventional RT for painful bone metastases, randomised trials", [
+    "Lee CC, Soon YY, Cheo T, et al. Stereotactic body radiation therapy versus conventional external beam radiation therapy for painful bone metastases: a systematic review and meta-analysis of randomized trials. Crit Rev Oncol Hematol 2022;178:103775. " + doi("10.1016/j.critrevonc.2022.103775") + ".",
+    "Outcomes: overall pain response at 3 months not significantly better with SBRT; local progression OR 0.19, p<0.01, in favour of SBRT (from the Nguyen and Sahgal trials).",
+    APPRAISAL,
+], read=[APPRAISAL_LINK], tags=["Meta-analysis", "Figures second-hand"])
+
+SONG23 = E("Song 2023 meta-analysis (Int J Radiat Oncol Biol Phys)", "SBRT vs conventional RT for pain relief from bone metastases", [
+    "Song X, Wei J, Sun R, et al. Stereotactic body radiation therapy versus conventional radiation therapy in pain relief for bone metastases: a systematic review and meta-analysis. Int J Radiat Oncol Biol Phys 2023;115:909-921. " + doi("10.1016/j.ijrobp.2022.10.017") + ". It excluded the RTOG 0631 abstract.",
+    "Outcomes: overall pain response at 3 months better with SBRT; local progression-free survival pooled HR 0.18, p=0.334 (confidence interval not given).",
+    APPRAISAL,
+], read=[APPRAISAL_LINK], tags=["Meta-analysis", "Figures second-hand"])
+
 WONG25 = E("Wong 2025 (Ann Palliat Med)", "update of the spine SBRT meta-analysis adding RTOG 0631 complete-response data and DOSIS", [
     "Wong HCY, Lee SF, Ryu S, et al. Impact of recent clinical trials on meta-analysis of stereotactic body radiation therapy for spine metastases and urgent call for consistent study endpoints. Ann Palliat Med 2025;14(2):155-159. " + doi("10.21037/apm-24-145") + ".",
     "Complete response in RTOG 0631 38.4% vs 46.1% at 3 months and 51.5% vs 56.4% at 6 months; in DOSIS 19.4% vs 16.1% at 3 months (p=0.73) and 22.2% vs 29.0% at 6 months (p=0.53). With these added, the pooled complete response at 3 and 6 months was no longer significant (I2 72% and 68%). In a network meta-analysis only 24 Gy in 2 fractions (SC.24) was better than conventional RT at 3 months. Updates the 2023 meta-analysis on the " + SRS + " page.",
@@ -413,12 +491,15 @@ ALSYMPCA = E("ALSYMPCA (NCT00699751)", "radium-223 vs placebo in castration-resi
     "Parker C, Nilsson S, Heinrich D, et al. Alpha emitter radium-223 and survival in metastatic prostate cancer. N Engl J Med 2013;369(3):213-223. " + doi("10.1056/NEJMoa1213755") + ".",
     ("Outcomes:", [
         "Interim analysis (314 deaths, 809 patients): median overall survival 14.0 vs 11.2 months, HR 0.70 (95% CI 0.55-0.88), p=0.002. Updated (528 deaths, 921 patients, before crossover): 14.9 vs 11.3 months, HR 0.70 (0.58-0.83), p<0.001. All main secondary endpoints favoured radium-223.",
-        "Skeletal events, as quoted in a 2014 review (not read in the original paper): time to first symptomatic skeletal event 15.6 vs 9.8 months, HR 0.66 (0.52-0.82), p<0.001; cord compression 3% vs 6%; pathological fracture 4% vs 7%; EBRT for bone pain 23% vs 27%; time to EBRT for bone pain HR 0.67 (0.53-0.85).",
+    ]),
+    ("Symptomatic skeletal events (Sartor O, Coleman R, Nilsson S, et al. Effect of radium-223 dichloride on symptomatic skeletal events in patients with castration-resistant prostate cancer and bone metastases: results from a phase 3, double-blind, randomised trial. Lancet Oncol 2014;15(7):738-746; 921 patients, 614 vs 307; events had to be clinically apparent, not found on routine imaging):", [
+        "Symptomatic skeletal event in 33% (202/614) vs 38% (116/307). Time to first event median 15.6 months (95% CI 13.5-18.0) vs 9.8 (7.3-23.7), HR 0.66 (0.52-0.83), p=0.00037.",
+        "Components: EBRT for bone pain HR 0.67 (0.53-0.85); spinal cord compression HR 0.52 (0.29-0.93); symptomatic pathological fracture HR 0.62 (0.35-1.09) and tumour-related orthopaedic surgery HR 0.72 (0.28-1.82), neither significant.",
     ]),
     "Toxicity: low myelosuppression and fewer adverse events than placebo (abstract).",
     "Conclusion: the trial was stopped for efficacy at the interim analysis; radium-223 improved overall survival.",
-], read=[("abstract (University of Warwick)", "https://wrap.warwick.ac.uk/id/eprint/70577"), ("Mukherji 2014 review (PMC), skeletal-event figures", "https://pmc.ncbi.nlm.nih.gov/articles/PMC4043797")],
-   tags=["Abstract only", "Skeletal-event figures from a review"])
+], read=[("abstract (University of Warwick)", "https://wrap.warwick.ac.uk/id/eprint/70577"), ("skeletal-event analysis, abstract (Queen's University Belfast)", "https://pure.qub.ac.uk/en/publications/effect-of-radium-223-dichloride-on-symptomatic-skeletal-events-in/")],
+   tags=["Abstract only"])
 
 NILSSON = E("Nilsson 2007 (Lancet Oncol)", "radium-223 vs placebo added to EBRT for painful bone metastases from castration-resistant prostate cancer", [
     "Randomised multicentre placebo-controlled phase II; 64 patients with bone pain needing EBRT: EBRT plus radium-223 50 kBq/kg every 4 weeks for 4 injections (n=33) vs EBRT plus placebo (n=31). Primary endpoints: change in bone alkaline phosphatase and time to skeletal-related event.",
@@ -444,6 +525,15 @@ VISION = E("VISION (in brief: palliation endpoints)", "lutetium-177-PSMA-617 plu
 ], read=[("ASCO Post report", "https://ascopost.com/articles/2021/09-september/adding-lupsma-to-standard-care-improves-outcomes-in-castration-resistant-prostate-cancer/"), ("pain and quality-of-life analysis (PMC)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC10641914")],
    tags=["News report and secondary analysis"])
 
+RAVENS = E("RAVENS (Johns Hopkins-led, North America)", "radium-223 plus SABR vs SABR alone for oligometastatic castration-sensitive prostate cancer with 1-5 bone metastases", [
+    "Open-label randomised phase II, August 2019 - March 2023; 64 patients: radium-223 55 kBq/kg every 4 weeks for 6 doses plus SABR 28-50 Gy in 2-5 fractions (n=31) vs SABR alone (n=33). Primary endpoint: composite progression-free survival (PSA rise of 25% or more, radiological or symptomatic progression, or start of ADT).",
+    "Wang et al. (corresponding author Kiess AP). J Clin Oncol 2025. " + doi("10.1200/JCO-25-00131") + ". Full author list, volume, pages and follow-up were not shown on the page read.",
+    "Outcomes: median progression-free survival 10.5 vs 11.8 months, adjusted HR 1.42 (95% CI 0.79-2.56), p=0.24; metastasis-free survival HR 1.09 (p=0.84); ADT-free survival HR 1.53 (0.65-3.41), p=0.30; no delay in bone progression (p=0.63). High-risk mutations (ATM, BRCA1/2, RB1, TP53) predicted worse progression-free survival (HR 5.95, 1.83-19.3).",
+    "Toxicity: grade 3 treatment-related adverse events 17% vs 6%, mostly lymphopenia; no grade 4-5.",
+    "Conclusion: adding radium-223 to SABR did not delay progression. See also " + OLIGO + ".",
+], read=[("ASCO Post report", "https://ascopost.com/articles/2025/05-may/addition-of-radium-223-to-stereotactic-ablative-radiotherapy-in-oligometastatic-prostate-cancer/")],
+   tags=["Randomised phase II", "Numbers from a news report"])
+
 # ---------------------------------------------------------------- re-treatment
 
 SC20 = E("NCIC CTG SC.20 / TROG / EORTC / Dutch (9 countries; NCT00080912)", "re-irradiation 8 Gy/1 vs 20 Gy in multiple fractions", [
@@ -466,16 +556,23 @@ SC20QOL = E("SC.20 secondary analysis (Chow 2014, J Clin Oncol)", "quality of li
     "Conclusion: patients who respond to re-irradiation have better quality of life and function, which supports offering re-treatment.",
 ], read=[("full text (PMC)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC4239305")], tags=["Secondary analysis"])
 
+LEE24 = E("ASTRO 2023 education panel (Lee 2024, Ann Palliat Med)", "re-treatment of bone metastases for pain control", [
+    "Lee SF, Simone CB II, Rades D, Wong HCY, Chow E. Re-treatment of bone metastases for pain control: 2023 ASTRO education panel. Ann Palliat Med 2024;13(4):1154-1160. " + doi("10.21037/apm-24-15") + ". A narrative summary from an education session, not an ASTRO guideline.",
+    "It summarises SC.20 (above), the Dutch Bone Metastasis Study re-treatment analysis (van der Linden 2004: response to re-treatment 72% after a single first fraction vs 44% after multiple fractions), the Huisman 2012 meta-analysis (58%) and spinal cord re-irradiation tolerance (Nieder 2006: minimal myelopathy risk with a cumulative BED under 135.5 Gy2, an interval of 6 months or more and each course under 98 Gy2). SBRT has not been compared prospectively with conventional RT for re-irradiation.",
+    "The panel suggests 8 Gy in 1 fraction for most re-irradiation and SBRT for patients with a good prognosis (expert opinion).",
+], read=[("full text (AME)", "https://apm.amegroups.org/article/view/125376/html")], tags=["Narrative review, not level 1"])
+
 # ---------------------------------------------------------------- page
 
 def main():
     top = HTML("top", """<h3>Where the evidence stands now (December 2026)</h3>
 <ul>
-<li><b>Dose:</b> in the meta-analyses of the randomised trials (Cochrane, Chow 2012, Rich 2018 and a 2019 cumulative analysis), a single 8 Gy relieves pain as well as multiple fractions (overall response about 60-62%) but is followed by more re-treatment (20% vs 8%). ASTRO 2024 lists 8 Gy/1, 20 Gy/5, 24 Gy/6 or 30 Gy/10; ESTRO-ACROP 2022, ESMO 2020 and the RCR name 8 Gy/1 as the standard (orange boxes and a side-by-side table under Guidelines).</li>
-<li><b>SBRT vs conventional RT:</b> three meta-analyses of the randomised trials (Ito 2022, Wang 2022, Bindels 2024) found no clear gain in overall pain response but more complete responses with SBRT; ROBOMET (20 Gy x1 vs 8 Gy x1) missed its primary endpoint. ASTRO 2024 conditionally prefers SBRT for selected fit patients; ESTRO-ACROP 2022 does not support it routinely (see SBRT, and """ + SRS + """ for spine trials).</li>
+<li><b>Dose:</b> in the meta-analyses of the randomised trials (Cochrane, Chow 2012, Rich 2018 and a 2019 cumulative analysis), a single 8 Gy relieves pain as well as multiple fractions (overall response about 60-62%) but is followed by more re-treatment (20% vs 8%). ASTRO 2024 lists 8 Gy/1, 20 Gy/5, 24 Gy/6 or 30 Gy/10; ESTRO-ACROP 2022, ESMO 2020 and the RCR name 8 Gy/1 as the standard (orange boxes and a side-by-side table under Guidelines). For complicated metastases, the small SHARON Bone phase III found 20 Gy in 4 fractions over 2 days non-inferior to 30 Gy/10 for pain at 1 month (71.4% vs 63.4%), though it was underpowered (see Randomized).</li>
+<li><b>SBRT vs conventional RT:</b> of five meta-analyses of the randomised trials, three (Ito 2022, Lee 2022, Bindels 2024) found no clear gain in overall pain response and two (Wang 2022, Song 2023) found a gain at 3 months; complete responses were more frequent with SBRT in Ito 2022 and Bindels 2024; ROBOMET (20 Gy x1 vs 8 Gy x1) missed its primary endpoint. ASTRO 2024 conditionally prefers SBRT for selected fit patients; ESTRO-ACROP 2022 does not support it routinely (see SBRT, and """ + SRS + """ for spine trials).</li>
 <li><b>Re-irradiation and pain flare:</b> in SC.20 (850 patients) a single 8 Gy was non-inferior to 20 Gy for repeat RT by intention to treat (28% vs 32%) and less toxic. Dexamethasone reduced pain flare in SC.23 (26% vs 35%) and in two meta-analyses (see Re-treatment and Randomized).</li>
 <li><b>Prophylactic RT:</b> in a randomised phase II trial, RT to asymptomatic high-risk bone metastases cut skeletal events at 1 year (1.6% vs 29%); the NRG-CC014 PREEMPT phase III is under way (see External Beam Asymptomatic).</li>
-<li><b>Postoperative RT and hemibody RT:</b> no completed randomised trial of postoperative RT after fixation was found (PORTRAIT is ongoing), though all four guidelines advise it; for hemibody RT a 2024 meta-analysis of mostly non-randomised studies found pain response of about 81%. Radiopharmaceuticals are under Unsealed Sources.</li>
+<li><b>Postoperative RT and hemibody RT:</b> no completed randomised trial of postoperative RT after fixation was found (PORTRAIT is ongoing), though all four guidelines advise it; for hemibody RT a 2024 meta-analysis of mostly non-randomised studies found pain response of about 81%.</li>
+<li><b>Alternatives to EBRT and trial endpoints:</b> in the RIB phase III trial (470 men with prostate cancer) a single ibandronate infusion gave pain response similar to 8 Gy x1 at 4 weeks (49.5% vs 53.1%), though RT worked faster. Radium-223 delayed symptomatic skeletal events in ALSYMPCA (HR 0.66), but adding it to SABR did not delay progression in the RAVENS phase II (see Unsealed Sources). The 2026 second update of the international endpoint consensus replaces the 2012 update (see Palliative RT Endpoints).</li>
 </ul>""")
 
     guide_intro = HTML("after:Guidelines", "<p><b>Current guidelines (December 2026).</b> The orange boxes below summarise ASTRO 2024, ESTRO-ACROP 2022 (parts 1 and 2), ESMO 2020, the RCR dose-fractionation guidance and ASTRO Choosing Wisely, followed by a table of their dose schedules. Guidelines for spine SBRT (ESTRO 2024) and spinal cord compression (NICE NG234) are on the "
@@ -487,37 +584,39 @@ def main():
     proph_fix = HTML("after:Prophylactic_Fixation", "<p><b>Fracture risk in current guidelines:</b> ESTRO-ACROP 2022 (part 2) rates the Mirels score as of low predictive value and of limited use outside the femur (Grade C, Level 3), gives 30 mm of axial cortical involvement as an alternative (no grade) and SINS for the spine (Grade C, Level 3), and advises multidisciplinary discussion of surgery plus RT for any impending fracture (Grade B, Level 2), with RT alone an option for poor performance status, myeloma or lymphoma (Grade B, Level 2). "
                      "The RCR lists as high-risk features more than 50% cortical destruction, size over 3 cm, axial cortical involvement over 3 cm and multifocal lytic disease, and advises considering fixation; for prophylaxis it gives 8 Gy in 1 or 20 Gy in 5 fractions (Grade C). Prophylactic RT for asymptomatic lesions is under External Beam Asymptomatic.</p>")
 
-    endpoints = S("after:Palliative_RT_Endpoints", "Updated consensus and benchmark response rates", [CONSENSUS12, ICPRE_MA])
+    endpoints = S("after:Palliative_RT_Endpoints", "Updated consensus (second update, 2026) and benchmark response rates", [CONSENSUS26, CONSENSUS12, ICPRE_MA])
 
     asympt = S("after:External_Beam_Asymptomatic", "Prophylactic RT for asymptomatic high-risk metastases", [GILLESPIE, PREEMPT],
                intro="ESTRO-ACROP 2022 does not generally recommend preventive RT for asymptomatic lesions (Grade C, Level 4); it predates the trial below.")
 
-    meta = S("after:Meta-analyses", "Newer meta-analyses of dose and fractionation", [RICH, CHOW19, CHOW12, SZE, CHOW17, MIGLIORINI, SAITO, BEHROOZIAN, GOUVEIA],
+    meta = S("after:Meta-analyses", "Newer meta-analyses of dose and fractionation", [RICH, CHOW19, CHOW12, SZE, CHOW17, MIGLIORINI, SAITO, BOMBOKA, BEHROOZIAN, GOUVEIA],
              intro="Placed above the wikibook's 2003-2007 meta-analyses. The SBRT vs conventional RT meta-analyses are under SBRT, re-irradiation under Re-treatment, and pain-flare meta-analyses under Randomized.")
 
     flare = S("after:Randomized", "Pain flare prophylaxis: randomised trials and meta-analyses", [SC23, DEXA, VIANI, SALAR],
               intro="ESMO 2020 recommends prophylactic dexamethasone [II, B]; ESTRO-ACROP 2022 advises symptomatic management such as paracetamol or dexamethasone (Grade D, Level 5); ASTRO 2024 asks for shared decision-making on it (Strong; Expert opinion).")
-    added = S("after:Randomized", "Additional figures for trials listed below (neuropathic pain, vertebral subset)", [TROG9605, RTOG9714V])
+    added = S("after:Randomized", "Additional figures for trials listed below (RTOG 97-14 and its vertebral subset, neuropathic pain)", [RTOG9714C, RTOG9714V, TROG9605])
+    newrct = S("after:Randomized", "Newer randomised trials: fractionation, remineralisation and an alternative to RT", [SHARON, LIAKOULI, RIB],
+               intro="Multiple myeloma: a single-centre randomised trial (Rudzianskiene 2017, 101 patients) of 8 Gy x1 vs 30 Gy in 10 fractions for painful myeloma bone lesions, and the ILROG 2018 guideline, are summarised on the " + wiki("Palliation/Haematological_malignancies", "Haematological malignancies") + " page.")
 
     hemi = S("after:Hemibody_radiation", "Systematic reviews of hemibody RT", [BERK, BILSKI, RTOG7810F],
              intro="No randomised trial or meta-analysis of randomised trials of hemibody RT published after 2000 was found. ESTRO-ACROP 2022 recommends considering single-fraction hemibody or wide-field RT for diffuse pain from multiple metastases (Grade A, Level 1b); eviQ protocol 268 (version 7, 2025) says 6 Gy in a single fraction can be considered for upper hemibody or large lung volumes; ESMO 2020 does not mention hemibody RT.")
 
-    sbrt_meta = S("after:SBRT", "SBRT vs conventional RT: meta-analyses of randomised trials", [BINDELS, ITO, WANG, WONG25],
+    sbrt_meta = S("after:SBRT", "SBRT vs conventional RT: meta-analyses of randomised trials", [BINDELS, ITO, WANG, LEE22, SONG23, WONG25],
                   intro="ASTRO 2024 recommends 12-16 Gy in 1 fraction for non-spine sites and 24 Gy in 2 for the spine (Strong; Moderate) and conditionally prefers SBRT for selected patients (Conditional; Moderate); ESTRO-ACROP 2022 says randomised trials do not support routine SBRT for painful metastases (Grade A, Level 1).")
     sbrt_rct = S("after:SBRT", "SBRT vs conventional RT: randomised trials", [ROBOMET_B, VERTICAL_B, NGUYEN19, BERWOUTS, SAKR, SPRAVE],
                  intro="ROBOMET was published as Mercier C, et al. J Clin Oncol 2025 (" + doi("10.1200/JCO-24-01447") + "). Spine-only trials are summarised on the " + SRS + " page: CCTG SC.24 (24 Gy in 2 fractions vs 20 Gy in 5; complete pain response at 3 months 35% vs 14%), NRG/RTOG 0631 (16-18 Gy x1 vs 8 Gy x1; pain response at 3 months 41.3% vs 60.5%, SRS not superior) and DOSIS (dose-intensified SBRT; pain response at 6 months 69.4% vs 41.9%). The Heidelberg phase II (spine only) is repeated here because the meta-analyses above include it.")
     sbrt_ongoing = S("after:SBRT", "SBRT vs conventional RT: ongoing", [CCTG_NONSPINE])
 
-    unsealed = S("after:Unsealed_Sources", "Radiopharmaceuticals for bone metastases", [ALSYMPCA, NILSSON, ROQUE, VISION],
+    unsealed = S("after:Unsealed_Sources", "Radiopharmaceuticals for bone metastases", [ALSYMPCA, NILSSON, ROQUE, VISION, RAVENS],
                  intro="ESMO 2020 calls radium-223 a valuable option for castration-resistant prostate cancer with symptomatic multiple skeletal metastases [I, A], given as a single agent [III, A]; ESTRO-ACROP 2022 says radionuclide therapy can be considered for painful osteoblastic or mixed prostate cancer metastases (Grade A, Level 1a).")
 
-    retreat = S("after:Re-treatment", "Re-irradiation: randomised trial and pooled response rates", [SC20, SC20QOL],
+    retreat = S("after:Re-treatment", "Re-irradiation: randomised trial, secondary analysis and an ASTRO education panel", [SC20, SC20QOL, LEE24],
                 intro="Guidelines: ASTRO 2024 recommends 8 Gy in 1, 20 Gy in 5, 24 Gy in 6 or 20 Gy in 8 fractions for spine re-irradiation and 8 Gy in 1, 20 Gy in 5 or 24 Gy in 6 for other sites (both Strong; Moderate), and conditionally recommends SBRT for spine re-irradiation (Conditional; Expert opinion); ESTRO-ACROP 2022 recommends re-irradiation with a single 8 Gy (Grade A, Level 1), with response judged 4 weeks or more after the first course (Grade B, Level 3); the RCR gives 8 Gy in 1 or 20 Gy in 5 fractions if significant pain persists after 4-6 weeks (Grade B). "
                       "The Huisman 2012 meta-analysis below pooled an overall response of 58% (95% CI 49-67%; I2 63.3%); a 2022 meta-analysis using the consensus endpoints found 70.8% in evaluable patients and 62.2% by intention to treat for re-irradiation, with wide confidence intervals (see Palliative RT Endpoints). Spine SBRT re-irradiation is on the " + SRS + " page.")
 
     # Boxes with the same anchor appear in reverse order of listing, so each group is written bottom-up.
     write(PAGE,
-          "Bone metastases: guidelines (ASTRO 2024 all key questions, ESTRO-ACROP 2022 parts 1 and 2, ESMO 2020, RCR 4th edition, Choosing Wisely) with a dose table; fractionation meta-analyses (Rich 2018, Chow 2019, Chow 2012, Cochrane 2011, Chow 2017, Migliorini 2021, Saito 2019); SBRT trials (ROBOMET, VERTICAL, MD Anderson 2019, Ghent, Cairo, Heidelberg) and meta-analyses (Bindels 2024, Ito 2022, Wang 2022, Wong 2025); prophylactic RT (Gillespie 2024, PREEMPT); SC.20 re-irradiation; pain flare (SC.23, Dutch DEXA, Viani 2021, Salar 2025); TROG 96.05 and RTOG 97-14 vertebral subset; postoperative RT (Willeumier 2016, PORTRAIT); hemibody (Berk 2024, Bilski 2024); radiopharmaceuticals (ALSYMPCA, Nilsson 2007, Cochrane 2017, VISION); 2012 endpoint consensus",
+          "Bone metastases: guidelines (ASTRO 2024 all key questions, full citation; ESTRO-ACROP 2022 parts 1 and 2, ESMO 2020, RCR 4th edition, Choosing Wisely) with a dose table; fractionation meta-analyses (Rich 2018, Chow 2019, Chow 2012, Cochrane 2011, Chow 2017, Migliorini 2021, Saito 2019) and Bomboka 2024 LMIC review; newer RCTs (SHARON Bone, Liakouli 2024, RIB ibandronate vs 8 Gy); SBRT trials (ROBOMET, VERTICAL, MD Anderson 2019, Ghent, Cairo, Heidelberg) and meta-analyses (Bindels 2024, Ito 2022, Wang 2022, Lee 2022, Song 2023, Wong 2025); prophylactic RT (Gillespie 2024, PREEMPT); re-irradiation (SC.20, ASTRO 2023 education panel); pain flare (SC.23, Dutch DEXA, Viani 2021, Salar 2025); RTOG 97-14 full citation and vertebral subset, TROG 96.05; postoperative RT (Willeumier 2016, PORTRAIT); hemibody (Berk 2024, Bilski 2024); radiopharmaceuticals (ALSYMPCA with Sartor 2014 skeletal events, Nilsson 2007, Cochrane 2017, VISION, RAVENS); endpoint consensus 2026 second update (supersedes 2012)",
           D, [top,
               DOSE_TABLE, CHOOSING, RCR, ESMO, ESTRO2, ESTRO1, ASTRO, guide_intro,
               orif,
@@ -525,7 +624,7 @@ def main():
               endpoints,
               asympt,
               meta,
-              added, flare,
+              added, flare, newrct,
               hemi,
               sbrt_ongoing, sbrt_rct, sbrt_meta,
               unsealed,

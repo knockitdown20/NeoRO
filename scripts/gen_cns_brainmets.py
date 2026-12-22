@@ -2,12 +2,12 @@
 """NeoRO update files for the Brain Metastases pages (December 2026).
 
 Numbers were read at the sources linked in each entry's "Read at" line during the
-December 2026 research session. Each trial has its full entry on one page only; other
+December 2026 research sessions (first pass 2026-12-21, second pass 2026-12-22). Each trial has its full entry on one page only; other
 pages carry a one-line cross-reference. Run from scripts/: python3 gen_cns_brainmets.py
 """
 from neoro_lib import E, S, G, HTML, write, pm, doi, a, wiki, tag
 
-D = "2026-12-21"
+D = "2026-12-22"
 BM = "Palliation/Brain_Metastases/"
 
 
@@ -36,10 +36,13 @@ R_CC009 = [("ASTRO daily news", "https://www.astro.org/meetings-and-education/mi
            ("ASCO Post, September 2026", "https://www.ascopost.com/articles/2026/09-september/srs-is-a-reasonable-option-for-patients-with-sclc-and-brain-metastases/"),
            ("Physics World", "https://physicsworld.com/a/radiotherapy-trials-shape-future-treatments-of-brain-metastases/")]
 R_A071801 = [("ASTRO daily news", "https://www.astro.org/meetings-and-education/micro-sites/2026/annual-meeting/daily-news/tuesday/abstract-lba-01"),
-             ("ASCO Post", "https://ascopost.com/articles/2026/11-november/a-split-decision-fractionated-vs-single-fraction-radiosurgery-after-brain-metastasis-resection/"),
+             ("ASCO Post, September 2026", "https://www.ascopost.com/articles/2026/09-september/fractionated-srs-approach-improves-outcomes-for-patients-with-resected-large-brain-metastases/"),
+             ("ASCO Post, November 2026", "https://ascopost.com/articles/2026/11-november/a-split-decision-fractionated-vs-single-fraction-radiosurgery-after-brain-metastasis-resection/"),
+             ("Healio", "https://www.healio.com/news/hematology-oncology/20260928/multifraction-radiation-significantly-improves-local-control-for-large-brain-metastases"),
              ("Physics World", "https://physicsworld.com/a/radiotherapy-trials-shape-future-treatments-of-brain-metastases/")]
 R_JCOG = [("abstract (cancer.fr)", "https://www.cancer.fr/professionnels-de-sante/veille/nota-bene-cancer/bulletin-n-378/effects-of-surgery-with-salvage-stereotactic-radiosurgery-versus-surgery-with-whole-brain-radiation-therapy-in-patients-with-one-to-four-brain-meta")]
-R_CC003 = [("ASCO Post", "https://ascopost.com/articles/2025/08-august/effect-of-hippocampal-avoidance-in-prophylactic-cranial-irradiation-in-sclc/"),
+R_CC003 = [("PubMed abstract", "https://pubmed.ncbi.nlm.nih.gov/40789106/"),
+           ("ASCO Post", "https://ascopost.com/articles/2025/08-august/effect-of-hippocampal-avoidance-in-prophylactic-cranial-irradiation-in-sclc/"),
            ("NRG study summary", "https://www.nrgoncology.org/wp-content/uploads/2025/11/NRG-CC003-Study-Summary-Results_11.5.25-FINAL.pdf")]
 R_SAHGAL = [("abstract (OSTI)", "https://www.osti.gov/scitech/biblio/22458642"),
             ("abstract (McMaster University)", "https://experts.mcmaster.ca/display/publication277023")]
@@ -51,6 +54,14 @@ R_ROADS = [("ASCO Post, October 2026 (JCO paper)", "https://www.ascopost.com/art
 R_YEBOA = [("full text (PMC)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC12177721/")]
 R_TAIWAN = [("full text (PMC)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC7992885")]
 R_QUARTZ = [("full text (PMC)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC5082599")]
+R_HIPPORAD = [("VJOncology interview", "https://www.vjoncology.com/?p=21140"), ("VJOncology interview (2)", "https://www.vjoncology.com/?p=21139"),
+              ("ASCO disclosure page (authors)", "https://coi.asco.org/Report/ViewAbstractCOI?id=509038")]
+R_MOHAMED = [("full text (Springer)", "https://link.springer.com/10.1007/s10072-025-08474-3")]
+R_PICHARDO = [("news summary (Omnicuris)", "https://www.omnicuris.com/medshots/daily_updates/srs-alone-vs-srs-plus-wbrt-brain-metastases-meta-analysis_31-Aug-26_06-37")]
+R_BOUDARGHAM = [("abstract (Duke Scholars)", "https://scholars.duke.edu/publication/1694145")]
+R_CNS25 = [("full guideline (advance PDF)", "https://2020tumorsection.cns.org/Assets/f4f0fc51-acbc-4a40-8eb1-571fda4a80fc/638786655262870000/brain-mets-et-update-pdf"),
+           ("publisher news release", "https://www.wolterskluwer.com/en/news/congress-of-neurological-surgeons-updated-its-guidelines-to-treat-metastatic-brain-tumors")]
+R_DEGRO24 = [("full text (PMC)", "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10965583/")]
 R_DUTCH = [("full text (PMC)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC7954103")]
 
 
@@ -60,7 +71,8 @@ def srs():
 <ul>
 <li><b>1-3 metastases:</b> in NCCTG N0574 (JAMA 2016), adding WBRT to SRS improved intracranial control but caused more cognitive deterioration at 3 months (91.7% vs 63.5%), with no difference in overall survival. A meta-analysis of individual patient data found a survival advantage for SRS alone in patients aged 50 or under.</li>
 <li><b>Multiple metastases:</b> in a randomised phase III trial of 5-20 metastases (Aizer, JAMA 2026), stereotactic RT gave better symptom scores than hippocampal-avoidance WBRT with memantine, with similar survival but more new brain metastases. Smaller or unpublished trials of 4-15 metastases point the same way, and the non-randomised JLGK0901 study found SRS alone for 5-10 metastases non-inferior to 2-4.</li>
-<li><b>Small cell lung cancer:</b> NRG CC009 (ASTRO 2026, congress report only) found no difference in neurocognitive failure between SRS and hippocampal-avoidance WBRT with memantine.</li>
+<li><b>Small cell lung cancer:</b> NRG CC009 (ASTRO 2026 late-breaking abstract, congress report only) found no difference in neurocognitive failure between SRS and hippocampal-avoidance WBRT with memantine (61.7% vs 59.2% at 6 months); survival was longer after SRS, a secondary finding that the investigators did not attribute to SRS alone.</li>
+<li><b>Meta-analyses of mostly non-randomised studies</b> (Mohamed 2025, Pichardo-Rojas 2026) are listed under Radiosurgery +/- WBRT (Randomized) below; they add little to the randomised trials, and their survival findings rest mainly on observational data.</li>
 <li><b>Fractionation:</b> the randomised trial of fractionated vs single-fraction SRS (Alliance A071801) is in resection cavities; see the """ + p("Surgery", "Surgery_+_SRS", "Surgery page") + """. ASTRO 2022 dose recommendations by size are in the orange box under SRS Fractionation.</li>
 </ul>""")
 
@@ -131,16 +143,29 @@ def srs():
     ], read=R_JLGK, tags=["Not randomised", "Abstract read only"])
 
     cc009 = E("NRG Oncology CC009 (42 US and Canadian centres)", "SRS vs HA-WBRT with memantine for brain metastases from small cell lung cancer", [
-        "Randomised phase III; 151 patients randomised (SRS 75, HA-WBRT 76), 2021-2026. KPS 70 or more, no earlier brain RT, all metastases at least 5 mm from the hippocampi, largest up to 4 cm, total volume up to 30 cm3; median 2 metastases (up to 26). SRS in one or more fractions at the physician's choice (dose not read); HA-WBRT 30 Gy in 10 fractions; memantine recommended for 6 months. 15 patients (9.9%) did not receive the assigned treatment. NCT04804644.",
+        "Randomised phase III; 158 enrolled and 151 randomised (SRS 75, HA-WBRT 76), February 2021 to June 2026. KPS 70 or more, no earlier brain RT, all metastases at least 5 mm from the hippocampi, largest up to 4 cm, total volume up to 30 cm3 (an initial limit of 10 metastases was later removed); median 2 metastases (up to 26). Stratified by DS-GPA and number of metastases; primary endpoint time to neurocognitive failure; analysed by intention to treat. SRS in one or more fractions at the physician's choice (dose not read); HA-WBRT 30 Gy in 10 fractions; memantine recommended for 6 months. 15 patients (9.9%) did not receive the assigned treatment. NCT04804644.",
         "Rusthoven CG, Paulus R, Gondi V, et al. ASTRO 2026 Annual Meeting, abstract LBA 02 (plenary, September 2026). No journal paper seen. Median follow-up 9.5 months.",
         ("Outcomes:", [
             "Primary: time to neurocognitive failure did not differ; failure at 6 months 61.7% (SRS) vs 59.2% (p=0.66). Reports differ on the hazard ratio: adjusted HR 0.83 (95% CI 0.53-1.28), p=0.39, in the ASTRO meeting report, and multivariable HR 0.90, p=0.63, in the November ASCO Post report.",
             "Overall survival (secondary endpoint): median 17.4 vs 8.6 months; 1-year 58.9% vs 40.8%; 2-year 31.1% vs 18.5%. Adjusted HR 0.60 (0.39-0.91), p=0.016, in the ASTRO report; the November ASCO Post report gives HR 0.52, p=0.0034.",
-            "Intracranial failure at 12 months 27.9% vs 12.6% (p=0.0034), not significant on multivariable analysis. Local failure at 1 year 15.3% vs 12.6% (p=0.13). At 2 years, leptomeningeal disease 3.8% vs 0% (p=0.19) and neurological death 11.5% vs 20.6% (p=0.36).",
+            "Intracranial failure at 12 months 27.9% vs 12.6% (unadjusted p=0.0034), not significant on multivariable analysis (HR 1.16, p=0.63). Local failure at 1 year 15.3% vs 12.6% (p=0.13). At 2 years, leptomeningeal disease 3.8% vs 0% (p=0.19) and neurological death 11.5% vs 20.6% (p=0.36).",
         ]),
         "Toxicity: grade 3-4 treatment-related events 8.7% vs 14.9% (p=0.26); fatigue 18.8% vs 35.8%.",
         "Conclusion: SRS did not improve neurocognitive outcome over HA-WBRT with memantine, but is a reasonable option for selected patients with small cell lung cancer; the survival difference is a secondary finding to be read with caution.",
     ], read=R_CC009, tags=["Congress report only", "Early results only"])
+
+    mohamed = E("Mohamed 2025 (Neurol Sci)", "SRS vs WBRT: systematic review and meta-analysis", [
+        "35 studies (27 observational, 8 randomised), about 26,000 patients.",
+        "Mohamed SF, Singer ED, Youssef A, et al. Efficacy and safety of stereotactic radiosurgery versus whole brain radiotherapy for the treatment of brain metastasis: a systematic review and meta-analysis. Neurol Sci 2025;46:6491-6499. " + doi("10.1007/s10072-025-08474-3") + ".",
+        "Overall survival RR 1.32 (95% CI 1.03-1.70), p=0.03 (12 studies, I2 83%), driven by retrospective data; median survival in the randomised trials alone, mean difference 0.35 months (-3.56 to 4.25), p=0.86. Local control RR 1.20 (1.01-1.42). Neurocognitive deterioration RR 0.69 (0.47-1.02), p=0.07.",
+        "Limits: low quality; the paper is internally inconsistent in places (direction of the PFS result, number of studies).",
+    ], read=R_MOHAMED, tags=["Meta-analysis", "Mostly non-randomised studies"])
+
+    pichardo = E("Pichardo-Rojas 2026 (J Neurooncol)", "SRS alone vs SRS + WBRT: meta-analysis", [
+        "10 studies (4 randomised, 6 cohort studies), 1,757 patients. Pichardo-Rojas PS, et al. J Neurooncol 2026. " + doi("10.1007/s11060-026-05640-1") + "; PMID 42213221 as given in the news summary.",
+        "Overall survival HR 1.06 (95% CI 0.86-1.30). Local control 77.7% vs 87.3% (RR 1.17, not significant). Intracranial recurrence 37.0% vs 13.9% (RR 0.37). Radionecrosis 3.5% vs 3.7%. Neurocognitive deterioration more frequent with WBRT (RR 0.64 as quoted; confidence interval not shown).",
+        "The journal page was not read; figures are from a secondary news summary.",
+    ], read=R_PICHARDO, tags=["Meta-analysis", "Mostly non-randomised studies", "Secondary news summary only"])
 
     frac_xref = S("after:SRS_Fractionation", "Randomised evidence", [
         X("Alliance A071801", "fractionated SRS (27 Gy in 3 or 30 Gy in 5) to the resection cavity gave better 1-year surgical bed control than single-fraction SRS (87% vs 81%, p=0.046).",
@@ -162,8 +187,10 @@ def srs():
                      + p("Guidelines", "", "Guidelines page") + ". All three recommend SRS rather than WBRT for up to 4 metastases in suitable patients.</p>")
 
     write(BM + "SRS",
-          "Brain metastases, SRS: NCCTG N0574 results, Sahgal individual-patient meta-analysis, Cochrane 2017 (WBRT +/- SRS), Aizer JAMA 2026 (5-20 metastases), MD Anderson 4-15 (congress), Dutch 4-10, JLGK0901, NRG CC009 (SCLC, congress); ASTRO 2022 dose-by-size recommendations",
+          "Brain metastases, SRS: NCCTG N0574 results, Sahgal individual-patient meta-analysis, Cochrane 2017 (WBRT +/- SRS), Aizer JAMA 2026 (5-20 metastases), MD Anderson 4-15 (congress), Dutch 4-10, JLGK0901, NRG CC009 (SCLC, ASTRO 2026 LBA, completed); Mohamed 2025 and Pichardo-Rojas 2026 meta-analyses (mostly non-randomised); ASTRO 2022 dose-by-size recommendations",
           D, [top, n0574_note,
+              S("after:Randomized_2", "Meta-analyses of mostly non-randomised studies", [pichardo, mohamed],
+                intro="These pool randomised and observational studies; the survival findings rest mainly on observational data, so they rank below the randomised trials above."),
               S("after:Randomized_2", "SRS with or without WBRT: newer evidence", [n0574, sahgal]),
               S("after:Randomized", "WBRT with or without an SRS boost: meta-analysis", [patil]),
               S("after:For_4_or_more_metastases", "SRS vs WBRT for multiple metastases: randomised trials", [aizer, li, dutch],
@@ -178,8 +205,8 @@ def surgery():
     top = HTML("top", """<h3>Where the evidence stands now (December 2026)</h3>
 <ul>
 <li><b>Cavity SRS instead of WBRT:</b> two randomised trials published in 2017 showed that cavity SRS lowers local recurrence compared with observation (MD Anderson) and preserves cognition better than WBRT with no difference in survival, at the cost of more intracranial relapse (N107C/CEC.3). JCOG0504 found salvage SRS non-inferior to WBRT for survival.</li>
-<li><b>Fractionating cavity SRS:</b> Alliance A071801 (ASTRO 2026, congress report only) found better surgical bed control with 27 Gy in 3 or 30 Gy in 5 fractions than with single-fraction SRS.</li>
-<li><b>Timing and brachytherapy:</b> pre-operative SRT looked as safe as post-operative SRT in an early MD Anderson analysis; caesium-131 tile brachytherapy at surgery (ROADS, J Clin Oncol 2026) gave fewer surgical bed recurrences than post-operative SRT.</li>
+<li><b>Fractionating cavity SRS:</b> Alliance A071801 (ASTRO 2026 late-breaking abstract, congress report only) found better 1-year surgical bed control with 27 Gy in 3 or 30 Gy in 5 fractions than with single-fraction SRS (87% vs 81%), similar toxicity and, unexpectedly, longer survival; news reports give slightly different hazard ratios for survival (0.66-0.69).</li>
+<li><b>Timing and brachytherapy:</b> pre-operative SRT looked as safe as post-operative SRT in the preliminary MD Anderson analysis (JAMA Oncol 2025; efficacy not yet reported); caesium-131 tile brachytherapy at surgery (ROADS, J Clin Oncol 2026) gave fewer surgical bed recurrences than post-operative SRT.</li>
 </ul>""")
 
     jcog = E("JCOG0504 (Japan Clinical Oncology Group)", "post-operative WBRT vs salvage SRS after resection of up to 4 metastases", [
@@ -213,20 +240,20 @@ def surgery():
     ], read=R_N107C)
 
     a071801 = E("Alliance A071801 (USA)", "single-fraction vs fractionated SRS to the resection cavity", [
-        "Randomised phase III, 242 patients (2019-2022) with 1-4 metastases and one resected lesion of 2 cm or more (cavity under 5 cm). Single-fraction SRS 12-20 Gy by volume vs fractionated SRS 27 Gy in 3 fractions (targets under 30 cc) or 30 Gy in 5 (over 30 cc); 91% of the fractionated arm had 3 fractions. Median cavity 14.8 cc vs 16.5 cc. NCT04114981.",
-        "Brown PD, Ballman KV, Aizer AA, et al. ASTRO 2026 Annual Meeting, abstract LBA 01 (plenary, September 2026). No journal paper seen. Median follow-up about 4 years.",
-        "Primary: 1-year surgical bed control 87% (fractionated) vs 81% (single fraction), p=0.046. The ASCO Post report gives HR 0.53; no confidence interval was reported.",
-        "Failure of treated unresected metastases 4% vs 11% (p=0.063); freedom from salvage WBRT at 1 year 94% vs 84% (p=0.06).",
-        "Overall survival (secondary endpoint) was longer with fractionated SRS, but reports differ slightly: median 29 vs 20 months, HR 0.69, p=0.035 (ASTRO meeting report); 28.6 vs 20.2 months, adjusted HR 0.66, p=0.02 (ASCO Post). No confidence intervals were reported.",
-        "Toxicity: radiation necrosis (any grade) 14% vs 10%; cerebral oedema 8% vs 9%; overall toxicity similar.",
-        "Conclusion: fractionated cavity SRS improved surgical bed control over single-fraction SRS without a clear rise in toxicity; the survival difference was unexpected and is hypothesis-generating. A commentary noted that single-fraction SRS remains reasonable for smaller cavities.",
-    ], read=R_A071801, tags=["Congress report only"])
+        "Randomised phase III, multicentre, 242 patients (single fraction 122, fractionated 120; 2019-2022) with 1-4 metastases and one resected lesion of 2 cm or more (cavity under 5 cm); unresected lesions were treated per arm. Single-fraction SRS 12-20 Gy by volume vs fractionated SRS 27 Gy in 3 fractions (targets under 30 cc) or 30 Gy in 5 (30 cc or more); 91% of the fractionated arm had 3 fractions. Median cavity 14.8 cc vs 16.5 cc. Stratified by age (over 60 vs 60 or under), planned targeted therapy or immunotherapy within 4 weeks, and maximum cavity diameter (over 3 cm vs 3 cm or less). Primary endpoint: time to surgical bed failure. NCT04114981 (registry number not verified in the December 2026 reports).",
+        "Brown PD, Ballman KV, Aizer AA, et al. ASTRO 2026 Annual Meeting, late-breaking abstract LBA 01 (plenary, 28 September 2026, Boston). No journal paper was cited by any report read up to the November 2026 ASCO Post commentary. Median follow-up 48 months.",
+        "Primary: 1-year surgical bed control 87% (fractionated) vs 81% (single fraction), HR 0.53, p=0.046 (no confidence interval reported).",
+        "Failure of treated unresected metastases 4% vs 11% (p=0.063); freedom from salvage WBRT at 1 year 94% vs 84% (p=0.06). No difference in quality of life.",
+        "Overall survival (secondary endpoint): median 28.6 vs 20.2 months (p=0.03). The hazard ratio differs between reports: stratified HR 0.69 (p=0.035) in the ASTRO meeting report and the September ASCO Post; multivariable HR 0.68 (p=0.032) in the September ASCO Post; multivariable HR 0.66 (p=0.02) in the November ASCO Post; HR 0.66 (95% CI 0.46-0.94) in Healio. The final paper should settle which figure is the primary analysis.",
+        "Toxicity: no significant difference overall; radiation necrosis (grade 1 or worse) 14% vs 10%; cerebral oedema 8% vs 9%.",
+        "Conclusion: fractionated cavity SRS improved surgical bed control over single-fraction SRS with similar toxicity; the survival difference was unexpected and is hypothesis-generating. The investigators suggest that 3-5 sessions should be considered a standard post-operative treatment for larger resected metastases; a commentary noted that single-fraction SRS remains reasonable for smaller cavities.",
+    ], read=R_A071801, tags=["Congress report only", "Numbers from news reports; figures differ slightly between reports"])
 
     yeboa = E("MD Anderson (Yeboa 2025)", "pre-operative vs post-operative stereotactic RT", [
-        "Randomised phase III, single centre; preliminary analysis of 103 patients (pre-operative 51, post-operative 52), of whom 83 completed both RT and surgery. Pre-operative SRT in 1-5 fractions then resection within about a month, vs resection then SRT within 30 days. Commonest doses to the resected target: 17-19 Gy in one fraction (29%) or 24-27 Gy in 3 fractions (51.6%). The primary endpoint (1-year freedom from leptomeningeal disease) has not been reported.",
+        "Randomised phase III, single centre; planned up to 180 patients, with the final analysis at 22 leptomeningeal events. This preliminary analysis covers the first 103 patients (pre-operative 51, post-operative 52; enrolled December 2018 to January 2023), of whom 83 completed both RT and surgery. Pre-operative SRT in 1-5 fractions then resection within about a month, vs resection then SRT within 30 days. Commonest doses to the resected target: 17-19 Gy in one fraction (29%) or 24-27 Gy in 3 fractions (51.6%). The primary endpoint (1-year freedom from leptomeningeal disease) has not been reported. NCT03741673.",
         "Yeboa DN, Li J, Lin R, et al. JAMA Oncol 2025;11(8):890-899. " + doi("10.1001/jamaoncol.2025.1770") + ", " + pm(40531511) + ".",
-        "Events within 30 days of surgery 48.9% (22/45) pre-operative vs 44.7% (17/38) post-operative, p=0.87. Both treatments completed 88% vs 73% (p=0.09); median time from randomisation to completing both 10 vs 32.5 days (p<0.001). No radiation necrosis within 30 days in either arm.",
-        "Conclusion: pre-operative SRT had similar 30-day safety and let brain-directed treatment finish sooner; efficacy results are awaited. Other phase III trials of pre- vs post-operative SRS (for example NRG BN012) had not reported by December 2026.",
+        "Any event within 30 days of surgery 48.9% (22/45) pre-operative vs 44.7% (17/38) post-operative, p=0.87; neurological events 35.5% vs 36.8%. Both treatments completed 88% vs 73% (p=0.09); median time from randomisation to completing both 10 vs 32.5 days (p<0.001). No radiation necrosis within 30 days in either arm.",
+        "Conclusion: pre-operative SRT had similar 30-day safety and let brain-directed treatment finish sooner; this is the published journal report, but it covers only safety and logistics, and efficacy results are awaited. Other phase III trials of pre- vs post-operative SRS (for example NRG BN012) had not reported by December 2026.",
     ], read=R_YEBOA, tags=["Early results only"])
 
     cavity_dose = G("after:Surgery_+_SRS", "ASTRO 2022: single-fraction cavity SRS dose by volume", [
@@ -248,7 +275,7 @@ def surgery():
     ], read=R_ROADS, tags=["Read in journal reports; paper not opened"])
 
     write(BM + "Surgery",
-          "Brain metastases, surgery: N107C/CEC.3 and MD Anderson cavity SRS trials (2017), JCOG0504 (salvage SRS vs WBRT), Alliance A071801 (fractionated cavity SRS, congress), MD Anderson pre- vs post-operative SRT (early results), ROADS caesium-131 tiles; ASTRO 2022 cavity dose table",
+          "Brain metastases, surgery: N107C/CEC.3 and MD Anderson cavity SRS trials (2017), JCOG0504 (salvage SRS vs WBRT), Alliance A071801 (fractionated cavity SRS, ASTRO 2026 LBA, completed with all reported hazard ratios), MD Anderson pre- vs post-operative SRT (JAMA Oncol 2025 preliminary analysis, completed), ROADS caesium-131 tiles; ASTRO 2022 cavity dose table",
           D, [top,
               S("after:Surgery_+/-_WBRT", "Post-operative WBRT vs salvage SRS", [jcog]),
               S("after:Surgery_+_SRS", "Randomised trials of cavity radiosurgery", [mahajan, n107c, a071801, yeboa],
@@ -261,7 +288,7 @@ def surgery():
 def wbrt():
     top = HTML("top", """<h3>Where the evidence stands now (December 2026)</h3>
 <ul>
-<li><b>Hippocampal avoidance with memantine:</b> NRG CC001 (J Clin Oncol 2020) found that sparing the hippocampi during WBRT, with memantine, delayed cognitive failure without worse control or survival.</li>
+<li><b>Hippocampal avoidance with memantine:</b> NRG CC001 (J Clin Oncol 2020) found that sparing the hippocampi during WBRT, with memantine, delayed cognitive failure without worse control or survival. In NRG CC003 (J Clin Oncol 2025), hippocampal avoidance during PCI for small cell lung cancer kept intracranial relapse the same and reduced failure on any cognitive test, though its primary memory endpoint was not met. The German HIPPORAD trial (4-10 metastases) was presented at ASCO 2025, but no figures could be read.</li>
 <li><b>Dose:</b> a 2018 Cochrane review of 54 trials found no gain from doses above 30 Gy in 10 fractions and worse survival with lower doses.</li>
 <li><b>WBRT is used less:</b> for limited metastases SRS alone, and after resection cavity SRS, are now preferred in guidelines (see the """ + p("SRS", "", "SRS") + " and " + p("Surgery", "", "Surgery") + """ pages). In QUARTZ, WBRT added little for NSCLC patients unsuitable for surgery or SRS.</li>
 <li><b>Targeted therapy:</b> in EGFR-mutant NSCLC with 3 or more metastases, icotinib gave longer intracranial PFS than WBRT with chemotherapy (BRAIN trial, congress report).</li>
@@ -288,11 +315,17 @@ def wbrt():
     ], read=R_TAIWAN, tags=["Randomised phase II"])
 
     cc003 = E("NRG Oncology CC003 (prophylactic cranial irradiation, cross-reference)", "hippocampal-avoidance PCI vs standard PCI in small cell lung cancer", [
-        "Randomised phase II/III, 393 patients without brain metastases. Gondi V, Pugh SL, Mehta MP, et al. J Clin Oncol 2025. " + doi("10.1200/JCO-25-00221") + ", " + pm(40789106) + ". The PCI dose was not read. This trial belongs to the lung cancer chapter and is noted here only for the technique.",
-        "12-month intracranial relapse 14.7% vs 14.8% (non-inferior). Primary memory endpoint not met (delayed recall failure at 6 months 25.5% vs 30.0%, p=0.28), but failure on any cognitive test was less likely with hippocampal avoidance (adjusted HR 0.78, 95% CI 0.61-0.99). Overall survival HR 0.88 (0.67-1.14).",
-    ], read=R_CC003, tags=["Randomised phase II/III", "Read in journal reports; paper not opened"])
+        "Randomised phase II/III, 393 patients without brain metastases (December 2015 to June 2022; median age 64). Hippocampal avoidance during prophylactic cranial irradiation for patients with small cell lung cancer: randomized phase II/III trial NRG-CC003. J Clin Oncol 2025;43(32):3516-3525 (online 11 August 2025). " + doi("10.1200/JCO-25-00221") + ", " + pm(40789106) + ". First author Gondi V per NRG (authors not shown on the abstract page read). NCT02635009. Median follow-up 17.0 months (30.8 months in patients alive). The PCI dose was not read. This trial belongs to the lung cancer chapter and is noted here only for the technique.",
+        "12-month intracranial relapse 14.7% (hippocampal avoidance) vs 14.8% (standard PCI), non-inferiority p<0.0001. Phase III primary memory endpoint not met (deterioration in HVLT-R delayed recall at 6 months 25.5% vs 30.0%, p=0.28), but failure on any cognitive test was less likely with hippocampal avoidance (adjusted HR 0.78, 95% CI 0.61-0.99, p=0.039). Overall survival adjusted HR 0.88 (0.67-1.14), p=0.33. Grade 3 or worse toxicity 30.7% vs 31.4% (p=0.88).",
+    ], read=R_CC003, tags=["Randomised phase II/III", "Abstract read only"])
 
-    ha_box = S("after:Overview", "Hippocampal avoidance and memantine", [cc001, taiwan, cc003,
+    hipporad = E("HIPPORAD (NOA-14 / ARO 2015-3 / DKTK-ROG; Germany)", "hippocampal-avoidance WBRT vs WBRT, both with a simultaneous boost to the metastases, for 4-10 metastases", [
+        "Randomised phase II. DRKS00004598. Protocol: Grosu AL, et al. BMC Cancer 2020 (" + a("https://pmc.ncbi.nlm.nih.gov/articles/PMC7281918", "PMC") + ").",
+        "Grosu AL, Schmoor C, Graf E, et al., on behalf of the HIPPORAD Study Group. Hippocampal-avoidance whole-brain radiotherapy with dose escalation on metastases: a prospective randomized trial (HIPPORAD). J Clin Oncol 2025;43(16_suppl):2038 (ASCO 2025). " + doi("10.1200/JCO.2025.43.16_suppl.2038") + ".",
+        "No figures could be read: the abstract was behind a cookie wall and no journal paper was found. Only interview reports were available, so no results are given here.",
+    ], read=R_HIPPORAD, tags=["Randomised phase II", "Congress report only", "Citation only"])
+
+    ha_box = S("after:Overview", "Hippocampal avoidance and memantine", [cc001, taiwan, hipporad, cc003,
         X("Aizer 2026", "for 5-20 metastases, stereotactic RT gave better symptom scores than hippocampal-avoidance WBRT with memantine, with similar survival.",
           p("SRS", "For_4_or_more_metastases", "SRS page")),
         X("NRG CC009", "for small cell lung cancer, SRS and hippocampal-avoidance WBRT with memantine gave similar rates of neurocognitive failure.",
@@ -328,7 +361,7 @@ def wbrt():
     ], read=R_BRAIN, tags=["Congress report only"])
 
     write(BM + "WBRT",
-          "Brain metastases, WBRT: NRG CC001 (hippocampal avoidance + memantine), Taiwan HA-WBRT phase II, NRG CC003 cross-reference, QUARTZ survival figures, Cochrane 2018 dose review, BRAIN/CTONG 1201 (icotinib vs WBRT, congress)",
+          "Brain metastases, WBRT: NRG CC001 (hippocampal avoidance + memantine), Taiwan HA-WBRT phase II, HIPPORAD (ASCO 2025, citation only), NRG CC003 cross-reference (J Clin Oncol 2025, completed), QUARTZ survival figures, Cochrane 2018 dose review, BRAIN/CTONG 1201 (icotinib vs WBRT, congress)",
           D, [top, ha_box,
               S("after:Steroids_+/-_RT", "", [quartz]),
               S("after:Dose_and_fractionation_studies", "Dose: systematic review", [tsao]),
@@ -337,6 +370,24 @@ def wbrt():
 
 # ---------------------------------------------------------------- Overview page
 def overview():
+    top = HTML("top", """<h3>Where the evidence stands now (December 2026)</h3>
+<ul>
+<li><b>Cognition:</b> a 2025 Lancet Oncology systematic review of 39 trials (6,617 patients) found that most randomised trials comparing hippocampal-avoidance WBRT or SRS with WBRT showed less cognitive decline and better quality of life with the newer techniques; see Cognitive function below.</li>
+<li><b>Limited and multiple metastases:</b> SRS alone is preferred to SRS + WBRT for 1-4 metastases (N0574 and the guidelines), and stereotactic RT gave better symptom scores than hippocampal-avoidance WBRT for 5-20 metastases (Aizer, JAMA 2026); see the """ + p("SRS", "", "SRS page") + """.</li>
+<li><b>After resection:</b> cavity SRS is preferred to WBRT, and fractionated cavity SRS gave better surgical bed control than a single fraction in Alliance A071801 (ASTRO 2026, congress report only); see the """ + p("Surgery", "", "Surgery page") + """.</li>
+<li><b>Guidelines:</b> ASTRO 2022, ASCO-SNO-ASTRO 2022, EANO-ESMO 2021, the Congress of Neurological Surgeons 2025 update and DEGRO 2024 (breast cancer) are summarised on the """ + p("Guidelines", "", "Guidelines page") + """.</li>
+<li><b>Leptomeningeal metastases</b> now have a NeoRO page of their own; see the box under See also.</li>
+</ul>""")
+
+    bou = E("Bou Dargham 2025 (Lancet Oncol)", "neurocognitive outcomes in brain metastasis trials: systematic review", [
+        "Systematic review of clinical trials from 1997 to 2024: 39 studies, 6,617 patients (27 of WBRT, 12 of radiosurgery; 6 combined-modality).",
+        "Bou Dargham T, Winter SF, Batich K, Gehring K, Parsons MW, Dietrich J, et al. Neurocognitive outcomes in patients with brain metastases: a systematic review. Lancet Oncol 2025;26(12):e671-e682. " + doi("10.1016/S1470-2045(25)00525-X") + ".",
+        "Findings: neurocognitive deficits were common before treatment; most randomised trials comparing hippocampal-avoidance WBRT or SRS with WBRT showed less cognitive decline and better quality of life with the advanced techniques; the few trials of RT with systemic therapy showed no signal of more toxicity. No pooled figures.",
+    ], read=R_BOUDARGHAM, tags=["Systematic review (no meta-analysis)", "Abstract read only"])
+
+    lepto = HTML("after:See_also", "<h4>Leptomeningeal metastases (NeoRO page)</h4><p>Radiotherapy for leptomeningeal metastases from solid tumours, including the randomised phase II trial of proton craniospinal irradiation vs photon involved-field RT (J Clin Oncol 2022, final analysis JAMA Oncol 2025), the ongoing NRG-BN014 phase III trial, and the EANO-ESMO 2023, SNO-ASCO 2024 and DEGRO 2024 guidance, is on the NeoRO page "
+                 + wiki("Palliation/Leptomeningeal_metastases", "Leptomeningeal metastases") + ".</p>")
+
     box = S("after:Cognitive_function", "Newer trials on cognition (full entries on other pages)", [
         X("NRG CC001", "adding hippocampal avoidance to WBRT with memantine delayed cognitive failure (adjusted HR 0.74, 95% CI 0.58-0.95) with no loss of control or survival.",
           p("WBRT", "Overview", "WBRT page")),
@@ -346,10 +397,11 @@ def overview():
           p("Surgery", "Surgery_+_SRS", "Surgery page")),
         X("Aizer 2026", "for 5-20 metastases, stereotactic RT gave better symptom scores and daily function than hippocampal-avoidance WBRT with memantine.",
           p("SRS", "For_4_or_more_metastases", "SRS page")),
+        bou,
     ], intro="The ASTRO and ASCO-SNO-ASTRO guidelines (2022) recommend memantine and hippocampal avoidance when WBRT is given to suitable patients; see the " + p("Guidelines", "", "Guidelines page") + ".")
     write(BM + "Overview",
-          "Brain metastases, overview: cross-references to NRG CC001, N0574, N107C/CEC.3 and Aizer 2026 under Cognitive function",
-          D, [box])
+          "Brain metastases, overview: Bou Dargham 2025 Lancet Oncol systematic review of neurocognitive outcomes; cross-references to NRG CC001, N0574, N107C/CEC.3 and Aizer 2026 under Cognitive function; pointer to the new Leptomeningeal metastases page",
+          D, [top, box, lepto])
 
 
 # ---------------------------------------------------------------- Randomized page
@@ -368,7 +420,7 @@ def randomized():
           p("Surgery", "Surgery_+_SRS", "Surgery page")),
         X("N107C/CEC.3 (Lancet Oncol 2017)", "cavity SRS vs WBRT: less cognitive deterioration, same survival, more intracranial relapse.",
           p("Surgery", "Surgery_+_SRS", "Surgery page")),
-        X("Alliance A071801 (ASTRO 2026)", "fractionated vs single-fraction cavity SRS: 1-year surgical bed control 87% vs 81%.",
+        X("Alliance A071801 (ASTRO 2026)", "fractionated vs single-fraction cavity SRS: 1-year surgical bed control 87% vs 81% (HR 0.53, p=0.046); longer survival in a secondary analysis, with hazard ratios that differ between reports.",
           p("Surgery", "Surgery_+_SRS", "Surgery page"), tags=["Congress report only"]),
         X("MD Anderson, Yeboa (JAMA Oncol 2025)", "pre- vs post-operative SRT: similar 30-day safety; efficacy not yet reported.",
           p("Surgery", "Surgery_+_SRS", "Surgery page"), tags=["Early results only"]),
@@ -380,6 +432,8 @@ def randomized():
           p("SRS", "Randomized_2", "SRS page")),
         X("Individual patient data meta-analysis (Sahgal 2015)", "survival favoured SRS alone in patients aged 50 or under.",
           p("SRS", "Randomized_2", "SRS page"), tags=["Meta-analysis"]),
+        X("Pichardo-Rojas 2026 and Mohamed 2025", "meta-analyses mixing randomised and observational studies: no survival difference between SRS alone and SRS + WBRT (HR 1.06, 0.86-1.30), and a survival signal for SRS over WBRT driven by retrospective data.",
+          p("SRS", "Randomized_2", "SRS page"), tags=["Mostly non-randomised studies"]),
     ])
     multi = S("after:SRS_+/-_WBRT", "SRS instead of WBRT for multiple metastases", [
         X("Aizer (JAMA 2026), 5-20 metastases", "stereotactic RT gave better symptom scores than hippocampal-avoidance WBRT with memantine, with similar survival.",
@@ -411,7 +465,7 @@ def randomized():
         X("RTOG 0614", "memantine vs placebo with WBRT.", p("Overview", "Cognitive_function", "Overview page")),
     ])
     write(BM + "Randomized",
-          "Brain metastases, randomised trials: one-line summaries of N0574, Sahgal meta-analysis, Aizer 2026, MD Anderson 4-15, Dutch 4-10, NRG CC009, N107C/CEC.3, MD Anderson cavity SRS, JCOG0504, A071801, pre-op SRT, ROADS, QUARTZ, Cochrane reviews, BRAIN/CTONG 1201, NRG CC001",
+          "Brain metastases, randomised trials: one-line summaries of N0574, Sahgal meta-analysis, Pichardo-Rojas 2026 and Mohamed 2025 meta-analyses (mostly non-randomised), Aizer 2026, MD Anderson 4-15, Dutch 4-10, NRG CC009, N107C/CEC.3, MD Anderson cavity SRS, JCOG0504, A071801, pre-op SRT, ROADS, QUARTZ, Cochrane reviews, BRAIN/CTONG 1201, NRG CC001",
           D, [top, steroids, surgery, srs, multi, boost, dose, chemo, protect])
 
 
@@ -421,6 +475,9 @@ def guidelines():
 <ul>
 <li>Three guidelines from 2021-2022 have replaced much of what is listed below: ASTRO 2022 (which replaces the ASTRO 2012 guideline), the joint ASCO-SNO-ASTRO guideline (2022) and EANO-ESMO (2021, the successor to EFNS 2006).</li>
 <li>All three recommend SRS alone for up to 4 metastases in suitable patients and SRS to the resection cavity rather than WBRT. ASTRO and ASCO-SNO-ASTRO also recommend memantine and hippocampal avoidance when WBRT is given to patients with a reasonable prognosis; EANO-ESMO called the implications of NRG CC001 for memantine unclear.</li>
+<li>The Congress of Neurological Surgeons 2025 update (Neurosurgery) adds graded recommendations on systemic therapy with or without RT: for example, ipilimumab with nivolumab without radiation for asymptomatic melanoma metastases (Level I), alectinib for ALK-positive NSCLC (Level I), and no temozolomide or chloroquine with WBRT for breast cancer (Level I). Some of its wording on EGFR-mutant NSCLC does not match the trial cited; see the orange box.</li>
+<li>DEGRO 2024 (breast cancer) recommends SRS/SRT for up to 4 metastases, SRS to be considered for 5-10, and WBRT generally for more than 10; it gives no evidence grades.</li>
+<li>No update of the ASTRO, ASCO-SNO-ASTRO, EANO-ESMO or NICE brain metastasis guidelines after 2022 was found in December 2026. Leptomeningeal guidelines (EANO-ESMO 2023, SNO-ASCO 2024) are on the NeoRO page """ + wiki("Palliation/Leptomeningeal_metastases", "Leptomeningeal metastases") + """.</li>
 <li>Trials reported since then (for example Aizer 2026 for 5-20 metastases, and A071801 for fractionated cavity SRS) are on the """ + p("SRS", "", "SRS") + " and " + p("Surgery", "", "Surgery") + """ pages.</li>
 </ul>""")
 
@@ -464,13 +521,34 @@ def guidelines():
     ], "From: Le Rhun E, Guckenberger M, Smits M, et al. EANO-ESMO Clinical Practice Guidelines for diagnosis, treatment and follow-up of patients with brain metastasis from solid tumours. Ann Oncol 2021;32(11):1332-1347 ("
        + doi("10.1016/j.annonc.2021.07.016") + "; read in the " + a("https://iris.uniroma1.it/bitstream/11573/1676379/1/Le%20Rhun_EANO-ESMO%20Clinical_2021.pdf", "repository copy") + "). Replaces the EFNS 2006 guideline listed below. Summarised in NeoRO's words.")
 
-    cns = HTML("top", "<p><b>Congress of Neurological Surgeons, 2025 update.</b> The Congress of Neurological Surgeons published an update of its metastatic brain tumour guidelines (the AANS/CNS 2010 series listed below) in Neurosurgery in March 2025: 162 studies from 2016 to 2022 and 23 new recommendations, covering NSCLC, melanoma, breast cancer, leptomeningeal metastases, laser interstitial thermal therapy, immune modulators and radiosensitisers. "
-               "NeoRO read only the publisher's " + a("https://www.wolterskluwer.com/en/news/congress-of-neurological-surgeons-updated-its-guidelines-to-treat-metastatic-brain-tumors", "news release")
-               + ". Its wording on EGFR-mutant NSCLC does not match the trial it is based on, so the recommendations are not reproduced here until the papers can be read.</p>")
+    cns = G("top", "Congress of Neurological Surgeons 2025: emerging therapies for metastatic brain tumours (items involving RT or replacing it)", [
+        ("EGFR-mutant NSCLC, 3 or more untreated metastases", "Icotinib with WBRT is recommended to improve intracranial PFS. NeoRO note: the trial behind this (BRAIN/CTONG 1201, on the " + p("WBRT", "Chemo-RT", "WBRT page") + ") compared icotinib with WBRT plus chemotherapy, not icotinib added to WBRT.", "Level I"),
+        ("EGFR-mutant NSCLC", "Adding an EGFR TKI to WBRT or SRS is suggested to improve overall survival, PFS and intracranial PFS.", "Level III"),
+        ("NSCLC, EGFR/ALK status unknown, WBRT indicated", "Adding gefitinib is recommended to improve local control and overall survival.", "Level I"),
+        ("ALK-positive NSCLC, untreated metastases", "Alectinib (Level I); lorlatinib (Level II).", ""),
+        ("NSCLC and immunotherapy", "Immune checkpoint inhibitors with radiation are suggested to increase median survival, reduce local failure and improve intracranial PFS (Level III). With PD-L1 TPS over 50% and clinically stable for 4 weeks or more, checkpoint inhibitors without radiation are suggested (Level III).", ""),
+        ("Melanoma", "Active, untreated, asymptomatic metastases: ipilimumab with nivolumab, used without radiation, is recommended to increase median overall survival (Level I). BRAF V600E: dabrafenib with trametinib (Level I).", ""),
+        ("Breast cancer", "HER2-positive, RT indicated: add trastuzumab (Level III). SRS indicated: add lapatinib (Level III). Breast or colon cancer: checkpoint inhibitors alone or with RT should be considered (Level III).", ""),
+        ("Radiosensitisers", "Temozolomide with WBRT is not recommended for breast cancer (Level I, unchanged); chloroquine with WBRT is not recommended (Level I, unchanged). In NSCLC treated with WBRT, adding temozolomide is recommended to reduce local failure and improve intracranial PFS and overall survival (Level II).", ""),
+        ("Leptomeningeal metastases", "EGFR TKIs (osimertinib) or alectinib are suggested (Level III); intrathecal trastuzumab for HER2-positive breast cancer (Level III); insufficient evidence for immune modulators.", ""),
+        ("Progression after SRS", "Laser interstitial thermal therapy may be considered equivalent to craniotomy for tumour progression, or to medical management for radiation necrosis.", "Level III"),
+    ], "From: Huntoon K, Elder JB, Finger G, Ormond DR, Redjal N, Linskey ME, Olson JJ. Congress of Neurological Surgeons systematic review and evidence-based guidelines update for the role of emerging therapies in the management of patients with metastatic brain tumors. Neurosurgery 2025 (online 17 March 2025) ("
+       + doi("10.1227/neu.0000000000003383") + "). Updates the AANS/CNS 2010 series listed below; read in the " + a(R_CNS25[0][1], "advance guideline PDF") + " and the " + a(R_CNS25[1][1], "publisher's news release")
+       + ". Levels as given by the guideline; the wording is NeoRO's close paraphrase. Summarised in NeoRO's words.")
+
+    degro = G("top", "DEGRO 2024: brain metastases in breast cancer (radiotherapy items)", [
+        ("Up to 4 metastases", "SRS/SRT irrespective of subtype and systemic therapy. After resection with up to 4 remaining lesions: SRS/SRT to the cavity plus SRS/SRT to the intact lesions.", ""),
+        ("5-10 intact metastases", "With a cumulative volume under 15 ml, SRS should be considered; WBRT is an alternative.", ""),
+        ("More than 10 metastases", "WBRT is generally recommended.", ""),
+        ("Deferring WBRT", "With asymptomatic disseminated disease, or when SRS is not feasible, WBRT may be postponed, with reassessment at 8-12 weeks, if tucatinib with trastuzumab and capecitabine, or trastuzumab deruxtecan, is used.", ""),
+        ("Doses (text)", "SRS 18-24 Gy to the 60-80% isodose for lesions up to 20-25 mm; SRT 27-35 Gy in 3-7 fractions for larger or critically placed lesions; WBRT 30 Gy in 10 (20 Gy in 5 for frail patients). Hippocampal-avoidance WBRT should be considered with a good GPA; memantine or donepezil may be considered. Caution with SRS/SRT given 7 days or less before, or 21 days or less after, an antibody-drug conjugate.", ""),
+        ("Leptomeningeal carcinomatosis", "See the NeoRO page " + wiki("Palliation/Leptomeningeal_metastases", "Leptomeningeal metastases") + ".", ""),
+    ], "From: Borm KJ, Behzadi ST, Hörner-Rieber J, et al., Combs SE. DEGRO guideline for personalized radiotherapy of brain metastases and leptomeningeal carcinomatosis in patients with breast cancer. Strahlenther Onkol 2024 (published 15 March 2024; "
+       + doi("10.1007/s00066-024-02202-0") + "; read in " + a(R_DEGRO24[0][1], "full text (PMC)") + "). Updates the DEGRO 2010 breast guideline listed below. The guideline gives no evidence grades. Summarised in NeoRO's words.")
 
     write(BM + "Guidelines",
-          "Brain metastases guidelines: ASTRO 2022, ASCO-SNO-ASTRO 2022 and EANO-ESMO 2021 summarised; note on the 2025 Congress of Neurological Surgeons update",
-          D, [top, astro, asco, eano, cns])
+          "Brain metastases guidelines: ASTRO 2022, ASCO-SNO-ASTRO 2022 and EANO-ESMO 2021 summarised; Congress of Neurological Surgeons 2025 emerging-therapies update with levels; DEGRO 2024 (breast cancer); pointer to leptomeningeal guidelines",
+          D, [top, astro, asco, eano, cns, degro])
 
 
 def main():
