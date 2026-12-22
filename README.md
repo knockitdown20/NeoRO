@@ -17,6 +17,8 @@ At this stage it is an **unmodified copy**. Updates to bring chapters in line wi
 - `assets/` – NeoRO's own figures, copied into `site/assets/`; an update file shows one with `src="asset:<file name>"`
 - `scripts/neoro_lib.py`, `scripts/gen_cns_glioma.py`, `scripts/gen_cns_other.py`, `scripts/gen_cns_pcnsl.py`, `scripts/gen_cns_brainmets.py`, `scripts/gen_cns_spine.py`, `scripts/gen_cns_paeds.py`, `scripts/gen_cns_benign.py` – write the CNS update files
 - `scripts/gen_breast.py` with `scripts/breast_common.py` and `scripts/gen_breast_a.py` to `gen_breast_x.py` – write the breast update files (one module per topic); `scripts/check_breast.py` checks each module's pages and heading ids
+- `neoro_pages/` – NeoRO's own pages for subsections the wikibook lacks (for example Palliation/Oligometastases). Each file starts with `<!-- title: ... -->`, `<!-- summary: ... -->` and `<!-- updated: ... -->`; the builder adds them to the page tree, the section's page list and the Updates page, with a notice that NeoRO wrote them
+- `scripts/gen_pall_bone.py`, `gen_pall_thoracic.py`, `gen_pall_pelvic.py`, `gen_pall_general.py` – write the palliative section updates and NeoRO pages (December 2026); `scripts/check_updates.py <page path> ...` checks update files and NeoRO pages without building the site
 - `.github/workflows/publish.yml` – copies the book if no copy is saved yet, then builds and publishes the site. Run it by hand with **refetch** ticked to take a fresh copy.
 
 ## License and credit

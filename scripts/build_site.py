@@ -36,6 +36,30 @@ info = load("FETCH_INFO.json")
 by_title = {p["title"]: p for p in pages}
 retrieved = info["finished"][:10]
 
+# NeoRO's own pages: new subsections that the wikibook does not have. Each file in
+# neoro_pages/<path>.html starts with <!-- title: Radiation Oncology/... -->, <!-- summary: ... -->
+# and <!-- updated: YYYY-MM-DD -->, then the page body (HTML, <section> boxes allowed).
+NEORO_PAGES = os.path.join(ROOT, "neoro_pages")
+NEW_TITLE = re.compile(r'<!--\s*title:\s*(.*?)\s*-->')
+new_pages = []
+if os.path.isdir(NEORO_PAGES):
+    for root, _, files in os.walk(NEORO_PAGES):
+        for name in sorted(files):
+            if not name.endswith(".html"):
+                continue
+            f = os.path.join(root, name)
+            with open(f, encoding="utf-8") as fh:
+                text = fh.read()
+            m = NEW_TITLE.search(text)
+            if not m:
+                raise SystemExit(f"{f}: needs a '<!-- title: Radiation Oncology/... -->' line")
+            path = os.path.relpath(f, NEORO_PAGES)[:-5]
+            if m.group(1) in by_title or any(p["path"] == path for p in pages):
+                raise SystemExit(f"{f}: a wikibook page with this title or path already exists")
+            new_pages.append({"title": m.group(1), "path": path, "neoro": True, "text": text})
+for p in new_pages:
+    by_title[p["title"]] = p
+
 
 def wiki_url(title, revid=None, action=None):
     t = urllib.parse.quote(title.replace(" ", "_"), safe="/:")
@@ -124,7 +148,7 @@ def breadcrumbs(title, here):
 
 
 children = {}
-for p in pages:
+for p in pages + new_pages:
     if p["title"] != BOOK:
         parent = p["title"].rsplit("/", 1)[0]
         children.setdefault(parent, []).append(p)
@@ -237,10 +261,14 @@ table.changes td{vertical-align:top;padding:.3rem .6rem;border-bottom:1px solid 
 """
 
 
-def shell(title, here, body, footer, updated=False):
+def shell(title, here, body, footer, updated=False, neoro=False):
     css = rel_plain(here, "neoro.css")
     book = f'<a href="{WB}/wiki/Radiation_Oncology">Radiation Oncology</a>'
-    if updated:
+    if neoro:
+        notice = (f"This page was written by {SITE_NAME} and is not part of the {book} wikibook. "
+                  f"Green boxes hold trial evidence and orange boxes guideline recommendations, each with its sources. "
+                  f"For education only; it is not medical advice.")
+    elif updated:
         notice = (f"This page has NeoRO updates: green boxes for newer evidence, orange boxes for guideline recommendations, yellow boxes for quoted ASTRO guideline recommendations, grey boxes for figures added by NeoRO. "
                   f"Everything outside the coloured boxes is the "
                   f"unmodified text of the {book} wikibook as copied on {retrieved}, and may be out of date. "
@@ -308,6 +336,28 @@ def main():
                 f'<div class="mw-body-content">{rewrite(raw, here)}</div>{child_list(p["title"], here)}')
         write(out_file(here), shell(p["title"], here, body, page_footer(p, here, bool(upd)), updated=bool(upd)))
 
+    for p in new_pages:
+        here = p["path"]
+        m_sum = SUMMARY.search(p["text"])
+        m_date = UPDATED_ON.search(p["text"])
+        if not m_date:
+            raise SystemExit(f"neoro_pages/{here}.html: needs an '<!-- updated: YYYY-MM-DD -->' line")
+        date = m_date.group(1)
+        body_html = re.sub(r'<!--.*?-->\s*', "", p["text"], count=0, flags=re.S)
+
+        def box(m):
+            return update_box(m.group(3), date, dict(SECTION_ATTR.findall(m.group(1))))
+        body_html = SECTION.sub(box, body_html)
+        changes.append((date, p, (m_sum.group(1) if m_sum else "") + " (new NeoRO page)",
+                        max(1, len(SECTION.findall(p["text"])))))
+        body = (f'<div class="crumbs">{breadcrumbs(p["title"], here)}</div>'
+                f'<h1 class="title">{html.escape(short_name(p["title"]))}</h1>'
+                f'<div class="mw-body-content">{rewrite(body_html, here)}</div>{child_list(p["title"], here)}')
+        footer = (f'<footer class="credit">This page was written by NeoRO on {date}; it is not part of the '
+                  f'<a href="{WB}/wiki/Radiation_Oncology">Radiation Oncology</a> wikibook. It is shared under the '
+                  f'<a href="{LICENSE_URL}">Creative Commons Attribution-ShareAlike 4.0 License</a>, like the rest of NeoRO.</footer>')
+        write(out_file(here), shell(p["title"], here, body, footer, updated=False, neoro=True))
+
     # Contents page: the whole page tree, with a filter box.
     def tree(title):
         kids = sorted(children.get(title, []), key=lambda k: k["title"].lower())
@@ -328,7 +378,7 @@ def main():
 document.getElementById('filter').addEventListener('input',function(e){var q=e.target.value.toLowerCase();
 document.querySelectorAll('ul.tree li').forEach(function(li){li.style.display=li.textContent.toLowerCase().indexOf(q)>-1?'':'none';});});
 </script>"""
-    body = (f'<h1 class="title">All pages ({len(pages)})</h1>'
+    body = (f'<h1 class="title">All pages ({len(pages) + len(new_pages)})</h1>'
             f'<input id="filter" type="search" placeholder="Filter page names" aria-label="Filter page names">'
             f'<ul class="tree"><li><a href="index.html">{BOOK} (cover page)</a>{tree(BOOK)}</li></ul>{orphan_html}{script}')
     write("contents.html", shell("All pages", "contents", body, ""))
@@ -348,7 +398,7 @@ document.querySelectorAll('ul.tree li').forEach(function(li){li.style.display=li
     body = (f'<h1 class="title">Updates</h1>'
             f'<p>NeoRO adds newer evidence in green boxes and guideline recommendations in orange and yellow boxes, on top of the unmodified wikibook text, so you can always see '
             f'what came from the wikibook and what was added. Each update gives its sources. '
-            f'{len(changes)} of {len(pages)} pages have updates so far.</p>'
+            f'{len(changes) - len(new_pages)} of {len(pages)} wikibook pages have updates so far, and NeoRO has added {len(new_pages)} pages of its own.</p>'
             + (f'<table class="changes"><tr><th>Date</th><th>Page</th><th>What changed</th><th>Boxes</th></tr>{rows}</table>'
                if changes else "<p>No pages have been updated yet.</p>"))
     write("changes.html", shell("Updates", "changes", body, ""))
@@ -373,7 +423,7 @@ document.querySelectorAll('ul.tree li').forEach(function(li){li.style.display=li
             f'<p>Contributor lists below come from the Wikibooks contributors API at the time of copying.</p>'
             + "".join(rows))
     write("credits.html", shell("Credits and license", "credits", body, ""))
-    print(f"Built {len(pages)} pages into {OUT}; {len(changes)} pages have NeoRO updates")
+    print(f"Built {len(pages)} pages and {len(new_pages)} NeoRO pages into {OUT}; {len(changes)} pages have NeoRO updates or are new")
 
 
 if __name__ == "__main__":

@@ -93,3 +93,20 @@ def write(path, summary, date, sections):
     with open(f, "w", encoding="utf-8") as fh:
         fh.write(f"<!-- summary: {summary} -->\n<!-- updated: {date} -->\n" + "\n".join(sections) + "\n")
     print("wrote", os.path.relpath(f, ROOT))
+
+
+def write_page(path, title, summary, date, parts):
+    """A NeoRO page of its own (a new subsection the wikibook lacks): neoro_pages/<path>.html.
+
+    title is the full page title, e.g. "Radiation Oncology/Palliation/Oligometastases"; it must match
+    the path with spaces for underscores. parts are HTML strings: plain HTML (headings with id="...",
+    paragraphs) and S()/G()/HTML() boxes, which the builder draws as green or orange boxes.
+    """
+    if title.replace(" ", "_") != "Radiation_Oncology/" + path:
+        raise SystemExit(f"title {title!r} does not match path {path!r}")
+    f = os.path.join(ROOT, "neoro_pages", path + ".html")
+    os.makedirs(os.path.dirname(f), exist_ok=True)
+    with open(f, "w", encoding="utf-8") as fh:
+        fh.write(f"<!-- title: {title} -->\n<!-- summary: {summary} -->\n<!-- updated: {date} -->\n"
+                 + "\n".join(parts) + "\n")
+    print("wrote", os.path.relpath(f, ROOT))
