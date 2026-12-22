@@ -106,6 +106,12 @@ def fix_url(url, here):
             link = rel(here, by_title[title]["path"])
             return link + ("#" + frag if frag else "")
         return WB + url
+    if url.startswith("/w/index.php") and "redlink=1" in url:
+        # A red link in the wikibook to a page that NeoRO now has as one of its own pages.
+        q = urllib.parse.parse_qs(urllib.parse.urlparse(url).query)
+        title = resolve_title(q.get("title", [""])[0])
+        if title:
+            return rel(here, by_title[title]["path"])
     if url.startswith("/w/") or url.startswith("/"):
         return WB + url
     return url
