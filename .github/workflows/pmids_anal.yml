@@ -1,0 +1,21 @@
+name: Look up PubMed IDs for the anal canal chapter
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["data/refs_anal.json"]
+permissions:
+  contents: write
+jobs:
+  resolve:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -u scripts/resolve_pmids.py data/refs_anal.json data/pmids_anal.json
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/pmids_anal.json
+          git commit -m "PubMed IDs for the anal canal chapter references" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase origin main && git push && exit 0; sleep 10; done
+          exit 1
