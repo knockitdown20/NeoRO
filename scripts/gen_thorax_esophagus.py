@@ -410,7 +410,7 @@ def early_stage():
     write("Esophagus/Early_Stage",
           "Added CROSS 10-year and NEOCRTEC5010 long-term results, the Faron IPD network meta-analysis, ESOPEC, Neo-AEGIS, POET long-term, JCOG1109, CMISG1701, CheckMate 577 (with final OS), SANO (with 5-year results), ARTDECO and three Chinese dose RCTs, S-1 chemoradiotherapy in older patients, JCOG0508 and the proton vs IMRT phase IIB trial; "
           "second pass: RTOG 1010, Neo-DRATEC, CALGB 80803, PROTECT, NeoRes II, three meta-analyses of chemotherapy vs chemoradiotherapy, ESCORT-NEO, REVO, SCIENCE, three trials of postoperative RT after upfront surgery, PRODIGE 5, ESO-Shanghai 1 and 2, Zhu 2024, 3JECROG P-01, induction chemotherapy before definitive CRT, CONCORDE, two dose meta-analyses and the field trials (Lyu 2020, Xie 2020, Wang 2022 meta-analysis).",
-          D, [top, adjrt, adj, neo, refine, vs, vsma, immuno, sano, chemo, eld, induct, dose, field, t1b, pbt])
+          D, [top, adjrt, adj, refine, neo, immuno, vsma, vs, sano, chemo, eld, induct, dose, field, t1b, pbt])
 
 
 def advanced_stage():
@@ -425,7 +425,7 @@ def advanced_stage():
              intro="Only the landmark phase III trials are listed; further agents (tislelizumab, toripalimab, camrelizumab) are named in the ESMO recommendations on the " + GUIDE + ".")
     write("Esophagus/Advanced_Stage",
           "Added SCOPE1 long-term, RTOG 0436 and KEYNOTE-975 (agents added to definitive chemoradiotherapy), brief KEYNOTE-590 and CheckMate 648, and a cross-link to the dysphagia palliation page; second pass: SKYSCRAPER-07, RATIONALE-311 (sponsor summary), NXCEL1311, a network meta-analysis of added agents, JCOG0303, ESO-Shanghai 13 and a meta-analysis of RT in advanced disease.",
-          D, [top, sysb, dcrt, chemoint, oligo])
+          D, [top, sysb, oligo, chemoint, dcrt])
 
 
 def randomized():
