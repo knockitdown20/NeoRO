@@ -1,0 +1,146 @@
+{
+ "ESOPEC": {
+  "pmid": "39842010",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Perioperative Chemotherapy or Preoperative Chemoradiotherapy in Esophageal Cancer.",
+  "source": "N Engl J Med",
+  "pubdate": "2025 Jan 23",
+  "first_author": "Hoeppner J",
+  "n_hits": 1
+ },
+ "NEODRATEC": {
+  "pmid": "41713514",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Randomized Study on Different Radiation Doses in Neoadjuvant Chemoradiation Therapy for Resectable Thoracic Esophageal Squamous Cell Carcinoma (Neo-DRATEC Trial).",
+  "source": "Int J Radiat Oncol Biol Phys",
+  "pubdate": "2026 Aug 1",
+  "first_author": "Yang Y",
+  "n_hits": 1
+ },
+ "CALGB80803": {
+  "pmid": "34077237",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Randomized Phase II Study of PET Response-Adapted Combined Modality Therapy for Esophageal Cancer: Mature Results of the CALGB 80803 (Alliance) Trial.",
+  "source": "J Clin Oncol",
+  "pubdate": "2021 Sep 1",
+  "first_author": "Goodman KA",
+  "n_hits": 1
+ },
+ "REVO": {
+  "pmid": "41184224",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Camrelizumab plus chemotherapy versus chemoradiotherapy as neoadjuvant therapy for resectable esophageal squamous cell carcinoma: Phase 2 randomized trial (REVO).",
+  "source": "Nat Commun",
+  "pubdate": "2025 Nov 3",
+  "first_author": "Wang P",
+  "n_hits": 1
+ },
+ "NEORES2": {
+  "pmid": null,
+  "how": "title"
+ },
+ "LYU2020": {
+  "pmid": "32841543",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Comparison between the effects of elective nodal irradiation and involved-field irradiation on long-term survival in thoracic esophageal squamous cell carcinoma patients: A prospective, multicenter, randomized, controlled study in China.",
+  "source": "Cancer Med",
+  "pubdate": "2020 Oct",
+  "first_author": "Lyu J",
+  "n_hits": 1
+ },
+ "JECROG": {
+  "pmid": "37195667",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Effectiveness of S-1-Based Chemoradiotherapy in Patients 70 Years and Older With Esophageal Squamous Cell Carcinoma: A Randomized Clinical Trial.",
+  "source": "JAMA Netw Open",
+  "pubdate": "2023 May 1",
+  "first_author": "Wang X",
+  "n_hits": 1
+ },
+ "WANG2022": {
+  "pmid": "36408184",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "The role of involved field irradiation versus elective nodal irradiation in definitive radiotherapy or chemoradiotherapy for esophageal cancer- a systematic review and meta-analysis.",
+  "source": "Front Oncol",
+  "pubdate": "2022",
+  "first_author": "Wang H",
+  "n_hits": 1
+ },
+ "LIU_NMA": {
+  "pmid": "34912696",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Effectiveness and Safety of Targeted Agents Combined With Chemoradiotherapy for the Treatment of Esophageal Cancer: A Network Meta-Analysis.",
+  "source": "Front Oncol",
+  "pubdate": "2021",
+  "first_author": "Liu P",
+  "n_hits": 1
+ },
+ "ZHU2024": {
+  "pmid": "39199003",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "The significance of consolidation chemotherapy after concurrent chemoradiotherapy in esophageal squamous cell carcinoma: a randomized controlled phase III clinical trial.",
+  "source": "Thorac Cancer",
+  "pubdate": "2024 Oct",
+  "first_author": "Zhu Q",
+  "n_hits": 1
+ },
+ "CHEN_MA": {
+  "pmid": "41675287",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "A meta-analysis of published data on the efficacy and safety of radiotherapy combined with systemic therapy in advanced esophageal carcinoma.",
+  "source": "Front Oncol",
+  "pubdate": "2026",
+  "first_author": "Chen X",
+  "n_hits": 1
+ },
+ "NXCEL": {
+  "pmid": "37864049",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Nimotuzumab plus concurrent chemo-radiotherapy in unresectable locally advanced oesophageal squamous cell carcinoma (ESCC): interim analysis from a Phase 3 clinical trial.",
+  "source": "Br J Cancer",
+  "pubdate": "2023 Nov",
+  "first_author": "Meng X",
+  "n_hits": 1
+ },
+ "ZHANG2024": {
+  "pmid": "39161079",
+  "how": "doi",
+  "score": 0.998,
+  "pubmed_title": "Concurrent chemoradiotherapyof different radiation doses and different irradiation fields for locally advanced thoracic esophageal squamous cell carcinoma: A randomized, multicenter, phase III clinical trial.",
+  "source": "Cancer Commun (Lond)",
+  "pubdate": "2024 Oct",
+  "first_author": "Zhang J",
+  "n_hits": 1
+ },
+ "G_ESMO2026": {
+  "pmid": "42880714",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Gastric and oesophageal cancer: ESMO Clinical Practice Guideline for diagnosis, treatment and follow-up.",
+  "source": "Ann Oncol",
+  "pubdate": "2026 Dec",
+  "first_author": "Al-Batran SE",
+  "n_hits": 1
+ },
+ "G_PTCOG": {
+  "pmid": "34737959",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Executive Summary of Clinical and Technical Guidelines for Esophageal Cancer Proton Beam Therapy From the Particle Therapy Co-Operative Group Thoracic and Gastrointestinal Subcommittees.",
+  "source": "Front Oncol",
+  "pubdate": "2021",
+  "first_author": "Chuong MD",
+  "n_hits": 1
+ }
+}
