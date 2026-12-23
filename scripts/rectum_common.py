@@ -12,6 +12,13 @@ from neoro_lib import ROOT, a, esc
 
 D = "2026-12-23"
 REFS = {}
+# Matches below 0.85 that were checked by hand (journal, year and subject agree with the source read).
+HAND_CHECKED = {
+    "Wang_2026_Doublet long-course total neoadjuvant th": "42492015",
+    "Bach_2026_Chemoradiotherapy versus short-course ra": "42633754",
+    "Xia_2024_TORCH toripalimab short-course radiother": "38950321",
+    "Dossa_2017_Dossa watch and wait clinical complete r": "28479372"
+}
 _PMIDS_FILE = os.path.join(ROOT, "data", "pmids_rectum.json")
 try:
     _PM = json.load(open(_PMIDS_FILE, encoding="utf-8"))
@@ -24,7 +31,7 @@ def _lookup(title, first, year, pmid, doi):
     if pmid:
         return str(pmid)
     hit = _PM.get(key)
-    if hit and hit.get("pmid") and (hit.get("score") or 0) >= 0.85:
+    if hit and hit.get("pmid") and ((hit.get("score") or 0) >= 0.85 or hit["pmid"] == HAND_CHECKED.get(key)):
         return hit["pmid"]
     REFS[key] = {"first": first, "title": title, "year": str(year), **({"doi": doi} if doi else {})}
     return None
