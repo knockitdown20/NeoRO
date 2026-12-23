@@ -343,7 +343,7 @@ BOXES = [
      "Perioperative immunotherapy", "",
      [MATTERHORN, KN585, DANTE]),
     (P, "after:Neoadjuvant_chemotherapy",
-     "Meta-analyses", "",
+     "Perioperative chemotherapy and immunotherapy: meta-analyses", "",
      [ANJUM, LIN, COCHRANE]),
     (P, "after:Neoadjuvant_Chemo_versus_neoadjuvant_Chemo-RT",
      "Junctional adenocarcinoma: perioperative chemotherapy vs preoperative chemoradiotherapy",

@@ -12,6 +12,7 @@ Every number was read at the source linked in its entry's "Read at" line during 
 23 December 2026 research session (notes: /mnt/project-files/neoro-notes/stomach/stomach_*.md).
 Run: cd scripts && python3 gen_stomach.py
 """
+import re
 from collections import OrderedDict
 
 from neoro_lib import S, HTML, write, write_page, wiki
@@ -49,6 +50,13 @@ def main():
             names.setdefault(page, []).extend(n for n in ns if n not in names.get(page, []))
 
     for page, secs in pages.items():
+        # build_site.py inserts each box straight after its anchor, so boxes sharing an anchor appear in
+        # reverse file order; reverse them here so they read in the order the modules give.
+        groups = OrderedDict()
+        for sec in secs:
+            m_ = re.search(r'data-place="([^"]+)"', sec)
+            groups.setdefault(m_.group(1) if m_ else "", []).append(sec)
+        secs = [x for g in groups.values() for x in (g if g and g[0] and 'data-place="top"' in g[0] else reversed(g))]
         ns = names.get(page, [])
         summary = ("Added evidence: " + "; ".join(ns) + ".") if ns else "Added NeoRO evidence boxes."
         write(page, summary, D, secs)
