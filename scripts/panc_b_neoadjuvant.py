@@ -117,7 +117,7 @@ CISPD1 = E("CISPD-1 (China, single centre)", "neoadjuvant nab-paclitaxel + gemci
 
 CASSANDRA = E("PACT-21 CASSANDRA (Italy)", "preoperative PAXG (cisplatin, nab-paclitaxel, capecitabine, gemcitabine) vs mFOLFIRINOX for 4 months, resectable or borderline resectable PDAC (first randomisation of a 2x2 factorial trial)", [
     "Open-label randomised phase III, 260 patients (132 vs 128), November 2020 - April 2024. Primary endpoint event-free survival.",
-    "Reni M, Macchini M, Orsi G, et al. Preoperative mFOLFIRINOX versus PAXG for stage I-III resectable and borderline resectable pancreatic ductal adenocarcinoma (PACT-21 CASSANDRA). Lancet 2025;406:2945-2956."
+    "Reni M, Macchini M, Orsi G, et al. Preoperative mFOLFIRINOX versus PAXG for stage I-III resectable and borderline resectable pancreatic ductal adenocarcinoma (PACT-21 CASSANDRA): results of the first randomisation analysis of a randomised, open-label, 2x2 factorial phase 3 trial. Lancet 2025;406:2945-2956."
     + sp(PL("Preoperative mFOLFIRINOX versus PAXG for stage I-III resectable and borderline resectable pancreatic ductal adenocarcinoma", "Reni", 2025, doi="10.1016/S0140-6736(25)01685-X")) + ".",
     "Median follow-up 28.5 months. Median EFS 16.0 vs 10.2 months; HR 0.63 (0.47-0.84), p=0.0018; 3-year EFS 33% vs 13%. Node-negative 36% vs 23% (p=0.022). Overall survival immature (median 32.1 vs 26.4 months, no hazard ratio).",
     "Grade 3 or higher adverse events 66% vs 61%.",

@@ -13,7 +13,10 @@ from neoro_lib import ROOT, a, esc
 D = "2026-12-23"
 REFS = {}
 # Matches below 0.85 that were checked by hand (journal, year and subject agree with the source read).
-HAND_CHECKED = {}
+HAND_CHECKED = {
+    # matched by DOI; PubMed title is the full CASSANDRA title (Lancet, first author Reni M)
+    "Reni_2025_Preoperative mFOLFIRINOX versus PAXG for": "41275879",
+}
 _PMIDS_FILE = os.path.join(ROOT, "data", "pmids_pancreas.json")
 try:
     _PM = json.load(open(_PMIDS_FILE, encoding="utf-8"))
