@@ -91,7 +91,7 @@ NEOAEGIS = E("Neo-AEGIS (Ireland, UK, Europe; NCT01726452)", "CROSS chemoradioth
 
 ESOPEC = E("ESOPEC (Germany)", "perioperative FLOT vs CROSS chemoradiotherapy (41.4 Gy) then surgery, resectable oesophageal adenocarcinoma", [
     "Open-label multicentre randomised phase III, February 2016-April 2020; 438 randomised (221 FLOT, 217 CROSS). FLOT: 4 cycles before and 4 after surgery (fluorouracil 2600 mg/m2, leucovorin 200 mg/m2, oxaliplatin 85 mg/m2, docetaxel 50 mg/m2, every 2 weeks). CROSS: carboplatin AUC 2 and paclitaxel 50 mg/m2 weekly x5 with 41.4 Gy in 23 fractions. Primary endpoint: overall survival.",
-    "Hoeppner J, Brunner T, Schmoor C, et al. Perioperative chemotherapy or preoperative chemoradiotherapy in esophageal cancer. N Engl J Med 2025;392:323-335. " + doi("10.1056/NEJMoa2409408") + ".",
+    "Hoeppner J, Brunner T, Schmoor C, et al. Perioperative chemotherapy or preoperative chemoradiotherapy in esophageal cancer. N Engl J Med 2025;392:323-335. " + doi("10.1056/NEJMoa2409408") + ", " + pm(39842010) + ".",
     ("Outcomes (FLOT vs CROSS), median follow-up 55 months:", [
         "Median overall survival 66 vs 37 months; HR 0.70 (95% CI 0.53-0.92), p=0.01; 3-year overall survival 57.4% vs 50.7%; 5-year 50.6% vs 38.7%.",
         "3-year progression-free survival 51.6% vs 35.0%; HR 0.66 (0.51-0.85).",
@@ -218,7 +218,7 @@ HD594 = E("China, 9 centres (IJROBP 2023)", "definitive IMRT 59.4 Gy vs 50.4 Gy 
 
 ZHANG2024 = E("Zhang 2024 (China, 2x2 factorial)", "59.4 Gy vs 50.4 Gy and involved-field (IFI) vs elective nodal irradiation (ENI), concurrent chemoradiotherapy for locally advanced thoracic oesophageal SCC", [
     "Randomised multicentre phase III with 2x2 factorial design; 588 patients randomised to four groups, 564 in the full analysis set; median follow-up 64.6 months.",
-    "Zhang J, Li M, Zhang K, et al. Concurrent chemoradiotherapy of different radiation doses and different irradiation fields for locally advanced thoracic esophageal squamous cell carcinoma: a randomized, multicenter, phase III clinical trial. Cancer Commun 2024;44(10):1173-1188. " + doi("10.1002/cac2.12601") + ".",
+    "Zhang J, Li M, Zhang K, et al. Concurrent chemoradiotherapy of different radiation doses and different irradiation fields for locally advanced thoracic esophageal squamous cell carcinoma: a randomized, multicenter, phase III clinical trial. Cancer Commun 2024;44(10):1173-1188. " + doi("10.1002/cac2.12601") + ", " + pm(39161079) + ".",
     ("Outcomes:", [
         "Dose: overall survival HR 0.90 (95% CI 0.72-1.11), p=0.318 (59.4 vs 50.4 Gy); median PFS 25.2 vs 18.0 months.",
         "Field: overall survival HR 0.99 (0.80-1.23), p=0.930 (IFI vs ENI); PFS HR 1.02 (0.82-1.25).",

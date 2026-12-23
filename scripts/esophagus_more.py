@@ -25,7 +25,7 @@ RTOG1010 = E("NRG Oncology/RTOG 1010 (USA, 111 institutions; NCT01196390)", "tri
 NEODRATEC = E("Neo-DRATEC (single centre, China)", "neoadjuvant chemoradiotherapy 50.4 Gy in 28 fractions vs 41.4 Gy in 23 fractions (weekly paclitaxel/carboplatin) before oesophagectomy, resectable thoracic oesophageal SCC", [
     "Randomised single-centre phase II, February 2018-February 2021; 147 randomised (72 to 50.4 Gy, 75 to 41.4 Gy); 101 resected (46 vs 55). Primary endpoint: 2-year progression-free survival (PFS). The only randomised trial found on the neoadjuvant RT dose.",
     "Yang Y, Jiang Y, Wang C, et al. Randomized study on different radiation doses in neoadjuvant chemoradiation therapy for resectable thoracic esophageal squamous cell carcinoma (Neo-DRATEC trial). Int J Radiat Oncol Biol Phys 2026;125(5):1424-1433. "
-    + doi("10.1016/j.ijrobp.2026.02.205") + ".",
+    + doi("10.1016/j.ijrobp.2026.02.205") + ", " + pm(41713514) + ".",
     ("Outcomes (50.4 vs 41.4 Gy):", [
         "2-year PFS (intention to treat) 56.7% vs 49.3%; HR 0.72 (95% CI 0.46-1.11), p=0.14. Overall survival similar (figures not read).",
         "pCR 50.0% (23/46) vs 32.7% (18/55), p=0.078; major pathological response 73.9% vs 52.7%, p=0.029.",
@@ -37,7 +37,7 @@ NEODRATEC = E("Neo-DRATEC (single centre, China)", "neoadjuvant chemoradiotherap
 
 CALGB80803 = E("CALGB 80803 (Alliance, USA)", "PET response-adapted induction chemotherapy (FOLFOX vs carboplatin/paclitaxel) before chemoradiotherapy 50.4 Gy and surgery, oesophageal or junctional adenocarcinoma", [
     "Randomised phase II; 225 randomised to induction FOLFOX (111) or carboplatin/paclitaxel (114). PET non-responders (SUVmax fall under 35%) switched to the other regimen during chemoradiotherapy; responders continued the same regimen. RT 50.4 Gy in 28 fractions. Primary endpoint: pCR in PET non-responders after switching.",
-    "Goodman KA, et al. J Clin Oncol 2021. " + doi("10.1200/JCO.20.03611") + " (volume and pages not read).",
+    "Goodman KA, et al. Randomized Phase II Study of PET Response-Adapted Combined Modality Therapy for Esophageal Cancer: Mature Results of the CALGB 80803 (Alliance) Trial. J Clin Oncol 2021. " + doi("10.1200/JCO.20.03611") + ", " + pm(34077237) + " (volume and pages not read).",
     ("Outcomes, median follow-up 5.2 years:", [
         "pCR in non-responders who switched: 18.0% (FOLFOX to carboplatin/paclitaxel; 95% CI 7.5-33.5) and 20% (carboplatin/paclitaxel to FOLFOX; 10-33.7). pCR in responders: 40.3% (FOLFOX) and 14.1% (carboplatin/paclitaxel).",
         "Median overall survival 48.8 months in PET responders and 27.4 months in non-responders; 5-year overall survival 53.0% in FOLFOX responders who continued FOLFOX.",
@@ -125,7 +125,7 @@ ESCORTNEO = E("ESCORT-NEO / NCCES01 (China, 24 centres)", "neoadjuvant chemother
 
 REVO = E("REVO (China, multicentre; NCT05007145)", "neoadjuvant camrelizumab with chemotherapy vs neoadjuvant chemoradiotherapy, then oesophagectomy, resectable oesophageal SCC", [
     "Open-label randomised phase II non-inferiority trial; 104 patients. Chemo-immunotherapy: camrelizumab, nab-paclitaxel and cisplatin every 3 weeks for 2-4 cycles. Chemoradiotherapy: nab-paclitaxel and cisplatin with 36-40 Gy in 20 fractions (from the 2023 interim abstract). Primary endpoint: pCR.",
-    "Wang P, Chen Y, Wang F, et al. Camrelizumab plus chemotherapy versus chemoradiotherapy as neoadjuvant therapy for resectable esophageal squamous cell carcinoma: phase 2 randomized trial (REVO). Nat Commun 2025;16. " + doi("10.1038/s41467-025-64660-z") + ".",
+    "Wang P, Chen Y, Wang F, et al. Camrelizumab plus chemotherapy versus chemoradiotherapy as neoadjuvant therapy for resectable esophageal squamous cell carcinoma: phase 2 randomized trial (REVO). Nat Commun 2025;16. " + doi("10.1038/s41467-025-64660-z") + ", " + pm(41184224) + ".",
     ("Outcomes (chemo-immunotherapy vs chemoradiotherapy):", [
         "pCR 32.7% vs 34.6%; rate ratio 0.94 (90% CI 0.6-1.49), meeting the non-inferiority criterion.",
         "Major pathological response 42.3% vs 57.7%; R0 100% in both; 1-year DFS 89.1% vs 78.2%; 1-year overall survival 100% vs 92.3%.",
@@ -242,7 +242,7 @@ ESOSH2 = E("ESO-Shanghai 2 (China, multicentre; NCT02459457)", "three paclitaxel
 
 ZHU2024 = E("Zhu 2024 (China, single centre)", "definitive IMRT 50.4 Gy with cisplatin/fluorouracil vs cisplatin/paclitaxel, oesophageal SCC", [
     "Single-centre trial described as randomised phase III; 120 randomised, 113 in the survival analysis. Primary endpoint: PFS. Consolidation chemotherapy was not randomised.",
-    "Zhu Q, Zhang C, Li Z, et al. The significance of consolidation chemotherapy after concurrent chemoradiotherapy in esophageal squamous cell carcinoma: a randomized controlled phase III clinical trial. Thorac Cancer 2024. " + doi("10.1111/1759-7714.15424") + ".",
+    "Zhu Q, Zhang C, Li Z, et al. The significance of consolidation chemotherapy after concurrent chemoradiotherapy in esophageal squamous cell carcinoma: a randomized controlled phase III clinical trial. Thorac Cancer 2024. " + doi("10.1111/1759-7714.15424") + ", " + pm(39199003) + ".",
     ("Outcomes, median follow-up 62.6 months:", [
         "Median PFS 28.6 vs 30.3 months, p=0.623; median overall survival 31.0 vs 50.3 months, p=0.263 (no hazard ratios reported).",
     ]),
@@ -278,7 +278,7 @@ LIU_IND = E("Liu 2021 (Sun Yat-sen University; NCT02403531)", "induction docetax
 JECROG = E("3JECROG P-01 (China, multicentre; NCT02979691)", "simultaneous integrated boost RT (59.9 Gy / 50.4 Gy in 28 fractions) with concurrent and consolidation S-1 vs the same RT alone, patients 70 years or older with inoperable oesophageal SCC", [
     "Multicentre randomised trial (registered as phase II/III), March 2017-April 2020; 330 randomised (184 S-1, 146 RT alone). Primary endpoint: overall survival.",
     "Wang X, Han W, Zhang W, et al. Effectiveness of S-1-based chemoradiotherapy in patients 70 years and older with esophageal squamous cell carcinoma: a randomized clinical trial. JAMA Netw Open 2023;6(5):e2312625. "
-    + doi("10.1001/jamanetworkopen.2023.12625") + ".",
+    + doi("10.1001/jamanetworkopen.2023.12625") + ", " + pm(37195667) + ".",
     ("Outcomes (S-1 chemoradiotherapy vs RT alone), median follow-up 42.9 and 44.4 months in survivors:", [
         "Median overall survival 28.1 vs 20.1 months; HR 0.73 (95% CI 0.56-0.96), p=0.02; 3-year overall survival 46.2% vs 33.9%.",
         "Median PFS 19.5 vs 11.1 months; HR 0.76 (0.58-0.98), p=0.04.",
@@ -332,7 +332,7 @@ DAI2025 = E("Bayesian dose meta-analysis (Dai 2025)", "high-dose (BED 70 Gy or m
 LYU2020 = E("Lyu 2020 (China, 9 centres; NCT01551589)", "involved-field irradiation (IFI) vs elective nodal irradiation (ENI) with definitive chemoradiotherapy (docetaxel/cisplatin), thoracic oesophageal SCC", [
     "Multicentre randomised trial (phase not stated); 228 randomised, 192 analysed (94 ENI, 98 IFI). GTV 60-66 Gy, CTV 50-54 Gy. The primary endpoint, acute toxicity, was reported in 2018 (not read); this report gives survival.",
     "Lyu J, Yisikandaer A, Li T, et al. Comparison between the effects of elective nodal irradiation and involved-field irradiation on long-term survival in thoracic esophageal squamous cell carcinoma patients: a prospective, multicenter, randomized, controlled study in China. Cancer Med 2020. "
-    + doi("10.1002/cam4.3409") + ".",
+    + doi("10.1002/cam4.3409") + ", " + pm(32841543) + ".",
     ("Outcomes (ENI vs IFI), median follow-up 40.4 months:", [
         "Median overall survival 32.5 vs 34.9 months; HR (IFI vs ENI) 0.985 (95% CI 0.652-1.488), p=0.941; 5-year overall survival 29.8% vs 30.7%.",
         "Median PFS 20.3 vs 21.4 months; HR 0.956 (0.661-1.383). Locoregional recurrence 48.9% vs 41.8%, p=0.385.",
@@ -355,7 +355,7 @@ XIE2020 = E("Xie 2020 (China, 14 institutions; NCT00686114)", "2x2 factorial: ex
 WANG2022 = E("IFI vs ENI meta-analysis (Wang 2022)", "involved-field vs elective nodal irradiation in definitive RT or chemoradiotherapy", [
     "Meta-analysis of 23 studies (6 RCTs, 17 non-randomised), 4120 patients.",
     "Wang H, Song C, Zhao X, et al. The role of involved field irradiation versus elective nodal irradiation in definitive radiotherapy or chemoradiotherapy for esophageal cancer: a systematic review and meta-analysis. Front Oncol 2022. "
-    + doi("10.3389/fonc.2022.1034656") + ".",
+    + doi("10.3389/fonc.2022.1034656") + ", " + pm(36408184) + ".",
     ("Outcomes:", [
         "No significant difference in 1-, 2- or 3-year overall survival; the authors interpret the 5-year result as favouring IFI.",
         "Grade 3 or higher acute oesophagitis RR 0.51 (95% CI 0.38-0.69), less with IFI; acute pneumonitis RR 0.95 (0.63-1.41).",
@@ -389,7 +389,7 @@ RAT311 = E("RATIONALE-311 (China, 32 centres; NCT03957590)", "tislelizumab vs pl
 
 NXCEL = E("NXCEL1311 (China, multicentre; NCT02409186)", "nimotuzumab vs placebo with definitive chemoradiotherapy (paclitaxel/cisplatin), unresectable locally advanced oesophageal SCC", [
     "Double-blind randomised phase III; about 200 randomised. Primary endpoint: overall survival (not yet reported).",
-    "Meng X, Zheng A, Wang J, et al. Nimotuzumab plus concurrent chemo-radiotherapy in unresectable locally advanced oesophageal squamous cell carcinoma (ESCC): interim analysis from a phase 3 clinical trial. Br J Cancer 2023;129:1787-1792. " + doi("10.1038/s41416-023-02388-7") + ".",
+    "Meng X, Zheng A, Wang J, et al. Nimotuzumab plus concurrent chemo-radiotherapy in unresectable locally advanced oesophageal squamous cell carcinoma (ESCC): interim analysis from a phase 3 clinical trial. Br J Cancer 2023;129:1787-1792. " + doi("10.1038/s41416-023-02388-7") + ", " + pm(37864049) + ".",
     ("Interim outcomes (secondary endpoints):", [
         "Overall response 93.8% vs 72.0%, p<0.001; complete response 32.5% vs 12.2%, p=0.002.",
     ]),
@@ -399,7 +399,7 @@ NXCEL = E("NXCEL1311 (China, multicentre; NCT02409186)", "nimotuzumab vs placebo
 
 LIU_NMA = E("Network meta-analysis of agents added to chemoradiotherapy (Liu 2021)", "nivolumab, cetuximab, erlotinib, nimotuzumab or endostatin with chemoradiotherapy vs chemoradiotherapy alone", [
     "Network meta-analysis of 10 RCTs (about 2391 patients); predates SKYSCRAPER-07, KEYNOTE-975 and RATIONALE-311.",
-    "Liu P, Wang G-F, Peng H, et al. Effectiveness and safety of targeted agents combined with chemoradiotherapy for the treatment of esophageal cancer: a network meta-analysis. Front Oncol 2021. " + doi("10.3389/fonc.2021.621917") + ".",
+    "Liu P, Wang G-F, Peng H, et al. Effectiveness and safety of targeted agents combined with chemoradiotherapy for the treatment of esophageal cancer: a network meta-analysis. Front Oncol 2021. " + doi("10.3389/fonc.2021.621917") + ", " + pm(34912696) + ".",
     ("Outcomes:", [
         "No significant overall survival difference for any agent (cetuximab vs control HR 0.97, 95% CI 0.71-1.33).",
         "Nimotuzumab improved response (objective response OR 4.71, 1.45-15.29).",
@@ -424,7 +424,7 @@ ESOSH13 = E("ESO-Shanghai 13 (China, multicentre; NCT03904927)", "systemic thera
 
 CHEN_MA = E("Meta-analysis of RT added to systemic therapy (Chen 2026)", "radiotherapy plus chemotherapy or chemo-immunotherapy vs systemic therapy alone, advanced oesophageal cancer (98.9% SCC)", [
     "Meta-analysis of 12 studies (11 retrospective cohorts and one RCT, ESO-Shanghai 13), 2428 patients.",
-    "Chen X, Cheng R, Liu S, et al. A meta-analysis of published data on the efficacy and safety of radiotherapy combined with systemic therapy in advanced esophageal carcinoma. Front Oncol 2026;16:1719295. " + doi("10.3389/fonc.2026.1719295") + ".",
+    "Chen X, Cheng R, Liu S, et al. A meta-analysis of published data on the efficacy and safety of radiotherapy combined with systemic therapy in advanced esophageal carcinoma. Front Oncol 2026;16:1719295. " + doi("10.3389/fonc.2026.1719295") + ", " + pm(41675287) + ".",
     ("Outcomes:", [
         "Overall survival HR 0.69 (95% CI 0.62-0.76); PFS HR 0.80 (0.72-0.89); high heterogeneity.",
         "Grade 3 or higher pneumonitis or pneumonia RR 2.96 (1.44-6.07).",
@@ -449,7 +449,7 @@ ESMO2026 = G("top", "ESMO 2026: gastric and oesophageal cancer", [
     ("Adenocarcinoma, unresectable or unfit for surgery:", "definitive chemoradiotherapy.", "[III, B]"),
     ("Palliative and oligometastatic:", "radiotherapy is an option for dysphagia, bleeding, pain and oligometastatic disease.", ""),
 ], "Al-Batran SE, Bencivenga M, Crosby T, et al., on behalf of the ESMO Guidelines Committee. Gastric and oesophageal cancer: ESMO Clinical Practice Guideline for diagnosis, treatment and follow-up. Ann Oncol, published online 15 October 2026. "
-   + doi("10.1016/j.annonc.2026.09.015") + ". The full text could not be opened here; the recommendations and grades were read in three summaries ("
+   + doi("10.1016/j.annonc.2026.09.015") + ", " + pm(42880714) + ". The full text could not be opened here; the recommendations and grades were read in three summaries ("
    + a("https://oncodaily.com/gastrointestinal-oncology/gastric-cr-esmo-26-guide", "OncoDaily") + "; "
    + a("https://www.drozdogan.com/en/esmo-updates-guidelines-for-gastric-and-esophageal-cancer-2026/", "a clinic summary of the journal pre-proof") + "; "
    + a("https://n.ebiotrade.com/newsf/2026-10/20261016001501995.htm", "a Chinese repost of the recommendation text") + "), which paraphrase them. Check the guideline before use. It appears to replace the 2022 oesophageal guideline and the 2025 interim update below.")
@@ -523,7 +523,7 @@ PTCOG = G("top", "PTCOG 2021: proton therapy for oesophageal cancer", [
     ("Dose:", "preoperative 41.4-50.4 Gy(RBE) in 23-28 fractions; definitive 50-50.4 Gy(RBE) in 25-28 fractions; postoperative 50-60 Gy(RBE) in 25-30 fractions; dose escalation controversial.", "Consensus"),
     ("Volumes and technique:", "4D CT; CTV about 3-4 cm longitudinal and 1-1.5 cm radial from the primary GTV; mainly posterior beams; robust optimisation; verification CT in weeks 1-2 and 3-4 with adaptive replanning as needed.", "Consensus"),
 ], "Chuong MD, Hallemeier CL, Li H, et al. Executive summary of clinical and technical guidelines for esophageal cancer proton beam therapy. Front Oncol 2021;11:748331. "
-   + doi("10.3389/fonc.2021.748331") + ". Read at: " + a("https://www.frontiersin.org/articles/10.3389/fonc.2021.748331/full", "full text (Frontiers)") + ".")
+   + doi("10.3389/fonc.2021.748331") + ", " + pm(34737959) + ". Read at: " + a("https://www.frontiersin.org/articles/10.3389/fonc.2021.748331/full", "full text (Frontiers)") + ".")
 
 CN_NEO = ("Neoadjuvant target volumes, SCC (Chinese experts 2024):", "40.0-50.4 Gy in 20-28 fractions; involved-field rather than elective nodal irradiation; CTV of the primary 0.5 cm radial and 2-3 cm cranio-caudal; nodal CTV 0.5-1 cm around involved nodes; PTV 5 mm (up to 8 mm longitudinally). Not clinically validated.", "Consensus")
 CN_NEO_SRC = (" Han D, Dong J, Wang Q, et al. Neoadjuvant radiation target volume definition in esophageal squamous cell cancer: a multicenter recommendations from Chinese experts. BMC Cancer 2024;24:1086. "
