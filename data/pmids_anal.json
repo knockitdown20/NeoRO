@@ -1,0 +1,96 @@
+{
+ "Gordeev_2022_The addition of paclitaxel in chemoradio": {
+  "pmid": null,
+  "how": "author+words"
+ },
+ "Gilbert_2026_Personalising radiotherapy dose in anal ": {
+  "pmid": "42480713",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Personalising radiotherapy dose in anal cancer (PLATO) Platform: 6-month patient reported outcomes across ACT3, ACT4 and ACT5 trials.",
+  "source": "Radiother Oncol",
+  "pubdate": "2026 Oct",
+  "first_author": "Gilbert A",
+  "n_hits": 1
+ },
+ "Annede_2023_Brachytherapy boost in anal canal cancer": {
+  "pmid": "36785565",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Brachytherapy boost in anal canal cancer - A GEC ESTRO PDR task force meta-analysis.",
+  "source": "Clin Transl Radiat Oncol",
+  "pubdate": "2023 Mar",
+  "first_author": "Annede P",
+  "n_hits": 1
+ },
+ "Frakulli_2018_Brachytherapy boost after chemoradiation": {
+  "pmid": "30038645",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Brachytherapy boost after chemoradiation in anal cancer: a systematic review.",
+  "source": "J Contemp Brachytherapy",
+  "pubdate": "2018 Jun",
+  "first_author": "Frakulli R",
+  "n_hits": 1
+ },
+ "Nilsson_2023_Nordic anal cancer (NOAC) group consensu": {
+  "pmid": "37504978",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Nordic anal cancer (NOAC) group consensus guidelines for risk-adapted delineation of the elective clinical target volume in anal cancer.",
+  "source": "Acta Oncol",
+  "pubdate": "2023 Aug",
+  "first_author": "Nilsson MP",
+  "n_hits": 1
+ },
+ "Lonardi_2021_Randomized phase II trial of avelumab al": {
+  "pmid": "34815354",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Randomized phase II trial of avelumab alone or in combination with cetuximab for patients with previously treated, locally advanced, or metastatic squamous cell anal carcinoma: the CARACAS study.",
+  "source": "J Immunother Cancer",
+  "pubdate": "2021 Nov",
+  "first_author": "Lonardi S",
+  "n_hits": 1
+ },
+ "Harder_2018_Efficacy, effectiveness and safety of va": {
+  "pmid": "30016957",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Efficacy, effectiveness and safety of vaccination against human papillomavirus in males: a systematic review.",
+  "source": "BMC Med",
+  "pubdate": "2018 Jul 18",
+  "first_author": "Harder T",
+  "n_hits": 1
+ },
+ "Rao_2021_Anal cancer: ESMO Clinical Practice Guid": {
+  "pmid": "34175386",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Anal cancer: ESMO Clinical Practice Guidelines for diagnosis, treatment and follow-up(☆).",
+  "source": "Ann Oncol",
+  "pubdate": "2021 Sep",
+  "first_author": "Rao S",
+  "n_hits": 1
+ },
+ "Morris_2024_Systemic Therapy for Stage I-III Anal Sq": {
+  "pmid": "39680825",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Systemic Therapy for Stage I-III Anal Squamous Cell Carcinoma: ASCO Guideline.",
+  "source": "J Clin Oncol",
+  "pubdate": "2025 Feb 10",
+  "first_author": "Morris VK",
+  "n_hits": 1
+ },
+ "Stewart_2018_The American Society of Colon and Rectal": {
+  "pmid": "29878949",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "The American Society of Colon and Rectal Surgeons Clinical Practice Guidelines for Anal Squamous Cell Cancers (Revised 2018).",
+  "source": "Dis Colon Rectum",
+  "pubdate": "2018 Jul",
+  "first_author": "Stewart DB",
+  "n_hits": 1
+ }
+}
