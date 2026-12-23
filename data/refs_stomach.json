@@ -4,6 +4,30 @@
   "title": "Long-Term Outcomes of Laparoscopic Distal Gastrectomy for Locally Advanced Gastric Cancer: The KLASS-02-RCT Randomized Clinical Trial",
   "year": "2020"
  },
+ "van der Wielen_2023_Three-year survival and distribution of ": {
+  "first": "van der Wielen",
+  "title": "Three-year survival and distribution of lymph node metastases in gastric cancer following neoadjuvant chemotherapy: results from a European randomized clinical trial",
+  "year": "2023",
+  "doi": "10.1007/s00464-023-10278-5"
+ },
+ "Park_2023_Effect of Laparoscopic Proximal Gastrect": {
+  "first": "Park",
+  "title": "Effect of Laparoscopic Proximal Gastrectomy With Double-Tract Reconstruction vs Total Gastrectomy on Hemoglobin Level and Vitamin B12 Supplementation in Upper-Third Early Gastric Cancer: A Randomized Clinical Trial",
+  "year": "2023",
+  "doi": "10.1001/jamanetworkopen.2022.56004"
+ },
+ "Degiuli_2014_Randomized clinical trial comparing surv": {
+  "first": "Degiuli",
+  "title": "Randomized clinical trial comparing survival after D1 or D2 gastrectomy for gastric cancer",
+  "year": "2014",
+  "doi": "10.1002/bjs.9345"
+ },
+ "Bang_2012_Adjuvant capecitabine and oxaliplatin fo": {
+  "first": "Bang",
+  "title": "Adjuvant capecitabine and oxaliplatin for gastric cancer after D2 gastrectomy (CLASSIC): a phase 3 open-label, randomised controlled trial",
+  "year": "2012",
+  "doi": "10.1016/S0140-6736(11)61873-4"
+ },
  "Yoshikawa_2018_Four courses versus eight courses of adj": {
   "first": "Yoshikawa",
   "title": "Four courses versus eight courses of adjuvant S-1 for patients with stage II gastric cancer (JCOG1104 [OPAS-1]): an open-label, phase 3, non-inferiority, randomised trial",
@@ -13,6 +37,139 @@
   "first": "GASTRIC",
   "title": "Benefit of adjuvant chemotherapy for resectable gastric cancer: a meta-analysis of individual patient data from 17 randomized trials",
   "year": "2010"
+ },
+ "Zhang_2021_Perioperative or postoperative adjuvant ": {
+  "first": "Zhang",
+  "title": "Perioperative or postoperative adjuvant oxaliplatin with S-1 versus adjuvant oxaliplatin with capecitabine in patients with locally advanced gastric or gastro-oesophageal junction adenocarcinoma undergoing D2 gastrectomy (RESOLVE): an open-label, superiority and non-inferiority, phase 3 randomised controlled trial",
+  "year": "2021",
+  "doi": "10.1016/S1470-2045(21)00297-7"
+ },
+ "Zhang_2025_Perioperative or postoperative adjuvant ": {
+  "first": "Zhang",
+  "title": "Perioperative or postoperative adjuvant oxaliplatin with S-1 versus adjuvant oxaliplatin with capecitabine in patients with locally advanced gastric or gastro-oesophageal junction adenocarcinoma undergoing D2 gastrectomy (RESOLVE): final report of a randomised, open-label, phase 3 trial",
+  "year": "2025"
+ },
+ "Iwasaki_2021_Gastrectomy with or without neoadjuvant ": {
+  "first": "Iwasaki",
+  "title": "Gastrectomy with or without neoadjuvant S-1 plus cisplatin for type 4 or large type 3 gastric cancer (JCOG0501): an open-label, phase 3, randomized controlled trial",
+  "year": "2021",
+  "doi": "10.1007/s10120-020-01136-7"
+ },
+ "Cunningham_2017_Peri-operative chemotherapy with or with": {
+  "first": "Cunningham",
+  "title": "Peri-operative chemotherapy with or without bevacizumab in operable oesophagogastric adenocarcinoma (UK Medical Research Council ST03): primary analysis results of a multicentre, open-label, randomised phase 2-3 trial",
+  "year": "2017",
+  "doi": "10.1016/S1470-2045(17)30043-8"
+ },
+ "_2024_Pathologic Response of Phase III Study: ": {
+  "first": "",
+  "title": "Pathologic Response of Phase III Study: Perioperative Camrelizumab Plus Rivoceranib and Chemotherapy Versus Chemotherapy for Locally Advanced Gastric Cancer (DRAGON IV/CAP 05)",
+  "year": "2024",
+  "doi": "10.1200/JCO.24.00795"
+ },
+ "Hofheinz_2022_PETRARCA perioperative FLOT with trastuz": {
+  "first": "Hofheinz",
+  "title": "PETRARCA perioperative FLOT with trastuzumab and pertuzumab in HER2-positive resectable esophagogastric adenocarcinoma",
+  "year": "2022",
+  "doi": "10.1200/JCO.22.00380"
+ },
+ "Janjigian_2025_Perioperative Durvalumab in Gastric and ": {
+  "first": "Janjigian",
+  "title": "Perioperative Durvalumab in Gastric and Gastroesophageal Junction Cancer",
+  "year": "2025",
+  "doi": "10.1056/NEJMoa2503701"
+ },
+ "Janjigian_2026_Perioperative durvalumab plus fluorourac": {
+  "first": "Janjigian",
+  "title": "Perioperative durvalumab plus fluorouracil, leucovorin, oxaliplatin, and docetaxel for resectable gastric and gastro-oesophageal junction adenocarcinoma (MATTERHORN): final results of overall survival and event-free survival by pathological response",
+  "year": "2026",
+  "doi": "10.1016/S0140-6736(26)01254-7"
+ },
+ "Shitara_2025_KEYNOTE-585 final analysis perioperative": {
+  "first": "Shitara",
+  "title": "KEYNOTE-585 final analysis perioperative pembrolizumab plus chemotherapy gastric cancer",
+  "year": "2025",
+  "doi": "10.1200/JCO-25-00486"
+ },
+ "Lorenzen_2023_Perioperative atezolizumab plus fluorour": {
+  "first": "Lorenzen",
+  "title": "Perioperative atezolizumab plus fluorouracil, leucovorin, oxaliplatin, and docetaxel for resectable esophagogastric cancer: interim results from the randomized, multicenter, phase II/III DANTE/IKF-s633 trial",
+  "year": "2023",
+  "doi": "10.1200/JCO.23.00975"
+ },
+ "Anjum_2025_Efficacy of perioperative and neoadjuvan": {
+  "first": "Anjum",
+  "title": "Efficacy of perioperative and neoadjuvant therapies in gastric and gastroesophageal junction adenocarcinoma: a network meta-analysis",
+  "year": "2025",
+  "doi": "10.1093/oncolo/oyaf157"
+ },
+ "Ronellenfitsch_2022_Perioperative chemo(radio)therapy versus": {
+  "first": "Ronellenfitsch",
+  "title": "Perioperative chemo(radio)therapy versus primary surgery for resectable adenocarcinoma of the stomach, gastroesophageal junction, and lower esophagus",
+  "year": "2022",
+  "doi": "10.1002/14651858.CD008107.pub2"
+ },
+ "Hoeppner_2025_Perioperative Chemotherapy or Preoperati": {
+  "first": "Hoeppner",
+  "title": "Perioperative Chemotherapy or Preoperative Chemoradiotherapy in Esophageal Cancer",
+  "year": "2025",
+  "doi": "10.1056/NEJMoa2409408"
+ },
+ "Hoeppner_2025_ESOPEC recurrence patterns perioperative": {
+  "first": "Hoeppner",
+  "title": "ESOPEC recurrence patterns perioperative chemotherapy versus preoperative chemoradiotherapy esophageal adenocarcinoma",
+  "year": "2025",
+  "doi": "10.1200/JCO-25-00948"
+ },
+ "Valentini_2009_Survival after radiotherapy in gastric c": {
+  "first": "Valentini",
+  "title": "Survival after radiotherapy in gastric cancer: systematic review and meta-analysis",
+  "year": "2009"
+ },
+ "Wang_2017_Prognostic effect of adjuvant chemoradio": {
+  "first": "Wang",
+  "title": "Prognostic effect of adjuvant chemoradiotherapy for patients with gastric cancer: an updated evidence of randomized controlled trials",
+  "year": "2017",
+  "doi": "10.18632/oncotarget.21983"
+ },
+ "Cats_2018_Chemotherapy versus chemoradiotherapy af": {
+  "first": "Cats",
+  "title": "Chemotherapy versus chemoradiotherapy after surgery and preoperative chemotherapy for resectable gastric cancer (CRITICS): an international, open-label, randomised phase 3 trial",
+  "year": "2018"
+ },
+ "de Steur_2021_Adjuvant chemotherapy is superior to che": {
+  "first": "de Steur",
+  "title": "Adjuvant chemotherapy is superior to chemoradiation after D2 surgery for gastric cancer in the per-protocol analysis of the randomized CRITICS trial",
+  "year": "2021"
+ },
+ "Kim_2012_Phase 3 Trial of Postoperative Chemother": {
+  "first": "Kim",
+  "title": "Phase 3 Trial of Postoperative Chemotherapy Alone Versus Chemoradiation Therapy in Stage III-IV Gastric Cancer Treated With R0 Gastrectomy and D2 Lymph Node Dissection",
+  "year": "2012"
+ },
+ "Qiao_2025_Long-Term Prognostic Analysis of Chemora": {
+  "first": "Qiao",
+  "title": "Long-Term Prognostic Analysis of Chemoradiation Therapy Versus Chemotherapy after D2 Resection for High-Risk Gastric Cancer: Results From a Prospective Randomized Control Study",
+  "year": "2025",
+  "doi": "10.1016/j.ijrobp.2025.03.044"
+ },
+ "Wang_2026_Adjuvant Chemoradiotherapy or Chemothera": {
+  "first": "Wang",
+  "title": "Adjuvant Chemoradiotherapy or Chemotherapy After D2 Gastrectomy in Gastric Cancer: A Randomized Clinical Trial",
+  "year": "2026",
+  "doi": "10.1001/jamanetworkopen.2026.16154"
+ },
+ "Huang_2013_Postoperative Chemoradiotherapy versus P": {
+  "first": "Huang",
+  "title": "Postoperative Chemoradiotherapy versus Postoperative Chemotherapy for Completely Resected Gastric Cancer with D2 Lymphadenectomy: A Meta-Analysis",
+  "year": "2013",
+  "doi": "10.1371/journal.pone.0068939"
+ },
+ "Khan_2025_Efficacy and safety of chemoradiotherapy": {
+  "first": "Khan",
+  "title": "Efficacy and safety of chemoradiotherapy versus chemotherapy for resectable gastric cancer: a systematic review and meta-analysis",
+  "year": "2025",
+  "doi": "10.1097/MS9.0000000000003608"
  },
  "Lu_2026_Adjuvant chemoradiotherapy vs chemothera": {
   "first": "Lu",
@@ -25,5 +182,167 @@
   "title": "Neoadjuvant chemoradiotherapy versus neoadjuvant chemotherapy followed by D2 gastrectomy and adjuvant chemotherapy for locally advanced gastric cancer (Neo-CRAG): A randomized, multicenter, phase 3 trial",
   "year": "2026",
   "doi": "10.1200/JCO.2026.44.17_suppl.LBA4075"
+ },
+ "Slagter_2018_CRITICS-II: a multicentre randomised pha": {
+  "first": "Slagter",
+  "title": "CRITICS-II: a multicentre randomised phase II trial of neo-adjuvant chemotherapy followed by surgery versus neo-adjuvant chemotherapy and subsequent chemoradiotherapy followed by surgery versus neo-adjuvant chemoradiotherapy followed by surgery in resectable gastric cancer",
+  "year": "2018",
+  "doi": "10.1186/s12885-018-4770-2"
+ },
+ "Zhang_1998_Randomized clinical trial on the combina": {
+  "first": "Zhang",
+  "title": "Randomized clinical trial on the combination of preoperative irradiation and surgery in the treatment of adenocarcinoma of gastric cardia (AGC): report on 370 patients",
+  "year": "1998"
+ },
+ "Chen_2022_Neoadjuvant chemoradiotherapy for resect": {
+  "first": "Chen",
+  "title": "Neoadjuvant chemoradiotherapy for resectable gastric cancer: A meta-analysis",
+  "year": "2022",
+  "doi": "10.3389/fonc.2022.927119"
+ },
+ "Zhu_2023_Survival and complications after neoadju": {
+  "first": "Zhu",
+  "title": "Survival and complications after neoadjuvant chemoradiotherapy versus neoadjuvant chemotherapy for locally advanced gastric cancer: a systematic review and meta-analysis",
+  "year": "2023",
+  "doi": "10.3389/fonc.2023.1177557"
+ },
+ "Matzinger_2009_EORTC-ROG expert opinion: Radiotherapy v": {
+  "first": "Matzinger",
+  "title": "EORTC-ROG expert opinion: Radiotherapy volume and treatment guidelines for neoadjuvant radiation of adenocarcinomas of the gastroesophageal junction and the stomach",
+  "year": "2009",
+  "doi": "10.1016/j.radonc.2009.03.018"
+ },
+ "Tey_2017_Palliative radiotherapy for gastric canc": {
+  "first": "Tey",
+  "title": "Palliative radiotherapy for gastric cancer: a systematic review and meta-analysis",
+  "year": "2017",
+  "doi": "10.18632/oncotarget.15554"
+ },
+ "Viani_2020_Palliative radiotherapy for gastric canc": {
+  "first": "Viani",
+  "title": "Palliative radiotherapy for gastric cancer: Is there a dose relationship between bleeding response and radiotherapy?",
+  "year": "2020",
+  "doi": "10.6061/clinics/2020/e1644"
+ },
+ "Obermannova_2025_ESMO Clinical Practice Guideline interim": {
+  "first": "Obermannova",
+  "title": "ESMO Clinical Practice Guideline interim update on the treatment of locally advanced oesophageal and oesophagogastric junction adenocarcinoma and metastatic squamous-cell carcinoma",
+  "year": "2025",
+  "doi": "10.1016/j.esmoop.2025.104134"
+ },
+ "Shah_2026_Immunotherapy and targeted therapy for a": {
+  "first": "Shah",
+  "title": "Immunotherapy and targeted therapy for advanced gastroesophageal cancer: ASCO Living Guideline, version 2026.1.2",
+  "year": "2026",
+  "doi": "10.1200/JCO-26-01944"
+ },
+ "In_2018_The newly proposed clinical and post-neo": {
+  "first": "In",
+  "title": "The newly proposed clinical and post-neoadjuvant treatment staging classifications for gastric adenocarcinoma for the AJCC staging",
+  "year": "2018",
+  "doi": "10.1007/s10120-017-0765-y"
+ },
+ "Shitara_2026_HERIZON-GEA-01 zanidatamab plus chemothe": {
+  "first": "Shitara",
+  "title": "HERIZON-GEA-01 zanidatamab plus chemotherapy with or without tislelizumab versus trastuzumab plus chemotherapy",
+  "year": "2026",
+  "doi": "10.1056/NEJMoa2517729"
+ },
+ "Janjigian_2024_CheckMate 649 3-year follow-up nivolumab": {
+  "first": "Janjigian",
+  "title": "CheckMate 649 3-year follow-up nivolumab plus chemotherapy advanced gastric gastroesophageal junction esophageal adenocarcinoma",
+  "year": "2024",
+  "doi": "10.1200/JCO.23.01601"
+ },
+ "Rha_2023_Pembrolizumab plus chemotherapy versus p": {
+  "first": "Rha",
+  "title": "Pembrolizumab plus chemotherapy versus placebo plus chemotherapy for HER2-negative advanced gastric cancer (KEYNOTE-859): a multicentre, randomised, double-blind, phase 3 trial",
+  "year": "2023"
+ },
+ "Kang_2022_Nivolumab plus chemotherapy versus place": {
+  "first": "Kang",
+  "title": "Nivolumab plus chemotherapy versus placebo plus chemotherapy in patients with HER2-negative, untreated, unresectable advanced or recurrent gastric or gastro-oesophageal junction cancer (ATTRACTION-4): a randomised, multicentre, double-blind, placebo-controlled, phase 3 trial",
+  "year": "2022"
+ },
+ "Boku_2024_ATTRACTION-4 3-year update nivolumab plu": {
+  "first": "Boku",
+  "title": "ATTRACTION-4 3-year update nivolumab plus chemotherapy HER2-negative gastric cancer",
+  "year": "2024",
+  "doi": "10.1007/s10120-024-01535-0"
+ },
+ "Shitara_2023_Zolbetuximab plus mFOLFOX6 in patients w": {
+  "first": "Shitara",
+  "title": "Zolbetuximab plus mFOLFOX6 in patients with CLDN18.2-positive, HER2-negative, untreated, locally advanced unresectable or metastatic gastric or gastro-oesophageal junction adenocarcinoma (SPOTLIGHT): a multicentre, randomised, double-blind, phase 3 trial",
+  "year": "2023"
+ },
+ "Fuchs_2014_Ramucirumab monotherapy for previously t": {
+  "first": "Fuchs",
+  "title": "Ramucirumab monotherapy for previously treated advanced gastric or gastro-oesophageal junction adenocarcinoma (REGARD): an international, randomised, multicentre, placebo-controlled, phase 3 trial",
+  "year": "2014",
+  "doi": "10.1016/S0140-6736(13)61719-5"
+ },
+ "Wilke_2014_Ramucirumab plus paclitaxel versus place": {
+  "first": "Wilke",
+  "title": "Ramucirumab plus paclitaxel versus placebo plus paclitaxel in patients with previously treated advanced gastric or gastro-oesophageal junction adenocarcinoma (RAINBOW): a double-blind, randomised phase 3 trial",
+  "year": "2014",
+  "doi": "10.1016/S1470-2045(14)70420-6"
+ },
+ "Ford_2014_Docetaxel versus active symptom control ": {
+  "first": "Ford",
+  "title": "Docetaxel versus active symptom control for refractory oesophagogastric adenocarcinoma (COUGAR-02): an open-label, phase 3 randomised controlled trial",
+  "year": "2014",
+  "doi": "10.1016/S1470-2045(13)70549-7"
+ },
+ "Kang_2017_ATTRACTION-2 nivolumab in previously tre": {
+  "first": "Kang",
+  "title": "ATTRACTION-2 nivolumab in previously treated advanced gastric or gastro-oesophageal junction cancer",
+  "year": "2017",
+  "doi": "10.1016/S0140-6736(17)31827-5"
+ },
+ "Fujitani_2016_Gastrectomy plus chemotherapy versus che": {
+  "first": "Fujitani",
+  "title": "Gastrectomy plus chemotherapy versus chemotherapy alone for advanced gastric cancer with a single non-curable factor (REGATTA): a phase 3, randomised controlled trial",
+  "year": "2016",
+  "doi": "10.1016/S1470-2045(15)00553-7"
+ },
+ "Quik_2026_Systemic therapy, gastrectomy, cytoreduc": {
+  "first": "Quik",
+  "title": "Systemic therapy, gastrectomy, cytoreductive surgery, and hyperthermic intraperitoneal chemotherapy versus systemic therapy alone for gastric cancer with limited peritoneal metastases (PERISCOPE II): final results of a multicentre, randomised, controlled, phase 3 trial after an unplanned commissioned interim analysis",
+  "year": "2026",
+  "doi": "10.1016/S1470-2045(26)00144-0"
+ },
+ "Yasufuku_2024_Yasufuku review local therapy gastric ca": {
+  "first": "Yasufuku",
+  "title": "Yasufuku review local therapy gastric cancer oligometastases",
+  "year": "2024",
+  "doi": "10.3390/cancers16030673"
+ },
+ "Bajetta_2014_Randomized trial on adjuvant treatment w": {
+  "first": "Bajetta",
+  "title": "Randomized trial on adjuvant treatment with FOLFIRI followed by docetaxel and cisplatin versus 5-fluorouracil and folinic acid for radically resected gastric cancer",
+  "year": "2014",
+  "doi": "10.1093/annonc/mdu146"
+ },
+ "Ohtsu_2011_Bevacizumab in combination with chemothe": {
+  "first": "Ohtsu",
+  "title": "Bevacizumab in combination with chemotherapy as first-line therapy in advanced gastric cancer: a randomized, double-blind, placebo-controlled phase III study",
+  "year": "2011"
+ },
+ "Hecht_2016_Lapatinib in combination with capecitabi": {
+  "first": "Hecht",
+  "title": "Lapatinib in combination with capecitabine plus oxaliplatin in human epidermal growth factor receptor 2-positive advanced or metastatic gastric, esophageal, or gastroesophageal adenocarcinoma: TRIO-013/LOGiC - a randomized phase III trial",
+  "year": "2016"
+ },
+ "Qiu_2024_Tislelizumab plus chemotherapy versus pl": {
+  "first": "Qiu",
+  "title": "Tislelizumab plus chemotherapy versus placebo plus chemotherapy as first line treatment for advanced gastric or gastro-oesophageal junction adenocarcinoma: RATIONALE-305 randomised, double blind, phase 3 trial",
+  "year": "2024",
+  "doi": "10.1136/bmj-2023-078876"
+ },
+ "Kang_2017_Nivolumab in patients with advanced gast": {
+  "first": "Kang",
+  "title": "Nivolumab in patients with advanced gastric or gastro-oesophageal junction cancer refractory to, or intolerant of, at least two previous chemotherapy regimens (ONO-4538-12, ATTRACTION-2): a randomised, double-blind, placebo-controlled, phase 3 trial",
+  "year": "2017",
+  "doi": "10.1016/S0140-6736(17)31827-5"
  }
 }
