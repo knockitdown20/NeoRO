@@ -13,6 +13,7 @@ Every number was read at the source linked in its entry's "Read at" line during 
 Run: cd scripts && python3 gen_thorax_esophagus.py
 """
 from neoro_lib import E, S, G, HTML, write, write_page, pm, doi, a, wiki
+from esophagus_more import *  # second pass (23 December 2026): further trials and guideline boxes
 
 D = "2026-12-23"
 
@@ -99,7 +100,8 @@ ESOPEC = E("ESOPEC (Germany)", "perioperative FLOT vs CROSS chemoradiotherapy (4
     ]),
     "Toxicity: grade 3 or higher adverse events 58.0% vs 50.0%; serious adverse events 47.3% vs 41.8%.",
     "Conclusion: perioperative FLOT improved survival over preoperative chemoradiotherapy in resectable oesophageal adenocarcinoma; the gain came from fewer distant recurrences, with similar locoregional control.",
-], read=[("trial report (ASCO Post)", "https://ascopost.com/articles/2025/01-january/perioperative-chemotherapy-vs-preoperative-chemoradiotherapy-in-resectable-locally-advanced-esophageal-carcinoma/"),
+], read=[("abstract (FAU CRIS record)", "https://cris.fau.de/publications/336400821"),
+         ("trial report (ASCO Post)", "https://ascopost.com/articles/2025/01-january/perioperative-chemotherapy-vs-preoperative-chemoradiotherapy-in-resectable-locally-advanced-esophageal-carcinoma/"),
          ("citation (NEJM CME page)", "https://ce.massmed.nejm.org/nejm-weekly-cme/content/perioperative-chemotherapy-or-preoperative-chemoradiotherapy-esophageal-cancer"),
          ("recurrence abstract (PubMed)", "https://pubmed.ncbi.nlm.nih.gov/40632972/")])
 
@@ -215,7 +217,7 @@ HD594 = E("China, 9 centres (IJROBP 2023)", "definitive IMRT 59.4 Gy vs 50.4 Gy 
 ], read=[("abstract (PubMed)", "https://pubmed.ncbi.nlm.nih.gov/36402359/")], tags=["Abstract only"])
 
 ZHANG2024 = E("Zhang 2024 (China, 2x2 factorial)", "59.4 Gy vs 50.4 Gy and involved-field (IFI) vs elective nodal irradiation (ENI), concurrent chemoradiotherapy for locally advanced thoracic oesophageal SCC", [
-    "Randomised multicentre phase III with 2x2 factorial design; 588 patients in four groups.",
+    "Randomised multicentre phase III with 2x2 factorial design; 588 patients randomised to four groups, 564 in the full analysis set; median follow-up 64.6 months.",
     "Zhang J, Li M, Zhang K, et al. Concurrent chemoradiotherapy of different radiation doses and different irradiation fields for locally advanced thoracic esophageal squamous cell carcinoma: a randomized, multicenter, phase III clinical trial. Cancer Commun 2024;44(10):1173-1188. " + doi("10.1002/cac2.12601") + ".",
     ("Outcomes:", [
         "Dose: overall survival HR 0.90 (95% CI 0.72-1.11), p=0.318 (59.4 vs 50.4 Gy); median PFS 25.2 vs 18.0 months.",
@@ -223,9 +225,11 @@ ZHANG2024 = E("Zhang 2024 (China, 2x2 factorial)", "59.4 Gy vs 50.4 Gy and invol
         "No significant interaction between dose and field; no significant difference in severe adverse events.",
     ]),
     "Conclusion: IFI was about as effective as ENI; high dose suggested better PFS without a significant overall survival gain.",
-], read=[("abstract (DOAJ)", "https://doaj.org/article/a9c97e5a5da040c78e6266a9e7e7dc9d"),
+    "Status: the Higher Education Press copy of the article states that it has been retracted (the notice says all authors disagree with the retraction) and that a correction was published; the PMC copy read on 23 December 2026 showed no notice. Treat these results with caution until the retraction is confirmed or withdrawn.",
+], read=[("full text (PMC)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC11483711/"), ("article page with retraction notice (Higher Education Press)", "https://journal.hep.com.cn/cc/EN/10.1002/cac2.12601"),
+         ("abstract (DOAJ)", "https://doaj.org/article/a9c97e5a5da040c78e6266a9e7e7dc9d"),
          ("abstract summary (INCa)", "https://www.cancer.fr/professionnels-de-sante/veille/nota-bene-cancer/bulletin-n-615/concurrent-chemoradiotherapy-of-different-radiation-doses-and-different-irradiation-fields-for-locally-advanced-thoracic-esophageal-squamous-cell-c")],
-   tags=["Abstract only"])
+   tags=["Retraction reported"])
 
 JCOG0508 = E("JCOG0508 (Japan, 23 institutions)", "diagnostic endoscopic resection then selective chemoradiotherapy, clinical T1b (SM1-2) N0 thoracic oesophageal SCC", [
     "Single-arm confirmatory study (not randomised), December 2006-July 2012; 176 underwent endoscopic resection. Group A (pT1a, negative margins, no lymphovascular invasion; no further treatment) 74; group B (pT1b with negative margins, or pT1a with lymphovascular invasion; prophylactic CRT, 41.4 Gy) 87; group C (positive vertical margin; definitive CRT) 15. Primary endpoint: 3-year overall survival in group B.",
@@ -300,19 +304,6 @@ CM648 = E("CheckMate 648 (international)", "nivolumab plus chemotherapy vs nivol
 
 # ============================================================== guideline boxes
 
-ESMO2026 = G("top", "ESMO 2026: gastric and oesophageal cancer", [
-    ("Localised SCC, resectable, fit:", "neoadjuvant CROSS chemoradiotherapy, restaging, then surgery, even after an apparent clinical complete response.", "[I, A]"),
-    ("Adjuvant:", "nivolumab after R0 resection with residual disease (ypT1 or more and/or ypN1 or more) after neoadjuvant chemoradiotherapy (SCC).", "[I, A]"),
-    ("Definitive CRT (SCC):", "for unresectable disease or patients who cannot or do not wish to undergo surgery.", "[III, B]"),
-    ("Salvage surgery:", "only in selected patients at experienced centres.", "[IV, C]"),
-    ("Adenocarcinoma:", "perioperative durvalumab plus FLOT followed by durvalumab as the preferred option where available; FLOT when durvalumab is unavailable; preoperative chemoradiotherapy then surgery for patients unsuitable for FLOT.", "[I, A] (durvalumab-FLOT)"),
-    ("Adjuvant nivolumab (adenocarcinoma):", "for PD-L1-positive tumours with residual disease after R0 resection.", "[I, B]"),
-    ("Definitive CRT (adenocarcinoma):", "for unresectable junctional adenocarcinoma or patients unwilling or unfit for surgery.", "[III, B]"),
-    ("Follow-up after cCR to definitive CRT (SCC):", "every 3 months for at least 2 years with endoscopy, biopsies and CT, as an option.", "[IV, B]"),
-], "Al-Batran SE, et al., on behalf of the ESMO Guidelines Committee. Gastric and oesophageal cancer: ESMO Clinical Practice Guideline for diagnosis, treatment and follow-up. Ann Oncol, published online 15 October 2026. "
-   "The full text could not be opened here; the recommendations were read in a news summary ("
-   + a("https://oncodaily.com/gastrointestinal-oncology/gastric-cr-esmo-26-guide", "OncoDaily") + "), which paraphrases them. Check the guideline before use. It replaces the 2022 oesophageal guideline and its 2025 interim update below.")
-
 ESMO2025 = G("top", "ESMO 2025 interim update (adenocarcinoma, metastatic SCC)", [
     ("Locally advanced resectable disease:", "multimodality treatment should be considered in all patients.", "[I, A]"),
     ("Adenocarcinoma:", "perioperative FLOT followed by surgery (based on ESOPEC: median overall survival 66 vs 37 months, HR 0.70).", "[I, A; ESMO-MCBS A]"),
@@ -323,13 +314,6 @@ ESMO2025 = G("top", "ESMO 2025 interim update (adenocarcinoma, metastatic SCC)",
    + doi("10.1016/j.esmoop.2025.104134") + ". Read at: " + a("https://aulavirtualcbj.com.ar/wp-content/uploads/2025/07/ESOFAGOPIIS205970292500002X.pdf", "PDF copy")
    + ". Base guideline: Obermannová R, Alsina M, Cervantes A, et al. Oesophageal cancer: ESMO Clinical Practice Guideline for diagnosis, treatment and follow-up. Ann Oncol 2022;33(10):992-1004, "
    + doi("10.1016/j.annonc.2022.07.003") + " (text not readable here).")
-
-STS_ASTRO = G("top", "STS/ASTRO 2023 (with ASCO)", [
-    ("Scope:", "locally advanced resectable thoracic oesophageal and junctional cancer (cervical tumours excluded); 8 key questions: induction chemotherapy, chemotherapy vs chemoradiotherapy before surgery, optimal radiation dose, value of oesophagectomy, timing of oesophagectomy, approach and extent of lymphadenectomy, minimally invasive oesophagectomy, adjuvant therapy after resection; 227 articles reviewed.", ""),
-    ("Recommendations:", "the graded recommendations could not be read here (publisher pages not reachable).", ""),
-], "Worrell SG, Goodman KA, Altorki NK, et al. The Society of Thoracic Surgeons/American Society for Radiation Oncology updated clinical practice guidelines on multimodality therapy for locally advanced cancer of the esophagus or gastroesophageal junction. Pract Radiat Oncol 2024;14(1):28-46. "
-   + doi("10.1016/j.prro.2023.10.001") + ", " + pm(37921736) + " (co-published in Ann Thorac Surg 2023). Read at: "
-   + a("https://scholars.duke.edu/publication/1608815", "abstract (Duke Scholars)") + "; " + a("https://www.astro.org/provider-resources/guidelines/clinical-practice-guidelines/esophageal-guideline-(sts-astro)", "ASTRO page") + ".")
 
 ASCO2020 = G("top", "ASCO 2020: locally advanced oesophageal carcinoma", [
     ("General:", "multimodality therapy is recommended for locally advanced oesophageal carcinoma.", ""),
@@ -350,9 +334,10 @@ JES2022 = G("top", "Japan Esophageal Society 2022", [
 CONTOUR = G("top", "Target volume consensus", [
     ("Expert consensus for IMRT (Wu 2015, 8 US GI radiation oncologists):", "CTV generally 3-4 cm above and below the GTV along the mucosa (at least 2 cm along uninvolved gastric mucosa for distal and junctional tumours) and at least 1 cm radially (0.5 cm into heart or uninvolved liver); proximal tumours: bilateral supraclavicular, paratracheal and prevascular nodes; distal and junctional tumours: celiac, gastrohepatic, lesser curvature and paracardial nodes.", "Consensus"),
     ("Neoadjuvant target volumes (Thomas 2021, 5 European centres):", "consensus delineation proposal and atlas for neoadjuvant RT; agreement between centres improved after the consensus meeting (first-round CTV Dice 0.59-0.88).", "Consensus"),
+    CN_NEO,
 ], "Wu AJ, Bosch WR, Chang DT, et al. Expert consensus contouring guidelines for intensity modulated radiation therapy in esophageal and gastroesophageal junction cancer. Int J Radiat Oncol Biol Phys 2015;92(4):911-920. "
    + doi("10.1016/j.ijrobp.2015.03.030") + ", " + pm(26104943) + " (" + a("https://pmc.ncbi.nlm.nih.gov/articles/4481325", "full text, PMC") + "). "
-   "Thomas M, Mortensen HR, Hoffmann L, et al. Proposal for the delineation of neoadjuvant target volumes in oesophageal cancer. Radiother Oncol 2021;156:102-112. " + doi("10.1016/j.radonc.2020.11.032") + ", " + pm(33285194) + " (abstract read). No ESTRO-ACROP oesophageal guideline was found.")
+   "Thomas M, Mortensen HR, Hoffmann L, et al. Proposal for the delineation of neoadjuvant target volumes in oesophageal cancer. Radiother Oncol 2021;156:102-112. " + doi("10.1016/j.radonc.2020.11.032") + ", " + pm(33285194) + " (abstract read). No ESTRO-ACROP oesophageal guideline was found." + CN_NEO_SRC)
 
 # ============================================================== pages
 
@@ -362,7 +347,8 @@ def esophagus_parent():
             "<li>Adjuvant nivolumab (CheckMate 577): DFS benefit; final overall survival not significant.</li>"
             "<li>Organ preservation: SANO (active surveillance after clinical complete response non-inferior at 2 years).</li>"
             "<li>Definitive CRT: dose escalation above 50-50.4 Gy did not help in four RCTs (ARTDECO, Xu, IJROBP 2023, Zhang); S-1 chemoradiotherapy in older patients; cetuximab and pembrolizumab added to definitive CRT were negative. See the " + EARLY + " and the " + ADV + ".</li>"
-            "<li>Guidelines: ESMO 2026, ESMO 2025 interim update, STS/ASTRO 2023, ASCO 2020, JES 2022, contouring consensus on the " + GUIDE + ". Palliation of dysphagia: " + DYSPH + ".</li></ul>")
+            "<li>Also added: RTOG 1010 (trastuzumab, negative), neoadjuvant chemo-immunotherapy in SCC (ESCORT-NEO, REVO, SCIENCE; pathological response only so far), postoperative RT after upfront surgery for SCC, definitive CRT chemotherapy partners and field trials, CONCORDE, SKYSCRAPER-07, and ESO-Shanghai 13 (local therapy for oligometastases, randomised phase II).</li>"
+            "<li>Guidelines: ESMO 2026, ESMO 2025 interim update, STS/ASTRO 2023, NCCN, NICE NG83, ASCO 2020, German S3 2023, SEOM 2025, JES 2022, contouring consensus and PTCOG proton guidance on the " + GUIDE + ". Palliation of dysphagia: " + DYSPH + ".</li></ul>")
     write("Esophagus", "What's new box linking the December 2026 evidence and guideline updates of the oesophagus chapter.", D, [HTML("top", body)])
 
 
@@ -393,46 +379,70 @@ def early_stage():
                "<li>Adenocarcinoma: perioperative FLOT improved overall survival over CROSS in ESOPEC; Neo-AEGIS (mostly MAGIC) found similar survival.</li>"
                "<li>SCC: JCOG1109 favoured neoadjuvant DCF over CF, with CF plus 41.4 Gy not significantly better than CF; CMISG1701 found no significant OS difference between neoadjuvant CRT and chemotherapy.</li>"
                "<li>Adjuvant nivolumab (CheckMate 577), active surveillance (SANO), dose escalation (ARTDECO and three Chinese RCTs), older patients (S-1 chemoradiotherapy), endoscopic resection then CRT for cT1b (JCOG0508), protons vs IMRT (randomised phase IIB).</li>"
+               "<li>Second pass: trastuzumab added to trimodality therapy (RTOG 1010) was negative; neoadjuvant chemo-immunotherapy trials in SCC report pathological response only so far; postoperative RT after upfront surgery for SCC (three small Chinese RCTs); definitive CRT chemotherapy partners (PRODIGE 5, ESO-Shanghai 1 and 2), CONCORDE and the field trials (involved field vs elective nodal irradiation).</li>"
                "<li>Systemic agents added to definitive CRT for unresectable disease and first-line systemic therapy are on the " + ADV + ". Guidelines: " + GUIDE + ".</li></ul>")
     neo = S("after:Neoadjuvant_Chemo-RT_+_Surgery_vs_Surgery_Alone", "Long-term results and IPD network meta-analysis", [CROSS10, NEOCRTEC_LT, FARON])
+    refine = S("after:Neoadjuvant_Chemo-RT_+_Surgery_vs_Surgery_Alone", "Refining neoadjuvant chemoradiotherapy: dose, chemotherapy partner, HER2, PET-adapted therapy, timing of surgery",
+               [RTOG1010, NEODRATEC, CALGB80803, PROTECT, NEORES2],
+               intro="RTOG 1010 is a phase III trial; the others are randomised phase II trials or smaller trials, listed because they are the best randomised evidence on their questions.")
     vs = S("after:Neoadjuvant_Chemo_versus_neoadjuvant_Chemo-RT", "Neoadjuvant or perioperative chemotherapy vs neoadjuvant chemoradiotherapy: newer RCTs",
            [ESOPEC, NEOAEGIS, POET_LT, JCOG1109, CMISG],
            intro="Adenocarcinoma: ESOPEC, Neo-AEGIS, POET. Squamous cell carcinoma: JCOG1109, CMISG1701.")
+    vsma = S("after:Neoadjuvant_Chemo_versus_neoadjuvant_Chemo-RT", "Meta-analyses of neoadjuvant chemotherapy vs chemoradiotherapy", [RONELL, FLEMING, LIANG],
+             intro="The IPD network meta-analysis of Faron 2023 is listed above. None of these three includes ESOPEC with certainty. A Cochrane IPD network meta-analysis (CD014748) could not be read.")
+    immuno = S("after:Neoadjuvant_Chemo_versus_neoadjuvant_Chemo-RT", "Neoadjuvant chemo-immunotherapy and chemoradiotherapy with immunotherapy (SCC)", [ESCORTNEO, REVO, SCIENCE],
+               intro="KEYSTONE-002 (pembrolizumab with chemotherapy vs chemoradiotherapy, phase III) had no results in December 2026. A single-centre phase III of perioperative toripalimab (HCHTOG1909, Cancer Commun 2024) is not listed because the publisher's copy marks it as retracted.")
     adj = S("after:Surgery_+/-_Adjuvant_Chemo-RT", "Adjuvant immunotherapy after neoadjuvant chemoradiotherapy and resection", [CM577])
-    sano = S("after:Primary_Chemo-RT_vs._Chemo-RT_+_Surgery", "Active surveillance after clinical complete response", [SANO],
+    adjrt = S("after:Surgery_+/-_Adjuvant_RT", "Postoperative RT or chemoradiotherapy after upfront oesophagectomy (SCC): newer randomised trials", [NI2021, CHEN2026, ZTOG1401],
+              intro="All three are Chinese trials of patients who had surgery without neoadjuvant treatment; two closed early.")
+    sano = S("after:Primary_Chemo-RT_vs._Chemo-RT_+_Surgery", "Active surveillance after clinical complete response", [SANO, SANO5],
              intro="The NEEDS trial (NCT04460352; definitive CRT with surveillance and salvage surgery as needed vs neoadjuvant CRT and surgery, SCC) and the French ESOSTRATE trial (NCT02551458) had no published results that could be found.")
-    eld = S("after:RT_alone_vs_RT_+_Chemo", "Older patients", [JI2021])
-    dose = S("after:Dose_Escalation", "Dose escalation in the IMRT era: four randomised trials", [ARTDECO, XU2020, HD594, ZHANG2024],
-             intro="CONCORDE (PRODIGE 26, 50 Gy vs 66 Gy) was presented as an abstract (Int J Radiat Oncol Biol Phys 2021;111:S5) whose results could not be read; SCOPE2 (dose escalation guided by PET response) has no published main results yet.")
+    eld = S("after:RT_alone_vs_RT_+_Chemo", "Older patients", [JI2021, JECROG])
+    chemo = S("after:Definitive_Chemo-RT", "Chemotherapy with definitive chemoradiotherapy: newer randomised trials", [PRODIGE5, ESOSH1, ESOSH2, ZHU2024],
+              intro="Low-dose vs standard-dose cisplatin/5-FU (JCOG0303) is on the " + ADV + " with the other trials in unresectable disease.")
+    induct = S("after:Neoadjuvant_chemotherapy_+_Chemo/RT", "Induction chemotherapy before definitive chemoradiotherapy", [LIU_IND])
+    dose = S("after:Dose_Escalation", "Dose escalation in the IMRT era: randomised trials and meta-analyses", [ARTDECO, XU2020, HD594, ZHANG2024, CONCORDE, LUO2022, DAI2025],
+             intro="SCOPE2 (dose escalation guided by PET response) has no published main results yet. The two meta-analyses rely mostly on non-randomised studies, while each large RCT was negative. A retraction has been reported for Zhang 2024 (see its entry).")
+    field = S("after:Radiotherapy_techniques", "Involved-field vs elective nodal irradiation", [LYU2020, XIE2020, WANG2022],
+              intro="Zhang 2024 (dose and field, 2x2 factorial) is in the dose escalation box above. The randomised trials disagree: Lyu 2020 and Zhang 2024 found similar survival, Xie 2020 found better survival with elective nodal irradiation.")
     t1b = S("after:Surgery_Alone_vs._RT_Alone", "Clinical T1b: endoscopic resection then selective chemoradiotherapy", [JCOG0508])
     pbt = S("after:Proton_Therapy", "Randomised evidence: protons vs IMRT", [LIN_PBT])
     write("Esophagus/Early_Stage",
-          "Added CROSS 10-year and NEOCRTEC5010 long-term results, the Faron IPD network meta-analysis, ESOPEC, Neo-AEGIS, POET long-term, JCOG1109, CMISG1701, CheckMate 577 (with final OS), SANO, ARTDECO and three Chinese dose RCTs, S-1 chemoradiotherapy in older patients, JCOG0508 and the proton vs IMRT phase IIB trial.",
-          D, [top, neo, vs, adj, sano, eld, dose, t1b, pbt])
+          "Added CROSS 10-year and NEOCRTEC5010 long-term results, the Faron IPD network meta-analysis, ESOPEC, Neo-AEGIS, POET long-term, JCOG1109, CMISG1701, CheckMate 577 (with final OS), SANO (with 5-year results), ARTDECO and three Chinese dose RCTs, S-1 chemoradiotherapy in older patients, JCOG0508 and the proton vs IMRT phase IIB trial; "
+          "second pass: RTOG 1010, Neo-DRATEC, CALGB 80803, PROTECT, NeoRes II, three meta-analyses of chemotherapy vs chemoradiotherapy, ESCORT-NEO, REVO, SCIENCE, three trials of postoperative RT after upfront surgery, PRODIGE 5, ESO-Shanghai 1 and 2, Zhu 2024, 3JECROG P-01, induction chemotherapy before definitive CRT, CONCORDE, two dose meta-analyses and the field trials (Lyu 2020, Xie 2020, Wang 2022 meta-analysis).",
+          D, [top, adjrt, adj, neo, refine, vs, vsma, immuno, sano, chemo, eld, induct, dose, field, t1b, pbt])
 
 
 def advanced_stage():
     top = HTML("top", "<p>Palliation of malignant dysphagia (stents, brachytherapy, external beam RT, with the newer RCTs) is covered on the NeoRO page " + DYSPH
                + " and is not repeated here. Dose escalation of definitive chemoradiotherapy, chemoradiotherapy in older patients and organ preservation are on the " + EARLY + ".</p>")
-    dcrt = S("after:RT_+/-_chemotherapy", "Systemic agents added to definitive chemoradiotherapy (unresectable or non-surgical patients)", [SCOPE1, RTOG0436, KN975],
-             intro="Durvalumab (KUNLUN, NCT04550260) and tislelizumab (RATIONALE-311, NCT03957590) with definitive chemoradiotherapy: no results found in December 2026.")
+    dcrt = S("after:RT_+/-_chemotherapy", "Systemic agents added to definitive chemoradiotherapy (unresectable or non-surgical patients)", [SCOPE1, RTOG0436, KN975, SKY07, RAT311, NXCEL, LIU_NMA],
+             intro="Durvalumab (KUNLUN, NCT04550260) and camrelizumab (ESCORT-CRT) with definitive chemoradiotherapy: no results found in December 2026. RATIONALE-311 is known only from the sponsor's lay summary.")
+    chemoint = S("after:RT_+/-_chemotherapy", "Chemotherapy intensity with definitive chemoradiotherapy (unresectable SCC)", [JCOG0303])
+    oligo = S("after:RT_+/-_chemotherapy", "Oligometastatic disease: local therapy added to systemic therapy", [ESOSH13, CHEN_MA],
+              intro="No phase III trial of RT added to first-line systemic therapy in metastatic disease had results in December 2026; several are registered (for example EA2183, NCT04248452).")
     sysb = S("top", "Metastatic disease: first-line chemo-immunotherapy (brief)", [KN590, CM648],
              intro="Only the landmark phase III trials are listed; further agents (tislelizumab, toripalimab, camrelizumab) are named in the ESMO recommendations on the " + GUIDE + ".")
     write("Esophagus/Advanced_Stage",
-          "Added SCOPE1 long-term, RTOG 0436 and KEYNOTE-975 (agents added to definitive chemoradiotherapy), brief KEYNOTE-590 and CheckMate 648, and a cross-link to the dysphagia palliation page.",
-          D, [top, sysb, dcrt])
+          "Added SCOPE1 long-term, RTOG 0436 and KEYNOTE-975 (agents added to definitive chemoradiotherapy), brief KEYNOTE-590 and CheckMate 648, and a cross-link to the dysphagia palliation page; second pass: SKYSCRAPER-07, RATIONALE-311 (sponsor summary), NXCEL1311, a network meta-analysis of added agents, JCOG0303, ESO-Shanghai 13 and a meta-analysis of RT in advanced disease.",
+          D, [top, sysb, dcrt, chemoint, oligo])
 
 
 def randomized():
     rows = [
         ("Neoadjuvant CRT vs surgery alone (long-term)", "CROSS 10-year; NEOCRTEC5010 5-year; Faron IPD network meta-analysis", EARLY),
-        ("Neoadjuvant chemotherapy vs CRT", "ESOPEC; Neo-AEGIS; POET long-term; JCOG1109 NExT; CMISG1701", EARLY),
+        ("Neoadjuvant chemotherapy vs CRT", "ESOPEC; Neo-AEGIS; POET long-term; JCOG1109 NExT; CMISG1701; meta-analyses (Ronellenfitsch 2024, Fleming 2026, Liang 2024)", EARLY),
+        ("Refining neoadjuvant CRT", "RTOG 1010 (trastuzumab); Neo-DRATEC (dose); CALGB 80803 (PET-adapted); PROTECT (chemotherapy partner); NeoRes II (timing of surgery)", EARLY),
+        ("Neoadjuvant immunotherapy (SCC)", "ESCORT-NEO; REVO; SCIENCE", EARLY),
+        ("Postoperative RT after upfront surgery (SCC)", "Ni 2021; Chen 2026; ZTOG-1401", EARLY),
         ("Adjuvant immunotherapy", "CheckMate 577 (DFS; final OS)", EARLY),
-        ("Organ preservation", "SANO", EARLY),
-        ("Definitive CRT: dose and field", "ARTDECO; Xu 2020 (with 10-year update); IJROBP 2023 (59.4 vs 50.4 Gy); Zhang 2024 (dose and IFI vs ENI)", EARLY),
-        ("Older patients", "Ji 2021 (S-1 chemoradiotherapy vs RT alone)", EARLY),
+        ("Organ preservation", "SANO (with 5-year results)", EARLY),
+        ("Definitive CRT: chemotherapy", "PRODIGE 5/ACCORD 17; ESO-Shanghai 1; ESO-Shanghai 2; Zhu 2024; induction chemotherapy (Liu 2021); JCOG0303", EARLY),
+        ("Definitive CRT: dose and field", "ARTDECO; Xu 2020 (with 10-year update); IJROBP 2023 (59.4 vs 50.4 Gy); Zhang 2024 (dose and IFI vs ENI; retraction reported); CONCORDE; Lyu 2020; Xie 2020; meta-analyses (Luo 2022, Dai 2025, Wang 2022)", EARLY),
+        ("Older patients", "Ji 2021 and 3JECROG P-01 (S-1 chemoradiotherapy vs RT alone)", EARLY),
         ("Protons vs IMRT", "Lin 2020 (randomised phase IIB)", EARLY),
-        ("Agents added to definitive CRT", "SCOPE1 long-term; RTOG 0436; KEYNOTE-975", ADV),
+        ("Agents added to definitive CRT", "SCOPE1 long-term; RTOG 0436; KEYNOTE-975; SKYSCRAPER-07; RATIONALE-311; NXCEL1311; network meta-analysis (Liu 2021)", ADV),
+        ("Oligometastatic disease", "ESO-Shanghai 13 (randomised phase II); meta-analysis (Chen 2026)", ADV),
         ("Metastatic first line", "KEYNOTE-590; CheckMate 648", ADV),
         ("Palliation of dysphagia", "see the NeoRO page", DYSPH),
     ]
@@ -445,15 +455,17 @@ def rtog():
     body = ("<h4>Update (December 2026)</h4><ul>"
             "<li>RTOG 0436, listed above as open, has been published: adding cetuximab to cisplatin/paclitaxel and 50.4 Gy did not improve overall survival (HR 0.90, 95% CI 0.70-1.16; Suntharalingam M, et al. JAMA Oncol 2017;3(11):1520-1528, "
             + pm(28687830) + "). Details on the " + ADV + ".</li>"
+            "<li>RTOG 1010 (trastuzumab added to carboplatin/paclitaxel, 50.4 Gy and surgery for HER2-overexpressing adenocarcinoma) has been published: no DFS benefit (HR 0.99, 95% CI 0.71-1.39; Safran HP, et al. Lancet Oncol 2022;23(2):259-269, "
+            + pm(35038433) + "). Details on the " + EARLY + ".</li>"
             "<li>NRG-GI006 (NCT03801876): phase III randomised trial of proton beam therapy vs IMRT for oesophageal cancer (the trial listing could not be opened; title from search listings). The preceding randomised phase IIB trial is on the " + EARLY + ".</li></ul>")
-    write("Esophagus/RTOG_Esophagus", "Brief note that RTOG 0436 has been published (negative) and that NRG-GI006 compares protons with IMRT.", D, [HTML("top", body)])
+    write("Esophagus/RTOG_Esophagus", "Brief note that RTOG 0436 and RTOG 1010 have been published (both negative) and that NRG-GI006 compares protons with IMRT.", D, [HTML("top", body)])
 
 
 def guidelines():
-    note = HTML("top", "<p>Current guidelines (checked December 2026) are in the orange boxes below. NCCN guidelines were not readable here. No ASTRO guideline of its own was found; ASTRO co-authored the STS/ASTRO 2023 guideline. Palliative guidance: " + DYSPH + ".</p>")
+    note = HTML("top", "<p>Current guidelines (checked December 2026) are in the orange boxes below. The ESMO 2026 full text and the NCCN principles of radiation therapy could not be read; their boxes say where the wording came from. No ASTRO guideline of its own was found; ASTRO co-authored the STS/ASTRO 2023 guideline. No English CSCO guideline and no Korean guideline were found. ASCO's 2026 guideline update covers advanced disease only. Palliative guidance: " + DYSPH + ".</p>")
     write("Esophagus/Guidelines",
-          "Added ESMO 2026 (gastric and oesophageal), ESMO 2025 interim update with the 2022 base guideline, STS/ASTRO 2023, ASCO 2020, Japan Esophageal Society 2022 and target volume consensus boxes.",
-          D, [note, ESMO2026, ESMO2025, STS_ASTRO, ASCO2020, JES2022, CONTOUR])
+          "Added ESMO 2026 (gastric and oesophageal), ESMO 2025 interim update with the 2022 base guideline, STS/ASTRO 2023 (with its graded recommendations), NCCN (algorithm), NICE NG83, ASCO 2020, German S3 2023, SEOM-GEMCAD-TTD 2025, Japan Esophageal Society 2022 (parts 1 and 2) with the 2024 junctional guideline, target volume consensus (with Chinese neoadjuvant recommendations 2024) and PTCOG 2021 proton boxes.",
+          D, [note, ESMO2026, ESMO2025, STS_ASTRO, NCCN, NICE, ASCO2020, S3, SEOM, JES2022, JES_PART2, CONTOUR, PTCOG])
 
 
 def review():
@@ -463,6 +475,7 @@ def review():
             "<li>Adjuvant nivolumab after neoadjuvant chemoradiotherapy and resection with residual disease improved DFS (CheckMate 577).</li>"
             "<li>Active surveillance after clinical complete response was non-inferior to surgery at 2 years (SANO).</li>"
             "<li>Definitive chemoradiotherapy: escalation above 50-50.4 Gy did not improve outcomes in ARTDECO and three Chinese RCTs; cetuximab (SCOPE1, RTOG 0436) and pembrolizumab (KEYNOTE-975) added to definitive CRT did not help.</li>"
+            "<li>Trastuzumab added to trimodality therapy for HER2-positive adenocarcinoma did not help (RTOG 1010). In oligometastatic SCC, local therapy added to systemic therapy improved PFS in a randomised phase II trial (ESO-Shanghai 13).</li>"
             "<li>Details on the " + EARLY + " and the " + ADV + "; index on the " + RAND + "; guidelines on the " + GUIDE + ".</li></ul>")
     write("Esophagus/Review", "Summary box of what has changed since the review was written, with links to the evidence pages.", D, [HTML("top", body)])
 

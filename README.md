@@ -22,6 +22,7 @@ At this stage it is an **unmodified copy**. Updates to bring chapters in line wi
 - `scripts/gen_thorax_early_inop.py`, `gen_thorax_resectable.py`, `gen_thorax_la_unres.py`, `gen_thorax_nsclc_misc.py`, `gen_thorax_sclc.py`, `gen_thorax_esophagus.py`, `gen_thorax_other.py` – write the Thorax section updates (NSCLC, SCLC, oesophagus, mesothelioma, thymic tumours, thoracic anatomy) and the NeoRO page Carcinoid/Lung (December 2026)
 - `scripts/gen_rectum.py` with `scripts/rectum_common.py` and the topic modules `rectum_a_schedules.py`, `rectum_b_tnt.py`, `rectum_c_organ.py`, `rectum_d_surgery.py`, `rectum_e_guidelines.py` – write the Rectum chapter updates (December 2026); `.github/workflows/pmids_rectum.yml` looks up PubMed IDs for its references
 - `scripts/gen_anal.py` with `scripts/anal_common.py` and the topic modules `anal_a_crt.py`, `anal_b_rt.py`, `anal_c_adv.py`, `anal_d_guidelines.py` – write the Anal canal chapter updates (December 2026); `.github/workflows/pmids_anal.yml` looks up PubMed IDs for its references
+- `scripts/esophagus_more.py` – second pass of the Esophagus chapter (December 2026): further trials, meta-analyses and guideline boxes, imported by `gen_thorax_esophagus.py`; `.github/workflows/pmids_esophagus.yml` looks up PubMed IDs for its references (`data/refs_esophagus.json`)
 - `.github/workflows/publish.yml` – copies the book if no copy is saved yet, then builds and publishes the site. Run it by hand with **refetch** ticked to take a fresh copy.
 
 ## License and credit

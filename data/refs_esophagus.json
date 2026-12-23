@@ -1,0 +1,89 @@
+{
+ "ESOPEC": {
+  "first": "Hoeppner",
+  "title": "Perioperative Chemotherapy or Preoperative Chemoradiotherapy in Esophageal Cancer",
+  "year": "2025",
+  "doi": "10.1056/NEJMoa2409408"
+ },
+ "NEODRATEC": {
+  "first": "Yang",
+  "title": "Randomized Study on Different Radiation Doses in Neoadjuvant Chemoradiation Therapy for Resectable Thoracic Esophageal Squamous Cell Carcinoma (Neo-DRATEC Trial)",
+  "year": "2026",
+  "doi": "10.1016/j.ijrobp.2026.02.205"
+ },
+ "CALGB80803": {
+  "first": "Goodman",
+  "year": "2021",
+  "doi": "10.1200/JCO.20.03611"
+ },
+ "REVO": {
+  "first": "Wang",
+  "title": "Camrelizumab plus chemotherapy versus chemoradiotherapy as neoadjuvant therapy for resectable esophageal squamous cell carcinoma: Phase 2 randomized trial (REVO)",
+  "year": "2025",
+  "doi": "10.1038/s41467-025-64660-z"
+ },
+ "NEORES2": {
+  "title": "Oncological outcomes of standard versus prolonged time to surgery after neoadjuvant chemoradiotherapy for oesophageal cancer in the multicentre randomised controlled NeoRes II trial",
+  "year": "2023"
+ },
+ "LYU2020": {
+  "first": "Lyu",
+  "title": "Comparison between the effects of elective nodal irradiation and involved-field irradiation on long-term survival in thoracic esophageal squamous cell carcinoma patients: a prospective, multicenter, randomized, controlled study in China",
+  "year": "2020",
+  "doi": "10.1002/cam4.3409"
+ },
+ "JECROG": {
+  "first": "Wang",
+  "title": "Effectiveness of S-1-Based Chemoradiotherapy in Patients 70 Years and Older With Esophageal Squamous Cell Carcinoma: A Randomized Clinical Trial",
+  "year": "2023",
+  "doi": "10.1001/jamanetworkopen.2023.12625"
+ },
+ "WANG2022": {
+  "first": "Wang",
+  "title": "The role of involved field irradiation versus elective nodal irradiation in definitive radiotherapy or chemoradiotherapy for esophageal cancer- a systematic review and meta-analysis",
+  "year": "2022",
+  "doi": "10.3389/fonc.2022.1034656"
+ },
+ "LIU_NMA": {
+  "first": "Liu",
+  "title": "Effectiveness and Safety of Targeted Agents Combined With Chemoradiotherapy for the Treatment of Esophageal Cancer: A Network Meta-Analysis",
+  "year": "2021",
+  "doi": "10.3389/fonc.2021.621917"
+ },
+ "ZHU2024": {
+  "first": "Zhu",
+  "title": "The significance of consolidation chemotherapy after concurrent chemoradiotherapy in esophageal squamous cell carcinoma: A randomized controlled phase III clinical trial",
+  "year": "2024",
+  "doi": "10.1111/1759-7714.15424"
+ },
+ "CHEN_MA": {
+  "first": "Chen",
+  "title": "A meta-analysis of published data on the efficacy and safety of radiotherapy combined with systemic therapy in advanced esophageal carcinoma",
+  "year": "2026",
+  "doi": "10.3389/fonc.2026.1719295"
+ },
+ "NXCEL": {
+  "first": "Meng",
+  "title": "Nimotuzumab plus concurrent chemo-radiotherapy in unresectable locally advanced oesophageal squamous cell carcinoma (ESCC): interim analysis from a Phase 3 clinical trial",
+  "year": "2023",
+  "doi": "10.1038/s41416-023-02388-7"
+ },
+ "ZHANG2024": {
+  "first": "Zhang",
+  "title": "Concurrent chemoradiotherapy of different radiation doses and different irradiation fields for locally advanced thoracic esophageal squamous cell carcinoma: A randomized, multicenter, phase III clinical trial",
+  "year": "2024",
+  "doi": "10.1002/cac2.12601"
+ },
+ "G_ESMO2026": {
+  "first": "Al-Batran",
+  "title": "Gastric and oesophageal cancer: ESMO Clinical Practice Guideline for diagnosis, treatment and follow-up",
+  "year": "2026",
+  "doi": "10.1016/j.annonc.2026.09.015"
+ },
+ "G_PTCOG": {
+  "first": "Chuong",
+  "title": "Executive Summary of Clinical and Technical Guidelines for Esophageal Cancer Proton Beam Therapy",
+  "year": "2021",
+  "doi": "10.3389/fonc.2021.748331"
+ }
+}
