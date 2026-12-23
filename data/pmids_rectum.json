@@ -1,0 +1,524 @@
+{
+ "Chen_2015_Short Course Radiation in the Treatment ": {
+  "pmid": "26055266",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Short Course Radiation in the Treatment of Localized Rectal Cancer: A Systematic Review and Meta-Analysis.",
+  "source": "Sci Rep",
+  "pubdate": "2015 Jun 9",
+  "first_author": "Chen C",
+  "n_hits": 1
+ },
+ "Wang_2018_Preoperative short-course radiotherapy a": {
+  "pmid": "30001375",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Preoperative short-course radiotherapy and long-course radiochemotherapy for locally advanced rectal cancer: Meta-analysis with trial sequential analysis of long-term survival data.",
+  "source": "PLoS One",
+  "pubdate": "2018",
+  "first_author": "Wang X",
+  "n_hits": 1
+ },
+ "Abraha_2018_Preoperative radiotherapy and curative s": {
+  "pmid": "30284239",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Preoperative radiotherapy and curative surgery for the management of localised rectal carcinoma.",
+  "source": "Cochrane Database Syst Rev",
+  "pubdate": "2018 Oct 3",
+  "first_author": "Abraha I",
+  "n_hits": 1
+ },
+ "Erlandsson_2022_Radiotherapy regimens for rectal cancer:": {
+  "pmid": "35040942",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Radiotherapy regimens for rectal cancer: long-term outcomes and health-related quality of life in the Stockholm III trial.",
+  "source": "BJS Open",
+  "pubdate": "2021 Nov 9",
+  "first_author": "Erlandsson J",
+  "n_hits": 1
+ },
+ "Collard_2024_Final Results of the GRECCAR-6 Trial on ": {
+  "pmid": "39508462",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Final Results of the GRECCAR-6 Trial on Waiting Period Following Neoadjuvant Radiochemotherapy for Locally Advanced Rectal Cancer: 5 Years of Follow-up.",
+  "source": "Dis Colon Rectum",
+  "pubdate": "2025 Feb 1",
+  "first_author": "Collard MK",
+  "n_hits": 1
+ },
+ "McLachlan_2012_Long-term Quality of Life in Patients Tr": {
+  "pmid": null,
+  "how": "author+words"
+ },
+ "Wiltink_2016_A comprehensive longitudinal overview of": {
+  "pmid": "26406287",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "A comprehensive longitudinal overview of health-related quality of life and symptoms after treatment for rectal cancer in the TME trial.",
+  "source": "Acta Oncol",
+  "pubdate": "2016",
+  "first_author": "Wiltink LM",
+  "n_hits": 1
+ },
+ "_2026_Five-year outcomes of short-term radioth": {
+  "pmid": null,
+  "how": "title"
+ },
+ "Wang_2026_Doublet long-course total neoadjuvant th": {
+  "pmid": "42492015",
+  "how": "doi",
+  "score": 0.631,
+  "pubmed_title": "Total Neoadjuvant Therapy With Long-Course Radiotherapy Versus Chemoradiotherapy in High-Risk Locally Advanced Rectal Cancer (TNTCRT): A Multicenter, Randomized, Phase III Trial.",
+  "source": "J Clin Oncol",
+  "pubdate": "2026 Sep",
+  "first_author": "Wang X",
+  "n_hits": 1
+ },
+ "_2024_Neoadjuvant short-course radiotherapy fo": {
+  "pmid": null,
+  "how": "title"
+ },
+ "Riesco-Martinez_2020_Impact of total neoadjuvant therapy vs. ": {
+  "pmid": "33291454",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Impact of Total Neoadjuvant Therapy vs. Standard Chemoradiotherapy in Locally Advanced Rectal Cancer: A Systematic Review and Meta-Analysis of Randomized Trials.",
+  "source": "Cancers (Basel)",
+  "pubdate": "2020 Dec 5",
+  "first_author": "Riesco-Martinez MC",
+  "n_hits": 1
+ },
+ "Kasi_2020_Total neoadjuvant therapy vs standard th": {
+  "pmid": "33326026",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Total Neoadjuvant Therapy vs Standard Therapy in Locally Advanced Rectal Cancer: A Systematic Review and Meta-analysis.",
+  "source": "JAMA Netw Open",
+  "pubdate": "2020 Dec 1",
+  "first_author": "Kasi A",
+  "n_hits": 1
+ },
+ "Mei_2026_Neoadjuvant chemotherapy with CAPOX vers": {
+  "pmid": "41712876",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Neoadjuvant Chemotherapy With CAPOX Versus Chemoradiation for Locally Advanced Rectal Cancer With Uninvolved Mesorectal Fascia (CONVERT): Final Results of a Phase III Trial.",
+  "source": "J Clin Oncol",
+  "pubdate": "2026 Apr 10",
+  "first_author": "Mei WJ",
+  "n_hits": 1
+ },
+ "Des Guetz_2021_Is there a benefit of oxaliplatin in com": {
+  "pmid": "34885147",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Is There a Benefit of Oxaliplatin in Combination with Neoadjuvant Chemoradiotherapy for Locally Advanced Rectal Cancer? An Updated Meta-Analysis.",
+  "source": "Cancers (Basel)",
+  "pubdate": "2021 Nov 30",
+  "first_author": "Des Guetz G",
+  "n_hits": 1
+ },
+ "Hong_2019_Oxaliplatin-based adjuvant chemotherapy ": {
+  "pmid": "31593484",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Oxaliplatin-Based Adjuvant Chemotherapy for Rectal Cancer After Preoperative Chemoradiotherapy (ADORE): Long-Term Results of a Randomized Controlled Trial.",
+  "source": "J Clin Oncol",
+  "pubdate": "2019 Nov 20",
+  "first_author": "Hong YS",
+  "n_hits": 1
+ },
+ "Breugom_2015_Adjuvant chemotherapy for rectal cancer ": {
+  "pmid": "25480874",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Adjuvant chemotherapy for rectal cancer patients treated with preoperative (chemo)radiotherapy and total mesorectal excision: a Dutch Colorectal Cancer Group (DCCG) randomized phase III trial.",
+  "source": "Ann Oncol",
+  "pubdate": "2015 Apr",
+  "first_author": "Breugom AJ",
+  "n_hits": 1
+ },
+ "Glynne-Jones_2014_Chronicle: results of a randomised phase": {
+  "pmid": "24718885",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Chronicle: results of a randomised phase III trial in locally advanced rectal cancer after neoadjuvant chemoradiation randomising postoperative adjuvant capecitabine plus oxaliplatin (XELOX) versus control.",
+  "source": "Ann Oncol",
+  "pubdate": "2014 Jul",
+  "first_author": "Glynne-Jones R",
+  "n_hits": 1
+ },
+ "Couwenberg_2020_Efficacy of Dose-Escalated Chemoradiatio": {
+  "pmid": "32565319",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Efficacy of Dose-Escalated Chemoradiation on Complete Tumor Response in Patients with Locally Advanced Rectal Cancer (RECTAL-BOOST): A Phase 2 Randomized Controlled Trial.",
+  "source": "Int J Radiat Oncol Biol Phys",
+  "pubdate": "2020 Nov 15",
+  "first_author": "Couwenberg AM",
+  "n_hits": 1
+ },
+ "Garant_2022_MORPHEUS Phase II-III Study: A Pre-Plann": {
+  "pmid": "35954329",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "MORPHEUS Phase II-III Study: A Pre-Planned Interim Safety Analysis and Preliminary Results.",
+  "source": "Cancers (Basel)",
+  "pubdate": "2022 Jul 28",
+  "first_author": "Garant A",
+  "n_hits": 1
+ },
+ "Bach_2026_Chemoradiotherapy versus short-course ra": {
+  "pmid": "42633754",
+  "how": "doi",
+  "score": 0.788,
+  "pubmed_title": "Chemoradiotherapy versus short-course radiotherapy for response-adapted organ preservation in early-stage and intermediate-stage rectal cancer (STAR-TREC): 12-month results of an international, multicentre, open-label, parallel-group, randomised, phase 2/3 trial.",
+  "source": "Lancet Oncol",
+  "pubdate": "2026 Sep",
+  "first_author": "Bach SP",
+  "n_hits": 1
+ },
+ "Bach_2021_Radical surgery versus organ preservatio": {
+  "pmid": "33308452",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Radical surgery versus organ preservation via short-course radiotherapy followed by transanal endoscopic microsurgery for early-stage rectal cancer (TREC): a randomised, open-label feasibility study.",
+  "source": "Lancet Gastroenterol Hepatol",
+  "pubdate": "2021 Feb",
+  "first_author": "Bach SP",
+  "n_hits": 1
+ },
+ "Xia_2024_TORCH toripalimab short-course radiother": {
+  "pmid": "38950321",
+  "how": "doi",
+  "score": 0.601,
+  "pubmed_title": "Randomized Phase II Trial of Immunotherapy-Based Total Neoadjuvant Therapy for Proficient Mismatch Repair or Microsatellite Stable Locally Advanced Rectal Cancer (TORCH).",
+  "source": "J Clin Oncol",
+  "pubdate": "2024 Oct",
+  "first_author": "Xia F",
+  "n_hits": 1
+ },
+ "Moolenaar_2026_Adjuvant chemoradiotherapy versus comple": {
+  "pmid": "42202843",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Adjuvant chemoradiotherapy versus completion total mesorectal excision after local excision for early rectal cancer (TESAR): a multicentre, randomised, controlled, phase 3, non-inferiority trial.",
+  "source": "Lancet Gastroenterol Hepatol",
+  "pubdate": "2026 Jul",
+  "first_author": "Moolenaar LR",
+  "n_hits": 1
+ },
+ "Serra-Aracil_2025_Chemoradiotherapy and Local Excision vs ": {
+  "pmid": "40434784",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Chemoradiotherapy and Local Excision vs Total Mesorectal Excision in T2-T3ab, N0, M0 Rectal Cancer: The TAUTEM Randomized Clinical Trial.",
+  "source": "JAMA Surg",
+  "pubdate": "2025 Jul 1",
+  "first_author": "Serra-Aracil X",
+  "n_hits": 1
+ },
+ "Dossa_2017_Dossa watch and wait clinical complete r": {
+  "pmid": "28479372",
+  "how": "doi",
+  "score": 0.514,
+  "pubmed_title": "A watch-and-wait approach for locally advanced rectal cancer after a clinical complete response following neoadjuvant chemoradiation: a systematic review and meta-analysis.",
+  "source": "Lancet Gastroenterol Hepatol",
+  "pubdate": "2017 Jul",
+  "first_author": "Dossa F",
+  "n_hits": 1
+ },
+ "Bonjer_2015_A randomized trial of laparoscopic versu": {
+  "pmid": "25830422",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "A randomized trial of laparoscopic versus open surgery for rectal cancer.",
+  "source": "N Engl J Med",
+  "pubdate": "2015 Apr 2",
+  "first_author": "Bonjer HJ",
+  "n_hits": 1
+ },
+ "Stevenson_2019_Disease-free Survival and Local Recurren": {
+  "pmid": "30247332",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Disease-free Survival and Local Recurrence After Laparoscopic-assisted Resection or Open Resection for Rectal Cancer: The Australasian Laparoscopic Cancer of the Rectum Randomized Clinical Trial.",
+  "source": "Ann Surg",
+  "pubdate": "2019 Apr",
+  "first_author": "Stevenson ARL",
+  "n_hits": 1
+ },
+ "_2023_Laparoscopy-assisted versus open surgery": {
+  "pmid": null,
+  "how": "title"
+ },
+ "_2022_Robotic versus laparoscopic surgery for ": {
+  "pmid": null,
+  "how": "title"
+ },
+ "Feng_2025_Robotic vs laparoscopic surgery for midd": {
+  "pmid": "40455621",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Robotic vs Laparoscopic Surgery for Middle and Low Rectal Cancer: The REAL Randomized Clinical Trial.",
+  "source": "JAMA",
+  "pubdate": "2025 Jul 8",
+  "first_author": "Feng Q",
+  "n_hits": 1
+ },
+ "Dubois_2011_Intra-operative radiotherapy of rectal c": {
+  "pmid": "21339010",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Intra-operative radiotherapy of rectal cancer: results of the French multi-institutional randomized study.",
+  "source": "Radiother Oncol",
+  "pubdate": "2011 Mar",
+  "first_author": "Dubois JB",
+  "n_hits": 1
+ },
+ "Fahy_2021_The role of intraoperative radiotherapy ": {
+  "pmid": "33905599",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "The role of intraoperative radiotherapy in advanced rectal cancer: a meta-analysis.",
+  "source": "Colorectal Dis",
+  "pubdate": "2021 Aug",
+  "first_author": "Fahy MR",
+  "n_hits": 1
+ },
+ "Tanaka_2025_Acute and late radiation-related toxicit": {
+  "pmid": "40354950",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Acute and Late Radiation-Related Toxicity After Treatment of Locally Advanced Rectal Cancer With Intensity Modulated Radiation Therapy Compared With 3-Dimensional Conformal Radiation Therapy in the RAPIDO Trial.",
+  "source": "Int J Radiat Oncol Biol Phys",
+  "pubdate": "2025 Oct 1",
+  "first_author": "Tanaka MD",
+  "n_hits": 1
+ },
+ "Froseth_2015_A randomized study of the effect of pati": {
+  "pmid": "26508131",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "A randomized study of the effect of patient positioning on setup reproducibility and dose distribution to organs at risk in radiotherapy of rectal cancer patients.",
+  "source": "Radiat Oncol",
+  "pubdate": "2015 Oct 27",
+  "first_author": "Frøseth TC",
+  "n_hits": 1
+ },
+ "Mantello_2023_Modern Techniques in Re-Irradiation for ": {
+  "pmid": "37835532",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Modern Techniques in Re-Irradiation for Locally Recurrent Rectal Cancer: A Systematic Review.",
+  "source": "Cancers (Basel)",
+  "pubdate": "2023 Oct 3",
+  "first_author": "Mantello G",
+  "n_hits": 1
+ },
+ "_2002_Randomized Trial of Postoperative Adjuva": {
+  "pmid": "11919231",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Randomized trial of postoperative adjuvant therapy in stage II and III rectal cancer to define the optimal sequence of chemotherapy and radiotherapy: a preliminary report.",
+  "source": "J Clin Oncol",
+  "pubdate": "2002 Apr 1",
+  "first_author": "Lee JH",
+  "n_hits": 1
+ },
+ "_2011_Randomized Trial of Postoperative Adjuva": {
+  "pmid": null,
+  "how": "title"
+ },
+ "Bahadoer_2021_Short-course radiotherapy followed by ch": {
+  "pmid": "33301740",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Short-course radiotherapy followed by chemotherapy before total mesorectal excision (TME) versus preoperative chemoradiotherapy, TME, and optional adjuvant chemotherapy in locally advanced rectal cancer (RAPIDO): a randomised, open-label, phase 3 trial.",
+  "source": "Lancet Oncol",
+  "pubdate": "2021 Jan",
+  "first_author": "Bahadoer RR",
+  "n_hits": 1
+ },
+ "Dijkstra_2023_Locoregional Failure During and After Sh": {
+  "pmid": null,
+  "how": "author+words"
+ },
+ "Conroy_2021_Neoadjuvant chemotherapy with FOLFIRINOX": {
+  "pmid": "33862000",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Neoadjuvant chemotherapy with FOLFIRINOX and preoperative chemoradiotherapy for patients with locally advanced rectal cancer (UNICANCER-PRODIGE 23): a multicentre, randomised, open-label, phase 3 trial.",
+  "source": "Lancet Oncol",
+  "pubdate": "2021 May",
+  "first_author": "Conroy T",
+  "n_hits": 1
+ },
+ "Garcia-Aguilar_2022_Organ Preservation in Patients With Rect": {
+  "pmid": "35483010",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Organ Preservation in Patients With Rectal Adenocarcinoma Treated With Total Neoadjuvant Therapy.",
+  "source": "J Clin Oncol",
+  "pubdate": "2022 Aug 10",
+  "first_author": "Garcia-Aguilar J",
+  "n_hits": 1
+ },
+ "Verheij_2024_Long-Term Results of Organ Preservation ": {
+  "pmid": "37883738",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Long-Term Results of Organ Preservation in Patients With Rectal Adenocarcinoma Treated With Total Neoadjuvant Therapy: The Randomized Phase II OPRA Trial.",
+  "source": "J Clin Oncol",
+  "pubdate": "2024 Feb 10",
+  "first_author": "Verheij FS",
+  "n_hits": 2
+ },
+ "Jin_2022_Multicenter, Randomized, Phase III Trial": {
+  "pmid": "35263150",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Multicenter, Randomized, Phase III Trial of Short-Term Radiotherapy Plus Chemotherapy Versus Long-Term Chemoradiotherapy in Locally Advanced Rectal Cancer (STELLAR).",
+  "source": "J Clin Oncol",
+  "pubdate": "2022 May 20",
+  "first_author": "Jin J",
+  "n_hits": 1
+ },
+ "Cisel_2019_Long-course preoperative chemoradiation ": {
+  "pmid": "31192355",
+  "how": "author+words",
+  "score": 0.995,
+  "pubmed_title": "Long-course preoperative chemoradiation versus 5 × 5 Gy and consolidation chemotherapy for clinical T4 and fixed clinical T3 rectal cancer: long-term results of the randomized Polish II study.",
+  "source": "Ann Oncol",
+  "pubdate": "2019 Aug 1",
+  "first_author": "Ciseł B",
+  "n_hits": 1
+ },
+ "Bujko_2006_Long-term results of a randomized trial ": {
+  "pmid": "16983741",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Long-term results of a randomized trial comparing preoperative short-course radiotherapy with preoperative conventionally fractionated chemoradiation for rectal cancer.",
+  "source": "Br J Surg",
+  "pubdate": "2006 Oct",
+  "first_author": "Bujko K",
+  "n_hits": 1
+ },
+ "Ngan_2012_Randomized trial of short-course radioth": {
+  "pmid": "23008301",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Randomized trial of short-course radiotherapy versus long-course chemoradiation comparing rates of local recurrence in patients with T3 rectal cancer: Trans-Tasman Radiation Oncology Group trial 01.04.",
+  "source": "J Clin Oncol",
+  "pubdate": "2012 Nov 1",
+  "first_author": "Ngan SY",
+  "n_hits": 1
+ },
+ "Erlandsson_2017_Preoperative short-course radiotherapy w": {
+  "pmid": null,
+  "how": "author+words"
+ },
+ "van der Valk_2018_Long-term outcomes of clinical complete ": {
+  "pmid": "29976470",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Long-term outcomes of clinical complete responders after neoadjuvant treatment for rectal cancer in the International Watch & Wait Database (IWWD): an international multicentre registry study.",
+  "source": "Lancet",
+  "pubdate": "2018 Jun 23",
+  "first_author": "van der Valk MJM",
+  "n_hits": 1
+ },
+ "Renehan_2016_Watch-and-wait approach versus surgical ": {
+  "pmid": "26705854",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Watch-and-wait approach versus surgical resection after chemoradiotherapy for patients with rectal cancer (the OnCoRe project): a propensity-score matched cohort analysis.",
+  "source": "Lancet Oncol",
+  "pubdate": "2016 Feb",
+  "first_author": "Renehan AG",
+  "n_hits": 1
+ },
+ "Gerard_2023_Neoadjuvant chemoradiotherapy with radia": {
+  "pmid": "36801007",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Neoadjuvant chemoradiotherapy with radiation dose escalation with contact x-ray brachytherapy boost or external beam radiotherapy boost for organ preservation in early cT2-cT3 rectal adenocarcinoma (OPERA): a phase 3, randomised controlled trial.",
+  "source": "Lancet Gastroenterol Hepatol",
+  "pubdate": "2023 Apr",
+  "first_author": "Gerard JP",
+  "n_hits": 1
+ },
+ "Cercek_2022_PD-1 Blockade in Mismatch Repair-Deficie": {
+  "pmid": "35660797",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "PD-1 Blockade in Mismatch Repair-Deficient, Locally Advanced Rectal Cancer.",
+  "source": "N Engl J Med",
+  "pubdate": "2022 Jun 23",
+  "first_author": "Cercek A",
+  "n_hits": 1
+ },
+ "Schrag_2023_Preoperative Treatment of Locally Advanc": {
+  "pmid": "37272534",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Preoperative Treatment of Locally Advanced Rectal Cancer.",
+  "source": "N Engl J Med",
+  "pubdate": "2023 Jul 27",
+  "first_author": "Schrag D",
+  "n_hits": 2
+ },
+ "Fokas_2022_Chemoradiotherapy Plus Induction or Cons": {
+  "pmid": "34792531",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Chemoradiotherapy Plus Induction or Consolidation Chemotherapy as Total Neoadjuvant Therapy for Patients With Locally Advanced Rectal Cancer: Long-term Results of the CAO/ARO/AIO-12 Randomized Clinical Trial.",
+  "source": "JAMA Oncol",
+  "pubdate": "2022 Jan 1",
+  "first_author": "Fokas E",
+  "n_hits": 1
+ },
+ "Sauer_2004_Preoperative versus postoperative chemor": {
+  "pmid": "15496622",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Preoperative versus postoperative chemoradiotherapy for rectal cancer.",
+  "source": "N Engl J Med",
+  "pubdate": "2004 Oct 21",
+  "first_author": "Sauer R",
+  "n_hits": 1
+ },
+ "de Jong_2026_ESTRO technical guideline: intensity mod": {
+  "pmid": "41662929",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "ESTRO technical guideline: intensity modulated radiotherapy and image guided radiotherapy for rectal cancer.",
+  "source": "Radiother Oncol",
+  "pubdate": "2026 May",
+  "first_author": "de Jong R",
+  "n_hits": 1
+ },
+ "Chiloiro_2026_ESTRO consensus guidelines on GTV deline": {
+  "pmid": "41783373",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "ESTRO consensus guidelines on GTV delineation and dose-escalation in rectal cancer.",
+  "source": "Clin Transl Radiat Oncol",
+  "pubdate": "2026 May",
+  "first_author": "Chiloiro G",
+  "n_hits": 1
+ },
+ "Fokas_2021_International consensus recommendations ": {
+  "pmid": "34349247",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "International consensus recommendations on key outcome measures for organ preservation after (chemo)radiotherapy in patients with rectal cancer.",
+  "source": "Nat Rev Clin Oncol",
+  "pubdate": "2021 Dec",
+  "first_author": "Fokas E",
+  "n_hits": 1
+ }
+}
