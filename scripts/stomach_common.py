@@ -12,8 +12,17 @@ from neoro_lib import ROOT, a, esc
 
 D = "2026-12-23"
 REFS = {}
-# Matches below 0.85 that were checked by hand (journal, year and subject agree with the source read).
+# Matches below 0.85 that were checked by hand: each was found by the DOI given in the source read, and journal,
+# year and first author agree (the lookup title was a short description, so the title score is low).
 HAND_CHECKED = {
+    "Hofheinz_2022_PETRARCA perioperative FLOT with trastuz": "35709415",
+    "Shitara_2025_KEYNOTE-585 final analysis perioperative": "40829093",
+    "Hoeppner_2025_ESOPEC recurrence patterns perioperative": "40632972",
+    "Shitara_2026_HERIZON-GEA-01 zanidatamab plus chemothe": "42202319",
+    "Janjigian_2024_CheckMate 649 3-year follow-up nivolumab": "38382001",
+    "Boku_2024_ATTRACTION-4 3-year update nivolumab plu": "39162872",
+    "Kang_2017_ATTRACTION-2 nivolumab in previously tre": "28993052",
+    "Yasufuku_2024_Yasufuku review local therapy gastric ca": "38339424",
 }
 _PMIDS_FILE = os.path.join(ROOT, "data", "pmids_stomach.json")
 try:
