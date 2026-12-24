@@ -15,7 +15,14 @@ from neoro_lib import ROOT, a, esc
 D = "2026-12-24"
 REFS = {}
 # Matches below 0.85 that were checked by hand (journal, year and subject agree with the source read).
-HAND_CHECKED = {}
+HAND_CHECKED = {
+    'Zheng_2023_Hippocampal-avoidance cranial irradiatio': '37936606',
+    'Franklin_2017_Optimisation of chemotherapy and radioth': '28901021',
+    'Pan_2016_Partial breast irradiation versus whole ': '27713125',
+    'Zamboglou_2024_Second primary cancer after radiotherapy': '39196366',
+    'Rades_2016_Radiotherapy with 4 Gy x 5 versus 3 Gy x': '26729431',
+    'Chow_2014_Single versus multiple fractions of repe': '24369114',
+}
 _PMIDS_FILE = os.path.join(ROOT, "data", "pmids_toxicity.json")
 try:
     _PM = json.load(open(_PMIDS_FILE, encoding="utf-8"))
