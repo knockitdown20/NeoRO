@@ -6,6 +6,8 @@ Numbers were read at the sources linked in each entry's "Read at" line during th
 December 2026 research session. Run: cd scripts && python3 gen_cns_benign.py
 """
 from neoro_lib import E, S, G, HTML, write, pm, doi, a, wiki
+import tox_cns  # Toxicity section additions of 2026-12-24
+from tox_common import D as D_TOX
 
 D = "2026-12-21"
 
@@ -88,6 +90,7 @@ def tox_brain():
 <li><b>Treating radiation necrosis:</b> two small randomised trials favour bevacizumab, one against placebo (14 patients) and one against corticosteroids after RT for nasopharyngeal cancer (112 patients). A Cochrane review (2018) judged the evidence to be of low certainty. Alliance A221208 (bevacizumab with steroids after radiosurgery) was terminated without results.</li>
 <li><b>Protecting cognition during whole-brain RT:</b> in RTOG 0614, memantine delayed cognitive failure, though the primary endpoint was not met.</li>
 <li><b>Dose-volume tolerance:</b> HyTEC (2021) pooled radiosurgery data link the brain volume receiving 12 Gy in one fraction (V12) to the risk of symptomatic necrosis; PENTEC (2024) pooled necrosis rates after re-irradiation in children.</li>
+""" + "\n".join(tox_cns.BRAIN_TOP_BULLETS) + """
 </ul>""")
     memantine = E("RTOG 0614 (USA)", "memantine vs placebo during whole-brain RT for brain metastases", [
         "Randomised, double-blind, placebo-controlled phase III. 554 accrued, 508 eligible (256 memantine, 252 placebo). WBRT 37.5 Gy in 15 fractions. Memantine started by day 3 of WBRT, built up to 10 mg twice daily, and taken for 24 weeks.",
@@ -135,8 +138,8 @@ def tox_brain():
        tags=["Pooled review", "Read in abstract only"])
     # Same-heading boxes show in reverse order of this list.
     write("Toxicity/Brain",
-          "Brain toxicity: bevacizumab trials for radiation necrosis (Levin 2011, Xu 2018), Alliance A221208, Cochrane 2018; RTOG 0614 memantine; HyTEC 2021 radiosurgery tolerance; PENTEC 2024 re-irradiation necrosis",
-          D, [top, S("top", "Protecting cognition during whole-brain RT", [memantine]),
+          "Brain toxicity: bevacizumab trials for radiation necrosis (Levin 2011, Xu 2018), Alliance A221208, Cochrane 2018; RTOG 0614 memantine; HyTEC 2021 radiosurgery tolerance; PENTEC 2024 re-irradiation necrosis; " + tox_cns.BRAIN_SUMMARY_ADD,
+          D_TOX, tox_cns.BRAIN_SECTIONS + [top, S("top", "Protecting cognition during whole-brain RT", [memantine]),
               S("after:Treatment", "Treatment of radiation necrosis: randomised trials and review", [levin, xu, a221208, cochrane]),
               S("after:Studies", "Pooled report: necrosis after re-irradiation in children", [pentec]),
               S("after:Radiosurgery", "Dose-volume tolerance after radiosurgery", [hytec])])
@@ -156,8 +159,8 @@ def tox_brainstem():
     ], read=[("abstract (MD Anderson)", "https://mdanderson.elsevierpure.com/en/publications/pentec-organ-specific-report-brain-and-brain-stem-necrosis-after-")],
        tags=["Pooled review", "Read in abstract only"])
     write("Toxicity/Brainstem",
-          "Brainstem toxicity: NCI paediatric proton brainstem workshop (2018), HyTEC brainstem metastasis data, PENTEC 2024 re-irradiation brainstem necrosis",
-          D, [S("top", "Brainstem necrosis: pooled and consensus reports", [nci, hytec, pentec],
+          "Brainstem toxicity: NCI paediatric proton brainstem workshop (2018), HyTEC brainstem metastasis data, PENTEC 2024 re-irradiation brainstem necrosis; " + tox_cns.BRAINSTEM_SUMMARY_ADD,
+          D_TOX, tox_cns.BRAINSTEM_SECTIONS + [S("top", "Brainstem necrosis: pooled and consensus reports", [nci, hytec, pentec],
                 intro="No randomised trials of brainstem tolerance exist. These pooled reports give the best available figures.")])
 
 

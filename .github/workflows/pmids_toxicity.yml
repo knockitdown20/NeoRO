@@ -1,0 +1,32 @@
+name: Look up PubMed IDs for the Toxicity section
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["data/refs_toxicity.json"]
+permissions:
+  contents: write
+jobs:
+  resolve:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -u scripts/resolve_pmids.py data/refs_toxicity.json /tmp/pmids_new.json
+      - name: Merge with the IDs found earlier (keep earlier hits; refs_toxicity.json lists only references still without an ID)
+        run: |
+          python3 - <<'PY'
+          import json, os
+          f = 'data/pmids_toxicity.json'
+          old = json.load(open(f)) if os.path.exists(f) else {}
+          for k, v in json.load(open('/tmp/pmids_new.json')).items():
+              if v.get('pmid') or k not in old:
+                  old[k] = v
+          json.dump(old, open(f, 'w'), indent=1, ensure_ascii=False)
+          PY
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/pmids_toxicity.json
+          git commit -m "PubMed IDs for the Toxicity section references" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase origin main && git push && exit 0; sleep 10; done
+          exit 1
