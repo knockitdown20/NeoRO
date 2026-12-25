@@ -479,6 +479,20 @@
   "first_author": "Xanthopoulos EP",
   "n_hits": 1
  },
+ "Rydzewski_2018_Role of adjuvant external beam radiother": {
+  "pmid": "29631932",
+  "how": "term",
+  "score": 1.0,
+  "pubmed_title": "Role of adjuvant external beam radiotherapy and chemotherapy in one versus two or more node-positive vulvar cancer: A National Cancer Database study.",
+  "source": "Radiother Oncol",
+  "pubdate": "2018 Dec",
+  "volume": "129",
+  "issue": "3",
+  "pages": "534-539",
+  "doi": "10.1016/j.radonc.2018.03.023",
+  "first_author": "Rydzewski NR",
+  "n_hits": 1
+ },
  "Pouwer_2020_Reduced morbidity by using LigaSure comp": {
   "pmid": "32877884",
   "how": "term",
