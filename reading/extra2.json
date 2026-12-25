@@ -1,0 +1,19 @@
+{
+"ids": {
+"recs": [
+{
+"pmid": "38047547",
+"title": "Antimicrobial activity of cleansers on the cobalt-chromium surface of removable partial denture: a systematic review.",
+"au": "Freiria de Oliveira CA, Moraes LGDS, Vilela Teixeira AB, et al.",
+"cite": "Biofouling 2023;39(9-10):916-927",
+"doi": "10.1080/08927014.2023.2290120",
+"pmc": "",
+"types": [
+"Journal Article",
+"Systematic Review"
+],
+"ab": "This study aimed to review systematically the literature about the antimicrobial action of evaluated cleansers on the Co-Cr alloy of RPD. The search was conducted in MEDLINE/PubMed, Scopus, Lilacs, Embase and Science Direct May, 2022. The review was performed based on PRISMA guidelines and recorded in Open Science Framework. Independent reviewers performed the search, selection, extraction, and analysis of the data. The risk of bias of the in vitro and clinical trials studies was analyzed by the Joanna Briggs Institute tool. A total of 187 articles were found and 9 were included. The cleansers that showed antimicrobial action were 2% and 5.25% sodium hypochlorite, 0.12% chlorhexidine and NitrAdine effervescent tablet. Polident, Corega Tabs effervescent tablets and 5 mg/mL chitosan solution showed intermediate effects. Propolis and green tea toothpaste were not effective. Three articles presented a high risk of bias and 6, low risk. The cleansers that showed the highest antimicrobial efficacy on Co-Cr alloy were 0.12% chlorhexidine digluconate and NitrAdine and can be safely used on RPD framework."
+}
+]
+}
+}
