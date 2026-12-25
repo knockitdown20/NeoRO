@@ -34,6 +34,11 @@ PAGE_LABEL = OrderedDict([
 ])
 
 
+def tidy(sec):
+    """Entries without a comparison: drop the dangling '--'."""
+    return re.sub(r"</b> --\s+(?=<)", "</b> ", sec)
+
+
 def main():
     pages, names, index = OrderedDict(), OrderedDict(), []
     for m in MODULES:
@@ -52,10 +57,11 @@ def main():
         for sec in secs:
             groups.setdefault(re.search(r'data-place="([^"]+)"', sec).group(1), []).append(sec)
         secs = [x for k, g in groups.items() for x in (g if k == "top" else reversed(g))]
+        secs = [tidy(x) for x in secs]
         write(page, "Added: " + "; ".join(names[page]) + ".", D, secs)
     for m in MODULES:
         for path, title, summary, parts in getattr(m, "PAGES", []):
-            write_page(path, title, summary, D, parts)
+            write_page(path, title, summary, D, [tidy(x) for x in parts])
 
     RM = wiki("Cervix/Recurrent_and_Metastatic", "Recurrent and metastatic")
     by_page = OrderedDict((p, []) for p in PAGE_LABEL)

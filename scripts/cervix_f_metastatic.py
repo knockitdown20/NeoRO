@@ -44,13 +44,13 @@ CHEMO = M("Chemotherapy doublets: phase III trials", "before the checkpoint inhi
     ("GOG 169, cisplatin +/- paclitaxel, 264 patients", 15284262, "Response 19% (cisplatin) vs 36%; PFS 2.8 vs 4.8 months; OS 8.8 vs 9.7 months, not significant."),
     ("GOG 149, cisplatin-ifosfamide +/- bleomycin, 303 patients", 11919241, "No gain from bleomycin in response, PFS or OS."),
     ("S-1 with cisplatin vs cisplatin, Asia, 375 patients", 30072745, "OS 21.9 vs 19.5 months, HR 0.84 (0.67-1.05); PFS HR 0.62 (0.48-0.80)."),
-    ("AGO-Zervix-1, weekly paclitaxel with cisplatin or with topotecan", 38490057, "Closed early with 173 of 312 planned patients: OS 9.6 months with topotecan vs 12.0 with cisplatin, P = .33."),
+    ("AGO-Zervix-1, topotecan with paclitaxel or with cisplatin", 38490057, "Closed early with 173 of 312 planned patients: OS 9.6 months with topotecan-paclitaxel vs 12.0 with topotecan-cisplatin, P = .33."),
 ])
-CHEMO_P2 = M("Randomised phase II trials without a clear gain", "first or second line", [
-    ("JCOG1311, dose-dense vs three-weekly paclitaxel-carboplatin, 122 patients", 36997229, "OS 17.7 vs 18.5 months; stopped for futility."),
-    ("MITO CERV-2, carboplatin-paclitaxel +/- cetuximab, 108 patients", 30979589, "OS 17.7 (cetuximab) vs 17 months."),
-    ("CIRCCa, carboplatin-paclitaxel +/- cediranib, 69 patients", 26474517, "PFS 8.1 vs 6.7 months, HR 0.58 (80% CI 0.40-0.85)."),
-    ("Carboplatin-paclitaxel +/- nintedanib, 120 patients", 37167896, "PFS at 1.5 years 15.1% vs 12.8%; OS 21.7 vs 16.4 months."),
+CHEMO_P2 = M("Randomised phase II trials of first-line chemotherapy", "added drugs or schedule", [
+    ("JCOG1311, dose-dense vs three-weekly paclitaxel-carboplatin, 122 patients", 36997229, "OS 18.5 (dose-dense) vs 17.7 months, P = .71; stopped for futility."),
+    ("MITO CERV-2, carboplatin-paclitaxel +/- cetuximab, 108 patients", 30979589, "OS 17 (cetuximab) vs 17.7 months; PFS 7.6 vs 5.2 months, one-sided P = .20."),
+    ("CIRCCa, carboplatin-paclitaxel +/- cediranib, 69 patients", 26474517, "PFS 8.1 (cediranib) vs 6.7 months, HR 0.58 (80% CI 0.40-0.85), with more toxicity."),
+    ("Carboplatin-paclitaxel +/- nintedanib, 120 patients", 37167896, "PFS at 1.5 years 15.1% (nintedanib) vs 12.8%, P = .057, which met the trial's endpoint; OS 21.7 vs 16.4 months."),
 ], tags=P2)
 
 # ================================================================ after platinum
@@ -66,7 +66,7 @@ TIVDAK = Q(38959480, "innovaTV 301 (ENGOT-cx12 / GOG-3057)", "tisotumab vedotin 
 ])
 LATE2 = M("Later-line randomised phase II trials", "", [
     ("Camrelizumab-famitinib vs camrelizumab vs chemotherapy, 194 patients", 40561369, "PFS 8.1 vs 4.1 vs 2.9 months; OS 20.2, 14.9 and 13.9 months."),
-    ("Sintilimab +/- IBI310 (anti-CTLA-4), 205 patients", 39827881, "Response 32.3% vs 23.5%, P = .17; PFS HR 0.91."),
+    ("Sintilimab +/- IBI310 (anti-CTLA-4), 205 patients", 39827881, "Response 32.3% with both drugs vs 23.5%, P = .17; PFS HR 0.91 and OS HR 1.12, not significant; more toxicity."),
     ("SKYSCRAPER-04, atezolizumab +/- tiragolumab, PD-L1 positive", 38858106, "Response 19.0% with tiragolumab vs 15.6% (not a comparative design)."),
     ("CheckMate 358, nivolumab +/- ipilimumab", 38608691, "Response 26-40% across the four groups."),
 ], tags=P2)

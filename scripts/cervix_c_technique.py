@@ -155,7 +155,7 @@ PT_CLIN = M("Proton therapy: clinical series", "mostly after hysterectomy", [
 CARBON = M("Carbon-ion therapy (Japan)", "", [
     ("Murata 2025, prospective registry, adenocarcinoma, 42 patients", 39424081, "Stage IIB-IVA, median follow-up 24 months: 2-year OS 97.5%, local control 80.9%, DFS 64.3%; three grade 3 events."),
     ("DECISION 2023, phase Ib, with durvalumab, three patients", 37445743, "74.4 Gy (RBE) in 20 fractions with weekly cisplatin: feasible."),
-    ("Nakano 2006, hypoxia study, 49 patients", 16609033, "Results did not depend on tumour oxygenation: 4-year DFS 37% vs 21%, local control 58% vs 54%."),
+    ("Nakano 2006, hypoxia study, 49 patients", 16609033, "Hypoxic vs well-oxygenated tumours: 4-year DFS 37% vs 21%, local control 58% vs 54%; no dependence on oxygenation was seen."),
 ], tags=["Not randomised"])
 PT_DOS = Q(38845139, "Bone marrow with protons vs IMRT (Wark 2024)", "matched pairs, postoperative", ["50 patients (25 per group), cervix or endometrium.", "Low dose to the pelvic marrow and haematological toxicity were lower with protons; sacral insufficiency fractures were similar to IMRT series."], tags=["Not randomised"])
 
