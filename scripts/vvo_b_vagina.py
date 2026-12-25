@@ -108,7 +108,7 @@ MIYAMOTO = E("Harvard (Miyamoto 2013)", "concurrent chemoradiotherapy (20 patien
 
 HPV_TW = E("Chang Gung, Taiwan (Tung 2024)", "HPV and p16 status and cancer-specific survival, primary vaginal cancer", [
     "Design: retrospective, 79 patients treated 1989-2020 (73 squamous), median follow-up 134.3 months.",
-    "Tung HJ, Wang YC, Lin CY, et al. Human papillomavirus prevalence, genotype distribution, and prognostic factors of vaginal cancer. Int J Cancer 2024 (online 24 July 2024)."
+    "Tung HJ, Wang YC, Lin CY, et al. Human papillomavirus prevalence, genotype distribution, and prognostic factors of vaginal cancer. Int J Cancer 2024;155(11):1996-2008."
     + sp(PL("Human papillomavirus prevalence, genotype distribution, and prognostic factors of vaginal cancer", "Tung", 2024, pmid=39046705)),
     ("Outcomes:", [
         "HPV DNA found in 97.5% of tumours with the most sensitive method (98.6% of squamous tumours); HPV16 49.4%, HPV52 15.2%, HPV58 8.9%.",
@@ -141,7 +141,7 @@ CERENTINI = E("Porto Alegre dilator trial (Brazil; NCT03090217)", "vaginal dilat
 
 MARTINS = E("UNICAMP trial (Brazil; RBR-23w5fv)", "topical oestrogen (66) vs testosterone (34) vs lubricant gel (66) vs vaginal dilator (29) after radiotherapy for cervical cancer", [
     "Design: open randomised trial, 195 women, stage I-IIIB, January 2013 to May 2018; 142 completed 12 months; registered retrospectively.",
-    "Martins J, Vaz AF, Grion RC, et al. Topical estrogen, testosterone, and vaginal dilator in the prevention of vaginal stenosis after radiotherapy in women with cervical cancer: a randomized clinical trial. BMC Cancer 2021 (published 10 June 2021)."
+    "Martins J, Vaz AF, Grion RC, et al. Topical estrogen, testosterone, and vaginal dilator in the prevention of vaginal stenosis after radiotherapy in women with cervical cancer: a randomized clinical trial. BMC Cancer 2021;21:682."
     + sp(PL("Topical estrogen, testosterone, and vaginal dilator in the prevention of vaginal stenosis after radiotherapy in women with cervical cancer: a randomized clinical trial", "Martins", 2021, doi="10.1186/s12885-021-08274-w")),
     ("Outcomes at 12 months:", [
         "Mean vaginal volume fell by 25.47% (115.43 to 88.71 mL) with no difference between arms (p=0.622, 0.407 and 0.844 for the three intervals).",
@@ -152,7 +152,7 @@ MARTINS = E("UNICAMP trial (Brazil; RBR-23w5fv)", "topical oestrogen (66) vs tes
 
 DELIA = E("Messina hyaluronic acid trial (Italy)", "low-molecular-weight hyaluronic acid vaginal suppositories from day 1 vs control, during adjuvant radiotherapy after surgery for cervical cancer", [
     "Design: randomised, 180 women, treatment and assessment over the 5 weeks of radiotherapy.",
-    "Delia P, Sansotta G, Pontoriero A, et al. Clinical Evaluation of Low-Molecular-Weight Hyaluronic Acid-Based Treatment on Onset of Acute Side Effects in Women Receiving Adjuvant Radiotherapy after Cervical Surgery: A Randomized Clinical Trial. Oncol Res Treat 2019;42(4):212-218."
+    "Delia P, Sansotta G, Pontoriero A, et al. Clinical Evaluation of Low-Molecular-Weight Hyaluronic Acid-Based Treatment on Onset of Acute Side Effects in Women Receiving Adjuvant Radiotherapy after Cervical Surgery: A Randomized Clinical Trial. Oncol Res Treat 2019;42(4):217-223."
     + sp(PL("Clinical Evaluation of Low-Molecular-Weight Hyaluronic Acid-Based Treatment on Onset of Acute Side Effects in Women Receiving Adjuvant Radiotherapy after Cervical Surgery: A Randomized Clinical Trial", "Delia", 2019, doi="10.1159/000496036")),
     "Outcomes: at the end of radiotherapy nearly 90% of the treated group had no or only mild symptoms, while controls reported moderate or severe symptoms; pain was lower in the treated group (visual analogue scores 1.88 and 6.85). Acute effects only; stenosis was not an endpoint.",
 ], read=[("Karger abstract", "https://karger.com/ort/article-pdf/42/4/212/4140466/000496036.pdf")], tags=["Abstract only"])
@@ -331,7 +331,7 @@ OTHER_VULVA = HTML("top",
     "<li><b>Differ, second groin:</b> ESGO allows treatment of the affected groin only (after a positive sentinel node); BGCS covers at least the ipsilateral groin and distal iliac nodes; NRG treats both groins when one is involved.</li>"
     "<li><b>Differ, margins:</b> ESGO indicates vulvar radiotherapy only for a positive margin; NCCN gives 54-60 Gy for close or positive margins; RCR sets the boost by margin width (1 mm or less, 1-3 mm, over 3 mm).</li></ul>"
     "<h4>Other guidelines</h4><ul>"
-    "<li><b>FIGO Cancer Report 2025:</b> Olawaiye AB, Cuello MA, Beriwal S, Rogers LJ. Cancer of the vulva: 2025 update. Int J Gynaecol Obstet 2025 (30 July). "
+    "<li><b>FIGO Cancer Report 2025:</b> Olawaiye AB, Cuello MA, Beriwal S, Rogers LJ. Cancer of the vulva: 2025 update. Int J Gynaecol Obstet 2025;171(Suppl 1):36-47. "
     + PL("Cancer of the vulva: 2025 update: FIGO Cancer Report 2025", "Olawaiye", 2025, pmid=40735881, doi="10.1002/ijgo.70390")
     + ". Surgery and/or adjuvant radiotherapy, with definitive chemoradiotherapy as the alternative for advanced tumours. " + tag("Abstract only") + " Read at: "
     + a("https://researchdiscovery.drexel.edu/esploro/outputs/journalArticle/Cancer-of-the-vulva-2025-update/991022071495404721", "Drexel repository") + ".</li>"
@@ -422,7 +422,7 @@ GTD_SCORE = HTML("top",
 
 JIANG = E("Chinese multicentre trial (Jiang 2025; NCT04562558)", "biweekly single-dose dactinomycin vs 8-day methotrexate with folinic acid, low-risk GTN with FIGO score 0-4", [
     "Design: randomised, 228 patients, 8 centres, September 2020 to June 2024.",
-    "Jiang F, Xiang Y, et al. Efficacy and safety of biweekly single-dose actinomycin D versus multiday methotrexate in low-risk gestational trophoblastic neoplasia: a prospective multicenter randomized trial. Ann Oncol 2025 (online 19 June 2025)."
+    "Jiang F, Xiang Y, et al. Efficacy and safety of biweekly single-dose actinomycin D versus multiday methotrexate in low-risk gestational trophoblastic neoplasia: a prospective multicenter randomized trial. Ann Oncol 2025;36(10):1123-1131."
     + sp(PL("Efficacy and safety of biweekly single-dose actinomycin D versus multiday methotrexate in low-risk gestational trophoblastic neoplasia: a prospective multicenter randomized trial", "Jiang", 2025, doi="10.1016/j.annonc.2025.06.006")),
     "Outcomes: complete response to the single agent 72.8% vs 54.4% (p=0.0038); median time to remission 7.86 vs 9.43 weeks (p=0.0296); all resistant patients were cured by combination chemotherapy; recurrence 0.88% in both arms.",
     "Conclusion: dactinomycin gave a higher response rate, with more nausea, vomiting and hair loss; methotrexate gave more liver enzyme rises.",
@@ -453,7 +453,7 @@ COCH_LOW = E("Cochrane review, first-line treatment of low-risk GTN (Lawrie 2016
 ], read=[("PMC full text", "https://pmc.ncbi.nlm.nih.gov/articles/PMC6768658")])
 
 HAO = E("Meta-analysis (Hao 2021)", "dactinomycin vs methotrexate, randomised and high-quality non-randomised studies", [
-    "Hao J, Zhou W, Zhang M, et al. Direct comparisons of efficacy and safety between actinomycin-D and methotrexate in women with low-risk gestational trophoblastic neoplasia: a meta-analysis of randomized and high-quality non-randomized studies. BMC Cancer 2021."
+    "Hao J, Zhou W, Zhang M, et al. Direct comparisons of efficacy and safety between actinomycin-D and methotrexate in women with low-risk gestational trophoblastic neoplasia: a meta-analysis of randomized and high-quality non-randomized studies. BMC Cancer 2021;21:1122."
     + sp(PL("Direct comparisons of efficacy and safety between actinomycin-D and methotrexate in women with low-risk gestational trophoblastic neoplasia: a meta-analysis of randomized and high-quality non-randomized studies", "Hao", 2021, doi="10.1186/s12885-021-08849-7")),
     "Outcomes: complete remission 80.2% vs 65.1%, OR 2.15 (95% CI 1.70-2.73); randomised trials only OR 2.17 (95% CI 1.49-3.16). Nausea OR 2.35 (95% CI 1.68-3.27), alopecia OR 2.76 (95% CI 1.60-4.75), liver toxicity OR 0.38 (95% CI 0.19-0.76).",
 ], read=[("PMC full text", "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8524874/")])

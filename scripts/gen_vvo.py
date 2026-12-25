@@ -40,7 +40,7 @@ def place_of(sec):
 
 
 def heading_of(sec):
-    m = re.search(r"<h[34]>(.*?)</h[34]>", sec) or re.search(r'data-label="([^"]+)"', sec)
+    m = re.search(r"<h[34][^>]*>(.*?)</h[34]>", sec) or re.search(r'data-label="([^"]+)"', sec)
     return re.sub(r"\s*\(added December 2026\)", "", re.sub("<[^>]+>", "", m.group(1))) if m else ""
 
 
@@ -64,6 +64,16 @@ def main():
     pages["Ovary"] = [index("Ovary/", "Updated in December 2026").replace(
         "</ul>\n</section>", f"</ul><p>Ovarian germ cell tumours are covered on {wiki('Germ_cell', 'Germ cell tumours')} and "
         f"{wiki('Germ_cell/Guidelines', 'its guidelines page')}; tubal cancer on {wiki('Fallopian_tube', 'Fallopian tube')}.</p>\n</section>")]
+
+    # Epithelial page: jump list at the top, radiotherapy first
+    eoc = pages["Ovary/Epithelial_ovarian"]
+    links = []
+    for i, sec in enumerate(eoc):
+        h = heading_of(sec)
+        if "<h4>" in sec and "(added December 2026)" in sec:
+            eoc[i] = sec.replace("<h4>", f'<h4 id="neoro-{i}">', 1)
+            links.append(f'<li><a href="#neoro-{i}">{h}</a></li>')
+    eoc.insert(0, HTML("top", "<h4>Updated in December 2026</h4><p>Added boxes on this page, radiotherapy first:</p><ul>" + "".join(links) + "</ul>"))
 
     for page, secs in pages.items():
         groups = OrderedDict()

@@ -31,7 +31,7 @@ DESKTOP3 = E("DESKTOP III / ENGOT-ov20 (AGO)", "secondary cytoreductive surgery 
 SOC1 = E("SOC-1 (China; NCT01611766), final overall survival", "secondary cytoreduction then chemotherapy vs chemotherapy alone, platinum-free interval 6 months or more, predicted resectable (iMODEL plus PET-CT)", [
     "Randomised open-label phase III, 4 centres, July 2012 - June 2019; 357 patients (182 vs 175). Chemotherapy: 6 cycles of 3-weekly carboplatin AUC 5 with paclitaxel or docetaxel. Co-primary endpoints: PFS and OS.",
     "PFS report: Shi T, et al. Lancet Oncol 2021;22(4):439-449." + sp(PL("Secondary cytoreduction followed by chemotherapy versus chemotherapy alone in platinum-sensitive relapsed ovarian cancer (SOC-1): a multicentre, open-label, randomised, phase 3 trial", "Shi", 2021, pmid=33705695, doi="10.1016/S1470-2045(21)00006-1")),
-    "Final OS: Jiang R, Zang R, et al. Nat Med 2024 (volume and pages not read)." + sp(PL("Surgery versus no surgery in platinum-sensitive relapsed ovarian cancer: final overall survival analysis of the SOC-1 randomized phase 3 trial", "Jiang", 2024, doi="10.1038/s41591-024-02981-0")),
+    "Final OS: Jiang R, Feng Y, Chen Y, et al. Nat Med 2024;30(8):2181-2188." + sp(PL("Surgery versus no surgery in platinum-sensitive relapsed ovarian cancer: final overall survival analysis of the SOC-1 randomized phase 3 trial", "Jiang", 2024, doi="10.1038/s41591-024-02981-0")),
     ("Outcomes (surgery vs no surgery):", [
         "PFS (median follow-up 36.0 months): median 17.4 vs 11.9 months; HR 0.58 (95% CI 0.45-0.74), p&lt;0.0001.",
         "Final OS (median follow-up 82.5 months): median 58.1 vs 52.1 months; HR 0.80 (0.61-1.05), p=0.11. In the control arm 61/175 (35%) later crossed over to surgery; crossover-adjusted HR 0.76 (0.58-0.99).",
@@ -55,13 +55,13 @@ SOCCER = E("SOCceR (Netherlands; NTR3337)", "secondary cytoreduction plus chemot
 ], read=[("Maastricht University repository", "https://cris.maastrichtuniversity.nl/files/112895026/Kruitwagen_2017_Correspondence_Premature_Stop_of_the_SOCceR.pdf")], tags=["No results yet"])
 
 MA_SCS_W = E("Meta-analysis, 3 RCTs (Wang 2024)", "secondary cytoreduction plus chemotherapy vs chemotherapy alone", [
-    "Wang X, et al. Arch Gynecol Obstet 2024 (volume and pages not read)." + sp(PL("Secondary cytoreductive surgery in platinum-sensitive relapsed ovarian cancer: a meta-analysis of randomized controlled trials", "Wang", 2024, doi="10.1007/s00404-024-07863-x")),
+    "Lin Q, Liu W, Guo Y, et al. Arch Gynecol Obstet 2025;311(2):405-414." + sp(PL("Secondary cytoreductive surgery in platinum-sensitive relapsed ovarian cancer: a meta-analysis of randomized controlled trials", "Wang", 2024, doi="10.1007/s00404-024-07863-x")),
     "Results: OS HR 0.89 (95% CI 0.77-1.04), p=0.14; PFS HR 0.67 (0.54-0.76 as printed), p&lt;0.00001. Complete resection vs no surgery: OS HR 0.70 (0.58-0.85), PFS HR 0.56 (0.48-0.66). Complete vs incomplete resection: OS HR 0.51 (0.37-0.69).",
     "Conclusion: PFS benefit overall; an OS benefit only when resection was complete (a non-randomised comparison).",
 ], read=[("OCRA Research Exchange abstract", "https://researchexchange.ocrahope.org/papers/s00404-024-07863-x")], tags=["Abstract only"])
 
 MA_SCS_K = E("Trial-level meta-analysis, 3 RCTs, 1249 patients (Kim 2025)", "secondary cytoreduction plus chemotherapy vs chemotherapy alone, by selection factor", [
-    "Kim ET, Fotopoulou C, et al. Int J Gynecol Cancer 2025 (volume and pages not read)." + sp(PL("Survival impact and prognostic factors of secondary cytoreduction in platinum-sensitive recurrent ovarian cancer: a systematic review and trial-level meta-analysis", "Kim", 2025, doi="10.1016/j.ijgc.2025.102756")),
+    "Kim JH, Lim MC, Kim ET, et al. Int J Gynecol Cancer 2026;36(1):102756." + sp(PL("Survival impact and prognostic factors of secondary cytoreduction in platinum-sensitive recurrent ovarian cancer: a systematic review and trial-level meta-analysis", "Kim", 2025, doi="10.1016/j.ijgc.2025.102756")),
     "Results: positive selection score (AGO, or iMODEL 4.7 or less) OS HR 0.79 (95% CI 0.66-0.96); complete resection OS HR 0.53 (0.43-0.64), PFS HR 0.51 (0.42-0.61); platinum-free interval 6-12 months OS HR 0.70 (0.55-0.91).",
     "The earlier Cochrane review (Al Rawahi 2013, CD008765) found no randomised trials: nine non-randomised studies, 1194 women, with longer survival after complete cytoreduction. A new Cochrane review including the randomised trials (CD015297) is registered as a protocol; no results read.",
 ], read=[("OCRA Research Exchange abstract", "https://researchexchange.ocrahope.org/papers/j-ijgc-2025-102756"), ("Cochrane CD008765", "https://www.cochrane.org/evidence/CD008765_surgery-remove-tumour-so-it-not-visible-naked-eye-prolongs-survival-women-recurrent-epithelial"), ("Cochrane protocol CD015297", "https://cochranelibrary.com/cdsr/doi/10.1002/14651858.CD015297")], tags=["Abstract only"])
@@ -94,7 +94,7 @@ MSKHIPEC = E("MSK Team Ovary (USA; NCT01767675)", "secondary cytoreduction with 
 MA_HIPEC = E("Meta-analyses of HIPEC in recurrence (2025)", "cytoreduction with vs without HIPEC", [
     ("Taliento C, Restaino S, Arcieri M, et al. Ann Surg Oncol 2025;32:3648-3659." + sp(PL("Cytoreductive Surgery Plus HIPEC in Recurrent or Newly Diagnosed Advanced Epithelial Ovarian Cancer: a Meta-analysis", "Taliento", 2025, doi="10.1245/s10434-025-16979-6")), [
         "RCTs only (6; 3 in recurrence). Recurrent disease: PFS HR 1.04 (95% CI 0.72-1.49), p=0.85, I2 73%. OS not pooled."]),
-    ("Liu HY, Tian LH, Huang G, Li N. World J Surg Oncol 2025 (volume and pages not read)." + sp(PL("Efficacy and safety of secondary cytoreductive surgery with hyperthermic intraperitoneal chemotherapy in platinum-sensitive recurrent ovarian cancer: a systematic review and meta-analysis", "Liu", 2025, doi="10.1186/s12957-025-04076-7")), [
+    ("Liu HY, Tian LH, Huang G, Li N. World J Surg Oncol 2025;23:423." + sp(PL("Efficacy and safety of secondary cytoreductive surgery with hyperthermic intraperitoneal chemotherapy in platinum-sensitive recurrent ovarian cancer: a systematic review and meta-analysis", "Liu", 2025, doi="10.1186/s12957-025-04076-7")), [
         "7 studies, 1136 patients (563 HIPEC, 573 surgery alone; randomised and non-randomised, search to Dec 2024): OS HR 0.76 (0.62-0.94), p=0.01; PFS HR 0.91 (0.72-1.15), p=0.43; grade 3 or higher complications RR 1.42 (1.00-2.01); nephrotoxicity RR 1.71 (1.20-2.43)."]),
     "Conclusion: no PFS benefit in the pooled trials; the OS signal comes largely from CHIPOR and non-randomised data, at the cost of more nephrotoxicity and anaemia.",
 ], read=[("Udine repository full text", "https://air.uniud.it/bitstream/11390/1304325/1/s10434-025-16979-6.pdf"), ("OCRA Research Exchange abstract", "https://researchexchange.ocrahope.org/papers/s12957-025-04076-7")], tags=["Abstract only"])
@@ -132,7 +132,7 @@ HECTOR = E("HECTOR (NOGGO/AGO/GEICO; NCT00437307)", "topotecan 0.75 mg/m2 d1-3 p
 
 OVA301 = E("OVA-301 (international; trabectedin), final overall survival", "PLD 30 mg/m2 plus trabectedin 1.1 mg/m2 every 3 weeks vs PLD 50 mg/m2 every 4 weeks, recurrence after one platinum regimen, platinum-sensitive or -resistant", [
     "Randomised open-label phase III; 672 patients, stratified by performance status and platinum-free interval (under vs 6 months or more).",
-    "Monk BJ, Herzog TJ, Kaye SB, et al. Eur J Cancer 2012 (volume and pages not read)." + sp(PL("Trabectedin plus pegylated liposomal doxorubicin (PLD) versus PLD in recurrent ovarian cancer: overall survival analysis", "Monk", 2012, pmid=22541893)),
+    "Monk BJ, Herzog TJ, Kaye SB, et al. Eur J Cancer 2012;48(15):2361-2368." + sp(PL("Trabectedin plus pegylated liposomal doxorubicin (PLD) versus PLD in recurrent ovarian cancer: overall survival analysis", "Monk", 2012, pmid=22541893)),
     "Outcomes (combination vs PLD), median follow-up 47.4 months, 522 deaths: median OS 22.2 vs 18.9 months, HR 0.86 (95% CI 0.72-1.02), p=0.0835. Unplanned analyses: adjusted for an imbalance in platinum-free interval HR 0.82 (0.69-0.98), p=0.0285; platinum-free interval 6-12 months HR 0.64 (0.47-0.86), p=0.0027.",
     "Conclusion: no significant OS gain overall; the subgroup result at 6-12 months led to INOVATYON (next entry), which did not confirm an advantage of delaying platinum.",
 ], read=[("QxMD abstract", "https://read.qxmd.com/read/22541893/trabectedin-plus-pegylated-liposomal-doxorubicin-pld-versus-pld-in-recurrent-ovarian-cancer-overall-survival-analysis")], tags=["Abstract only"])
@@ -172,7 +172,7 @@ GOG213B = E("GOG-0213, bevacizumab question (NRG/GOG; NCT00565851)", "paclitaxel
 
 MITO16B = E("MITO16b / MANGO-OV2 / ENGOT-ov17", "carboplatin doublet plus bevacizumab (10 mg/kg every 2 weeks or 15 mg/kg every 3 weeks) vs carboplatin doublet, recurrence 6 months or more after platinum and prior first-line bevacizumab", [
     "Randomised open-label phase III, Dec 2013 - Nov 2016; 406 patients (203 per arm). Primary endpoint: investigator-assessed PFS.",
-    "Pignata S, et al. Lancet Oncol 2021 (volume and pages not read)." + sp(PL("Carboplatin-based doublet plus bevacizumab beyond progression versus carboplatin-based doublet alone in patients with platinum-sensitive ovarian cancer: a randomised, phase 3 trial", "Pignata", 2021)),
+    "Pignata S, et al. Lancet Oncol 2021;22(2):267-276." + sp(PL("Carboplatin-based doublet plus bevacizumab beyond progression versus carboplatin-based doublet alone in patients with platinum-sensitive ovarian cancer: a randomised, phase 3 trial", "Pignata", 2021)),
     "Outcomes (bevacizumab vs control), median follow-up 20.1 months: median PFS 11.8 (95% CI 10.8-12.9) vs 8.8 months (8.4-9.3), HR 0.51 (0.41-0.65), p&lt;0.0001; median OS 26.7 vs 27.1 months, HR 0.99 (0.73-1.39), p=0.98.",
     "Toxicity: grade 3 or higher hypertension 29% vs 10%, platelets 30% vs 22%, proteinuria 4% vs 0; treatment-related deaths 1 vs 2.",
     "Conclusion: re-using bevacizumab with a platinum doublet after first-line bevacizumab improved PFS, not OS.",
@@ -232,7 +232,7 @@ PH2TKI = E("MITO-11 and TRIAS", "single-agent chemotherapy with vs without an or
 ], read=[("Catholic University repository (MITO-11)", "https://publicatt.unicatt.it/handle/10807/70190"), ("LMU Munich repository (TRIAS)", "https://epub.ub.uni-muenchen.de/65228")], tags=["Randomised phase II", "Abstract only"])
 
 COCH_ANGIO = E("Cochrane review: angiogenesis inhibitors (Gaitskell; CD007930.pub3, searches to Sept 2022), recurrent disease", "chemotherapy plus antiangiogenic agent vs chemotherapy alone", [
-    "Cochrane Database Syst Rev, update of the 2011 review." + sp(PL("Angiogenesis inhibitors for the treatment of epithelial ovarian cancer", "Gaitskell", 2023, doi="10.1002/14651858.CD007930.pub3")),
+    "Gaitskell K, et al. Cochrane Database Syst Rev 2023;(4):CD007930, update of the 2011 review." + sp(PL("Angiogenesis inhibitors for the treatment of epithelial ovarian cancer", "Gaitskell", 2023, doi="10.1002/14651858.CD007930.pub3")),
     ("Pooled results:", [
         "Platinum-sensitive, bevacizumab with chemotherapy and maintenance (3 studies, 1564 patients): OS HR 0.90 (95% CI 0.79-1.02), PFS HR 0.56 (0.50-0.63).",
         "Platinum-sensitive, tyrosine kinase inhibitor (1 study, 282 patients): OS HR 0.86 (0.67-1.11), PFS HR 0.56 (0.44-0.72).",
@@ -290,7 +290,7 @@ PATUPILONE = E("Patupilone trial (international)", "patupilone 10 mg/m2 every 3 
 GEM_PLD = E("Two gemcitabine vs PLD trials (USA 2007; MITO, Italy 2008)", "gemcitabine vs pegylated liposomal doxorubicin (PLD), platinum-resistant disease or relapse within 12 months", [
     ("Mutch DG, Orlando M, Goss T, et al. J Clin Oncol 2007;25(19):2811-2818." + sp(PL("Randomized phase III trial of gemcitabine compared with pegylated liposomal doxorubicin in patients with platinum-resistant ovarian cancer", "Mutch", 2007, pmid=17602086, doi="10.1200/JCO.2006.09.6735")), [
         "195 patients, platinum-resistant: median PFS 3.6 (gemcitabine) vs 3.1 months (PLD); no significant difference in PFS, OS or response."]),
-    ("Ferrandina G, Ludovisi M, Lorusso D, et al. J Clin Oncol 2008:890-896." + sp(PL("Phase III trial of gemcitabine compared with pegylated liposomal doxorubicin in progressive or recurrent ovarian cancer", "Ferrandina", 2008, pmid=18281662)), [
+    ("Ferrandina G, Ludovisi M, Lorusso D, et al. J Clin Oncol 2008;26(6):890-896." + sp(PL("Phase III trial of gemcitabine compared with pegylated liposomal doxorubicin in progressive or recurrent ovarian cancer", "Ferrandina", 2008, pmid=18281662)), [
         "153 patients, relapse within 12 months: response 29% vs 16% (not significant), no difference in time to progression, borderline OS trend in favour of PLD, and better early quality of life with PLD."]),
     "Toxicity: more hand-foot syndrome and mucositis with PLD, more neutropenia with gemcitabine.",
     "Conclusion: gemcitabine had no advantage over PLD but is an acceptable alternative.",
@@ -308,10 +308,10 @@ RAINFOL02 = E("RAINFOL-02 (international; NCT06619236)", "rinatabart sesutecan (
 ], read=[("OncLive, 26 Oct 2026", "https://www.onclive.com/view/rinatabart-sesutecan-improves-survival-in-platinum-resistant-ovarian-cancer"), ("Epocrates", "https://www.epocrates.com/online/article/new-adc-improves-overall-survival-in-platinum-resistant-ovarian-cancer")], tags=["Early results only", "Figures from a secondary report"])
 
 SORAYA = E("SORAYA and PICCOLO", "mirvetuximab soravtansine 6 mg/kg every 3 weeks, FR-alpha-high (75% or more of cells at 2+ or stronger), no control arm", [
-    ("SORAYA (platinum-resistant, 1-3 prior lines including bevacizumab; 106 patients): Matulonis UA, et al. J Clin Oncol 2023." + sp(PL("Efficacy and Safety of Mirvetuximab Soravtansine in Patients With Platinum-Resistant Ovarian Cancer With High Folate Receptor Alpha Expression: Results From the SORAYA Study", "Matulonis", 2023, doi="10.1200/JCO.22.01900")), [
+    ("SORAYA (platinum-resistant, 1-3 prior lines including bevacizumab; 106 patients): Matulonis UA, et al. J Clin Oncol 2023;41(13):2436-2445." + sp(PL("Efficacy and Safety of Mirvetuximab Soravtansine in Patients With Platinum-Resistant Ovarian Cancer With High Folate Receptor Alpha Expression: Results From the SORAYA Study", "Matulonis", 2023, doi="10.1200/JCO.22.01900")), [
         "Response 32.4% (95% CI 23.6-42.2), median duration 6.9 months (5.6-9.7); median PFS 4.3 months (3.7-5.2). Final OS (SGO 2023): median 15.0 months, 37% alive at 24 months.",
         "Treatment-related: blurred vision 41%, keratopathy 29%; grade 3-4 events 29%; one possibly related death (respiratory failure)."]),
-    ("PICCOLO (platinum-sensitive, third line or later; 79 patients): Barqu&iacute;n A, Corr BR, et al. Ann Oncol 2024 (online; volume and pages not read)." + sp(PL("The efficacy and safety of mirvetuximab soravtansine in FRα-positive, third-line and later, recurrent platinum-sensitive ovarian cancer: the single-arm phase II PICCOLO trial", "Barquín", 2024, doi="10.1016/j.annonc.2024.11.011")), [
+    ("PICCOLO (platinum-sensitive, third line or later; 79 patients): Alvarez Secord A, Lewin SN, Murphy CG, et al. Ann Oncol 2025;36(3):321-330." + sp(PL("The efficacy and safety of mirvetuximab soravtansine in FRα-positive, third-line and later, recurrent platinum-sensitive ovarian cancer: the single-arm phase II PICCOLO trial", "Barquín", 2024, doi="10.1016/j.annonc.2024.11.011")), [
         "Response 51.9% (40.4-63.3), median duration 8.25 months (5.55-10.78), median PFS 6.93 months; OS immature."]),
 ], read=[("ASCO Post Feb 2023 (SORAYA)", "https://ascopost.com/articles/2023/02-february/mirvetuximab-soravtansine-in-patients-with-platinum-resistant-ovarian-cancer-and-high-fra-expression/"), ("ASCO Post May 2023 (SORAYA final OS)", "https://ascopost.com/articles/2023/05-may/final-soraya-analysis-supports-mirvetuximab-soravtansine-in-ovarian-cancer/"), ("OCRA Research Exchange abstract (PICCOLO)", "https://researchexchange.ocrahope.org/papers/j-annonc-2024-11-011")], tags=["Single-arm phase II", "Abstract only"])
 
@@ -339,7 +339,7 @@ INNOVATE3 = E("INNOVATE-3 / ENGOT-ov50 / GOG-3029", "Tumor Treating Fields (alte
 ], read=[("Milano-Bicocca repository", "https://boa.unimib.it/handle/10281/563702")], tags=["Abstract only"])
 
 NEG_TARGET = E("Other negative phase III trials of new agents in platinum-resistant disease: OVAL, ARTISTRY-7, AXLerate-OC", "new agent vs standard chemotherapy", [
-    ("OVAL (ofranergene obadenovec, a gene therapy, plus weekly paclitaxel vs placebo plus paclitaxel; 409 patients, Dec 2017 - March 2022; NCT03398655): Monk BJ, Penson RT, et al. J Clin Oncol 2024;42(2):170-179." + sp(PL("Ofranergene Obadenovec (Ofra-Vec, VB-111) With Weekly Paclitaxel for Platinum-Resistant Ovarian Cancer", "Arend", 2024, pmid=37906726, doi="10.1200/JCO.22.02915")), [
+    ("OVAL (ofranergene obadenovec, a gene therapy, plus weekly paclitaxel vs placebo plus paclitaxel; 409 patients, Dec 2017 - March 2022; NCT03398655): Arend RC, Monk BJ, Shapira-Frommer R, et al. J Clin Oncol 2024;42(2):170-179." + sp(PL("Ofranergene Obadenovec (Ofra-Vec, VB-111) With Weekly Paclitaxel for Platinum-Resistant Ovarian Cancer", "Arend", 2024, pmid=37906726, doi="10.1200/JCO.22.02915")), [
         "Median PFS 5.29 vs 5.36 months, HR 1.03 (95% CI 0.83-1.29), p=0.78; median OS 13.37 vs 13.14 months, HR 0.97 (0.75-1.27), p=0.84; response 28.9% vs 29.6%."]),
     ("ARTISTRY-7 (nemvaleukin alfa plus pembrolizumab vs chemotherapy, with two single-agent arms; NCT05092360): company report of a planned interim analysis, March 2025.", [
         "Median OS 10.1 vs 9.8 months, HR 0.98 (CI not reported); development in this disease stopped."]),
@@ -374,7 +374,7 @@ MILO = E("MILO / ENGOT-ov11 (NCT01849874)", "binimetinib 45 mg twice daily vs PL
 
 RAMP201 = E("RAMP 201 / ENGOT-ov60 / GOG-3052", "avutometinib (RAF/MEK clamp) plus defactinib (FAK inhibitor), recurrent low-grade serous carcinoma, no control arm", [
     "Phase II; 109 evaluable patients (57 KRAS mutated, 52 wild type), 115 for safety.",
-    "Banerjee SN, et al. J Clin Oncol 2025 (volume and pages not read)." + sp(PL("Efficacy and Safety of Avutometinib ± Defactinib in Recurrent Low-Grade Serous Ovarian Cancer: Primary Analysis of ENGOT-OV60/GOG-3052/RAMP 201", "Banerjee", 2025, doi="10.1200/JCO-25-00112")),
+    "Banerjee SN, et al. J Clin Oncol 2025;43(25):2782-2792." + sp(PL("Efficacy and Safety of Avutometinib ± Defactinib in Recurrent Low-Grade Serous Ovarian Cancer: Primary Analysis of ENGOT-OV60/GOG-3052/RAMP 201", "Banerjee", 2025, doi="10.1200/JCO-25-00112")),
     "Outcomes with one more year of follow-up (SGO 2026): response 31% overall, 44% KRAS mutated, 17% wild type; median duration 31.1 months (95% CI 14.8-not reached); median PFS 12.9 (10.9-19.6), 19.6 (11.1-36.6) and 12.7 months (7.4-12.9).",
     "Toxicity: grade 3 or higher creatine kinase rise 24%, diarrhoea 8%, anaemia 5%; 10% stopped for AEs.",
     "The randomised phase III trial RAMP 301 (NCT06072781; avutometinib plus defactinib vs investigator's choice) has not reported.",
@@ -390,14 +390,14 @@ GORDON = E("Doxil 30-49 (international)", "PLD 50 mg/m2 every 4 weeks vs topotec
 HER_FR = E("PENELOPE, farletuzumab and PROCEED: antibodies and conjugates against HER2/HER3 and the folate receptor", "targeted agent plus chemotherapy vs chemotherapy (plus placebo)", [
     ("PENELOPE (pertuzumab plus chemotherapy vs placebo plus chemotherapy; platinum-resistant, low tumour HER3 mRNA; 156 patients; NCT01684878): Lorusso D, et al. Int J Gynecol Cancer 2019;29(7):1141-1147." + sp(PL("Patient-reported outcomes and final overall survival results from the randomized phase 3 PENELOPE trial evaluating pertuzumab in low tumor human epidermal growth factor receptor 3 (HER3) mRNA-expressing platinum-resistant ovarian cancer", "Lorusso", 2019, doi="10.1136/ijgc-2019-000370")), [
         "PFS HR 0.74 (95% CI 0.50-1.11); final OS HR 0.90 (0.61-1.32), p=0.60; follow-up about 26 months. Primary endpoint not met."]),
-    ("Farletuzumab (NCT00849667; 1.25 or 2.5 mg/kg weekly vs placebo, with carboplatin and a taxane, first platinum-sensitive relapse; 1100 patients): Vergote I, et al. J Clin Oncol 2016 (volume and pages not read)." + sp(PL("A Randomized, Double-Blind, Placebo-Controlled, Phase III Study to Assess Efficacy and Safety of Weekly Farletuzumab in Combination With Carboplatin and Taxane in Patients With Ovarian Cancer in First Platinum-Sensitive Relapse", "Vergote", 2016, pmid=27001568)), [
+    ("Farletuzumab (NCT00849667; 1.25 or 2.5 mg/kg weekly vs placebo, with carboplatin and a taxane, first platinum-sensitive relapse; 1100 patients): Vergote I, et al. J Clin Oncol 2016;34(19):2271-2278." + sp(PL("A Randomized, Double-Blind, Placebo-Controlled, Phase III Study to Assess Efficacy and Safety of Weekly Farletuzumab in Combination With Carboplatin and Taxane in Patients With Ovarian Cancer in First Platinum-Sensitive Relapse", "Vergote", 2016, pmid=27001568)), [
         "Median PFS 9.5 and 9.7 vs 9.0 months; HR 0.99 (0.81-1.21) and 0.86 (0.70-1.06). Primary endpoint not met; benefit at 2.5 mg/kg in the prespecified low CA-125 subgroup (PFS HR 0.49, p=0.0028)."]),
     ("PROCEED (vintafolide plus PLD vs placebo plus PLD, platinum-resistant; EudraCT 2011-000348-11): stopped early; register results only.", [
         "230 patients analysed (143 vs 87): progression-free at 6 months 44.3% (95% CI 34.3-53.8) vs 43.1% (27.2-58.0); no hazard ratio posted."]),
 ], read=[("Leiden repository (PENELOPE)", "https://scholarlypublications.universiteitleiden.nl/handle/1887/122859"), ("INCa bulletin (farletuzumab)", "https://www.cancer.fr/professionnels-de-sante/veille/nota-bene-cancer/bulletin-n-303/a-randomized-double-blind-placebo-controlled-phase-iii-study-to-assess-efficacy-and-safety-of-weekly-farletuzumab-in-combination-with-carboplati"), ("EU Clinical Trials Register (PROCEED)", "https://www.clinicaltrialsregister.eu/ctr-search/trial/2011-000348-11/results")], tags=["Abstract only"])
 
 COCH_PLD = E("Cochrane review: PLD in relapse (CD006910.pub3, searches to Jan 2022)", "regimens containing pegylated liposomal doxorubicin vs other treatment, 26 RCTs, 8277 participants", [
-    "Newhouse R, Nelissen E, El-Shakankery KH, et al. Cochrane Database Syst Rev 2023 (update of the 2013 review)." + sp(PL("Pegylated liposomal doxorubicin for relapsed epithelial ovarian cancer", "Newhouse", 2023, doi="10.1002/14651858.CD006910.pub3")),
+    "Newhouse R, Nelissen E, El-Shakankery KH, et al. Cochrane Database Syst Rev 2023;(7):CD006910 (update of the 2013 review)." + sp(PL("Pegylated liposomal doxorubicin for relapsed epithelial ovarian cancer", "Newhouse", 2023, doi="10.1002/14651858.CD006910.pub3")),
     ("Pooled results:", [
         "Platinum-sensitive, PLD combination vs another combination (5 studies, 2006 participants): OS HR 0.93 (95% CI 0.83-1.04), PFS HR 0.81 (0.74-0.89), both moderate certainty.",
         "Platinum-resistant, PLD vs other single agents: OS HR 0.96 (0.77-1.19; 6 studies, 1995 participants), PFS HR 0.94 (0.85-1.04; 4 studies, 1803 participants).",
@@ -438,14 +438,14 @@ MA_ENDO = E("Meta-analysis of endocrine therapy (Paleari 2017)", "tamoxifen, aro
 ], read=[("Milano-Bicocca repository", "https://boa.unimib.it/handle/10281/167133")], tags=["Abstract only"])
 
 TOPO_PAC = E("Topotecan vs paclitaxel (international), long-term survival", "topotecan 1.5 mg/m2 d1-5 vs paclitaxel 175 mg/m2 over 3 h, both every 3 weeks, after one platinum regimen", [
-    "Randomised phase III; 226 evaluable patients. ten Bokkel Huinink W, et al. 2004 (journal details not read)." + sp(PL("Long-term survival in a phase III, randomised study of topotecan versus paclitaxel in advanced epithelial ovarian carcinoma", "ten Bokkel Huinink", 2004, pmid=14679127)),
+    "Randomised phase III; 226 evaluable patients. ten Bokkel Huinink W, Lane SR, Ross GA. Ann Oncol 2004;15(1):100-103." + sp(PL("Long-term survival in a phase III, randomised study of topotecan versus paclitaxel in advanced epithelial ovarian carcinoma", "ten Bokkel Huinink", 2004, pmid=14679127)),
     "Outcomes (topotecan vs paclitaxel), 4 years after randomisation: median time to progression 18.9 vs 14.7 weeks, p=0.076; median OS 63.0 vs 53.0 weeks, p=0.44.",
     "Conclusion: no significant difference in progression or survival.",
 ], read=[("PubAnnotation copy of the abstract", "https://pubannotation.org/docs/sourcedb/PubMed/sourceid/14679127")], tags=["Abstract only"])
 
 ASSIST5 = E("ASSIST-5 (canfosfamide; NCT00350948)", "canfosfamide 1000 mg/m2 plus PLD 50 mg/m2 vs PLD 50 mg/m2 alone, platinum-resistant", [
     "Randomised phase III, stopped after a study hold with 125 of 244 planned patients (65 vs 60).",
-    "Vergote I, Finkler NJ, Hall JB, et al. Int J Gynecol Cancer 2010;(5):772-780." + sp(PL("Randomized phase III study of canfosfamide in combination with pegylated liposomal doxorubicin compared with pegylated liposomal doxorubicin alone in platinum-resistant ovarian cancer", "Vergote", 2010)),
+    "Vergote I, Finkler NJ, Hall JB, et al. Int J Gynecol Cancer 2010;20(5):772-780." + sp(PL("Randomized phase III study of canfosfamide in combination with pegylated liposomal doxorubicin compared with pegylated liposomal doxorubicin alone in platinum-resistant ovarian cancer", "Vergote", 2010)),
     "Outcomes (combination vs PLD): median PFS 5.6 vs 3.7 months, HR 0.92, p=0.72 (CI not in the abstract); platinum-refractory or primary resistant subgroup (75 patients) 5.6 vs 2.9 months, HR 0.55, p=0.04.",
     "Toxicity: haematological AEs 66% vs 44%; hand-foot syndrome 23% vs 39%, stomatitis 31% vs 49%.",
     "Conclusion: no overall PFS gain. The larger ASSIST-1 trial (canfosfamide vs PLD or topotecan, third line, 2009) could not be read.",

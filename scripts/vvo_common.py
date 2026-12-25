@@ -14,7 +14,10 @@ REFS = {}   # no PubMed ID yet
 ALL = {}    # every reference; the lookup also returns journal, volume and pages, to check citations
 # Matches below 0.85 that were checked by hand: each was found by the DOI given in the source read, and journal,
 # year and first author agree (the lookup title was a short description, so the title score is low).
-HAND_CHECKED = {}
+HAND_CHECKED = {k: v for k, v in {
+    "Scambia_2024_Final Overall Survival Results From SOLO": "39668137",
+    "Kristeleit_2022_Rucaparib versus standard-of-care chemot": "35298906",
+}.items()}
 _PMIDS_FILE = os.path.join(ROOT, "data", "pmids_vvo.json")
 try:
     _PM = json.load(open(_PMIDS_FILE, encoding="utf-8"))

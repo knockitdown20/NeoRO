@@ -81,7 +81,7 @@ CARE1 = E("AGO-CaRE-1 (Germany; NCT01304667)", "adjuvant groin-directed RT vs no
 
 NCDB_CRT = E("NCDB 1998-2011 (USA; Gill)", "adjuvant RT with vs without chemotherapy, node-positive vulvar cancer", [
     "Registry analysis, 1797 patients who had surgery and adjuvant RT; 26.3% also had chemotherapy (10.8% in 1998, 41.0% in 2006); 76.6% had one to three involved nodes.",
-    "Gill BS, et al. Impact of adjuvant chemotherapy with radiation for node-positive vulvar cancer: a National Cancer Data Base (NCDB) analysis. Gynecol Oncol 2015 (June issue)."
+    "Gill BS, et al. Impact of adjuvant chemotherapy with radiation for node-positive vulvar cancer: a National Cancer Data Base (NCDB) analysis. Gynecol Oncol 2015;137(3):365-372."
     + sp(PL("Impact of adjuvant chemotherapy with radiation for node-positive vulvar cancer: A National Cancer Data Base (NCDB) analysis", "Gill", 2015, pmid=25868965)),
     "Outcomes (with vs without chemotherapy): median OS 44.0 vs 29.7 months, p=0.001; propensity-weighted HR for death 0.62 (95% CI 0.48-0.79), p&lt;0.001.",
     "Conclusion: adding chemotherapy to adjuvant RT was associated with lower mortality. No randomised trial of adjuvant chemoradiotherapy against RT was found.",
@@ -293,7 +293,7 @@ NCDB_DEF = E("NCDB: definitive RT, chemotherapy and surgery (Rao 2017; Natesan 2
 
 JGOG = E("JGOG survey, Japan 2001-2010 (Okonogi 2024)", "definitive chemoradiotherapy vs RT alone", [
     "Retrospective multicentre survey, 172 patients (55 chemoradiotherapy, 117 RT alone); median follow-up 16.8 months.",
-    "Okonogi N, Tsuchida K, Ando K, et al. Significance of definitive concurrent chemoradiotherapy for vulvar cancer: a Japanese Gynecologic Oncology Group nationwide survey study. Jpn J Radiol 2024."
+    "Okonogi N, Tsuchida K, Ando K, et al. Significance of definitive concurrent chemoradiotherapy for vulvar cancer: a Japanese Gynecologic Oncology Group nationwide survey study. Jpn J Radiol 2024;42(7):777-784."
     + sp(PL("Significance of definitive concurrent chemoradiotherapy for vulvar cancer: a Japanese Gynecologic Oncology Group nationwide survey study", "Okonogi", 2024, doi="10.1007/s11604-024-01557-9")),
     "Outcomes (chemoradiotherapy vs RT alone): 2-year OS 67.1% vs 50.2%, 5-year 48.2% vs 27.2%, p=0.062; adjusted HR for RT alone 1.94 (95% CI 1.19-3.16), p=0.008; stage III p=0.013. No difference by dose below vs from 60 Gy (p=0.65).",
     "Conclusion: chemoradiotherapy was associated with better survival, mainly in stage III. Local control and toxicity could not be assessed.",
@@ -304,7 +304,7 @@ HPV_META = E("Meta-analysis of HPV/p16 status and RT (Li 2024)", "HPV-associated
     "Li W, Zhai L, Zhu Y, et al. Review effects of radiation treatment on HPV-related vulvar cancer: a meta-analysis and systematic review. Front Oncol 2024;14:1400047."
     + sp(PL("Review effects of radiation treatment on HPV-related vulvar cancer: a meta-analysis and systematic review", "Li", 2024, doi="10.3389/fonc.2024.1400047")),
     ("Pooled results (HPV-associated vs independent):", [
-        "5-year OS HR 0.71 (95% CI 0.54-0.93), p=0.01, 9 studies; 5-year PFS HR 0.31 (0.22-0.45), 4 studies; 5-year disease-free survival HR 0.81 (0.64-1.03), p=0.09, 6 studies.",
+        "5-year OS HR 0.71 (95% CI 0.54-0.93), p=0.01, 9 studies; 5-year PFS HR 0.31 (0.22-0.45), 4 studies; 5-year disease-free survival HR 0.81 (0.64-1.03), p=0.09, 6 studies (the abstract prints 0.75, 0.58-0.97, with the same p).",
         "Complete response OR 4.02 (1.87-8.61), 2 studies; in-field relapse HR 0.21 (0.10-0.42), 3 studies.",
     ]),
     "Conclusion: HPV-associated tumours appear more sensitive to RT. The pooled studies are small and retrospective, and the paper contains internal inconsistencies (it calls the disease-free survival result significant although the interval crosses 1).",
@@ -328,7 +328,7 @@ RT3VIN = E("RT3VIN (UK)", "topical cidofovir vs imiquimod, vulvar HSIL (VIN 3)",
     "Randomised, open-label phase II, 180 patients (89 cidofovir, 91 imiquimod); each arm tested against a response threshold, not compared head to head.",
     "Tristram A, Hurt CN, Madden T, et al. Activity, safety, and feasibility of cidofovir and imiquimod for treatment of vulval intraepithelial neoplasia (RT3VIN): a multicentre, open-label, randomised, phase 2 trial. Lancet Oncol 2014;15(12):1361-1368."
     + sp(PL("Activity, safety, and feasibility of cidofovir and imiquimod for treatment of vulval intraepithelial neoplasia (RT3VIN): a multicentre, open-label, randomised, phase 2 trial", "Tristram", 2014, pmid=25304851, doi="10.1016/S1470-2045(14)70456-5")),
-    "Hurt CN, Jones SEF, Madden TA, et al. Recurrence of vulval intraepithelial neoplasia following treatment with cidofovir or imiquimod: results from a multicentre, randomised, phase II trial (RT3VIN). BJOG 2018."
+    "Hurt CN, Jones SEF, Madden TA, et al. Recurrence of vulval intraepithelial neoplasia following treatment with cidofovir or imiquimod: results from a multicentre, randomised, phase II trial (RT3VIN). BJOG 2018;125(9):1171-1177."
     + sp(PL("Recurrence of vulval intraepithelial neoplasia following treatment with cidofovir or imiquimod: results from a multicentre, randomised, phase II trial (RT3VIN)", "Hurt", 2018, doi="10.1111/1471-0528.15124")),
     ("Outcomes (cidofovir vs imiquimod):", [
         "Complete response 46% (41/89, 90% CI 37.0-55.3) vs 46% (42/91, 37.2-55.3).",
@@ -359,11 +359,12 @@ DEBULK = E("Amsterdam (Fons 2023)", "removal of enlarged nodes only vs complete 
     "Conclusion: groin control and survival were similar after debulking and RT. No randomised comparison was found.",
 ], read=[("PMC full text", "https://pmc.ncbi.nlm.nih.gov/articles/PMC10417699")], tags=["Retrospective series"])
 
-SEER_RT = E("SEER 2004-2013 (Xanthopoulos 2018) and a later NCDB analysis", "adjuvant RT vs none by number of positive groin nodes", [
+SEER_RT = E("SEER 2004-2013 (Xanthopoulos 2018) and NCDB (Rydzewski 2018)", "adjuvant RT vs none by number of positive groin nodes", [
     "Registry analyses. SEER: 694 women (488 with RT, 206 without), median follow-up 36 months. NCDB: 2779 women with positive inguinal nodes.",
     "Xanthopoulos EP, Grover S, Puri PM, et al. Survival benefit of adjuvant radiation therapy in node-positive vulvar cancer. Am J Clin Oncol 2018;41(9):845-850."
     + sp(PL("Survival Benefit of Adjuvant Radiation Therapy in Node-positive Vulvar Cancer", "Xanthopoulos", 2018, doi="10.1097/COC.0000000000000393")),
-    "NCDB analysis: " + a("https://pubmed.ncbi.nlm.nih.gov/29631932/", "PubMed 29631932") + " (the record read did not show the citation).",
+    "Rydzewski NR, Kanis MJ, Donnelly ED, et al. Role of adjuvant external beam radiotherapy and chemotherapy in one versus two or more node-positive vulvar cancer: a National Cancer Database study. Radiother Oncol 2018;129(3):534-539."
+    + sp(PL("Role of adjuvant external beam radiotherapy and chemotherapy in one versus two or more node-positive vulvar cancer: A National Cancer Database study", "Rydzewski", 2018, pmid=29631932)),
     ("Outcomes (RT vs none):", [
         "SEER, median OS: all node positive 54 vs 24 months, p&lt;0.01; one node not reached vs 39 months, p&lt;0.01; two or more nodes 26 vs 16 months, p&lt;0.01.",
         "NCDB, HR for death with RT: one node 0.81 (p=0.027), two or more nodes 0.59 (p&lt;0.001). Adding chemotherapy to RT: one node 0.93 (p=0.61), two or more nodes 0.79 (p=0.022).",
@@ -421,11 +422,11 @@ RAO_IMRT = E("Washington University (Rao 2017)", "IMRT for squamous vulvar cance
     "Conclusion: IMRT was feasible with little severe toxicity; control of gross disease remained poor.",
 ], read=[("PMC full text", "https://pmc.ncbi.nlm.nih.gov/articles/PMC5514255")], tags=["Retrospective series"])
 
-BRACHY = E("Interstitial brachytherapy series (Oleszczuk 2026; J&auml;&auml;skel&auml;inen 2025)", "brachytherapy alone or as a boost, primary or recurrent vulvar cancer", [
-    "Oleszczuk A, Strnad V, Lotter M, et al. Brachytherapy in vulvar cancer: clinical outcome and safety from a single center experience. Brachytherapy 2026."
+BRACHY = E("Interstitial brachytherapy series (Oleszczuk 2026; K&auml;rkk&auml;inen 2026)", "brachytherapy alone or as a boost, primary or recurrent vulvar cancer", [
+    "Oleszczuk A, Strnad V, Lotter M, et al. Brachytherapy in vulvar cancer: clinical outcome and safety from a single center experience. Brachytherapy 2026;25(4):593-602."
     + sp(PL("Brachytherapy in vulvar cancer: Clinical outcome and safety from a single center experience", "Oleszczuk", 2026, doi="10.1016/j.brachy.2026.03.002")),
     "47 patients 1998-2024, pulsed dose rate; alone in 15 (median 57.2 Gy) or as a boost in 32 (total 61.4 Gy). OS 58.2% at 2 and 45.7% at 5 years; in curatively treated primary cancer 5-year OS 61.7% and local recurrence 29.3%. Grade 3 or higher toxicity 14.2%.",
-    "J&auml;&auml;skel&auml;inen E, et al. Clinical outcome of high-dose-rate interstitial brachytherapy in vulvar cancer: a single institutional experience. Brachytherapy 2025."
+    "K&auml;rkk&auml;inen H, J&auml;&auml;skel&auml;inen E, Palmgren JE, et al. Clinical outcome of high-dose-rate interstitial brachytherapy in vulvar cancer: a single institutional experience. Brachytherapy 2026;25(1):63-73."
     + sp(PL("Clinical outcome of high-dose-rate interstitial brachytherapy in vulvar cancer: A single institutional experience", "Jääskeläinen", 2025, doi="10.1016/j.brachy.2025.09.008")),
     "27 patients 2007-2022 (19 primary, 8 recurrent); external beam mean 48.5 Gy, then 16-36 Gy in 3-8 fractions, mean CTV D90 71.2 Gy (EQD2). 2-year PFS 41% and OS 56% in primary disease, 38% and 63% in recurrence. Grade 3-4 late toxicity 26%.",
     "Conclusion: feasible, with severe toxicity in 14-26%. No comparative data were found.",
@@ -488,7 +489,7 @@ NAMES = {P: ["GOG 37 (figures checked)", "Cochrane groin RT vs surgery 2011", "G
 UNREADABLE = [
     "PubMed 35608701 (a sentinel node paper found by search): the fetch service was rate-limited, then returned an empty page.",
     "Erlotinib phase II (Horowitz): original paper not reached (login page, bot check at ClinicalTrials.gov); figures from Woelber 2021.",
-    "NCDB analysis of 2779 node-positive patients (PubMed 29631932): title and authors not shown in the record read; HRs without confidence intervals.",
+    "NCDB analysis of 2779 node-positive patients (Rydzewski 2018): abstract only, HRs without confidence intervals.",
     "VIVA final report (Int J Cancer 2026): only a summary was read, without authors, DOI or vulvar subgroup.",
     "NCDB analysis of pelvic-node-positive disease (PubMed 31390593): not reached.",
     "Maneo 2003: published as a congress abstract only; read through the Cochrane review, without RT dose.",

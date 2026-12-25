@@ -56,7 +56,7 @@ ACTION_LONG = E("EORTC-ACTION, long-term results (EORTC)", "at least four cycles
     "Randomised phase III; 448 patients. First analysis at median 5.5 years: better recurrence-free but not overall survival.",
     C("Trimbos B, Timmers P, Pecorelli S, et al", "Surgical staging and treatment of early ovarian cancer: long-term analysis from a randomized trial", "J Natl Cancer Inst 2010;102(13):982-987", "Trimbos", 2010, pmid=20445161, doi="10.1093/jnci/djq149"),
     ("Outcomes, median follow-up 10.1 years:", [
-        "@@ACTIONNUM@@",
+        "OS with optimal (complete) vs non-optimal surgical staging, within the chemotherapy arm: HR of death 1.89 (95% CI 0.99-3.60) for non-optimal staging, p=0.05. In the observation arm, 40 of 147 non-optimally staged patients died of ovarian cancer (27%) vs 7 of 75 optimally staged (9%).",
     ]),
     "Conclusion: complete surgical staging was linked to better outcome, and the benefit of adjuvant chemotherapy appeared limited to patients with non-optimal staging.",
 ], read=[("Erasmus University repository", "https://repub.eur.nl/pub/20678")], tags=["Abstract only"])
@@ -87,7 +87,7 @@ GOG175 = E("GOG 175 (USA; NCT00003644)", "carboplatin-paclitaxel x3, then weekly
     "Randomised phase III; 571 enrolled, 542 analysed.",
     C("Mannel RS, Brady MF, Kohn EC, et al", "A randomized phase III trial of IV carboplatin and paclitaxel x 3 courses followed by observation versus weekly maintenance low-dose paclitaxel in patients with early-stage ovarian carcinoma: a Gynecologic Oncology Group study", "Gynecol Oncol 2011;122(1):89-94", "Mannel", 2011, pmid=21529904, doi="10.1016/j.ygyno.2011.03.013"),
     ("Outcomes (maintenance vs observation), median follow-up 6.7 years:", [
-        "5-year recurrence 20% vs 23%.",
+        "5-year recurrence 20% vs 23%; HR 0.807 (95% CI 0.565-1.15).",
         "5-year OS 85.4% vs 86.2%; HR 0.781 (95% CI 0.522-1.17), p=0.23.",
     ]),
     "Toxicity: more grade 2 or worse neuropathy, infection or fever and skin events with maintenance (p&lt;0.001).",
@@ -168,7 +168,7 @@ SCORPION = E("SCORPION (Italy; NCT01461850)", "primary debulking vs neoadjuvant 
 
 JCOG0602 = E("JCOG0602 (Japan; UMIN000000523)", "neoadjuvant chemotherapy (NACT) arm vs primary debulking (PDS) arm, stage III-IV ovarian, tubal and peritoneal cancer", [
     "Randomised phase III, non-inferiority (HR margin 1.161); 301 randomised (152 vs 149), 2006-2011.",
-    C("Onda T, Satoh T, Ogawa G, et al", "Comparison of survival between primary debulking surgery and neoadjuvant chemotherapy for stage III/IV ovarian, tubal and peritoneal cancers in phase III randomised trial", "Eur J Cancer 2020 (volume and pages not read)", "Onda", 2020, doi="10.1016/j.ejca.2020.02.020"),
+    C("Onda T, Satoh T, Ogawa G, et al", "Comparison of survival between primary debulking surgery and neoadjuvant chemotherapy for stage III/IV ovarian, tubal and peritoneal cancers in phase III randomised trial", "Eur J Cancer 2020;130:114-125", "Onda", 2020, doi="10.1016/j.ejca.2020.02.020"),
     ("Outcomes (NACT vs PDS):", [
         "Median OS 44.3 vs 49.0 months; HR 1.052 (90.8% CI 0.835-1.326), one-sided non-inferiority p=0.24: non-inferiority not shown.",
         "Median PFS 16.4 vs 15.1 months; HR 0.96 (95% CI 0.75-1.23).",
@@ -205,7 +205,7 @@ COCHRANE_NACT = E("Cochrane review, neoadjuvant chemotherapy (July 2026 update)"
          ("2025 version, OCRA Research Exchange", "https://researchexchange.ocrahope.org/papers/14651858-cd005343-pub7")], tags=["Abstract only"])
 
 MA_NACT = E("Other meta-analyses of randomised trials including TRUST", "NACT-IDS vs PDS", [
-    C("Tius V, Vizzielli G, et al", "Surgical timing in advanced ovarian cancer during the TRUST trial era: A systematic review, meta-analysis and study-level meta-regression of randomized controlled trials", "Eur J Surg Oncol 2025 (published online December 2025; volume not read)", "Tius", 2025, doi="10.1016/j.ejso.2025.111355")
+    C("Tius V, Vizzielli G, et al", "Surgical timing in advanced ovarian cancer during the TRUST trial era: A systematic review, meta-analysis and study-level meta-regression of randomized controlled trials", "Eur J Surg Oncol 2026;52(2):111355", "Tius", 2025, doi="10.1016/j.ejso.2025.111355")
     + " 2303 patients: OS HR 0.95 (95% CI 0.87-1.04), p=0.26; PFS HR 0.94 (0.85-1.03), p=0.16; with NACT more complete cytoreduction (OR 3.84, 2.14-6.91), fewer postoperative complications (OR 0.37, 0.18-0.79) and deaths (OR 0.23, 0.09-0.57). The abstract read does not state which arm is the reference for the survival HRs.",
     C("Ronsini C, Cucinella G, Solazzo MC, et al", "Primary Debulking Surgery Versus Neoadjuvant Chemotherapy in Advanced Ovarian Cancer: A Meta-Analysis of All Randomized Clinical Trials with Subgroup Analysis by Patient Profile", "Oncol Res 2026;34(5):3", "Ronsini", 2026, doi="10.32604/or.2026.074934")
     + " Five phase III trials, 2296 patients: OS RR 0.99 (0.94-1.03), p=0.55; disease-free survival RR 0.98 (0.95-1.02).",
@@ -237,7 +237,7 @@ COADA = E("Meta-analysis: number of neoadjuvant cycles", "3 or fewer vs more tha
 # ================================================================== interval debulking after suboptimal primary surgery
 EORTC55865 = E("EORTC 55865", "interval debulking after 3 cycles of cisplatin-cyclophosphamide vs no interval surgery, residual disease over 1 cm after primary surgery", [
     "Randomised phase III; 319 randomised, 278 evaluable (140 vs 138).",
-    C("van der Burg ME, van Lent M, Buyse M, et al", "The effect of debulking surgery after induction chemotherapy on the prognosis in advanced epithelial ovarian cancer", "N Engl J Med 1995 (volume and pages not read)", "van der Burg", 1995, pmid=7845426),
+    C("van der Burg ME, van Lent M, Buyse M, et al", "The effect of debulking surgery after induction chemotherapy on the prognosis in advanced epithelial ovarian cancer", "N Engl J Med 1995;332(10):629-634", "van der Burg", 1995, pmid=7845426),
     ("Outcomes (interval surgery vs none):", [
         "2-year survival 56% vs 46%; median survival 6 months longer; risk of death reduced by 33% (95% CI 10-50), p=0.008. PFS also longer (p=0.01).",
     ]),
@@ -255,7 +255,7 @@ GOG152 = E("GOG 152 (USA)", "secondary (interval) cytoreduction after 3 of 6 cyc
 
 COCHRANE_IDS = E("Cochrane review, interval debulking (CD006014)", "interval debulking plus chemotherapy vs chemotherapy alone after primary surgery", [
     "Meta-analysis; three randomised trials, 781 women (EORTC 55865, GOG 152, and the West Midlands trial of Redman 1994: 86 randomised, 79 evaluated).",
-    C("Tangjitgamol S, Manusirivithaya S, Laopaiboon M, Lumbiganon P, Bryant A", "Interval debulking surgery for advanced epithelial ovarian cancer", "Cochrane Database Syst Rev CD006014 (version not read)", "Tangjitgamol", 2013),
+    C("Tangjitgamol S, Manusirivithaya S, Laopaiboon M, Lumbiganon P, Bryant A", "Interval debulking surgery for advanced epithelial ovarian cancer", "Cochrane Database Syst Rev 2013;(4):CD006014", "Tangjitgamol", 2013),
     ("Outcomes (interval surgery vs none):", [
         "OS HR 0.80 (95% CI 0.61-1.06), I2 58%; PFS HR 0.88 (0.57-1.33; 2 trials).",
         "OS where primary surgery was by general surgeons or less extensive: HR 0.68 (0.53-0.87; 2 trials, 357 women); by gynaecological oncologists: HR 0.99 (0.79-1.24; GOG 152).",
@@ -331,9 +331,9 @@ KOVHIPEC01 = E("KOV-HIPEC-01 (Korea)", "HIPEC (cisplatin 75 mg/m2, 90 min, 41.5 
 
 SMALL_HIPEC = E("Smaller HIPEC trials (Spain)", "cytoreduction with vs without HIPEC", [
     "Murcia: single-centre randomised phase III, 71 patients after neoadjuvant chemotherapy, cisplatin 75 mg/m2 for 60 min at 42 C, median follow-up 32 months. " + C("Antonio CCP, Alida GG, Elena GG, et al", "Cytoreductive Surgery With or Without HIPEC After Neoadjuvant Chemotherapy in Ovarian Cancer: A Phase 3 Clinical Trial", "Ann Surg Oncol 2022;29:2617-2625", "Antonio", 2022, pmid=34812982, doi="10.1245/s10434-021-11087-7"),
-    ["Median DFS 18 vs 12 months (HIPEC vs none); adjusted HR 0.12 (95% CI 0.02-0.89), p=0.038. Median OS 52 vs 45 months (no p-value in the abstract). Morbidity 45.7% vs 58.3%, mortality 2.9% vs 2.8%."],
+    "Median DFS 18 vs 12 months (HIPEC vs none); adjusted HR 0.12 (95% CI 0.02-0.89), p=0.038. Median OS 52 vs 45 months (no p-value in the abstract). Morbidity 45.7% vs 58.3%, mortality 2.9% vs 2.8%.",
     "HIPECOVA: paclitaxel 175 mg/m2 for 60 min at primary surgery; 26 patients analysed (12 vs 14). " + C("Villarejo Campos P, Sanchez Garcia S, Amo-Salas M, et al", "Paclitaxel as HIPEC-Drug after Surgical Cytoreduction for Ovarian Peritoneal Metastases: A Randomized Phase III Clinical Trial (HIPECOVA)", "Curr Oncol 2024;31:660-671", "Villarejo Campos", 2024, pmid=38392042, doi="10.3390/curroncol31020048"),
-    ["Median PFS 23 vs 19 months, OS 48 vs 46 months; not significant."],
+    "Median PFS 23 vs 19 months, OS 48 vs 46 months; not significant.",
 ], read=[("Ann Surg Oncol abstract", "https://link.springer.com/10.1245/s10434-021-11087-7"), ("Review citing HIPECOVA", "https://www.frontiersin.org/articles/10.3389/fonc.2025.1714997/full")], tags=["Abstract only"])
 
 MA_HIPEC = E("Meta-analysis, HIPEC in primary ovarian cancer (2025)", "cytoreduction plus HIPEC vs cytoreduction alone, first-line setting", [
@@ -643,7 +643,7 @@ COCHRANE_MAINT = E("Cochrane review, maintenance chemotherapy (CD007414, 2013)",
 ICON2 = E("ICON2 (international; ISRCTN48215558)", "single-agent carboplatin vs cyclophosphamide, doxorubicin, cisplatin (CAP)", [
     "Randomised phase III; 1526 patients (760 vs 766), 132 centres in nine countries.",
     C("ICON Collaborators", "ICON2: randomised trial of single-agent carboplatin against three-drug combination of CAP (cyclophosphamide, doxorubicin, and cisplatin) in women with ovarian cancer", "Lancet 1998;352(9140):1571-1576", "ICON Collaborators", 1998, doi="10.1016/S0140-6736(98)04119-1"),
-    ["OS: HR 1.00 (95% CI 0.86-1.16), p=0.98; median 33 months and 2-year 60% in both arms. CAP gave more alopecia, leucopenia and nausea; carboplatin more thrombocytopenia."],
+    "OS: HR 1.00 (95% CI 0.86-1.16), p=0.98; median 33 months and 2-year 60% in both arms. CAP gave more alopecia, leucopenia and nausea; carboplatin more thrombocytopenia.",
     "Conclusion: no difference in survival; carboplatin was less toxic.",
 ], read=[("Abstract", "https://manuscript.isc.ac/Inventory/10/578807.htm"), ("ISRCTN", "https://www.isrctn.com/ISRCTN48215558")], tags=["Abstract only"])
 
@@ -657,7 +657,7 @@ THIRD_DRUG = E("Third-drug trials: AGO-OVAR 7, AGO-OVAR 9, NCIC OV16", "carbopla
 HIGHDOSE = E("AGO-Ovar/AIO and EBMT high-dose trial, fuller figures", "high-dose sequential chemotherapy with stem cell support vs standard chemotherapy (trial already listed on this page)", [
     "Randomised phase III; 149 patients; median follow-up 38 months.",
     C("Mobus V, et al", "Phase III trial of high-dose sequential chemotherapy with peripheral blood stem cell support compared with standard dose chemotherapy for first-line treatment of advanced ovarian cancer: intergroup trial of the AGO-Ovar/AIO and EBMT", "J Clin Oncol 2007;25(27):4187-4193", "Mobus", 2007, pmid=17698804, doi="10.1200/JCO.2006.09.7527"),
-    ["High-dose vs standard: PFS 29.6 vs 20.5 months, HR 0.84 (95% CI 0.56-1.26), p=0.40; OS 54.4 vs 62.8 months, HR 1.17 (0.71-1.94), p=0.54."],
+    "High-dose vs standard: PFS 29.6 vs 20.5 months, HR 0.84 (95% CI 0.56-1.26), p=0.40; OS 54.4 vs 62.8 months, HR 1.17 (0.71-1.94), p=0.54.",
     "Conclusion: high-dose chemotherapy was not superior.",
 ], read=[("Lausanne University repository", "https://serval.unil.ch/en/notice/serval:BIB_A1C3CA0985F0")], tags=["Abstract only"])
 

@@ -18,7 +18,7 @@ def C(authors, title, journal, first, year, pmid=None, doi=None):
 SOLO1 = E("SOLO1 / GOG-3004 (international)", "olaparib vs placebo maintenance, newly diagnosed advanced ovarian cancer with a BRCA1/2 mutation, in response after platinum chemotherapy", [
     "Randomised double-blind phase III, 2:1; 391 patients (260 vs 131), Sept 2013 - March 2015, 15 countries; high-grade serous or endometrioid, FIGO III-IV. Olaparib tablets 300 mg twice daily for up to 2 years. Primary endpoint: investigator-assessed PFS; OS secondary.",
     C("Moore K, et al", "Maintenance Olaparib in Patients with Newly Diagnosed Advanced Ovarian Cancer", "N Engl J Med 2018;379(26):2495-2505", "Moore", 2018, pmid=30345884, doi="10.1056/NEJMoa1810858"),
-    "5-year PFS report: Banerjee S, et al. Lancet Oncol 2021 (volume and pages not read)." + sp(PL("Maintenance olaparib for patients with newly diagnosed advanced ovarian cancer and a BRCA mutation (SOLO1/GOG 3004): 5-year follow-up of a randomised, double-blind, placebo-controlled, phase 3 trial", "Banerjee", 2021, doi="10.1016/S1470-2045(21)00531-3")),
+    "5-year PFS report: Banerjee S, et al. Lancet Oncol 2021;22(12):1721-1731." + sp(PL("Maintenance olaparib for patients with newly diagnosed advanced ovarian cancer and a BRCA mutation (SOLO1/GOG 3004): 5-year follow-up of a randomised, double-blind, placebo-controlled, phase 3 trial", "Banerjee", 2021, doi="10.1016/S1470-2045(21)00531-3")),
     "7-year OS report: " + C("DiSilvestro P, Banerjee S, Colombo N, et al", "Overall Survival With Maintenance Olaparib at a 7-Year Follow-Up in Patients With Newly Diagnosed Advanced Ovarian Cancer and a BRCA Mutation: The SOLO1/GOG 3004 Trial", "J Clin Oncol 2023;41(3):609-617", "DiSilvestro", 2023, pmid=36082969, doi="10.1200/JCO.22.01549"),
     ("Outcomes (olaparib vs placebo):", [
         "Primary analysis, median follow-up 41 months: PFS HR 0.30 (95% CI 0.23-0.41), p&lt;0.001; free of progression at 3 years 60% vs 27%.",
@@ -34,7 +34,7 @@ SOLO1 = E("SOLO1 / GOG-3004 (international)", "olaparib vs placebo maintenance, 
 
 PAOLA1 = E("PAOLA-1 / ENGOT-ov25 (GINECO; international)", "olaparib plus bevacizumab vs placebo plus bevacizumab maintenance, newly diagnosed advanced high-grade ovarian cancer in response after platinum-taxane plus bevacizumab, irrespective of BRCA status", [
     "Randomised double-blind phase III, 2:1; 806 patients (537 vs 269), July 2015 - Sept 2017. Olaparib 300 mg twice daily for up to 24 months; bevacizumab 15 mg/kg every 3 weeks for 15 months in total. Primary endpoint: investigator-assessed PFS; OS a key secondary endpoint.",
-    C("Ray-Coquard I, et al", "Olaparib plus Bevacizumab as First-Line Maintenance in Ovarian Cancer", "N Engl J Med 2019 (volume and pages not read)", "Ray-Coquard", 2019, pmid=31851799, doi="10.1056/NEJMoa1911361"),
+    C("Ray-Coquard I, et al", "Olaparib plus Bevacizumab as First-Line Maintenance in Ovarian Cancer", "N Engl J Med 2019;381(25):2416-2428", "Ray-Coquard", 2019, pmid=31851799, doi="10.1056/NEJMoa1911361"),
     "Final OS report: " + C("Ray-Coquard I, Leary A, Pignata S, et al", "Olaparib plus bevacizumab first-line maintenance in ovarian cancer: final overall survival results from the PAOLA-1/ENGOT-ov25 trial", "Ann Oncol 2023;34(8):681-692", "Ray-Coquard", 2023, pmid=37211045, doi="10.1016/j.annonc.2023.05.005"),
     ("Primary analysis (olaparib vs placebo), median follow-up 22.9 months:", [
         "PFS median 22.1 vs 16.6 months, HR 0.59, p&lt;0.001. BRCA-mutated HR 0.31 (95% CI 0.20-0.47); HRD-positive including BRCA HR 0.33 (0.25-0.45); HRD-positive without BRCA mutation HR 0.43 (0.28-0.66); HRD-negative HR 1.00 (0.75-1.35).",
@@ -45,7 +45,7 @@ PAOLA1 = E("PAOLA-1 / ENGOT-ov25 (GINECO; international)", "olaparib plus bevaci
         "BRCA-mutated: OS HR 0.60 (0.39-0.93), 5-year OS 73.2% vs 53.8%. HRD-positive without BRCA mutation: OS HR 0.71 (0.45-1.13), 54.7% vs 44.2%. HRD-negative: OS HR 1.19 (0.88-1.63), 25.7% vs 32.3%.",
     ]),
     "Toxicity (final): MDS, AML or aplastic anaemia 9 (1.7%) vs 6 (2.2%); new primary malignancies 22 (4.1%) vs 8 (3.0%); pneumonitis-type events 7 (1.3%) vs 2 (0.7%).",
-    "Post hoc by clinical risk (Int J Gynecol Cancer 2024;34(4):550-558): HRD-positive higher-risk OS HR 0.70 (0.50-1.00), lower-risk OS HR 0.31 (0.14-0.66); no benefit in HRD-negative disease in either risk group." + sp(PL("Olaparib plus bevacizumab as maintenance therapy: PAOLA-1 final overall survival by clinical risk and HRD status", "Lorusso", 2024, pmid=38129136, doi="10.1136/ijgc-2023-004995")),
+    "Post hoc by clinical risk (Lorusso D, et al. Int J Gynecol Cancer 2024;34(4):550-558): HRD-positive higher-risk OS HR 0.70 (0.50-1.00), lower-risk OS HR 0.31 (0.14-0.66); no benefit in HRD-negative disease in either risk group." + sp(PL("Olaparib plus bevacizumab as maintenance therapy: PAOLA-1 final overall survival by clinical risk and HRD status", "Lorusso", 2024, pmid=38129136, doi="10.1136/ijgc-2023-004995")),
     "Conclusion: no OS difference in the whole population; olaparib plus bevacizumab gave a clinically meaningful OS gain in HRD-positive disease.",
 ], read=[("ASCO Post (2020)", "https://ascopost.com/articles/2020/02-february/addition-of-olaparib-to-bevacizumab-maintenance-in-patients-with-advanced-ovarian-cancer-responding-to-first-line-therapy/"),
          ("Final OS paper, ICM/Unicancer PDF", "https://www.icm.unicancer.fr/sites/default/files/resources/Publication%202023%20PAOLA-1.pdf"),
@@ -114,7 +114,7 @@ VELIA = E("VELIA / GOG-3005 (international)", "veliparib with carboplatin-paclit
 
 FLAMES = E("FLAMES (China; NCT04169997)", "senaparib vs placebo maintenance, newly diagnosed FIGO III-IV high-grade ovarian cancer in response after platinum chemotherapy", [
     "Randomised double-blind phase III, 2:1; 404 patients (271 vs 133). Senaparib 100 mg daily for up to 2 years. Primary endpoint: PFS by blinded independent central review; this is the preplanned interim analysis (cut-off 16 March 2023).",
-    C("Wu X, et al", "Senaparib as first-line maintenance therapy in advanced ovarian cancer: a randomized phase 3 trial", "Nat Med 2024 (volume and pages not read)", "Wu", 2024, pmid=38750351, doi="10.1038/s41591-024-03003-9"),
+    C("Wu X, et al", "Senaparib as first-line maintenance therapy in advanced ovarian cancer: a randomized phase 3 trial", "Nat Med 2024;30(6):1612-1621", "Wu", 2024, pmid=38750351, doi="10.1038/s41591-024-03003-9"),
     ("Outcomes (senaparib vs placebo), median follow-up 22.3 months:", [
         "PFS median not reached vs 13.6 months, HR 0.43 (95% CI 0.32-0.58), p&lt;0.0001; 24-month PFS 63.0% vs 31.3%.",
         "BRCA-mutated HR 0.43 (0.24-0.76), BRCA wild-type HR 0.43 (0.30-0.61). OS not reported in what was read.",
@@ -192,7 +192,7 @@ NOVA = E("NOVA / ENGOT-OV16 (international; NCT01847274)", "niraparib vs placebo
 ARIEL3 = E("ARIEL3 (international)", "rucaparib vs placebo maintenance, platinum-sensitive recurrent high-grade ovarian carcinoma, two or more platinum lines", [
     "Randomised double-blind phase III, 2:1; 564 patients (375 vs 189). Rucaparib 600 mg twice daily until progression. Primary endpoint: investigator-assessed PFS, tested in BRCA-mutated, then HRD, then all patients.",
     C("Coleman RL, Oza AM, Lorusso D, et al", "Rucaparib maintenance treatment for recurrent ovarian carcinoma after response to platinum therapy (ARIEL3): a randomised, double-blind, placebo-controlled, phase 3 trial", "Lancet 2017;390(10106):1949-1961", "Coleman", 2017, pmid=28916367, doi="10.1016/S0140-6736(17)32440-6"),
-    "Final report: " + C("Coleman RL, et al", "Rucaparib for maintenance treatment of platinum-sensitive, recurrent ovarian carcinoma: Final results of the phase 3, randomized, placebo-controlled ARIEL3 trial", "Eur J Cancer 2025;225:115584", "Coleman", 2025, pmid=40580808, doi="10.1016/j.ejca.2025.115584"),
+    "Final report: " + C("Ledermann JA, Oza AM, Lorusso D, et al", "Rucaparib for maintenance treatment of platinum-sensitive, recurrent ovarian carcinoma: Final results of the phase 3, randomized, placebo-controlled ARIEL3 trial", "Eur J Cancer 2025;225:115584", "Coleman", 2025, pmid=40580808, doi="10.1016/j.ejca.2025.115584"),
     ("Outcomes (rucaparib vs placebo):", [
         "PFS (2017): BRCA-mutated median 16.6 vs 5.4 months, HR 0.23 (95% CI 0.16-0.34); HRD 13.6 vs 5.4 months, HR 0.32 (0.24-0.42); all patients 10.8 vs 5.4 months, HR 0.36 (0.30-0.45); all p&lt;0.0001.",
         "Final OS, median follow-up 77.0 months: BRCA-mutated median 45.9 vs 47.8 months, HR 0.83 (95% CI 0.58-1.19); no OS benefit in the HRD and whole populations (HRs in the final paper not read; 2022 company figures 1.005 and 0.995). Second PFS, BRCA-mutated: 26.1 vs 18.4 months, HR 0.67 (0.48-0.94).",
@@ -205,7 +205,7 @@ ARIEL3 = E("ARIEL3 (international)", "rucaparib vs placebo maintenance, platinum
 
 NORA = E("NORA (China; NCT03705156)", "niraparib (individualised starting dose) vs placebo maintenance, platinum-sensitive recurrent ovarian cancer", [
     "Randomised double-blind phase III, 2:1; 265 patients (177 vs 88), Sept 2017 - Feb 2019. Start 200 mg if below 77 kg or platelets below 150,000/&micro;L, otherwise 300 mg daily. Primary endpoint: PFS by blinded independent central review.",
-    "Final OS report: " + C("Wu X, et al", "Niraparib maintenance therapy using an individualised starting dose in patients with platinum-sensitive recurrent ovarian cancer (NORA): final overall survival analysis of a phase 3 randomised, placebo-controlled trial", "EClinicalMedicine 2024:102629", "Wu", 2024, pmid=38745967, doi="10.1016/j.eclinm.2024.102629"),
+    "Final OS report: " + C("Wu X, et al", "Niraparib maintenance therapy using an individualised starting dose in patients with platinum-sensitive recurrent ovarian cancer (NORA): final overall survival analysis of a phase 3 randomised, placebo-controlled trial", "EClinicalMedicine 2024;72:102629", "Wu", 2024, pmid=38745967, doi="10.1016/j.eclinm.2024.102629"),
     ("Outcomes (niraparib vs placebo), median OS follow-up 57.9 months:", [
         "PFS (primary analysis) median 18.3 vs 5.4 months, HR 0.32 (95% CI 0.23-0.45), p&lt;0.0001.",
         "OS median 51.5 vs 47.6 months, HR 0.86 (0.60-1.23); germline BRCA-mutated HR 0.86 (0.46-1.58), not mutated HR 0.87 (0.56-1.35). A later PARP inhibitor was given to 26.0% vs 46.6%.",
@@ -241,7 +241,7 @@ SOLO3 = E("SOLO3 (international; NCT02282020), final overall survival", "olapari
 
 OREO = E("OReO / ENGOT-ov38 (international; NCT03106987)", "olaparib rechallenge vs placebo maintenance, platinum-sensitive relapse after an earlier PARP inhibitor, in response to platinum", [
     "Randomised double-blind phase IIIb, 2:1; two cohorts: BRCA-mutated 112 patients (74 vs 38), not mutated 108 (72 vs 36); over 85% had three or more earlier lines. Olaparib 300 mg twice daily. A minimum time on the earlier PARP inhibitor was required (6 to 18 months, by cohort and line). Primary endpoint: PFS.",
-    C("Pujade-Lauraine E, et al", "Maintenance olaparib rechallenge in patients with platinum-sensitive relapsed ovarian cancer previously treated with a PARP inhibitor (OReO/ENGOT-ov38): a phase IIIb trial", "Ann Oncol 2023", "Pujade-Lauraine", 2023, pmid=37797734, doi="10.1016/j.annonc.2023.09.3110"),
+    C("Pujade-Lauraine E, et al", "Maintenance olaparib rechallenge in patients with platinum-sensitive relapsed ovarian cancer previously treated with a PARP inhibitor (OReO/ENGOT-ov38): a phase IIIb trial", "Ann Oncol 2023;34(12):1152-1164", "Pujade-Lauraine", 2023, pmid=37797734, doi="10.1016/j.annonc.2023.09.3110"),
     ("Outcomes (olaparib vs placebo):", [
         "BRCA-mutated: PFS median 4.3 vs 2.8 months, HR 0.57 (95% CI 0.37-0.87), p=0.022; 1-year PFS 19% vs 0%.",
         "Not mutated: PFS median 5.3 vs 2.8 months, HR 0.43 (0.26-0.71), p=0.0023; 1-year PFS 14% vs 0%.",
@@ -251,7 +251,7 @@ OREO = E("OReO / ENGOT-ov38 (international; NCT03106987)", "olaparib rechallenge
 
 GY004 = E("NRG-GY004 (USA, Canada; NCT02446600)", "olaparib plus cediranib vs olaparib vs platinum-based chemotherapy, platinum-sensitive relapse", [
     "Randomised open-label phase III, 1:1:1; 565 patients (189 / 189 / 187), Feb 2016 - Nov 2017; germline BRCA mutation in about 24% of each arm. Olaparib 200 mg twice daily plus cediranib 30 mg daily, or olaparib 300 mg twice daily, or a carboplatin doublet. Primary endpoint: PFS.",
-    "Liu JF, et al. J Clin Oncol 2022." + sp(PL("Olaparib With or Without Cediranib Versus Platinum-Based Chemotherapy in Recurrent Platinum-Sensitive Ovarian Cancer (NRG-GY004): A Randomized, Open-Label, Phase III Trial", "Liu", 2022, doi="10.1200/JCO.21.02011")) + " OS: ESMO Congress 2023, Ann Oncol 2023;34(suppl 2):S1285.",
+    "Liu JF, et al. J Clin Oncol 2022;40(19):2138-2147." + sp(PL("Olaparib With or Without Cediranib Versus Platinum-Based Chemotherapy in Recurrent Platinum-Sensitive Ovarian Cancer (NRG-GY004): A Randomized, Open-Label, Phase III Trial", "Liu", 2022, doi="10.1200/JCO.21.02011")) + " OS: ESMO Congress 2023, Ann Oncol 2023;34(suppl 2):S1285.",
     ("Outcomes (combination / olaparib / chemotherapy):", [
         "PFS median 10.4 / 8.2 / 10.3 months; vs chemotherapy: combination HR 0.86 (95% CI 0.66-1.10), p=0.077; olaparib HR 1.20 (0.93-1.5).",
         "Germline BRCA-mutated: 18.0 / 12.7 / 10.5 months; HR 0.55 (0.32-0.94) and 0.63 (0.37-1.07). Not mutated: HR 0.97 (0.73-1.30) and 1.41 (1.07-1.86).",
@@ -299,7 +299,7 @@ IMAGYN = E("IMagyn050 / GOG 3015 / ENGOT-OV39 (international; NCT03038100)", "at
 
 FIRST = E("FIRST / ENGOT-ov44 (international)", "dostarlimab vs placebo, each with platinum chemotherapy then niraparib maintenance, with or without bevacizumab, newly diagnosed stage III-IV ovarian cancer", [
     "Randomised double-blind phase III, 2:1 for this comparison; 1138 patients. A third arm without a PARP inhibitor was closed when first-line PARP inhibitors were approved. Primary endpoint: investigator-assessed PFS.",
-    "Hardy-Bessard AC, Pujade-Lauraine E, Moore RG, et al. Ann Oncol 2025 (volume and pages not read)." + sp(PL("Dostarlimab and niraparib in primary advanced ovarian cancer", "Hardy-Bessard", 2025, doi="10.1016/j.annonc.2025.05.009")),
+    "Hardy-Bessard AC, Pujade-Lauraine E, Moore RG, et al. Ann Oncol 2025;36(12):1503-1513." + sp(PL("Dostarlimab and niraparib in primary advanced ovarian cancer", "Hardy-Bessard", 2025, doi="10.1016/j.annonc.2025.05.009")),
     ("Outcomes (dostarlimab-niraparib vs niraparib), median follow-up 53.1 months:", [
         "PFS median 20.6 vs 19.2 months, HR 0.85 (95% CI 0.73-0.99), p=0.0351.",
         "OS median 44.4 vs 45.4 months, HR 1.01 (0.86-1.19), at about 57% of events.",
@@ -310,7 +310,7 @@ FIRST = E("FIRST / ENGOT-ov44 (international)", "dostarlimab vs placebo, each wi
 
 DUOO = E("DUO-O / ENGOT-ov46 / GOG-3025 (international), final overall survival", "chemotherapy-bevacizumab with durvalumab, then bevacizumab-durvalumab-olaparib (arm 3) or bevacizumab-durvalumab (arm 2), vs chemotherapy-bevacizumab then bevacizumab (arm 1), newly diagnosed advanced ovarian cancer without a tumour BRCA mutation", [
     "Randomised placebo-controlled phase III, 1:1:1; 1130 patients (arm 1 378, arm 2 374, arm 3 378; HRD-positive 143 / 148 / 140). Primary endpoint: investigator-assessed PFS, arm 3 vs arm 1, in HRD-positive and in all patients. There was no arm with olaparib and bevacizumab without durvalumab, so the share of each drug cannot be separated.",
-    "PFS report: Ann Oncol, online Dec 2025 (volume and pages not read)." + sp(a("https://doi.org/10.1016/j.annonc.2025.11.020", "doi:10.1016/j.annonc.2025.11.020")) + " Final OS: ESMO Congress 2025, abstract LBA44.",
+    "PFS report: Harter P, Trillsch F, Okamoto A, et al. Ann Oncol 2026;37(4):503-520." + sp(a("https://doi.org/10.1016/j.annonc.2025.11.020", "doi:10.1016/j.annonc.2025.11.020")) + " Final OS: ESMO Congress 2025, abstract LBA44.",
     ("Outcomes at the final OS analysis, median follow-up about 56 months:", [
         "All patients, arm 3 vs arm 1: PFS 25.1 vs 19.3 months, HR 0.62 (95% CI 0.52-0.73); OS 50.5 vs 49.6 months, HR 0.92 (0.75-1.11), p=0.378.",
         "HRD-positive, arm 3 vs arm 1: PFS 45.1 vs 23.3 months, HR 0.49 (0.36-0.66); OS not reached vs 66.8 months, HR 0.80 (0.54-1.18), p=0.263; alive at 4 years 71% vs 68%.",
@@ -322,7 +322,7 @@ DUOO = E("DUO-O / ENGOT-ov46 / GOG-3025 (international), final overall survival"
 
 KEYLYNK = E("KEYLYNK-001 / ENGOT-ov43 / GOG-3036 (international; NCT03740165)", "chemotherapy-pembrolizumab then pembrolizumab-olaparib, vs chemotherapy-pembrolizumab then pembrolizumab, vs chemotherapy alone, untreated stage III-IV epithelial ovarian cancer without a BRCA1/2 mutation; bevacizumab allowed", [
     "Randomised double-blind phase III; 1367 patients (455 / 458 / 454), about half with PD-L1 CPS 10 or more, about 45% given bevacizumab. Pembrolizumab every 3 weeks for up to 35 cycles; olaparib for up to 2 years. Primary endpoint: investigator-assessed PFS, CPS 10 or more, then all patients.",
-    "Lancet Oncol 2026 (volume and pages not read)." + sp(PL("Chemotherapy with or without pembrolizumab followed by maintenance pembrolizumab with or without olaparib as first-line treatment of patients with advanced BRCA non-mutated epithelial ovarian cancer (ENGOT-OV43/GOG-3036/KEYLYNK-001)", "Vergote", 2026, doi="10.1016/S1470-2045(26)00223-8")),
+    "Vergote I, Cibula D, Powell M, et al. Lancet Oncol 2026;27(10):1221-1236." + sp(PL("Chemotherapy with or without pembrolizumab followed by maintenance pembrolizumab with or without olaparib as first-line treatment of patients with advanced BRCA non-mutated epithelial ovarian cancer (ENGOT-OV43/GOG-3036/KEYLYNK-001)", "Vergote", 2026, doi="10.1016/S1470-2045(26)00223-8")),
     ("Pembrolizumab-olaparib vs control:", [
         "PFS, interim analysis, median follow-up 30.1 months: CPS 10 or more 23.7 vs 15.2 months, HR 0.63 (95% CI 0.49-0.80), p&lt;0.0001; all patients 22.1 vs 14.6 months, HR 0.68 (0.58-0.81), p&lt;0.0001.",
         "PFS, final analysis, 49.6 months: CPS 10 or more 23.9 vs 15.2 months, HR 0.66 (0.53-0.83); all patients 22.2 vs 14.6 months, HR 0.71.",
@@ -357,7 +357,7 @@ JAVELIN200 = E("JAVELIN Ovarian 200 (international; NCT02580058)", "avelumab plu
 
 AGO229 = E("AGO-OVAR 2.29 / ENGOT-ov34 (Europe; NCT03353831), final results", "atezolizumab vs placebo, each with bevacizumab and weekly paclitaxel or pegylated liposomal doxorubicin (PLD), first or second relapse within 6 months of platinum, or third relapse", [
     "Randomised double-blind phase III, 1:1; 574 patients (285 vs 289), Sept 2018 - July 2022; 72% had earlier bevacizumab, 26% PD-L1 positive, 54% received paclitaxel. Atezolizumab 840 mg every 2 weeks for up to 2 years. Co-primary endpoints: OS and PFS.",
-    "Harter P, Hasenburg A, et al. J Clin Oncol, online Dec 2025 (volume and pages not read)." + sp(PL("Atezolizumab With Bevacizumab and Nonplatinum Chemotherapy for Recurrent Ovarian Cancer: Final Results From the Placebo-Controlled AGO-OVAR 2.29/ENGOT-ov34 Phase III Trial", "Harter", 2025, pmid=41337696, doi="10.1200/JCO-25-01210")),
+    "Harter P, Marmé F, Redondo A, et al. J Clin Oncol 2026;44(2):103-116." + sp(PL("Atezolizumab With Bevacizumab and Nonplatinum Chemotherapy for Recurrent Ovarian Cancer: Final Results From the Placebo-Controlled AGO-OVAR 2.29/ENGOT-ov34 Phase III Trial", "Harter", 2025, pmid=41337696, doi="10.1200/JCO-25-01210")),
     ("Outcomes (atezolizumab vs placebo), median follow-up 26.9 months:", [
         "OS median 14.2 vs 13.0 months, HR 0.83 (95% CI 0.68-1.01), p=0.06; 2-year OS 31% vs 23%; similar whatever the PD-L1 status; post hoc: with paclitaxel HR 0.75 (0.57-0.98), after earlier bevacizumab HR 0.74 (0.59-0.93).",
         "PFS median 6.4 vs 6.7 months, HR 0.87 (0.73-1.04), p=0.12. Response 39.6% vs 43.5%.",
@@ -390,7 +390,7 @@ ATALANTE = E("ATALANTE / ENGOT-ov29 (Europe and Israel; NCT02891824), final over
 
 ANITA = E("ANITA / ENGOT-Ov41 / GEICO 69-O (international; NCT03598270)", "atezolizumab vs placebo, each with a carboplatin doublet then niraparib maintenance, relapse more than 6 months after platinum", [
     "Randomised double-blind phase III, 1:1; 417 patients (208 vs 209), Nov 2018 - Jan 2022; 15% BRCA-mutated, 36% PD-L1 positive, 53% with earlier bevacizumab. Primary endpoint: investigator-assessed PFS.",
-    "Gonzalez-Martin A, et al. J Clin Oncol 2024 (volume and pages not read)." + sp(PL("Atezolizumab Combined With Platinum and Maintenance Niraparib for Recurrent Ovarian Cancer With a Platinum-Free Interval >6 Months: ENGOT-OV41/GEICO 69-O/ANITA Phase III Trial", "Gonzalez-Martin", 2024, pmid=39292975, doi="10.1200/JCO.24.00668")),
+    "González-Martín A, Rubio MJ, Heitz F, et al. J Clin Oncol 2024;42(36):4294-4304." + sp(PL("Atezolizumab Combined With Platinum and Maintenance Niraparib for Recurrent Ovarian Cancer With a Platinum-Free Interval >6 Months: ENGOT-OV41/GEICO 69-O/ANITA Phase III Trial", "Gonzalez-Martin", 2024, pmid=39292975, doi="10.1200/JCO.24.00668")),
     ("Outcomes (atezolizumab vs placebo), median follow-up 28.6 months:", [
         "PFS median 11.2 vs 10.1 months, HR 0.89 (95% CI 0.71-1.10), p=0.28; from the start of maintenance 6.7 vs 5.3 months, HR 0.80 (0.62-1.03). Response 45% vs 43%. OS not read.",
     ]),
@@ -404,7 +404,7 @@ JPARP = E("JAVELIN Ovarian PARP 100 (international; NCT03642132), stopped early,
 
 MA_ICI = E("Meta-analysis, 10 RCTs, 7847 patients (Vida 2026)", "anti-PD-1 or PD-L1 treatment vs control, advanced ovarian cancer, all lines", [
     "Random-effects meta-analysis of randomised trials, searches to 1 July 2025 (before the KEYNOTE-B96 results).",
-    "Vida R, Bartoletti M, Montico M, et al. Cancer Treat Rev 2026 (volume and pages not read)." + sp(PL("Immunotherapy with anti-PD-1 or PD-L1 in advanced ovarian cancer: A meta-analysis of randomized trials", "Vida", 2026, doi="10.1016/j.ctrv.2026.103094")),
+    "Vida R, Bartoletti M, Montico M, et al. Cancer Treat Rev 2026;144:103094." + sp(PL("Immunotherapy with anti-PD-1 or PD-L1 in advanced ovarian cancer: A meta-analysis of randomized trials", "Vida", 2026, doi="10.1016/j.ctrv.2026.103094")),
     "Outcomes: PFS HR 0.98 (95% CI 0.85-1.12); pooled OS not read.",
     "Conclusion: adding an anti-PD-1 or PD-L1 antibody has not led to significant improvement.",
 ], read=[("OCRA Research Exchange abstract", "https://researchexchange.ocrahope.org/papers/j-ctrv-2026-103094")], tags=["Abstract only"])
@@ -412,7 +412,7 @@ MA_ICI = E("Meta-analysis, 10 RCTs, 7847 patients (Vida 2026)", "anti-PD-1 or PD
 ARIEL4 = E("ARIEL4 (international), final overall survival", "rucaparib vs chemotherapy as treatment, relapsed ovarian cancer with a BRCA1/2 mutation", [
     "Randomised open-label phase III, 2:1; 349 patients (233 vs 116), 12 countries, March 2017 - Sept 2020. Rucaparib 600 mg twice daily; control weekly paclitaxel if platinum-resistant or partially sensitive, platinum-based chemotherapy if fully sensitive. Primary endpoint: investigator-assessed PFS. Cross-over to rucaparib allowed.",
     "Kristeleit R, Lisyanskaya A, Fedenko A, et al. Lancet Oncol 2022;23:465-478." + sp(PL("Rucaparib versus standard-of-care chemotherapy in patients with relapsed ovarian cancer and a deleterious BRCA1 or BRCA2 mutation (ARIEL4)", "Kristeleit", 2022)),
-    "Final OS report: Oza AM, et al. Lancet Oncol 2025 (volume and pages not read)." + sp(PL("Rucaparib versus chemotherapy for treatment of relapsed ovarian cancer with deleterious BRCA1 or BRCA2 mutation (ARIEL4): final results of an international, open-label, randomised, phase 3 trial", "Oza", 2025, doi="10.1016/S1470-2045(24)00674-0")),
+    "Final OS report: Oza AM, et al. Lancet Oncol 2025;26(2):249-264." + sp(PL("Rucaparib versus chemotherapy for treatment of relapsed ovarian cancer with deleterious BRCA1 or BRCA2 mutation (ARIEL4): final results of an international, open-label, randomised, phase 3 trial", "Oza", 2025, doi="10.1016/S1470-2045(24)00674-0")),
     ("Outcomes (rucaparib vs chemotherapy):", [
         "PFS, median follow-up 25.0 months: all patients 7.4 vs 5.7 months, HR 0.67 (95% CI 0.52-0.86), p=0.0017; with a BRCA reversion mutation (23 patients) 2.9 vs 5.5 months, HR 2.77 (0.99-7.76). Response 40% vs 32%, p=0.13.",
         "Final OS, median follow-up 41.2 months: 19.4 vs 25.4 months, HR 1.3 (1.0-1.7), p=0.047, that is, shorter with rucaparib. 80 of 116 control patients (69%) crossed over to rucaparib.",
@@ -434,7 +434,7 @@ AVANOVA2 = E("NSGO-AVANOVA2 / ENGOT-ov24 (Nordic-led; NCT02354131), final surviv
 
 BAROCCO = E("BAROCCO (Italy; NCT03314740)", "cediranib-olaparib, continuous or intermittent, vs weekly paclitaxel, platinum-resistant high-grade ovarian cancer", [
     "Randomised phase II; 123 patients in three arms. Olaparib 300 mg twice daily with cediranib 20 mg daily or 5 days a week; paclitaxel 80 mg/m2 weekly. Primary endpoint: PFS.",
-    "Colombo N, Biagioli E, et al. Gynecol Oncol 2022 (volume and pages not read)." + sp(PL("Randomized phase II trial of weekly paclitaxel vs. cediranib-olaparib (continuous or intermittent schedule) in platinum-resistant high-grade epithelial ovarian cancer", "Colombo", 2022, pmid=35063281, doi="10.1016/j.ygyno.2022.01.015")),
+    "Colombo N, Tomao F, Benedetti Panici P, et al. Gynecol Oncol 2022;164(3):505-513." + sp(PL("Randomized phase II trial of weekly paclitaxel vs. cediranib-olaparib (continuous or intermittent schedule) in platinum-resistant high-grade epithelial ovarian cancer", "Colombo", 2022, pmid=35063281, doi="10.1016/j.ygyno.2022.01.015")),
     "Outcomes (continuous / intermittent / paclitaxel): PFS median 5.6 / 3.8 / 3.1 months; vs paclitaxel HR 0.76 (90% CI 0.50-1.14), p=0.265, and HR 1.03 (0.68-1.55), p=0.904.",
     "Toxicity: stopped for adverse events 20% / 5% / 15%; grade 3 or higher anaemia and diarrhoea only with cediranib-olaparib.",
     "Conclusion: neither schedule improved PFS over weekly paclitaxel.",
@@ -476,7 +476,7 @@ MDSAML = E("MDS and AML after PARP inhibitors in routine care (England, 2025)", 
 ], read=[("University of Oxford record", "https://www.ctsu.ox.ac.uk/publications/2120589/modal")], tags=["Retrospective series", "Abstract only"])
 
 REGUL = E("Regulatory restrictions in recurrent disease, 2022-2023", "why several indications no longer apply", [
-    "FDA authors (J Clin Oncol, online May 2025): four randomised trials showed a potentially harmful effect on OS. In 2022-2023 the indications for olaparib, niraparib and rucaparib as treatment of heavily pretreated BRCA-mutated or HRD-positive disease were withdrawn, and maintenance indications in recurrent disease were narrowed to patients with a BRCA mutation." + sp(a("https://doi.org/10.1200/JCO-24-02834", "doi:10.1200/JCO-24-02834")),
+    "Shah M, Chen TY, Ison G, et al (FDA; J Clin Oncol 2025;43(19):2218-2227): four randomised trials showed a potentially harmful effect on OS. In 2022-2023 the indications for olaparib, niraparib and rucaparib as treatment of heavily pretreated BRCA-mutated or HRD-positive disease were withdrawn, and maintenance indications in recurrent disease were narrowed to patients with a BRCA mutation." + sp(a("https://doi.org/10.1200/JCO-24-02834", "doi:10.1200/JCO-24-02834")),
     "Olaparib after three or more chemotherapy lines: withdrawn in the USA (company notice of 26 Aug 2022) after the SOLO3 subgroup analysis. Niraparib after three or more lines, HRD-positive: withdrawn (14 Sept 2022). Rucaparib as treatment after two or more lines: withdrawn in the USA (June 2022) and restricted by the European Medicines Agency (July 2022) after the ARIEL4 OS result.",
     "Current labels differ between countries and were not checked for this entry.",
 ], read=[("OCRA Research Exchange abstract", "https://researchexchange.ocrahope.org/papers/jco-24-02834"), ("OncLive (2022)", "https://onclive.com/view/physicians-lose-access-to-3-parp-inhibitors-for-heavily-pretreated-brca-mutated-advanced-ovarian-cancer")])
@@ -504,8 +504,8 @@ BOXES = [
 NAMES = {P: ["SOLO1", "PAOLA-1", "PRIMA", "PRIME", "ATHENA-MONO", "VELIA", "FLAMES", "FZOCUS-1", "SOLO2", "Study 19", "NOVA", "ARIEL3", "NORA", "FZOCUS-2", "ATHENA-COMBO", "SOLO3", "OReO", "NRG-GY004", "NRG-GY005", "JAVELIN Ovarian 100", "IMagyn050", "FIRST/ENGOT-ov44", "DUO-O (final OS)", "KEYLYNK-001", "KEYNOTE-B96 (final OS)", "JAVELIN Ovarian 200", "AGO-OVAR 2.29", "NINJA", "ATALANTE (final OS)", "ANITA", "ARIEL4 (final OS)", "NSGO-AVANOVA2", "BAROCCO", "NRG-GY009 (exploratory)"]}
 UNREADABLE = [
     "NRG-GY009: primary PFS and OS results not found; only an exploratory biomarker abstract (IGCS 2024) read",
-    "KEYLYNK-001: Lancet Oncol 2026 paper not read, figures from ASCO Post and EMJ (the two name different lead authors, so none is given); no CIs for OS",
-    "DUO-O: final OS only as a congress report (ESMO 2025, via OncLive); lead author of the Ann Oncol paper not read",
+    "KEYLYNK-001: Lancet Oncol 2026 paper not read, figures from ASCO Post and EMJ ; no CIs for OS",
+    "DUO-O: final OS only as a congress report (ESMO 2025, via OncLive)",
     "ANITA: no OS figures found; ATALANTE final OS as a congress abstract only; J Clin Oncol OA-26-00030 (turned up in ATALANTE searches) blocked, content unknown",
     "Cochrane CD007929.pub5 (Nov 2026): new pooled HRs not read, as the abstract on the summary page repeats the 2022 figures",
     "First-line PARP meta-analysis (JAMA Netw Open 2025): OS HRs not read",

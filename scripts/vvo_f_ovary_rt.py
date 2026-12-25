@@ -136,7 +136,7 @@ YU = E("SEER, all ovarian cancer (Yu 2021)", "radiotherapy vs none", [
 
 CCC_MA = E("Radiotherapy in ovarian clear cell carcinoma (meta-analysis, 2023)", "radiotherapy or chemoradiotherapy vs no radiotherapy", [
     "Design: 14 studies, 4,259 patients.",
-    "The Significance of Radiotherapy in Ovarian Clear Cell Carcinoma: A Systematic Review and Meta-Analysis. Cancer Control 2023 (authors not shown at the source read)." + sp(a("https://doi.org/10.1177/10732748231179291", "doi:10.1177/10732748231179291")),
+    "Zhuang Y, Yang H. The Significance of Radiotherapy in Ovarian Clear Cell Carcinoma: A Systematic Review and Meta-Analysis. Cancer Control 2023;30:10732748231179291." + sp(a("https://doi.org/10.1177/10732748231179291", "doi:10.1177/10732748231179291")),
     ("Outcomes (radiotherapy vs none, odds ratios as printed):", [
         "Progression: OR 0.51 (95% CI 0.42-0.88 as printed; the interval is not symmetrical around the estimate, so read with caution), p=0.009.",
         "Death, all stages: OR 0.52 (0.19-1.44), p=0.21, I2 87%; stage I-II only 0.67 (0.25-1.83), p=0.44; advanced or recurrent disease 0.13 (0.04-0.44), p=0.001.",
@@ -146,16 +146,16 @@ CCC_MA = E("Radiotherapy in ovarian clear cell carcinoma (meta-analysis, 2023)",
 
 ROY = E("British Columbia, stage IC-II clear cell carcinoma (Roy 2021)", "chemotherapy plus radiotherapy (whole abdominal or pelvic nodal) vs chemotherapy alone", [
     "Design: population-based cohort; 153 eligible patients (90 chemoradiotherapy, 63 chemotherapy alone).",
-    "Roy S, Hoskins P, Tinker A, et al. Adjuvant Treatment of Early Ovarian Clear Cell Carcinoma: A Population-Based Study of Whole Abdominal Versus Pelvic Nodal Radiotherapy. J Natl Compr Canc Netw 2021 (online September 2020)." + sp(PL("Adjuvant Treatment of Early Ovarian Clear Cell Carcinoma: A Population-Based Study of Whole Abdominal Versus Pelvic Nodal Radiotherapy", "Roy", 2021, doi="10.6004/jnccn.2020.7609")),
+    "Roy S, Hoskins P, Tinker A, et al. Adjuvant Treatment of Early Ovarian Clear Cell Carcinoma: A Population-Based Study of Whole Abdominal Versus Pelvic Nodal Radiotherapy. J Natl Compr Canc Netw 2021;19(2):172-180." + sp(PL("Adjuvant Treatment of Early Ovarian Clear Cell Carcinoma: A Population-Based Study of Whole Abdominal Versus Pelvic Nodal Radiotherapy", "Roy", 2021, doi="10.6004/jnccn.2020.7609")),
     ("Outcomes (chemoradiotherapy vs chemotherapy):", [
         "Failure HR 0.57 (95% CI 0.34-0.94); cancer-specific mortality, subdistribution HR 0.46 (0.24-0.89); overall survival HR 0.70 (0.43-1.13).",
         "No significant difference between the whole-abdominal and the pelvic nodal technique in failure (HR 1.34, 0.40-4.44) or survival (HR 1.13, 0.37-3.46)."]),
     "Conclusion: lower risk of failure with chemoradiotherapy, without a difference in overall survival.",
 ], read=[("OCRA Research Exchange, abstract", "https://researchexchange.ocrahope.org/papers/jnccn-2020-7609")], tags=["Retrospective series", "Abstract only"])
 
-LDWART = E("GCGS-01, low-dose whole-abdominal radiotherapy (USA; NCT02545010)", "0.6 Gy fractions to the whole abdomen, 2 days per week for 6 weeks, with weekly paclitaxel 80 mg/m2, platinum-resistant disease", [
+LDWART = E("GCGS-01, low-dose whole-abdominal radiotherapy (Ngoi 2021; NCT02545010)", "0.6 Gy fractions to the whole abdomen, 2 days per week for 6 weeks, with weekly paclitaxel 80 mg/m2, platinum-resistant disease", [
     "Design: phase I, single arm, 10 heavily pretreated patients (median 5 earlier lines).",
-    "Phase 1 Study of Low-Dose Fractionated Whole Abdominal Radiation Therapy in Combination With Weekly Paclitaxel for Platinum-Resistant Ovarian Cancer (GCGS-01). Int J Radiat Oncol Biol Phys 2021;109(3):701-711." + sp(a("https://doi.org/10.1016/j.ijrobp.2020.09.059", "doi:10.1016/j.ijrobp.2020.09.059") + ", " + a("https://pubmed.ncbi.nlm.nih.gov/33045316/", "PubMed")),
+    "Ngoi NYL, Heong V, Tang JI, et al. Phase 1 Study of Low-Dose Fractionated Whole Abdominal Radiation Therapy in Combination With Weekly Paclitaxel for Platinum-Resistant Ovarian Cancer (GCGS-01). Int J Radiat Oncol Biol Phys 2021;109(3):701-711." + sp(a("https://doi.org/10.1016/j.ijrobp.2020.09.059", "doi:10.1016/j.ijrobp.2020.09.059") + ", " + a("https://pubmed.ncbi.nlm.nih.gov/33045316/", "PubMed")),
     "Outcomes: median PFS 3.2 months, overall survival 13.5 months; partial response 1 of 9, disease control 6 of 9.",
     "Toxicity: grade 3 or higher neutropenia 60%, anaemia 30%.",
     "Conclusion: feasible; no randomised trial of low-dose whole-abdominal radiotherapy was found.",
@@ -221,7 +221,7 @@ SABRROC = E("Ongoing: SABR-ROC (KGOG 3064 / KROG 2204, Korea; NCT05444270)", "st
 ], read=[("Protocol, PMC", "https://pmc.ncbi.nlm.nih.gov/articles/PMC10588104/"), ("ASTRO 2026 abstract", "https://amportal.astro.org/sessions/pqa-06-22881/updates-on-prospective-phase-iii-trial-of-standard-of-care-therapy-with-without-stereotactic-113604"), ("ESTRO 2026 abstract book", "https://online.flippingbook.com/view/701322381/483/"), ("ISRCTN", "https://www.isrctn.com/ISRCTN13282459")], tags=["No results yet"])
 
 IFRT2 = E("Involved-field radiotherapy, comparative cohort (Yonsei, Korea; Lee 2023)", "recurrent ovarian cancer treated with vs without involved-field radiotherapy, 45 Gy or more (2 Gy equivalent)", [
-    "Lee BM, Lee SJ, Kim N, Byun HK, Kim YB. Radiotherapy in recurrent ovarian cancer: updated results of involved-field radiation therapy. Int J Gynecol Cancer, online May 2023." + sp(PL("Radiotherapy in recurrent ovarian cancer: updated results of involved-field radiation therapy", "Lee", 2023, doi="10.1136/ijgc-2022-004200")),
+    "Lee BM, Lee SJ, Kim N, Byun HK, Kim YB. Radiotherapy in recurrent ovarian cancer: updated results of involved-field radiation therapy. Int J Gynecol Cancer 2023;33(7):1106-1111." + sp(PL("Radiotherapy in recurrent ovarian cancer: updated results of involved-field radiation therapy", "Lee", 2023, doi="10.1136/ijgc-2022-004200")),
     "Outcomes: 495 patients (186 with, 309 without). 3-year overall survival 69.3% vs 44.8%, a difference that remained after propensity matching (HR not in the abstract). Radiotherapy was not randomised, so selection is likely.",
     "Patients with at least four of five features were called favourable: good performance status, no ascites, normal CA-125, platinum-sensitive tumour, nodal recurrence.",
 ], read=[("Int J Gynecol Cancer", "https://ijgc.bmj.com/content/early/2023/05/22/ijgc-2022-004200.full.pdf"), ("OCRA Research Exchange, abstract", "https://researchexchange.ocrahope.org/papers/ijgc-2022-004200")], tags=["Retrospective series", "Abstract only"])
@@ -235,7 +235,7 @@ SORBE = E("Swedish-Norwegian trial (Sorbe 2003): note on the entry below", "whic
 
 ALIENOR = E("ALIENOR / ENGOT-ov7 (international; NCT01770301)", "weekly paclitaxel vs weekly paclitaxel plus bevacizumab, sex cord-stromal tumour relapsed after platinum", [
     "Design: open-label randomised phase II, 60 patients (32 vs 28). Primary endpoint: 6-month progression-free rate.",
-    "Ray-Coquard I, et al. Effect of Weekly Paclitaxel With or Without Bevacizumab on Progression-Free Rate Among Patients With Relapsed Ovarian Sex Cord-Stromal Tumors: The ALIENOR/ENGOT-ov7 Randomized Clinical Trial. JAMA Oncol 2020." + sp(PL("Effect of Weekly Paclitaxel With or Without Bevacizumab on Progression-Free Rate Among Patients With Relapsed Ovarian Sex Cord-Stromal Tumors: The ALIENOR/ENGOT-ov7 Randomized Clinical Trial", "Ray-Coquard", 2020, pmid=33030515)),
+    "Ray-Coquard I, et al. Effect of Weekly Paclitaxel With or Without Bevacizumab on Progression-Free Rate Among Patients With Relapsed Ovarian Sex Cord-Stromal Tumors: The ALIENOR/ENGOT-ov7 Randomized Clinical Trial. JAMA Oncol 2020;6(12):1923-1930." + sp(PL("Effect of Weekly Paclitaxel With or Without Bevacizumab on Progression-Free Rate Among Patients With Relapsed Ovarian Sex Cord-Stromal Tumors: The ALIENOR/ENGOT-ov7 Randomized Clinical Trial", "Ray-Coquard", 2020, pmid=33030515)),
     ("Outcomes (paclitaxel vs combination), median follow-up 38.9 months:", [
         "6-month progression-free rate 71% (95% credible interval 55-84) vs 72% (55-87); probability that the combination is superior 57%, below the preset threshold.",
         "Median PFS 14.7 vs 14.9 months; objective response 25% (12-43) vs 44% (26-65)."]),
@@ -252,7 +252,7 @@ GOG264 = E("NRG/GOG 264 (USA; NCT01042522)", "paclitaxel-carboplatin (PC) vs ble
 
 GOG115 = E("GOG 115 (USA; Homesley 1999)", "BEP x4, granulosa cell and other stromal tumours", [
     "Design: single arm; 75 entered, 18 excluded.",
-    "Homesley HD, Bundy BN, Hurteau JA, Roth LM. Bleomycin, etoposide, and cisplatin combination therapy of ovarian granulosa cell tumors and other stromal malignancies: A Gynecologic Oncology Group study. Gynecol Oncol 1999." + sp(PL("Bleomycin, etoposide, and cisplatin combination therapy of ovarian granulosa cell tumors and other stromal malignancies: A Gynecologic Oncology Group study", "Homesley", 1999, pmid=10021290)),
+    "Homesley HD, Bundy BN, Hurteau JA, Roth LM. Bleomycin, etoposide, and cisplatin combination therapy of ovarian granulosa cell tumors and other stromal malignancies: A Gynecologic Oncology Group study. Gynecol Oncol 1999;72(2):131-137." + sp(PL("Bleomycin, etoposide, and cisplatin combination therapy of ovarian granulosa cell tumors and other stromal malignancies: A Gynecologic Oncology Group study", "Homesley", 1999, pmid=10021290)),
     "Outcomes: 37% (14 of 38) had a negative second-look laparotomy; 6 complete responders, median duration 24.4 months.",
     "Toxicity: two early bleomycin-related deaths, after which the bleomycin schedule was changed; grade 4 myelotoxicity 61%.",
 ], read=[("theMednet, abstract", "https://www.themednet.org/publications/bleomycin-etoposide-and-cisplatin-combination-therapy-of-ovarian-granulosa-cell-tumors-and-other-stromal-malignancies-a-gynecologic-oncology-group-study")], tags=["Single-arm phase II", "Abstract only"])
@@ -284,12 +284,12 @@ ZHANG = E("Adjuvant chemotherapy, stage IC (Zhang 2025, meta-analysis)", "chemot
 ], read=[("OCRA Research Exchange, abstract", "https://researchexchange.ocrahope.org/papers/jgo-2025-36-e100")], tags=["No randomised trials included", "Abstract only"])
 
 SEERGCT = E("SEER, operable granulosa cell tumour (Oseledchyk 2018)", "adjuvant chemotherapy vs none", [
-    "Oseledchyk A, Gennarelli RL, Leitao MM, et al. Adjuvant chemotherapy in patients with operable granulosa cell tumors of the ovary: a surveillance, epidemiology, and end results cohort study. Cancer Med 2018." + sp(PL("Adjuvant chemotherapy in patients with operable granulosa cell tumors of the ovary: a surveillance, epidemiology, and end results cohort study", "Oseledchyk", 2018, doi="10.1002/cam4.1447")),
+    "Oseledchyk A, Gennarelli RL, Leitao MM, et al. Adjuvant chemotherapy in patients with operable granulosa cell tumors of the ovary: a surveillance, epidemiology, and end results cohort study. Cancer Med 2018;7(6):2280-2287." + sp(PL("Adjuvant chemotherapy in patients with operable granulosa cell tumors of the ovary: a surveillance, epidemiology, and end results cohort study", "Oseledchyk", 2018, doi="10.1002/cam4.1447")),
     "Outcomes: 739 patients, 176 with chemotherapy. 5-year disease-specific survival with vs without: stage IC 97% vs 94% (p=0.49), stage II 89% vs 83% (p=0.56), stage III 73% vs 93% (p=0.18). Only 13 patients had adjuvant radiotherapy and they were excluded.",
 ], read=[("PMC full text", "https://pmc.ncbi.nlm.nih.gov/articles/PMC6010870")], tags=["Registry analysis"])
 
-RTGCT = E("Adjuvant radiotherapy in granulosa cell tumour (Int J Radiat Oncol Biol Phys, volume 79)", "adjuvant radiotherapy vs none, patients treated 1961-2006", [
-    "Role of Adjuvant Radiotherapy in Granulosa Cell Tumors of the Ovary. Int J Radiat Oncol Biol Phys, vol 79, issue 3 (authors not shown at the source read)." + sp(a("https://doi.org/10.1016/j.ijrobp.2009.12.005", "doi:10.1016/j.ijrobp.2009.12.005")),
+RTGCT = E("Princess Margaret, Toronto (Hauspy 2011)", "adjuvant radiotherapy vs none, patients treated 1961-2006", [
+    "Hauspy J, Beiner ME, Harley I, et al. Role of adjuvant radiotherapy in granulosa cell tumors of the ovary. Int J Radiat Oncol Biol Phys 2011;79(3):770-774." + sp(a("https://doi.org/10.1016/j.ijrobp.2009.12.005", "doi:10.1016/j.ijrobp.2009.12.005")),
     "Outcomes: 103 patients, 31 with adjuvant radiotherapy, mean follow-up 100 months. Median disease-free survival 251 months with and 112 months without radiotherapy, p=0.02; still significant on multivariate analysis, p=0.004. 44 patients were lost to follow-up.",
     "This is the largest radiotherapy series found; no randomised trial or meta-analysis of radiotherapy exists. For measurable disease, a 2021 case report (" + a("https://doi.org/10.7759/cureus.13154", "Singh, Cureus 2021") + ") describes 92-96% shrinkage of three peritoneal recurrences after 36-46 Gy.",
 ], read=[("OSTI record with abstract", "https://www.osti.gov/biblio/21491632-role-adjuvant-radiotherapy-granulosa-cell-tumors-ovary"), ("Case report, PMC", "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7935227/")], tags=["Retrospective series", "Abstract only"])
@@ -320,7 +320,7 @@ PLCO = E("PLCO, extended mortality results (USA; Pinsky 2016)", "CA-125 and tran
 
 SHIZ = E("Shizuoka trial (Japan, 2008)", "annual pelvic ultrasound and CA-125 vs no screening, asymptomatic postmenopausal women", [
     "Design: randomised 1985-1999; 41,688 vs 40,799 women (40,779 elsewhere in the abstract); mean follow-up 9.2 years.",
-    "Kobayashi H, Yamada Y, Sado T, et al. A randomized study of screening for ovarian cancer: a multicenter study in Japan. Int J Gynecol Cancer 2008:414-420." + sp(PL("A randomized study of screening for ovarian cancer: a multicenter study in Japan", "Kobayashi", 2008, doi="10.1111/j.1525-1438.2007.01035.x")),
+    "Kobayashi H, Yamada Y, Sado T, et al. A randomized study of screening for ovarian cancer: a multicenter study in Japan. Int J Gynecol Cancer 2008;18(3):414-420." + sp(PL("A randomized study of screening for ovarian cancer: a multicenter study in Japan", "Kobayashi", 2008, doi="10.1111/j.1525-1438.2007.01035.x")),
     "Outcomes: 27 cancers found by screening and 8 outside it, vs 32 in the control group; stage I 63% vs 38%, p=0.2285. Mortality not reported.",
 ], read=[("Epistemonikos record with abstract", "https://www.epistemonikos.org/fr/documents/cc4678246dac26d2321098e3e018bbd250ac13a0")], tags=["Abstract only"])
 
@@ -363,9 +363,9 @@ TANG = E("Salpingectomy in the general population (Tang 2025, meta-analysis)", "
 ], read=[("OCRA Research Exchange, abstract", "https://researchexchange.ocrahope.org/papers/jgo-2025-36-e8")], tags=["No randomised trials included", "Abstract only"])
 
 HANLEY = E("British Columbia, opportunistic salpingectomy (Hanley 2022; update 2026)", "salpingectomy at hysterectomy or instead of tubal ligation vs hysterectomy alone or tubal ligation", [
-    "Hanley GE, Pearce CL, Talhouk A, et al. Outcomes From Opportunistic Salpingectomy for Ovarian Cancer Prevention. JAMA Netw Open 2022." + sp(PL("Outcomes From Opportunistic Salpingectomy for Ovarian Cancer Prevention", "Hanley", 2022, doi="10.1001/jamanetworkopen.2021.47343")),
+    "Hanley GE, Pearce CL, Talhouk A, et al. Outcomes From Opportunistic Salpingectomy for Ovarian Cancer Prevention. JAMA Netw Open 2022;5(2):e2147343." + sp(PL("Outcomes From Opportunistic Salpingectomy for Ovarian Cancer Prevention", "Hanley", 2022, doi="10.1001/jamanetworkopen.2021.47343")),
     "2022: 25,889 with and 32,080 without salpingectomy; no serous ovarian cancers in the salpingectomy group against 5.27 expected (95% CI 1.78-19.29).",
-    "2026: Serous Ovarian Cancer Following Opportunistic Bilateral Salpingectomy, JAMA Netw Open, 2 February 2026 (" + a("https://doi.org/10.1001/jamanetworkopen.2025.57267", "doi:10.1001/jamanetworkopen.2025.57267") + "): more than 85,000 people, serous ovarian cancer 78% less likely after salpingectomy (news release; confidence interval not read there). Few events, and not randomised.",
+    "2026: Sowamber R, Mei AJ, Kaur P, et al. Serous Ovarian Cancer Following Opportunistic Bilateral Salpingectomy, JAMA Netw Open 2026;9(2):e2557267 (" + a("https://doi.org/10.1001/jamanetworkopen.2025.57267", "doi:10.1001/jamanetworkopen.2025.57267") + "): more than 85,000 people, serous ovarian cancer 78% less likely after salpingectomy (news release; confidence interval not read there). Few events, and not randomised.",
 ], read=[("PMC full text (2022)", "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8829665/"), ("EurekAlert (2026)", "https://www.eurekalert.org/news-releases/1114874")], tags=["Retrospective cohort"])
 
 SALSTER = E("SALSTER and HOPPSA (Sweden)", "register-based randomised trials of opportunistic salpingectomy", [
@@ -404,7 +404,7 @@ GUIDE_SECTIONS = [
         ("2026, platinum-sensitive recurrence:", "carboplatin with liposomal doxorubicin [Low; Strong], paclitaxel [Moderate; Strong] or gemcitabine [Moderate; Conditional]; bevacizumab may be added and continued [Moderate; Strong].", ""),
         ("2026, platinum-resistant recurrence:", "mirvetuximab soravtansine if folate receptor alpha positive [High; Strong]; liposomal doxorubicin [High; Strong]; weekly or 3-weekly paclitaxel, or bevacizumab with chemotherapy [Moderate; Strong]; relacorilant with nab-paclitaxel [Moderate; Conditional].", ""),
         ("2026, no recommendation:", "secondary cytoreduction and HIPEC at recurrence (insufficient evidence or agreement).", ""),
-    ], "Gaillard S, Tew WP, et al. Neoadjuvant Chemotherapy for Newly Diagnosed, Advanced Ovarian Cancer: ASCO Guideline Update. J Clin Oncol 2025. " + PL("Neoadjuvant Chemotherapy for Newly Diagnosed, Advanced Ovarian Cancer: ASCO Guideline Update", "Gaillard", 2025, doi="10.1200/JCO-24-02589")
+    ], "Gaillard S, Lacchetti C, Armstrong DK, et al. Neoadjuvant Chemotherapy for Newly Diagnosed, Advanced Ovarian Cancer: ASCO Guideline Update. J Clin Oncol 2025;43(7):868-891. " + PL("Neoadjuvant Chemotherapy for Newly Diagnosed, Advanced Ovarian Cancer: ASCO Guideline Update", "Gaillard", 2025, doi="10.1200/JCO-24-02589")
       + ". Lesnock JL, Temin S, Bouberhan S, et al. Systemic Treatment of Ovarian Cancer Recurrence: ASCO Living Guideline, Version 2026.1.0. J Clin Oncol 2026;44(28):2725-2744. " + PL("Systemic Treatment of Ovarian Cancer Recurrence: ASCO Living Guideline, Version 2026.1.0", "Lesnock", 2026, doi="10.1200/JCO-26-01591")
       + ". Grades: [evidence quality; strength]. Read at: " + a("https://researchexchange.ocrahope.org/papers/jco-24-02589", "2025 abstract") + "; " + a("https://ascopubs.org/doi/10.1200/JCO-26-01591", "2026 full text") + "."),
     G("top", "UK: BGCS 2024 and NICE NG241 (2024)", [
