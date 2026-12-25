@@ -44,5 +44,5 @@ async function drag(w,el,x1,y1,x2,y2){touch(w,el,'pointerdown',x1,y1);for(var i=
  var h2=area.querySelector('h2');s.collapse(d.createTreeWalker(h2,4).nextNode(),0);d.execCommand('delete');await sleep(50);log(true,'joining a heading with the text above: '+(E.content()===E.state.start?'no change':'changed, spans left: '+(E.content().split('<span style').length-E.state.start.split('<span style').length)));
  // GitHub reachable from a page: a write without a key must come back as a readable refusal
  for(var m of ['POST','PATCH']){try{var x=await fetch('https://api.github.com/repos/knockitdown20/NeoRO/git/'+(m==='POST'?'blobs':'refs/heads/main'),{method:m,headers:{'Content-Type':'application/json'},body:'{}'});log(x.status===401||x.status===404||x.status===403,'GitHub answers '+m+' from this site, and refuses it without a key: '+x.status);}catch(z){log(false,m+' '+z);}}
-}catch(e){log(false,'stopped: '+e+'\n'+e.stack);}L.textContent+='finished\n';sessionStorage.removeItem('neoro-editor-practice');})();
+}catch(e){log(false,'stopped: '+e+'\n'+e.stack);}L.textContent+='finished\n';sessionStorage.removeItem('neoro-editor-practice');})();//
 </script></body></html>

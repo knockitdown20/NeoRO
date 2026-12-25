@@ -17,6 +17,7 @@
 .nro-bar{display:flex;flex-wrap:wrap;align-items:center;gap:2px;padding:5px 8px;max-width:1140px;margin:0 auto}
 .nro-bar i{width:1px;height:24px;background:#ccd6de;margin:0 4px}.nro-gap{flex:1}
 .nro-bar .nro-text{margin-left:5px}
+#nro-ui .nro-cancel svg{display:none}
 .nro-bar b{font-family:Georgia,serif;font-size:1.1rem}.nro-bar em{font-family:Georgia,serif;font-size:1.1rem}
 .nro-note{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;padding:.4rem .9rem;background:#eef4f9;border-top:1px solid #d5e0e9;font-size:.9rem}
 #nro-ui .nro-note button{height:34px}
@@ -49,6 +50,8 @@ body.nro-dragging,body.nro-dragging *{cursor:grabbing!important;-webkit-user-sel
 .nro-clash{border-top:1px solid #d5e0e9;padding:.6rem 0}.nro-where{font-weight:600;margin-bottom:.3rem}
 .nro-side{border-left:4px solid #1f7ac2;background:#f3f7fa;padding:.35rem .6rem;margin:.35rem 0;max-height:14rem;overflow:auto;font-size:.92rem}
 .nro-side+.nro-side{border-left-color:#d08a00;background:#fdf8ec}.nro-side small{color:#54616c}
-@media (max-width:620px){.nro-bar{gap:0;padding:4px}.nro-bar i{display:none}.nro-bar>.nro-text{margin-left:4px}#nro-ui .nro-bar button{min-width:36px;padding:0 6px}#nro-ui .nro-bar .nro-text{padding:0 9px}
+@media (max-width:620px){.nro-bar{gap:0;padding:4px}.nro-bar i{display:none}.nro-bar>.nro-text{margin-left:4px}#nro-ui .nro-bar button{min-width:36px;padding:0 6px}#nro-ui .nro-bar .nro-text{padding:0 10px}
+#nro-ui .nro-cancel span{display:none}#nro-ui .nro-cancel svg{display:block}#nro-ui .nro-bar .nro-cancel{padding:0 6px;border-color:transparent}
+
 #nro-ui .nro-unitbar button{min-width:36px;padding:0 5px}#nro-ui .nro-unitbar .nro-text{padding:0 7px}.nro-h{width:22px;height:22px}}
 @media print{#nro-ui{display:none}}
