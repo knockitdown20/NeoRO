@@ -15,6 +15,7 @@ REFS = {}
 # Matches below 0.85 that were checked by hand: each was found by the DOI given in the source read, and journal,
 # year and first author agree (the lookup title was a short description, so the title score is low).
 HAND_CHECKED = {
+    "Schwameis_2023_Verification of the prognostic precision": "37748967",
 }
 _PMIDS_FILE = os.path.join(ROOT, "data", "pmids_uterus.json")
 try:

@@ -1,27 +1,4 @@
 {
- "Zhao_2025_2023 FIGO Staging of Endometrial Cancer ": {
-  "first": "Zhao",
-  "title": "2023 FIGO Staging of Endometrial Cancer with Molecular Classification: Dawn and Challenges",
-  "year": "2025"
- },
- "Schwameis_2023_Verification of the prognostic precision": {
-  "first": "Schwameis",
-  "title": "Verification of the prognostic precision of the new 2023 FIGO staging system in endometrial cancer patients",
-  "year": "2023",
-  "doi": "10.1016/j.ejca.2023.113317"
- },
- "Raffone_2019_TCGA molecular groups of endometrial can": {
-  "first": "Raffone",
-  "title": "TCGA molecular groups of endometrial cancer: Pooled data about prognosis",
-  "year": "2019",
-  "doi": "10.1016/j.ygyno.2019.08.019"
- },
- "Hurmuz_2026_Prognostic Impact of POLE Exonuclease-Do": {
-  "first": "Hurmuz",
-  "title": "Prognostic Impact of POLE Exonuclease-Domain Mutations in Endometrial Cancer: A Systematic Review and Meta-Analysis",
-  "year": "2026",
-  "doi": "10.3390/cancers18040597"
- },
  "Suneja_2024_Short-Course Adjuvant Vaginal Cuff Brach": {
   "first": "Suneja",
   "title": "Short-Course Adjuvant Vaginal Cuff Brachytherapy in Early Endometrial Cancer Compared with Standard of Care (SAVE): A Randomized Clinical Trial",
@@ -45,16 +22,5 @@
   "title": "Improved overall survival with combined chemotherapy and radiation in stage I uterine carcinosarcoma: A National Cancer Database study",
   "year": "2025",
   "doi": "10.1016/j.ygyno.2025.04.098"
- },
- "Carroll_2014_Uterine adenosarcoma: An analysis on man": {
-  "first": "Carroll",
-  "title": "Uterine adenosarcoma: An analysis on management, outcomes, and risk factors for recurrence",
-  "year": "2014"
- },
- "Vordermark_2020_The Role of Postoperative Radiotherapy f": {
-  "first": "Vordermark",
-  "title": "The Role of Postoperative Radiotherapy for Carcinosarcoma of the Uterus",
-  "year": "2020",
-  "doi": "10.3390/cancers12123573"
  }
 }
