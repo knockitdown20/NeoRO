@@ -1,0 +1,17 @@
+name: Read PubMed abstracts (cervix)
+on:
+  push:
+    branches: [claude/cervix-reading]
+    paths: ["reading/request.json"]
+permissions:
+  contents: write
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 reading/fetch.py
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add reading && git commit -m "Reading results" && git push
