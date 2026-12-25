@@ -1,0 +1,794 @@
+{
+ "van der Velden_2011_Primary groin irradiation versus primary": {
+  "pmid": "21563133",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Primary groin irradiation versus primary groin surgery for early vulvar cancer.",
+  "source": "Cochrane Database Syst Rev",
+  "pubdate": "2011 May 11",
+  "first_author": "van der Velden J",
+  "n_hits": 1
+ },
+ "Shylasree_2011_Chemoradiation for advanced primary vulv": {
+  "pmid": "21491387",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Chemoradiation for advanced primary vulval cancer.",
+  "source": "Cochrane Database Syst Rev",
+  "pubdate": "2011 Apr 13",
+  "first_author": "Shylasree TS",
+  "n_hits": 1
+ },
+ "Yeku_2025_Primary results of a phase 2 study of ci": {
+  "pmid": null,
+  "how": "author+words"
+ },
+ "Federico_2026_p16(INK4a) immunohistochemical expressio": {
+  "pmid": "42363576",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "p16(INK4a) immunohistochemical expression is a strong predictor of treatment response and survival in patients with locally advanced squamous cell vulvar cancer undergoing upfront chemoradiotherapy.",
+  "source": "J Gynecol Oncol",
+  "pubdate": "2026 Nov",
+  "first_author": "Federico A",
+  "n_hits": 1
+ },
+ "Maiorano_2025_Immunotherapy and Advanced Vulvar Cancer": {
+  "pmid": "40723274",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Immunotherapy and Advanced Vulvar Cancer: A Systematic Review and Meta-Analysis of Survival and Safety Outcomes.",
+  "source": "Cancers (Basel)",
+  "pubdate": "2025 Jul 19",
+  "first_author": "Maiorano MFP",
+  "n_hits": 1
+ },
+ "Ferrari_2024_Adjuvant Radiotherapy for Groin Node Met": {
+  "pmid": "38774492",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Adjuvant Radiotherapy for Groin Node Metastases Following Surgery for Vulvar Cancer: A Systematic Review.",
+  "source": "Oncol Rev",
+  "pubdate": "2024",
+  "first_author": "Ferrari F",
+  "n_hits": 1
+ },
+ "Carlson_2008_A randomized phase III trial of VH fibri": {
+  "pmid": "18482765",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "A randomized phase III trial of VH fibrin sealant to reduce lymphedema after inguinal lymph node dissection: a Gynecologic Oncology Group study.",
+  "source": "Gynecol Oncol",
+  "pubdate": "2008 Jul",
+  "first_author": "Carlson JW",
+  "n_hits": 1
+ },
+ "Ignatov_2016_Adjuvant radiotherapy for vulvar cancer ": {
+  "pmid": "26498775",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Adjuvant radiotherapy for vulvar cancer with close or positive surgical margins.",
+  "source": "J Cancer Res Clin Oncol",
+  "pubdate": "2016 Feb",
+  "first_author": "Ignatov T",
+  "n_hits": 1
+ },
+ "Natesan_2017_Primary Versus Preoperative Radiation fo": {
+  "pmid": "28333840",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Primary Versus Preoperative Radiation for Locally Advanced Vulvar Cancer.",
+  "source": "Int J Gynecol Cancer",
+  "pubdate": "2017 May",
+  "first_author": "Natesan D",
+  "n_hits": 1
+ },
+ "Okonogi_2024_Significance of definitive concurrent ch": {
+  "pmid": "38568430",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Significance of definitive concurrent chemoradiotherapy for vulvar cancer: a Japanese Gynecologic Oncology Group nationwide survey study.",
+  "source": "Jpn J Radiol",
+  "pubdate": "2024 Jul",
+  "first_author": "Okonogi N",
+  "n_hits": 1
+ },
+ "Li_2024_Review effects of radiation treatment on": {
+  "pmid": "39324004",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Review effects of radiation treatment on HPV-related vulvar cancer: a meta-analysis and systematic review.",
+  "source": "Front Oncol",
+  "pubdate": "2024",
+  "first_author": "Li W",
+  "n_hits": 1
+ },
+ "Hurt_2018_Recurrence of vulval intraepithelial neo": {
+  "pmid": "29336101",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Recurrence of vulval intraepithelial neoplasia following treatment with cidofovir or imiquimod: results from a multicentre, randomised, phase II trial (RT3VIN).",
+  "source": "BJOG",
+  "pubdate": "2018 Aug",
+  "first_author": "Hurt CN",
+  "n_hits": 1
+ },
+ "Triumbari_2021_18F-FDG PET and 18F-FDG PET/CT in Vulvar": {
+  "pmid": "33234921",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "18F-FDG PET and 18F-FDG PET/CT in Vulvar Cancer: A Systematic Review and Meta-analysis.",
+  "source": "Clin Nucl Med",
+  "pubdate": "2021 Feb 1",
+  "first_author": "Triumbari EKA",
+  "n_hits": 1
+ },
+ "Verri_2022_The Role of Ultrasound in the Evaluation": {
+  "pmid": "35804853",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "The Role of Ultrasound in the Evaluation of Inguinal Lymph Nodes in Patients with Vulvar Cancer: A Systematic Review and Meta-Analysis.",
+  "source": "Cancers (Basel)",
+  "pubdate": "2022 Jun 23",
+  "first_author": "Verri D",
+  "n_hits": 1
+ },
+ "Fons_2023_Selective Removal of Only Clinically Sus": {
+  "pmid": "37568661",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Selective Removal of Only Clinically Suspicious Positive Lymph Nodes Instead of a Complete Inguino-Femoral Lymph Node Dissection in Squamous Cell Carcinoma of the Vulva.",
+  "source": "Cancers (Basel)",
+  "pubdate": "2023 Jul 28",
+  "first_author": "Fons G",
+  "n_hits": 1
+ },
+ "Xanthopoulos_2018_Survival Benefit of Adjuvant Radiation T": {
+  "pmid": "30134287",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Survival Benefit of Adjuvant Radiation Therapy in Node-positive Vulvar Cancer.",
+  "source": "Am J Clin Oncol",
+  "pubdate": "2018 Sep",
+  "first_author": "Xanthopoulos EP",
+  "n_hits": 1
+ },
+ "Stankiewicz Karita_2022_Effect of Human Papillomavirus Vaccine t": {
+  "pmid": null,
+  "how": "author+words"
+ },
+ "Oleszczuk_2026_Brachytherapy in vulvar cancer: Clinical": {
+  "pmid": "42069444",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Brachytherapy in vulvar cancer: Clinical outcome and safety from a single center experience.",
+  "source": "Brachytherapy",
+  "pubdate": "2026 Jul-Aug",
+  "first_author": "Oleszczuk A",
+  "n_hits": 1
+ },
+ "Jääskeläinen_2025_Clinical outcome of high-dose-rate inter": {
+  "pmid": "41152056",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Clinical outcome of high-dose-rate interstitial brachytherapy in vulvar cancer: A single institutional experience.",
+  "source": "Brachytherapy",
+  "pubdate": "2026 Jan-Feb",
+  "first_author": "Kärkkäinen H",
+  "n_hits": 1
+ },
+ "Wang_2024_Dose-response relationship between volum": {
+  "pmid": "38851692",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Dose-response relationship between volume base dose and tumor local control in definitive radiotherapy for vaginal cancer.",
+  "source": "BMC Cancer",
+  "pubdate": "2024 Jun 8",
+  "first_author": "Wang Z",
+  "n_hits": 1
+ },
+ "Miyamoto_2013_Concurrent chemoradiation for vaginal ca": {
+  "pmid": "23762284",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Concurrent chemoradiation for vaginal cancer.",
+  "source": "PLoS One",
+  "pubdate": "2013",
+  "first_author": "Miyamoto DT",
+  "n_hits": 1
+ },
+ "Hellman_2014_Human papillomavirus, p16(INK4A), and Ki": {
+  "pmid": "24525695",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Human papillomavirus, p16(INK4A), and Ki-67 in relation to clinicopathological variables and survival in primary carcinoma of the vagina.",
+  "source": "Br J Cancer",
+  "pubdate": "2014 Mar 18",
+  "first_author": "Hellman K",
+  "n_hits": 1
+ },
+ "Martins_2021_Topical estrogen, testosterone, and vagi": {
+  "pmid": "34112100",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Topical estrogen, testosterone, and vaginal dilator in the prevention of vaginal stenosis after radiotherapy in women with cervical cancer: a randomized clinical trial.",
+  "source": "BMC Cancer",
+  "pubdate": "2021 Jun 10",
+  "first_author": "Martins J",
+  "n_hits": 1
+ },
+ "Delia_2019_Clinical Evaluation of Low-Molecular-Wei": {
+  "pmid": "30861510",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Clinical Evaluation of Low-Molecular-Weight Hyaluronic Acid-Based Treatment on Onset of Acute Side Effects in Women Receiving Adjuvant Radiotherapy after Cervical Surgery: A Randomized Clinical Trial.",
+  "source": "Oncol Res Treat",
+  "pubdate": "2019",
+  "first_author": "Delia P",
+  "n_hits": 1
+ },
+ "Denton_2003_Interventions for the physical aspects o": {
+  "pmid": "12535485",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Interventions for the physical aspects of sexual dysfunction in women following pelvic radiotherapy.",
+  "source": "Cochrane Database Syst Rev",
+  "pubdate": "2003",
+  "first_author": "Denton AS",
+  "n_hits": 1
+ },
+ "Haddad_2025_Use of vaginal dilators and effects on v": {
+  "pmid": null,
+  "how": "author+words"
+ },
+ "Morrison_2024_British Gynaecological Cancer Society (B": {
+  "pmid": "38043220",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "British Gynaecological Cancer Society (BGCS) vulval cancer guidelines: An update on recommendations for practice 2023.",
+  "source": "Eur J Obstet Gynecol Reprod Biol",
+  "pubdate": "2024 Jan",
+  "first_author": "Morrison J",
+  "n_hits": 1
+ },
+ "Jiang_2025_Efficacy and safety of biweekly single-d": {
+  "pmid": "40543844",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Efficacy and safety of biweekly single-dose actinomycin D versus multiday methotrexate in low-risk gestational trophoblastic neoplasia: a prospective multicenter randomized trial.",
+  "source": "Ann Oncol",
+  "pubdate": "2025 Oct",
+  "first_author": "Jiang F",
+  "n_hits": 1
+ },
+ "Hao_2021_Direct comparisons of efficacy and safet": {
+  "pmid": "34663255",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Direct comparisons of efficacy and safety between actinomycin-D and methotrexate in women with low-risk gestational trophoblastic neoplasia: a meta-analysis of randomized and high-quality non-randomized studies.",
+  "source": "BMC Cancer",
+  "pubdate": "2021 Oct 18",
+  "first_author": "Hao J",
+  "n_hits": 1
+ },
+ "Wang_2017_Prophylactic chemotherapy for hydatidifo": {
+  "pmid": "28892119",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Prophylactic chemotherapy for hydatidiform mole to prevent gestational trophoblastic neoplasia.",
+  "source": "Cochrane Database Syst Rev",
+  "pubdate": "2017 Sep 11",
+  "first_author": "Wang Q",
+  "n_hits": 1
+ },
+ "Ji_2022_Efficacies of FAEV and EMA/CO regimens a": {
+  "pmid": "35459802",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Efficacies of FAEV and EMA/CO regimens as primary treatment for gestational trophoblastic neoplasia.",
+  "source": "Br J Cancer",
+  "pubdate": "2022 Aug",
+  "first_author": "Ji M",
+  "n_hits": 1
+ },
+ "Barcellini_2023_Radiation Therapy for Gestational Tropho": {
+  "pmid": "37835511",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Radiation Therapy for Gestational Trophoblastic Neoplasia: Forward-Looking Lessons Learnt.",
+  "source": "Cancers (Basel)",
+  "pubdate": "2023 Sep 30",
+  "first_author": "Barcellini A",
+  "n_hits": 1
+ },
+ "Ngan_2025_Diagnosis and management of gestational ": {
+  "pmid": "40631439",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Diagnosis and management of gestational trophoblastic disease: 2025 update.",
+  "source": "Int J Gynaecol Obstet",
+  "pubdate": "2025 Sep",
+  "first_author": "Ngan HYS",
+  "n_hits": 1
+ },
+ "Trimbos_2003_International Collaborative Ovarian Neop": {
+  "pmid": "12529343",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "International Collaborative Ovarian Neoplasm trial 1 and Adjuvant ChemoTherapy In Ovarian Neoplasm trial: two parallel randomized phase III trials of adjuvant chemotherapy in patients with early-stage ovarian carcinoma.",
+  "source": "J Natl Cancer Inst",
+  "pubdate": "2003 Jan 15",
+  "first_author": "Trimbos JB",
+  "n_hits": 1
+ },
+ "Lawrie_2015_Adjuvant (post-surgery) chemotherapy for": {
+  "pmid": "26676202",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Adjuvant (post-surgery) chemotherapy for early stage epithelial ovarian cancer.",
+  "source": "Cochrane Database Syst Rev",
+  "pubdate": "2015 Dec 17",
+  "first_author": "Lawrie TA",
+  "n_hits": 1
+ },
+ "Young_1990_Adjuvant therapy in stage I and stage II": {
+  "pmid": "2181310",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Adjuvant therapy in stage I and stage II epithelial ovarian cancer. Results of two prospective randomized trials.",
+  "source": "N Engl J Med",
+  "pubdate": "1990 Apr 12",
+  "first_author": "Young RC",
+  "n_hits": 1
+ },
+ "Vergote_2018_Neoadjuvant chemotherapy versus debulkin": {
+  "pmid": "30413383",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Neoadjuvant chemotherapy versus debulking surgery in advanced tubo-ovarian cancers: pooled analysis of individual patient data from the EORTC 55971 and CHORUS trials.",
+  "source": "Lancet Oncol",
+  "pubdate": "2018 Dec",
+  "first_author": "Vergote I",
+  "n_hits": 1
+ },
+ "Fagotti_2020_Randomized trial of primary debulking su": {
+  "pmid": "33028623",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Randomized trial of primary debulking surgery versus neoadjuvant chemotherapy for advanced epithelial ovarian cancer (SCORPION-NCT01461850).",
+  "source": "Int J Gynecol Cancer",
+  "pubdate": "2020 Nov",
+  "first_author": "Fagotti A",
+  "n_hits": 1
+ },
+ "Onda_2020_Comparison of survival between primary d": {
+  "pmid": "32179446",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Comparison of survival between primary debulking surgery and neoadjuvant chemotherapy for stage III/IV ovarian, tubal and peritoneal cancers in phase III randomised trial.",
+  "source": "Eur J Cancer",
+  "pubdate": "2020 May",
+  "first_author": "Onda T",
+  "n_hits": 1
+ },
+ "Tius_2025_Surgical timing in advanced ovarian canc": {
+  "pmid": "41420991",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Surgical timing in advanced ovarian cancer during the TRUST trial era: A systematic review, meta-analysis and study-level meta-regression of randomized controlled trials.",
+  "source": "Eur J Surg Oncol",
+  "pubdate": "2026 Feb",
+  "first_author": "Tius V",
+  "n_hits": 1
+ },
+ "Ronsini_2026_Primary Debulking Surgery Versus Neoadju": {
+  "pmid": "42065038",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Primary Debulking Surgery Versus Neoadjuvant Chemotherapy in Advanced Ovarian Cancer: A Meta-Analysis of All Randomized Clinical Trials with Subgroup Analysis by Patient Profile.",
+  "source": "Oncol Res",
+  "pubdate": "2026",
+  "first_author": "Ronsini C",
+  "n_hits": 1
+ },
+ "Coada_2023_Optimal number of neoadjuvant chemothera": {
+  "pmid": "37743060",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Optimal number of neoadjuvant chemotherapy cycles prior to interval debulking surgery in advanced epithelial ovarian cancer: a systematic review and meta-analysis of progression-free survival and overall survival.",
+  "source": "J Gynecol Oncol",
+  "pubdate": "2023 Nov",
+  "first_author": "Coada CA",
+  "n_hits": 1
+ },
+ "Rose_2004_Secondary surgical cytoreduction for adv": {
+  "pmid": "15590951",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Secondary surgical cytoreduction for advanced ovarian carcinoma.",
+  "source": "N Engl J Med",
+  "pubdate": "2004 Dec 9",
+  "first_author": "Rose PG",
+  "n_hits": 1
+ },
+ "Tangjitgamol_2013_Interval debulking surgery for advanced ": {
+  "pmid": "23633332",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Interval debulking surgery for advanced epithelial ovarian cancer.",
+  "source": "Cochrane Database Syst Rev",
+  "pubdate": "2013 Apr 30",
+  "first_author": "Tangjitgamol S",
+  "n_hits": 1
+ },
+ "Rutten_2017_Laparoscopy to Predict the Result of Pri": {
+  "pmid": "28029317",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Laparoscopy to Predict the Result of Primary Cytoreductive Surgery in Patients With Advanced Ovarian Cancer: A Randomized Controlled Trial.",
+  "source": "J Clin Oncol",
+  "pubdate": "2017 Feb 20",
+  "first_author": "Rutten MJ",
+  "n_hits": 1
+ },
+ "Banerjee_2021_Maintenance olaparib for patients with n": {
+  "pmid": "34715071",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Maintenance olaparib for patients with newly diagnosed advanced ovarian cancer and a BRCA mutation (SOLO1/GOG 3004): 5-year follow-up of a randomised, double-blind, placebo-controlled, phase 3 trial.",
+  "source": "Lancet Oncol",
+  "pubdate": "2021 Dec",
+  "first_author": "Banerjee S",
+  "n_hits": 1
+ },
+ "Friedlander_2018_Long-term efficacy, tolerability and ove": {
+  "pmid": "30353045",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Long-term efficacy, tolerability and overall survival in patients with platinum-sensitive, recurrent high-grade serous ovarian cancer treated with maintenance olaparib capsules following response to chemotherapy.",
+  "source": "Br J Cancer",
+  "pubdate": "2018 Oct",
+  "first_author": "Friedlander M",
+  "n_hits": 1
+ },
+ "Matulonis_2025_ENGOT-OV16/NOVA trial of niraparib in re": {
+  "pmid": "40139026",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "ENGOT-OV16/NOVA trial of niraparib in recurrent ovarian cancer: Survival and long-term safety.",
+  "source": "Gynecol Oncol",
+  "pubdate": "2025 Apr",
+  "first_author": "Matulonis UA",
+  "n_hits": 1
+ },
+ "Scambia_2024_Final Overall Survival Results From SOLO": {
+  "pmid": "39668137",
+  "how": "doi",
+  "score": 0.533,
+  "pubmed_title": "Olaparib as Treatment Versus Nonplatinum Chemotherapy in Patients With Platinum-Sensitive Relapsed Ovarian Cancer: Phase III SOLO3 Study Final Overall Survival Results.",
+  "source": "J Clin Oncol",
+  "pubdate": "2025 Apr 20",
+  "first_author": "Scambia G",
+  "n_hits": 1
+ },
+ "Liu_2022_Olaparib With or Without Cediranib Versu": {
+  "pmid": "35290101",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Olaparib With or Without Cediranib Versus Platinum-Based Chemotherapy in Recurrent Platinum-Sensitive Ovarian Cancer (NRG-GY004): A Randomized, Open-Label, Phase III Trial.",
+  "source": "J Clin Oncol",
+  "pubdate": "2022 Jul 1",
+  "first_author": "Liu JF",
+  "n_hits": 1
+ },
+ "Jiang_2024_Surgery versus no surgery in platinum-se": {
+  "pmid": "38824243",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Surgery versus no surgery in platinum-sensitive relapsed ovarian cancer: final overall survival analysis of the SOC-1 randomized phase 3 trial.",
+  "source": "Nat Med",
+  "pubdate": "2024 Aug",
+  "first_author": "Jiang R",
+  "n_hits": 1
+ },
+ "van de Laar_2017_Correspondence: Premature Stop of the SO": {
+  "pmid": "28002207",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Correspondence: Premature Stop of the SOCceR Trial, a Multicenter Randomized Controlled Trial on Secondary Cytoreductive Surgery: Netherlands Trial Register Number: NTR3337.",
+  "source": "Int J Gynecol Cancer",
+  "pubdate": "2017 Jan",
+  "first_author": "van de Laar R",
+  "n_hits": 1
+ },
+ "Wang_2024_Secondary cytoreductive surgery in plati": {
+  "pmid": "39680146",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Secondary cytoreductive surgery in platinum-sensitive relapsed ovarian cancer: a meta-analysis of randomized controlled trials.",
+  "source": "Arch Gynecol Obstet",
+  "pubdate": "2025 Feb",
+  "first_author": "Lin Q",
+  "n_hits": 1
+ },
+ "Kim_2025_Survival impact and prognostic factors o": {
+  "pmid": "41259845",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Survival impact and prognostic factors of secondary cytoreduction in platinum-sensitive recurrent ovarian cancer: a systematic review and trial-level meta-analysis.",
+  "source": "Int J Gynecol Cancer",
+  "pubdate": "2026 Jan",
+  "first_author": "Kim JH",
+  "n_hits": 1
+ },
+ "Taliento_2025_Cytoreductive Surgery Plus HIPEC in Recu": {
+  "pmid": "39904852",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Cytoreductive Surgery Plus HIPEC in Recurrent or Newly Diagnosed Advanced Epithelial Ovarian Cancer: a Meta-analysis.",
+  "source": "Ann Surg Oncol",
+  "pubdate": "2025 May",
+  "first_author": "Taliento C",
+  "n_hits": 1
+ },
+ "Liu_2025_Efficacy and safety of secondary cytored": {
+  "pmid": "41214655",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Efficacy and safety of secondary cytoreductive surgery with hyperthermic intraperitoneal chemotherapy in platinum-sensitive recurrent ovarian cancer: a systematic review and meta-analysis.",
+  "source": "World J Surg Oncol",
+  "pubdate": "2025 Nov 10",
+  "first_author": "Liu HY",
+  "n_hits": 1
+ },
+ "Pignata_2021_Carboplatin-based doublet plus bevacizum": {
+  "pmid": "33539744",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Carboplatin-based doublet plus bevacizumab beyond progression versus carboplatin-based doublet alone in patients with platinum-sensitive ovarian cancer: a randomised, phase 3 trial.",
+  "source": "Lancet Oncol",
+  "pubdate": "2021 Feb",
+  "first_author": "Pignata S",
+  "n_hits": 1
+ },
+ "Pfisterer_2020_Bevacizumab and platinum-based combinati": {
+  "pmid": "32305099",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Bevacizumab and platinum-based combinations for recurrent ovarian cancer: a randomised, open-label, phase 3 trial.",
+  "source": "Lancet Oncol",
+  "pubdate": "2020 May",
+  "first_author": "Pfisterer J",
+  "n_hits": 1
+ },
+ "Gaitskell_2023_Angiogenesis inhibitors for the treatmen": {
+  "pmid": "37185961",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Angiogenesis inhibitors for the treatment of epithelial ovarian cancer.",
+  "source": "Cochrane Database Syst Rev",
+  "pubdate": "2023 Apr 18",
+  "first_author": "Gaitskell K",
+  "n_hits": 1
+ },
+ "Hreshchyshyn_1980_The role of adjuvant therapy in Stage I ": {
+  "pmid": "6252780",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "The role of adjuvant therapy in Stage I ovarian cancer.",
+  "source": "Am J Obstet Gynecol",
+  "pubdate": "1980 Sep 15",
+  "first_author": "Hreshchyshyn MM",
+  "n_hits": 1
+ },
+ "Dent_2000_Second primary malignancies following th": {
+  "pmid": "10690389",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Second primary malignancies following the treatment of early stage ovarian cancer: update of a study by the National Cancer Institute of Canada--Clinical Trials Group (NCIC-CTG).",
+  "source": "Ann Oncol",
+  "pubdate": "2000 Jan",
+  "first_author": "Dent SF",
+  "n_hits": 1
+ },
+ "Varia_2003_Intraperitoneal radioactive phosphorus (": {
+  "pmid": "12885800",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Intraperitoneal radioactive phosphorus (32P) versus observation after negative second-look laparotomy for stage III ovarian carcinoma: a randomized trial of the Gynecologic Oncology Group.",
+  "source": "J Clin Oncol",
+  "pubdate": "2003 Aug 1",
+  "first_author": "Varia MA",
+  "n_hits": 1
+ },
+ "Einhorn_2003_A systematic overview of radiation thera": {
+  "pmid": "14596514",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "A systematic overview of radiation therapy effects in ovarian cancer.",
+  "source": "Acta Oncol",
+  "pubdate": "2003",
+  "first_author": "Einhorn N",
+  "n_hits": 3
+ },
+ "Yu_2021_Survival Analysis of Radiation Therapy i": {
+  "pmid": "33628244",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Survival Analysis of Radiation Therapy in Ovarian Cancer: A SEER Database Analysis.",
+  "source": "J Oncol",
+  "pubdate": "2021",
+  "first_author": "Yu L",
+  "n_hits": 1
+ },
+ "Roy_2021_Adjuvant Treatment of Early Ovarian Clea": {
+  "pmid": "32971514",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Adjuvant Treatment of Early Ovarian Clear Cell Carcinoma: A Population-Based Study of Whole Abdominal Versus Pelvic Nodal Radiotherapy.",
+  "source": "J Natl Compr Canc Netw",
+  "pubdate": "2020 Sep 24",
+  "first_author": "Roy S",
+  "n_hits": 1
+ },
+ "Macchia_2025_Stereotactic Ablative Radiation Therapy ": {
+  "pmid": "39326506",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Stereotactic Ablative Radiation Therapy for Oligometastatic Ovarian Cancer Lymph Node Disease: The MITO-RT3/RAD Phase II Trial.",
+  "source": "Int J Radiat Oncol Biol Phys",
+  "pubdate": "2025 Mar 1",
+  "first_author": "Macchia G",
+  "n_hits": 1
+ },
+ "Macchia_2025_Treatment of Oligometastatic Parenchymal": {
+  "pmid": "40174649",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Treatment of Oligometastatic Parenchymal Lesions in Ovarian Cancer With Stereotactic Ablative Radiation Therapy: A Multicenter Prospective Phase 2 Trial (MITO RT3/RAD).",
+  "source": "Int J Radiat Oncol Biol Phys",
+  "pubdate": "2025 Sep 1",
+  "first_author": "Macchia G",
+  "n_hits": 1
+ },
+ "Jiang_2018_Palliative Radiation Therapy for Recurre": {
+  "pmid": "29040187",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Palliative Radiation Therapy for Recurrent Ovarian Cancer: Efficacy and Predictors of Clinical Response.",
+  "source": "Int J Gynecol Cancer",
+  "pubdate": "2018 Jan",
+  "first_author": "Jiang G",
+  "n_hits": 1
+ },
+ "Anghel_2024_Optimizing Palliative Pelvic Radiotherap": {
+  "pmid": "38473019",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Optimizing Palliative Pelvic Radiotherapy in Gynecological Cancers: A Systematic Review and Analysis.",
+  "source": "Diagnostics (Basel)",
+  "pubdate": "2024 Mar 5",
+  "first_author": "Anghel B",
+  "n_hits": 1
+ },
+ "Lee_2023_Radiotherapy in recurrent ovarian cancer": {
+  "pmid": "37217239",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Radiotherapy in recurrent ovarian cancer: updated results of involved-field radiation therapy.",
+  "source": "Int J Gynecol Cancer",
+  "pubdate": "2023 Jul 3",
+  "first_author": "Lee BM",
+  "n_hits": 1
+ },
+ "Zhuang_2023_The Prognostic Significance of Adjuvant ": {
+  "pmid": "37957122",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "The Prognostic Significance of Adjuvant Chemotherapy in Adult Ovarian Granulosa Cell Tumors: A Systematic Review and Meta-analysis.",
+  "source": "Cancer Control",
+  "pubdate": "2023 Jan-Dec",
+  "first_author": "Zhuang Y",
+  "n_hits": 1
+ },
+ "Zhang_2025_Role of adjuvant chemotherapy in stage I": {
+  "pmid": "40350706",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Role of adjuvant chemotherapy in stage IC ovarian granulosa cell tumors: a systematic review and meta-analysis.",
+  "source": "J Gynecol Oncol",
+  "pubdate": "2025 Nov",
+  "first_author": "Zhang T",
+  "n_hits": 1
+ },
+ "Oseledchyk_2018_Adjuvant chemotherapy in patients with o": {
+  "pmid": "29667339",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Adjuvant chemotherapy in patients with operable granulosa cell tumors of the ovary: a surveillance, epidemiology, and end results cohort study.",
+  "source": "Cancer Med",
+  "pubdate": "2018 Jun",
+  "first_author": "Oseledchyk A",
+  "n_hits": 1
+ },
+ "Shah_2009_Mutation of FOXL2 in granulosa-cell tumo": {
+  "pmid": "19516027",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Mutation of FOXL2 in granulosa-cell tumors of the ovary.",
+  "source": "N Engl J Med",
+  "pubdate": "2009 Jun 25",
+  "first_author": "Shah SP",
+  "n_hits": 1
+ },
+ "Kobayashi_2008_A randomized study of screening for ovar": {
+  "pmid": "17645503",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "A randomized study of screening for ovarian cancer: a multicenter study in Japan.",
+  "source": "Int J Gynecol Cancer",
+  "pubdate": "2008 May-Jun",
+  "first_author": "Kobayashi H",
+  "n_hits": 1
+ },
+ "Eleje_2018_Risk-reducing bilateral salpingo-oophore": {
+  "pmid": "30141832",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Risk-reducing bilateral salpingo-oophorectomy in women with BRCA1 or BRCA2 mutations.",
+  "source": "Cochrane Database Syst Rev",
+  "pubdate": "2018 Aug 24",
+  "first_author": "Eleje GU",
+  "n_hits": 1
+ },
+ "Tang_2025_Prophylactic salpingectomy as a preventa": {
+  "pmid": "39900341",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Prophylactic salpingectomy as a preventative strategy for ovarian cancer in the general population: a systematic review and meta-analysis.",
+  "source": "J Gynecol Oncol",
+  "pubdate": "2025 Jan",
+  "first_author": "Tang Y",
+  "n_hits": 1
+ },
+ "Hanley_2022_Outcomes From Opportunistic Salpingectom": {
+  "pmid": "35138400",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Outcomes From Opportunistic Salpingectomy for Ovarian Cancer Prevention.",
+  "source": "JAMA Netw Open",
+  "pubdate": "2022 Feb 1",
+  "first_author": "Hanley GE",
+  "n_hits": 1
+ },
+ "Gaillard_2025_Neoadjuvant Chemotherapy for Newly Diagn": {
+  "pmid": "39841949",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Neoadjuvant Chemotherapy for Newly Diagnosed, Advanced Ovarian Cancer: ASCO Guideline Update.",
+  "source": "J Clin Oncol",
+  "pubdate": "2025 Mar",
+  "first_author": "Gaillard S",
+  "n_hits": 1
+ },
+ "Lesnock_2026_Systemic Treatment of Ovarian Cancer Rec": {
+  "pmid": "42441925",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Systemic Treatment of Ovarian Cancer Recurrence: ASCO Living Guideline, Version 2026.1.0.",
+  "source": "J Clin Oncol",
+  "pubdate": "2026 Oct",
+  "first_author": "Lesnock JL",
+  "n_hits": 1
+ },
+ "Liu_2024_NCCN Guidelines Insights: Ovarian Cancer": {
+  "pmid": "39413835",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "NCCN Guidelines® Insights: Ovarian Cancer/Fallopian Tube Cancer/Primary Peritoneal Cancer, Version 3.2024.",
+  "source": "J Natl Compr Canc Netw",
+  "pubdate": "2024 Oct",
+  "first_author": "Liu J",
+  "n_hits": 1
+ }
+}
