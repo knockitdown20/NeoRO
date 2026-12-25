@@ -1058,6 +1058,12 @@
   "year": "2025",
   "doi": "10.1016/j.ygyno.2025.03.018"
  },
+ "Coleman_2017_Rucaparib maintenance treatment for recu": {
+  "first": "Coleman",
+  "title": "Rucaparib maintenance treatment for recurrent ovarian carcinoma after response to platinum therapy (ARIEL3): a randomised, double-blind, placebo-controlled, phase 3 trial",
+  "year": "2017",
+  "term": "28916367[uid]"
+ },
  "Coleman_2025_Rucaparib for maintenance treatment of p": {
   "first": "Coleman",
   "title": "Rucaparib for maintenance treatment of platinum-sensitive, recurrent ovarian carcinoma: Final results of the phase 3, randomized, placebo-controlled ARIEL3 trial",
@@ -1099,6 +1105,113 @@
   "title": "Olaparib With or Without Cediranib Versus Platinum-Based Chemotherapy in Recurrent Platinum-Sensitive Ovarian Cancer (NRG-GY004): A Randomized, Open-Label, Phase III Trial",
   "year": "2022",
   "doi": "10.1200/JCO.21.02011"
+ },
+ "Monk_2021_Chemotherapy with or without avelumab fo": {
+  "first": "Monk",
+  "title": "Chemotherapy with or without avelumab followed by avelumab maintenance versus chemotherapy alone in patients with previously untreated epithelial ovarian cancer (JAVELIN Ovarian 100): an open-label, randomised, phase 3 trial",
+  "year": "2021",
+  "term": "34363762[uid]"
+ },
+ "Moore_2021_Atezolizumab, Bevacizumab, and Chemother": {
+  "first": "Moore",
+  "title": "Atezolizumab, Bevacizumab, and Chemotherapy for Newly Diagnosed Stage III or IV Ovarian Cancer: Placebo-Controlled Randomized Phase III Trial (IMagyn050/GOG 3015/ENGOT-OV39)",
+  "year": "2021",
+  "term": "33891472[uid]"
+ },
+ "Pignata_2023_Overall survival and patient-reported ou": {
+  "first": "Pignata",
+  "title": "Overall survival and patient-reported outcome results from the placebo-controlled randomized phase III IMagyn050/GOG 3015/ENGOT-OV39 trial of atezolizumab for newly diagnosed stage III/IV ovarian cancer",
+  "year": "2023",
+  "term": "37625235[uid]"
+ },
+ "Hardy-Bessard_2025_Dostarlimab and niraparib in primary adv": {
+  "first": "Hardy-Bessard",
+  "title": "Dostarlimab and niraparib in primary advanced ovarian cancer",
+  "year": "2025",
+  "doi": "10.1016/j.annonc.2025.05.009"
+ },
+ "Vergote_2026_Chemotherapy with or without pembrolizum": {
+  "first": "Vergote",
+  "title": "Chemotherapy with or without pembrolizumab followed by maintenance pembrolizumab with or without olaparib as first-line treatment of patients with advanced BRCA non-mutated epithelial ovarian cancer (ENGOT-OV43/GOG-3036/KEYLYNK-001)",
+  "year": "2026",
+  "doi": "10.1016/S1470-2045(26)00223-8"
+ },
+ "Colombo_2026_Pembrolizumab plus weekly paclitaxel in ": {
+  "first": "Colombo",
+  "title": "Pembrolizumab plus weekly paclitaxel in platinum-resistant recurrent ovarian cancer (ENGOT-ov65/KEYNOTE-B96): a multicentre, randomised, double-blind, phase 3 study",
+  "year": "2026",
+  "doi": "10.1016/S0140-6736(26)00602-1"
+ },
+ "Pujade-Lauraine_2021_Avelumab alone or in combination with ch": {
+  "first": "Pujade-Lauraine",
+  "title": "Avelumab alone or in combination with chemotherapy versus chemotherapy alone in platinum-resistant or platinum-refractory ovarian cancer (JAVELIN Ovarian 200): an open-label, three-arm, randomised, phase 3 study",
+  "year": "2021",
+  "term": "34143970[uid]"
+ },
+ "Harter_2025_Atezolizumab With Bevacizumab and Nonpla": {
+  "first": "Harter",
+  "title": "Atezolizumab With Bevacizumab and Nonplatinum Chemotherapy for Recurrent Ovarian Cancer: Final Results From the Placebo-Controlled AGO-OVAR 2.29/ENGOT-ov34 Phase III Trial",
+  "year": "2025",
+  "term": "41337696[uid]"
+ },
+ "Hamanishi_2021_Nivolumab Versus Gemcitabine or Pegylate": {
+  "first": "Hamanishi",
+  "title": "Nivolumab Versus Gemcitabine or Pegylated Liposomal Doxorubicin for Patients With Platinum-Resistant Ovarian Cancer: Open-Label, Randomized Trial in Japan (NINJA)",
+  "year": "2021",
+  "term": "34473544[uid]"
+ },
+ "Kurtz_2023_Atezolizumab Combined With Bevacizumab a": {
+  "first": "Kurtz",
+  "title": "Atezolizumab Combined With Bevacizumab and Platinum-Based Therapy for Platinum-Sensitive Ovarian Cancer: Placebo-Controlled Randomized Phase III ATALANTE/ENGOT-ov29 Trial",
+  "year": "2023",
+  "term": "37643382[uid]"
+ },
+ "Gonzalez-Martin_2024_Atezolizumab Combined With Platinum and ": {
+  "first": "Gonzalez-Martin",
+  "title": "Atezolizumab Combined With Platinum and Maintenance Niraparib for Recurrent Ovarian Cancer With a Platinum-Free Interval >6 Months: ENGOT-OV41/GEICO 69-O/ANITA Phase III Trial",
+  "year": "2024",
+  "term": "39292975[uid]"
+ },
+ "Vida_2026_Immunotherapy with anti-PD-1 or PD-L1 in": {
+  "first": "Vida",
+  "title": "Immunotherapy with anti-PD-1 or PD-L1 in advanced ovarian cancer: A meta-analysis of randomized trials",
+  "year": "2026",
+  "doi": "10.1016/j.ctrv.2026.103094"
+ },
+ "Kristeleit_2022_Rucaparib versus standard-of-care chemot": {
+  "first": "Kristeleit",
+  "title": "Rucaparib versus standard-of-care chemotherapy in patients with relapsed ovarian cancer and a deleterious BRCA1 or BRCA2 mutation (ARIEL4)",
+  "year": "2022"
+ },
+ "Oza_2025_Rucaparib versus chemotherapy for treatm": {
+  "first": "Oza",
+  "title": "Rucaparib versus chemotherapy for treatment of relapsed ovarian cancer with deleterious BRCA1 or BRCA2 mutation (ARIEL4): final results of an international, open-label, randomised, phase 3 trial",
+  "year": "2025",
+  "doi": "10.1016/S1470-2045(24)00674-0"
+ },
+ "Colombo_2022_Randomized phase II trial of weekly pacl": {
+  "first": "Colombo",
+  "title": "Randomized phase II trial of weekly paclitaxel vs. cediranib-olaparib (continuous or intermittent schedule) in platinum-resistant high-grade epithelial ovarian cancer",
+  "year": "2022",
+  "term": "35063281[uid]"
+ },
+ "Tattersall_2022_Poly(ADP-ribose) polymerase (PARP) inhib": {
+  "first": "Tattersall",
+  "title": "Poly(ADP-ribose) polymerase (PARP) inhibitors for the treatment of ovarian cancer",
+  "year": "2022",
+  "doi": "10.1002/14651858.CD007929.pub4"
+ },
+ "El-Shakankery_2026_Poly (ADP-ribose) polymerase inhibitors ": {
+  "first": "El-Shakankery",
+  "title": "Poly (ADP-ribose) polymerase inhibitors (PARPi) for treating advanced epithelial ovarian cancer",
+  "year": "2026",
+  "doi": "10.1002/14651858.CD007929.pub5"
+ },
+ "Steventon_2025_Risk of secondary myelodysplastic syndro": {
+  "first": "Steventon",
+  "title": "Risk of secondary myelodysplastic syndromes and acute myeloid leukaemia following poly(ADP-ribose) polymerase inhibitor treatment for advanced-stage recurrent ovarian cancer: A retrospective cohort study in England",
+  "year": "2025",
+  "doi": "10.1016/j.ejca.2025.115472"
  },
  "Rustin_2010_Early versus delayed treatment of relaps": {
   "first": "Rustin",
@@ -1337,6 +1450,119 @@
   "title": "Phase III trial of gemcitabine compared with pegylated liposomal doxorubicin in progressive or recurrent ovarian cancer",
   "year": "2008",
   "term": "18281662[uid]"
+ },
+ "Matulonis_2023_Efficacy and Safety of Mirvetuximab Sora": {
+  "first": "Matulonis",
+  "title": "Efficacy and Safety of Mirvetuximab Soravtansine in Patients With Platinum-Resistant Ovarian Cancer With High Folate Receptor Alpha Expression: Results From the SORAYA Study",
+  "year": "2023",
+  "doi": "10.1200/JCO.22.01900"
+ },
+ "Barquín_2024_The efficacy and safety of mirvetuximab ": {
+  "first": "Barquín",
+  "title": "The efficacy and safety of mirvetuximab soravtansine in FRα-positive, third-line and later, recurrent platinum-sensitive ovarian cancer: the single-arm phase II PICCOLO trial",
+  "year": "2024",
+  "doi": "10.1016/j.annonc.2024.11.011"
+ },
+ "Meric-Bernstam_2024_Efficacy and Safety of Trastuzumab Derux": {
+  "first": "Meric-Bernstam",
+  "title": "Efficacy and Safety of Trastuzumab Deruxtecan in Patients With HER2-Expressing Solid Tumors: Primary Results From the DESTINY-PanTumor02 Phase II Trial",
+  "year": "2024",
+  "term": "37870536[uid]"
+ },
+ "Vergote_2025_Tumor Treating Fields therapy in platinu": {
+  "first": "Vergote",
+  "title": "Tumor Treating Fields therapy in platinum-resistant ovarian cancer: Results of the ENGOT-ov50/GOG-3029/INNOVATE-3 pivotal phase 3 randomized study",
+  "year": "2025",
+  "term": "40010134[uid]"
+ },
+ "Arend_2024_Ofranergene Obadenovec (Ofra-Vec, VB-111": {
+  "first": "Arend",
+  "title": "Ofranergene Obadenovec (Ofra-Vec, VB-111) With Weekly Paclitaxel for Platinum-Resistant Ovarian Cancer",
+  "year": "2024",
+  "term": "37906726[uid]"
+ },
+ "Gershenson_2022_Trametinib versus standard of care in pa": {
+  "first": "Gershenson",
+  "title": "Trametinib versus standard of care in patients with recurrent low-grade serous ovarian cancer (GOG 281/LOGS): an international, randomised, open-label, multicentre, phase 2/3 trial",
+  "year": "2022",
+  "term": "35123694[uid]"
+ },
+ "Monk_2020_MILO/ENGOT-ov11: Binimetinib Versus Phys": {
+  "first": "Monk",
+  "title": "MILO/ENGOT-ov11: Binimetinib Versus Physician's Choice Chemotherapy in Recurrent or Persistent Low-Grade Serous Carcinomas of the Ovary, Fallopian Tube, or Primary Peritoneum",
+  "year": "2020",
+  "term": "32822286[uid]"
+ },
+ "Banerjee_2025_Efficacy and Safety of Avutometinib ± De": {
+  "first": "Banerjee",
+  "title": "Efficacy and Safety of Avutometinib ± Defactinib in Recurrent Low-Grade Serous Ovarian Cancer: Primary Analysis of ENGOT-OV60/GOG-3052/RAMP 201",
+  "year": "2025",
+  "doi": "10.1200/JCO-25-00112"
+ },
+ "Gordon_2004_Long-term survival advantage for women t": {
+  "first": "Gordon",
+  "title": "Long-term survival advantage for women treated with pegylated liposomal doxorubicin compared with topotecan in a phase 3 randomized study of recurrent and refractory epithelial ovarian cancer",
+  "year": "2004",
+  "term": "15385103[uid]"
+ },
+ "Lorusso_2019_Patient-reported outcomes and final over": {
+  "first": "Lorusso",
+  "title": "Patient-reported outcomes and final overall survival results from the randomized phase 3 PENELOPE trial evaluating pertuzumab in low tumor human epidermal growth factor receptor 3 (HER3) mRNA-expressing platinum-resistant ovarian cancer",
+  "year": "2019",
+  "doi": "10.1136/ijgc-2019-000370"
+ },
+ "Vergote_2016_A Randomized, Double-Blind, Placebo-Cont": {
+  "first": "Vergote",
+  "title": "A Randomized, Double-Blind, Placebo-Controlled, Phase III Study to Assess Efficacy and Safety of Weekly Farletuzumab in Combination With Carboplatin and Taxane in Patients With Ovarian Cancer in First Platinum-Sensitive Relapse",
+  "year": "2016",
+  "term": "27001568[uid]"
+ },
+ "Newhouse_2023_Pegylated liposomal doxorubicin for rela": {
+  "first": "Newhouse",
+  "title": "Pegylated liposomal doxorubicin for relapsed epithelial ovarian cancer",
+  "year": "2023",
+  "doi": "10.1002/14651858.CD006910.pub3"
+ },
+ "Abudou_2016_Topotecan for ovarian cancer": {
+  "first": "Abudou",
+  "title": "Topotecan for ovarian cancer",
+  "year": "2016",
+  "doi": "10.1002/14651858.CD005589.pub2"
+ },
+ "Kucukmetin_2010_Palliative surgery versus medical manage": {
+  "first": "Kucukmetin",
+  "title": "Palliative surgery versus medical management for bowel obstruction in ovarian cancer",
+  "year": "2010",
+  "doi": "10.1002/14651858.CD007792.pub2"
+ },
+ "Williams_2010_Tamoxifen for relapse of ovarian cancer": {
+  "first": "Williams",
+  "title": "Tamoxifen for relapse of ovarian cancer",
+  "year": "2010",
+  "doi": "10.1002/14651858.CD001034.pub2"
+ },
+ "Lindemann_2017_Chemotherapy vs tamoxifen in platinum-re": {
+  "first": "Lindemann",
+  "title": "Chemotherapy vs tamoxifen in platinum-resistant ovarian cancer: a phase III, randomised, multicentre trial (Ovaresist)",
+  "year": "2017",
+  "term": "28118323[uid]"
+ },
+ "Paleari_2017_Clinical benefit and risk of death with ": {
+  "first": "Paleari",
+  "title": "Clinical benefit and risk of death with endocrine therapy in ovarian cancer: A comprehensive review and meta-analysis",
+  "year": "2017",
+  "doi": "10.1016/j.ygyno.2017.06.036"
+ },
+ "ten Bokkel Huinink_2004_Long-term survival in a phase III, rando": {
+  "first": "ten Bokkel Huinink",
+  "title": "Long-term survival in a phase III, randomised study of topotecan versus paclitaxel in advanced epithelial ovarian carcinoma",
+  "year": "2004",
+  "term": "14679127[uid]"
+ },
+ "Vergote_2010_Randomized phase III study of canfosfami": {
+  "first": "Vergote",
+  "title": "Randomized phase III study of canfosfamide in combination with pegylated liposomal doxorubicin compared with pegylated liposomal doxorubicin alone in platinum-resistant ovarian cancer",
+  "year": "2010"
  },
  "Hreshchyshyn_1980_The role of adjuvant therapy in Stage I ": {
   "first": "Hreshchyshyn",
