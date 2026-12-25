@@ -449,7 +449,7 @@ COCH_LOW = E("Cochrane review, first-line treatment of low-risk GTN (Lawrie 2016
     "Lawrie TA, Alazzam M, Tidy J, et al. First-line chemotherapy in low-risk gestational trophoblastic neoplasia. Cochrane Database Syst Rev 2016;(6):CD007102."
     + sp(PL("First-line chemotherapy in low-risk gestational trophoblastic neoplasia", "Lawrie", 2016, pmid=27281496, doi="10.1002/14651858.CD007102.pub4")),
     "Outcomes: primary cure with methotrexate vs dactinomycin RR 0.65 (95% CI 0.57-0.75); treatment failure RR 3.55 (95% CI 1.81-6.95). Severe adverse events RR 0.35 (95% CI 0.08-1.66).",
-    "Conclusion: dactinomycin probably gives more primary cures; differences in side effects are uncertain. GOG 275 and the Chinese trial above came later.",
+    "Conclusion: dactinomycin probably gives more primary cures; differences in side effects are uncertain. GOG 275 and the Chinese trial below came later.",
 ], read=[("PMC full text", "https://pmc.ncbi.nlm.nih.gov/articles/PMC6768658")])
 
 HAO = E("Meta-analysis (Hao 2021)", "dactinomycin vs methotrexate, randomised and high-quality non-randomised studies", [
@@ -483,9 +483,9 @@ FAEV = E("FAEV vs EMA/CO (Peking Union; ChiCTR1800017423)", "primary multi-agent
 ], read=[("Br J Cancer", "https://www.nature.com/articles/s41416-022-01809-3")])
 
 IO_GTN = E("Checkpoint inhibitors: prospective single-arm trials", "avelumab; camrelizumab with apatinib", [
-    "<b>TROPHIMMUN cohort A</b> (France; NCT03135769): avelumab after failure of single-agent chemotherapy, 15 patients; hCG normalised in 8 (53%), no relapse in them at about 29 months. You B, et al. J Clin Oncol 2020." + sp(PL("Avelumab in Patients With Gestational Trophoblastic Tumors With Resistance to Single-Agent Chemotherapy: Cohort A of the TROPHIMMUN Phase II Trial", "You", 2020, pmid=32716740)),
+    "<b>TROPHIMMUN cohort A</b> (France; NCT03135769): avelumab after failure of single-agent chemotherapy, 15 patients; hCG normalised in 8 (53%), no relapse in them at about 29 months. You B, et al. J Clin Oncol 2020;38(27):3129-3137." + sp(PL("Avelumab in Patients With Gestational Trophoblastic Tumors With Resistance to Single-Agent Chemotherapy: Cohort A of the TROPHIMMUN Phase II Trial", "You", 2020, pmid=32716740)),
     "<b>TROPHAMET</b> (France; NCT04396223): first-line avelumab with methotrexate in low-risk disease, phase I/II, 27 patients; hCG normalised in 96.2% of 26 (90% CI 85.9-97.9), no relapse at a median of 41 months. You B, et al. JAMA Oncol 2026.",
-    "<b>CAP 01</b> (China; NCT04047017): camrelizumab with apatinib in high-risk chemorefractory or relapsed disease, phase II, 20 patients; response 55% (95% CI 32-77), complete in 10 of 20, median progression-free survival 9.5 months. Cheng H, et al. Lancet Oncol 2021." + sp(PL("Camrelizumab plus apatinib in patients with high-risk chemorefractory or relapsed gestational trophoblastic neoplasia (CAP 01): a single-arm, open-label, phase 2 trial", "Cheng", 2021, pmid=34624252)),
+    "<b>CAP 01</b> (China; NCT04047017): camrelizumab with apatinib in high-risk chemorefractory or relapsed disease, phase II, 20 patients; response 55% (95% CI 32-77), complete in 10 of 20, median progression-free survival 9.5 months. Cheng H, et al. Lancet Oncol 2021;22(11):1609-1617." + sp(PL("Camrelizumab plus apatinib in patients with high-risk chemorefractory or relapsed gestational trophoblastic neoplasia (CAP 01): a single-arm, open-label, phase 2 trial", "Cheng", 2021, pmid=34624252)),
     "No randomised trial of a checkpoint inhibitor in GTN was found.",
 ], read=[("TROPHIMMUN, PMC full text", "https://pmc.ncbi.nlm.nih.gov/articles/PMC7499607"), ("TROPHAMET, ASCO Post June 2026", "https://ascopost.com/news/june-2026/first-line-avelumab-plus-methotrexate-in-low-risk-gestational-trophoblastic-tumors/"),
          ("CAP 01, ASCO Post October 2021", "https://ascopost.com/news/october-2021/camrelizumabapatinib-for-high-risk-chemorefractory-or-relapsed-gestational-trophoblastic-neoplasia")], tags=["Single-arm phase II"])
