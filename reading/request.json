@@ -1,13 +1,1 @@
-{"out":"extra1","ids":[37910822,28126303,29989857,26853333,24113209,29594251,24331655,22543206,23582248,32997908,34506246],
-"search":{
-"imrt":"(cervical cancer[tiab] OR cervix[tiab] OR gynecologic*[tiab]) AND (IMRT[tiab] OR intensity-modulated[tiab] OR intensity modulated[tiab] OR image-guided[tiab]) AND (randomized[tiab] OR randomised[tiab] OR meta-analysis[tiab]) AND (toxicity[tiab] OR survival[tiab]) AND radiotherapy[tiab]",
-"rtog":"(RTOG 0417[tiab] OR RTOG 0418[tiab] OR RTOG 1203[tiab] OR RTOG 0128[tiab] OR RTOG 0116[tiab] OR RTOG 9708[tiab] OR RTOG 0724[tiab] OR RTOG-0418[tiab] OR RTOG-0417[tiab] OR TIME-C[tiab]) AND (cervical[tiab] OR cervix[tiab] OR pelvic[tiab] OR gynecologic[tiab])",
-"vaxcx":"(HPV vaccination[ti] OR papillomavirus vaccination[ti] OR HPV vaccine[ti]) AND (invasive cervical cancer[ti] OR cervical cancer[ti]) AND (risk[ti] OR incidence[ti] OR mortality[ti] OR effectiveness[ti] OR single-dose[ti]) AND 2020:2026[dp]",
-"single":"(single-dose[ti] OR one dose[ti] OR single dose[ti]) AND (HPV[ti] OR papillomavirus[ti]) AND (randomized[tiab] OR randomised[tiab]) AND 2021:2026[dp]",
-"adjvax":"(HPV[ti] OR papillomavirus[ti]) AND vaccin*[ti] AND (LEEP[tiab] OR excision*[tiab] OR conization[tiab] OR LLETZ[tiab]) AND (randomized controlled trial[pt] OR double-blind[tiab]) AND 2019:2026[dp]",
-"cons":"(cervical cancer[ti]) AND (ConCerv[tiab] OR GOG-0278[tiab] OR GOG 278[tiab] OR SENTIX[tiab] OR CONTESSA[tiab] OR IRTA[tiab] OR FERTISS[tiab] OR SENTICOL[tiab])",
-"screen":"cervical cancer screening[tiab] AND (HPV[ti] OR papillomavirus[ti]) AND (randomised controlled trials[ti] OR randomized[ti] OR randomised[ti] OR meta-analysis[ti]) AND (cytology[tiab]) AND (cancer incidence[tiab] OR invasive[tiab] OR CIN3[tiab]) AND 2014:2026[dp]",
-"hypofx":"(cervical cancer[tiab] OR cervix[tiab]) AND hypofraction*[ti] AND (external beam[tiab] OR IMRT[tiab] OR chemoradi*[tiab] OR pelvic[tiab])",
-"surv":"(cervical cancer[ti] OR cervix[ti]) AND (follow-up[ti] OR surveillance[ti] OR lymphedema[ti] OR ovarian function[ti] OR sexual[ti] OR vaginal[ti]) AND (radiotherapy[tiab] OR chemoradi*[tiab]) AND (randomized controlled trial[pt] OR meta-analysis[pt])",
-"cerv_ici":"(cervical cancer[ti]) AND (chemoradiotherapy[tiab] OR chemoradiation[tiab]) AND (pembrolizumab[tiab] OR toripalimab[tiab] OR zimberelimab[tiab] OR tislelizumab[tiab] OR cadonilimab[tiab] OR atezolizumab[tiab] OR dostarlimab[tiab]) AND (randomized[tiab] OR randomised[tiab]) AND 2024:2026[dp]"
-}}
+{"out":"extra2","ids":["38047547"],"search":{}}
