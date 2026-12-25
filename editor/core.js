@@ -1,5 +1,5 @@
 /* NeoRO in-page editor: saving to GitHub, and cleaning what a browser leaves behind when a page is edited.
-   No page or button code here, so it can also run in tests (see tests/). */
+   No page or button code here, so it can also be tested outside a page. */
 (function (root, factory) {
   var api = factory(root);
   if (typeof module === 'object' && module.exports) module.exports = api;

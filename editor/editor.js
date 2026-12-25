@@ -35,7 +35,7 @@
     link: 'M10 14a4 4 0 0 0 6 0l3-3a4 4 0 0 0-6-6l-1 1M14 10a4 4 0 0 0-6 0l-3 3a4 4 0 0 0 6 6l1-1',
     picture: 'M4 5h16v14H4zM4 16l5-5 4 4 3-3 4 4M15.5 9.5h.01', past: 'M12 7v5l3 2M3 12a9 9 0 1 0 3-6.7L3 8M3 3v5h5',
     left: 'M4 5h16M4 19h16M4 9h7v6H4zM14 10h6M14 14h6', center: 'M4 5h16M4 19h16M8 9h8v6H8z', right: 'M4 5h16M4 19h16M13 9h7v6h-7zM4 10h6M4 14h6',
-    up: 'M12 19V5M6 11l6-6 6 6', down: 'M12 5v14M6 13l6 6 6-6', bin: 'M5 7h14M10 7V4h4v3M7 7l1 13h8l1-13M10 11v5M14 11v5', close: 'M6 6l12 12M18 6 6 18', pen: 'M4 20l4-1L19 8l-3-3L5 16zM14 7l3 3'
+    up: 'M12 19V5M6 11l6-6 6 6', down: 'M12 5v14M6 13l6 6 6-6', bin: 'M5 7h14M10 7V4h4v3M7 7l1 13h8l1-13M10 11v5M14 11v5', pen: 'M4 20l4-1L19 8l-3-3L5 16zM14 7l3 3'
   };
   function button(label, content, act, cls) {
     var b = make('button', { type: 'button', className: cls || '', title: label, on: { click: function (e) { e.preventDefault(); act(e); } } }, [ICON[content] ? icon(ICON[content]) : content]);
@@ -71,14 +71,13 @@
     make('i'),
     button('Earlier versions', 'past', versions),
     make('span', { className: 'nro-gap' }),
-    B.cancel = button('Cancel', 'close', cancel, 'nro-text nro-cancel'), B.save = button('Save', 'Save', save, 'nro-text nro-save')
+    B.cancel = button('Cancel', 'Cancel', cancel, 'nro-text'), B.save = button('Save', 'Save', save, 'nro-text nro-save')
   ]);
   var note = make('div', { className: 'nro-note', hidden: true, role: 'status' });
   var panel = make('div', { className: 'nro-panel', hidden: true });
   var file = make('input', { type: 'file', accept: 'image/*', multiple: true, hidden: true, on: { change: function () { addFiles(Array.from(file.files), null); file.value = ''; } } });
   var top = make('div', { className: 'nro-top', hidden: true }, [bar, note]);
   bar.hidden = false;
-  B.cancel.appendChild(make('span', {}, ['Cancel']));
   var sel = make('div', { className: 'nro-sel', hidden: true });
   var size = make('span', { className: 'nro-size', hidden: true });
   sel.appendChild(size);
@@ -389,7 +388,7 @@
     if (t < topEdge) t = Math.min(r.bottom + 12, innerHeight - h - 8);
     if (t < topEdge) t = topEdge;
     unitBar.style.top = t + 'px';
-    unitBar.style.left = Math.max(6, Math.min(innerWidth - w - 6, r.left + r.width / 2 - w / 2)) + 'px';
+    unitBar.style.left = Math.max(6, Math.min(document.documentElement.clientWidth - w - 6, r.left + r.width / 2 - w / 2)) + 'px';
     unitBar.classList.toggle('nro-away', r.bottom < topEdge || r.top > innerHeight);
   }
   window.addEventListener('scroll', placeOverlay, { passive: true });

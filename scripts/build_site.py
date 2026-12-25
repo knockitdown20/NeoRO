@@ -279,13 +279,7 @@ table.changes td{vertical-align:top;padding:.3rem .6rem;border-bottom:1px solid 
 """
 
 
-STAGE = os.path.join(ROOT, "editor", "STAGE")
-STAGING = False
-
-
 def editor_tag(p, here, edit):
-    if os.path.exists(STAGE) and not STAGING:
-        return ""
     """The in-page editor's first script. It does nothing in a browser without an editing key."""
     up = rel_plain(here, "editor/loader.js")
     return (f'\n<script src="{up}" defer data-page="{html.escape(p["path"], quote=True)}" data-root="{up[:-len("editor/loader.js")]}"'
@@ -397,7 +391,7 @@ def editor_page(edited, problems):
 <li>Under <strong>Repository access</strong>, choose <strong>Only select repositories</strong> and pick <strong>NeoRO</strong>.</li>
 <li>Under <strong>Permissions</strong>, check that <strong>Contents</strong> says <strong>Read and write</strong>. Leave everything else as it is.</li>
 <li>Press <strong>Generate token</strong> and copy the key it shows. GitHub shows it only once.</li>
-<li>Paste it here.</li></ol>
+<li>Paste it here and press <strong>Save the key in this browser</strong>.</li></ol>
 <form id="nro-form"><label for="nro-key">GitHub key</label><br>
 <input id="nro-key" type="password" autocomplete="off" spellcheck="false" placeholder="github_pat_…"><br>
 <button type="submit" class="main" id="nro-save">Save the key in this browser</button>
@@ -557,30 +551,14 @@ document.querySelectorAll('ul.tree li').forEach(function(li){li.style.display=li
     for path in page_edits.all_edits():
         if path not in paths:
             problems.append((path, "it has an edits file but there is no such page any more"))
-    write("edit.html", shell("Editor set-up", "edit", editor_page(edited, problems), "").replace(
-        '<meta name="viewport"', '<meta name="robots" content="noindex">\n<meta name="viewport"'))
+    page = shell("Editor set-up", "edit", editor_page(edited, problems), "")
+    page = re.sub(r'<div class="notice">.*?</div>\n', "", page, count=1, flags=re.S)
+    write("edit.html", page.replace('<meta name="viewport"', '<meta name="robots" content="noindex">\n<meta name="viewport"', 1))
     for path, what in problems:
         print(f"::warning title=Page edits::{path}: {what}" if os.environ.get("GITHUB_ACTIONS") else f"EDITS {path}: {what}", file=sys.stderr)
     print(f"Built {len(pages)} pages and {len(new_pages)} NeoRO pages into {OUT}; {len(changes)} pages have NeoRO updates or are new; "
           f"{len(edited)} pages have edits made on the site, {len(problems)} of them to look at")
 
 
-def stage():
-    """Temporary: a few sample pages with the editor under site/editor-test/, to try it in a browser before it goes on the real pages."""
-    global OUT, STAGING
-    shutil.rmtree(os.path.join(OUT, "editor"))
-    os.remove(os.path.join(OUT, "edit.html"))
-    STAGING, OUT = True, os.path.join(OUT, "editor-test")
-    main()
-    keep = set(open(STAGE).read().split())
-    for root, _, files in os.walk(OUT):
-        for name in files:
-            f = os.path.join(root, name)
-            if name.endswith(".html") and os.path.relpath(f, OUT) not in keep:
-                os.remove(f)
-
-
 if __name__ == "__main__":
     main()
-    if os.path.exists(STAGE):
-        stage()
