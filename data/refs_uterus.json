@@ -1,239 +1,32 @@
 {
- "van den Heerik_2026_Molecular profile-based adjuvant treatme": {
-  "first": "van den Heerik",
-  "title": "Molecular profile-based adjuvant treatment for women with high-intermediate risk endometrial cancer (PORTEC-4a): results of a randomised, open-label, phase 3, multicentre, non-inferiority trial",
-  "year": "2026",
-  "doi": "10.1016/S1470-2045(25)00612-6"
+ "Zhao_2025_2023 FIGO Staging of Endometrial Cancer ": {
+  "first": "Zhao",
+  "title": "2023 FIGO Staging of Endometrial Cancer with Molecular Classification: Dawn and Challenges",
+  "year": "2025"
  },
- "van den Heerik_2026_Cost-utility-analysis of molecular-integ": {
-  "first": "van den Heerik",
-  "title": "Cost-utility-analysis of molecular-integrated-profile for women with (high) intermediate risk endometrial cancer: PORTEC-4a, an international, randomised, phase 3 trial",
-  "year": "2026",
-  "doi": "10.1016/j.radonc.2026.111406"
+ "Schwameis_2023_Verification of the prognostic precision": {
+  "first": "Schwameis",
+  "title": "Verification of the prognostic precision of the new 2023 FIGO staging system in endometrial cancer patients",
+  "year": "2023",
+  "doi": "10.1016/j.ejca.2023.113317"
  },
- "Kong_2012_Adjuvant radiotherapy for stage I endome": {
-  "first": "Kong",
-  "title": "Adjuvant radiotherapy for stage I endometrial cancer: an updated Cochrane systematic review and meta-analysis",
-  "year": "2012",
-  "doi": "10.1093/jnci/djs374"
- },
- "Sibarani_2025_Comparative efficacy and safety of vagin": {
-  "first": "Sibarani",
-  "title": "Comparative efficacy and safety of vaginal brachytherapy versus combined pelvic external beam radiotherapy and vaginal brachytherapy in managing intermediate to high-risk endometrial cancer: a systematic review and meta-analysis",
-  "year": "2025",
-  "doi": "10.1186/s43046-025-00302-1"
- },
- "Kuroki_2026_Molecular classification and association": {
-  "first": "Kuroki",
-  "title": "Molecular classification and association with survival outcomes in high-intermediate and high-risk early-stage endometrial cancers: Ancillary analysis of GOG-0249",
-  "year": "2026",
-  "doi": "10.1016/j.ygyno.2026.05.013"
- },
- "Jingjing_2019_Adjuvant chemoradiotherapy vs. radiother": {
-  "first": "Jingjing",
-  "title": "Adjuvant chemoradiotherapy vs. radiotherapy alone in early-stage high-risk endometrial cancer: a systematic review and meta-analysis",
+ "Raffone_2019_TCGA molecular groups of endometrial can": {
+  "first": "Raffone",
+  "title": "TCGA molecular groups of endometrial cancer: Pooled data about prognosis",
   "year": "2019",
-  "doi": "10.26355/eurrev_201901_16898"
+  "doi": "10.1016/j.ygyno.2019.08.019"
  },
- "Post_2021_Long-term toxicity and health-related qu": {
-  "first": "Post",
-  "title": "Long-term toxicity and health-related quality of life after adjuvant chemoradiation therapy or radiation therapy alone for high-risk endometrial cancer in the randomized PORTEC-3 trial",
-  "year": "2021"
- },
- "Russo_2025_Long-term results of a phase 2 study of ": {
-  "first": "Russo",
-  "title": "Long-term results of a phase 2 study of adjuvant proton radiation therapy for node-positive cancer of the uterus and cervix",
-  "year": "2025",
-  "doi": "10.1016/j.ijrobp.2025.03.010"
- },
- "Ahren_2023_Decreasing the adverse effects in pelvic": {
-  "first": "Ahren",
-  "title": "Decreasing the adverse effects in pelvic radiation therapy: a randomized controlled trial evaluating the use of probiotics",
-  "year": "2023",
-  "doi": "10.1016/j.adro.2022.101089"
- },
- "RAINBO Research Consortium_2023_Refining adjuvant treatment in endometri": {
-  "first": "RAINBO Research Consortium",
-  "title": "Refining adjuvant treatment in endometrial cancer based on molecular features: the RAINBO clinical trial program",
-  "year": "2023",
-  "doi": "10.1136/ijgc-2022-004039"
- },
- "Matulonis_2022_Patient reported outcomes for cisplatin ": {
-  "first": "Matulonis",
-  "title": "Patient reported outcomes for cisplatin and radiation followed by carboplatin/paclitaxel versus carboplatin/paclitaxel for locally advanced endometrial carcinoma: An NRG oncology study",
-  "year": "2022",
-  "doi": "10.1016/j.ygyno.2021.11.021"
- },
- "Barlin_2024_Lunchbox trial: A randomized phase III t": {
-  "first": "Barlin",
-  "title": "Lunchbox trial: A randomized phase III trial of cisplatin and irradiation followed by carboplatin and paclitaxel versus sandwich therapy of carboplatin and paclitaxel followed by irradiation then carboplatin and paclitaxel for advanced endometrial carcinoma",
-  "year": "2024",
-  "doi": "10.1016/j.ygyno.2023.11.012"
- },
- "Galaal_2014_Adjuvant chemotherapy for advanced endom": {
-  "first": "Galaal",
-  "title": "Adjuvant chemotherapy for advanced endometrial cancer",
-  "year": "2014",
-  "doi": "10.1002/14651858.CD010681.pub2"
- },
- "Marth_2025_First-line lenvatinib plus pembrolizumab": {
-  "first": "Marth",
-  "title": "First-line lenvatinib plus pembrolizumab versus chemotherapy for advanced endometrial cancer: 1-Year follow-up after final analysis of the ENGOT-en9/LEAP-001 phase 3 trial",
-  "year": "2025",
-  "doi": "10.1016/j.ijgc.2025.102795"
- },
- "Makker_2023_Lenvatinib Plus Pembrolizumab in Previou": {
-  "first": "Makker",
-  "title": "Lenvatinib Plus Pembrolizumab in Previously Treated Advanced Endometrial Cancer: Updated Efficacy and Safety From the Randomized Phase III Study 309/KEYNOTE-775",
-  "year": "2023",
-  "doi": "10.1200/JCO.22.02152"
- },
- "Aapro_2003_Doxorubicin versus doxorubicin and cispl": {
-  "first": "Aapro",
-  "title": "Doxorubicin versus doxorubicin and cisplatin in endometrial carcinoma: definitive results of a randomised study (55872) by the EORTC Gynaecological Cancer Group",
-  "year": "2003",
-  "doi": "10.1093/annonc/mdg112"
- },
- "Vale_2012_Chemotherapy for advanced, recurrent or ": {
-  "first": "Vale",
-  "title": "Chemotherapy for advanced, recurrent or metastatic endometrial carcinoma",
-  "year": "2012",
-  "doi": "10.1002/14651858.CD003915.pub4"
- },
- "Mirza_2025_Palbociclib plus letrozole in estrogen r": {
-  "first": "Mirza",
-  "title": "Palbociclib plus letrozole in estrogen receptor-positive advanced/recurrent endometrial cancer: Double-blind placebo-controlled randomized phase II ENGOT-EN3/PALEO trial",
-  "year": "2025",
-  "doi": "10.1016/j.ygyno.2024.12.003"
- },
- "Winarto_2022_Adjuvant chemoradiotherapy versus chemot": {
-  "first": "Winarto",
-  "title": "Adjuvant chemoradiotherapy versus chemotherapy or radiotherapy in advanced endometrial cancer: a systematic review and meta-analysis",
-  "year": "2022",
-  "doi": "10.7717/peerj.14420"
- },
- "Elyashiv_2026_Optimizing adjuvant treatment strategy i": {
-  "first": "Elyashiv",
-  "title": "Optimizing adjuvant treatment strategy in advanced clear cell endometrial cancer: systematic review and meta-analysis",
+ "Hurmuz_2026_Prognostic Impact of POLE Exonuclease-Do": {
+  "first": "Hurmuz",
+  "title": "Prognostic Impact of POLE Exonuclease-Domain Mutations in Endometrial Cancer: A Systematic Review and Meta-Analysis",
   "year": "2026",
-  "doi": "10.1016/j.ijgc.2026.104554"
- },
- "Kokka_2010_Hormonal therapy in advanced or recurren": {
-  "first": "Kokka",
-  "title": "Hormonal therapy in advanced or recurrent endometrial cancer",
-  "year": "2010",
-  "doi": "10.1002/14651858.CD007926.pub2"
- },
- "Macchia_2023_Efficacy and Safety of Stereotactic Body": {
-  "first": "Macchia",
-  "title": "Efficacy and Safety of Stereotactic Body Radiation Therapy in Oligometastatic Uterine Cancer (MITO-RT2/RAD Study): A Large, Real-World Study in Collaboration With Italian Association of Radiation Oncology, Multicenter Italian Trials in Ovarian Cancer, and Mario Negri Gynecologic Oncology Group Groups",
-  "year": "2023",
-  "doi": "10.1016/j.ijrobp.2023.04.025"
- },
- "De Jaeghere_2022_Pembrolizumab, radiotherapy, and an immu": {
-  "first": "De Jaeghere",
-  "title": "Pembrolizumab, radiotherapy, and an immunomodulatory five-drug cocktail in pretreated patients with persistent, recurrent, or metastatic cervical or endometrial carcinoma: Results of the phase II PRIMMO study",
-  "year": "2022",
-  "doi": "10.1007/s00262-022-03253-x"
- },
- "Frost_2017_Lymphadenectomy for the management of en": {
-  "first": "Frost",
-  "title": "Lymphadenectomy for the management of endometrial cancer",
-  "year": "2017",
-  "doi": "10.1002/14651858.CD007585.pub4"
- },
- "Goncalves_2023_Does sentinel node mapping impact morbid": {
-  "first": "Goncalves",
-  "title": "Does sentinel node mapping impact morbidity and quality of life in endometrial cancer?",
-  "year": "2023"
- },
- "Zhang_2025_Long-term outcomes in patients with endo": {
-  "first": "Zhang",
-  "title": "Long-term outcomes in patients with endometrial cancer after sentinel lymph node biopsy versus lymphadenectomy alone: a meta-analysis",
-  "year": "2025",
-  "doi": "10.3389/fonc.2025.1584447"
- },
- "de Menezes_2025_Oncologic outcomes of sentinel lymph nod": {
-  "first": "de Menezes",
-  "title": "Oncologic outcomes of sentinel lymph node mapping in patients with high-intermediate- and high-risk endometrial cancer: a systematic review and meta-analysis",
-  "year": "2025",
-  "doi": "10.1016/j.ijgc.2025.101901"
- },
- "Fumagalli_2024_Low-volume metastases in apparent early-": {
-  "first": "Fumagalli",
-  "title": "Low-volume metastases in apparent early-stage endometrial cancer: prevalence, clinical significance, and future perspectives",
-  "year": "2024",
-  "doi": "10.3390/cancers16071338"
- },
- "D'Indinosante_2026_Use of uterine manipulators in endometri": {
-  "first": "D'Indinosante",
-  "title": "Use of uterine manipulators in endometrial cancer surgery: balancing benefits and uncertainties",
-  "year": "2026",
-  "doi": "10.1016/j.ejso.2026.111810"
+  "doi": "10.3390/cancers18040597"
  },
  "Suneja_2024_Short-Course Adjuvant Vaginal Cuff Brach": {
   "first": "Suneja",
   "title": "Short-Course Adjuvant Vaginal Cuff Brachytherapy in Early Endometrial Cancer Compared with Standard of Care (SAVE): A Randomized Clinical Trial",
   "year": "2024",
   "doi": "10.1200/OA.24.00014"
- },
- "Mutyala_2021_High Dose Rate Brachytherapy for Inopera": {
-  "first": "Mutyala",
-  "title": "High Dose Rate Brachytherapy for Inoperable Endometrial Cancer: a Case Series and Systematic Review of the Literature",
-  "year": "2021"
- },
- "Arians_2020_Evaluation of Uterine Brachytherapy as P": {
-  "first": "Arians",
-  "title": "Evaluation of Uterine Brachytherapy as Primary Treatment Option for Elderly Patients with Medically Inoperable Endometrial Cancer: A Single-Center Experience and Review of the Literature",
-  "year": "2020",
-  "doi": "10.3390/cancers12082301"
- },
- "Martins_2021_Topical estrogen, testosterone, and vagi": {
-  "first": "Martins",
-  "title": "Topical estrogen, testosterone, and vaginal dilator in the prevention of vaginal stenosis after radiotherapy in women with cervical cancer: a randomized clinical trial",
-  "year": "2021",
-  "doi": "10.1186/s12885-021-08274-w"
- },
- "Miles_2014_Vaginal dilator therapy for women receiv": {
-  "first": "Miles",
-  "title": "Vaginal dilator therapy for women receiving pelvic radiotherapy",
-  "year": "2014"
- },
- "Ronsini_2023_Critical Overview of Serous Endometrial ": {
-  "first": "Ronsini",
-  "title": "Critical Overview of Serous Endometrial Intraepithelial Cancer Treatment: Systematic Review of Adjuvant Options",
-  "year": "2023",
-  "doi": "10.3390/life13071429"
- },
- "Cook_2021_The Impact of Adjuvant Management Strate": {
-  "first": "Cook",
-  "title": "The Impact of Adjuvant Management Strategies on Outcomes in Women With Early Stage Uterine Serous Carcinoma",
-  "year": "2021",
-  "doi": "10.7759/cureus.13505"
- },
- "Jeans_2021_Adjuvant brachytherapy for FIGO stage I ": {
-  "first": "Jeans",
-  "title": "Adjuvant brachytherapy for FIGO stage I serous or clear cell endometrial cancer",
-  "year": "2021",
-  "doi": "10.1136/ijgc-2020-002217"
- },
- "Kamrava_2023_GEC-ESTRO (ACROP)-ABS-CBG Consensus Brac": {
-  "first": "Kamrava",
-  "title": "GEC-ESTRO (ACROP)-ABS-CBG Consensus Brachytherapy Target Definition Guidelines for Recurrent Endometrial and Cervical Tumors in the Vagina",
-  "year": "2023",
-  "doi": "10.1016/j.ijrobp.2022.09.072"
- },
- "Pautier_2022_Doxorubicin alone versus doxorubicin wit": {
-  "first": "Pautier",
-  "title": "Doxorubicin alone versus doxorubicin with trabectedin followed by trabectedin alone as first-line therapy for metastatic or unresectable leiomyosarcoma (LMS-04): a randomised, multicentre, open-label phase 3 trial",
-  "year": "2022",
-  "doi": "10.1016/S1470-2045(22)00380-1"
- },
- "Pautier_2024_Doxorubicin-Trabectedin with Trabectedin": {
-  "first": "Pautier",
-  "title": "Doxorubicin-Trabectedin with Trabectedin Maintenance in Leiomyosarcoma",
-  "year": "2024",
-  "doi": "10.1056/NEJMoa2403394"
  },
  "Van Tine_2025_Alliance A092104: A randomized phase 2/3": {
   "first": "Van Tine",
@@ -247,34 +40,21 @@
   "year": "2026",
   "doi": "10.1016/j.esmorc.2026.100291"
  },
- "Sampath_2010_The role of adjuvant radiation in uterin": {
-  "first": "Sampath",
-  "title": "The role of adjuvant radiation in uterine sarcomas",
-  "year": "2010",
-  "doi": "10.1016/j.ijrobp.2009.02.077"
- },
- "Hao_2022_The role of postoperative radiotherapy i": {
-  "first": "Hao",
-  "title": "The role of postoperative radiotherapy in patients with uterine sarcomas: A PSM-IPTW analysis based on SEER database",
-  "year": "2022",
-  "doi": "10.3389/fsurg.2022.985654"
- },
- "Galaal_2013_Adjuvant radiotherapy and/or chemotherap": {
-  "first": "Galaal",
-  "title": "Adjuvant radiotherapy and/or chemotherapy after surgery for uterine carcinosarcoma",
-  "year": "2013",
-  "doi": "10.1002/14651858.CD006812.pub3"
- },
  "Polio_2025_Improved overall survival with combined ": {
   "first": "Polio",
   "title": "Improved overall survival with combined chemotherapy and radiation in stage I uterine carcinosarcoma: A National Cancer Database study",
   "year": "2025",
   "doi": "10.1016/j.ygyno.2025.04.098"
  },
- "Ray-Coquard_2024_ESGO/EURACAN/GCIG guidelines for the man": {
-  "first": "Ray-Coquard",
-  "title": "ESGO/EURACAN/GCIG guidelines for the management of patients with uterine sarcomas",
-  "year": "2024",
-  "doi": "10.1136/ijgc-2024-005823"
+ "Carroll_2014_Uterine adenosarcoma: An analysis on man": {
+  "first": "Carroll",
+  "title": "Uterine adenosarcoma: An analysis on management, outcomes, and risk factors for recurrence",
+  "year": "2014"
+ },
+ "Vordermark_2020_The Role of Postoperative Radiotherapy f": {
+  "first": "Vordermark",
+  "title": "The Role of Postoperative Radiotherapy for Carcinosarcoma of the Uterus",
+  "year": "2020",
+  "doi": "10.3390/cancers12123573"
  }
 }

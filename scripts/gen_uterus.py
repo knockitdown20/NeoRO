@@ -67,13 +67,17 @@ CORR = OrderedDict([
         + a("https://repub.eur.nl/pub/74006", "Erasmus University abstract") + ".",
     ]),
 ])
+GOG238 = ("GOG 238: the text gives PFS 63% (RT) vs 57% (chemoradiotherapy). These are close to the crude shares of patients without progression at the time of analysis (27 of 74 and 35 of 82 progressed). "
+          "The paper's 3-year PFS is 73% vs 62%, HR 1.25 (95% CI 0.75-2.07). Source: " + a("https://pmc.ncbi.nlm.nih.gov/articles/PMC11681946/", "PMC full text") + ".")
+CORR["Endometrium/Recurrence"] = [GOG238]
+CORR["Endometrium/Randomized"].append(GOG238)
 for m in MODULES:
     for page, items in getattr(m, "CORRECTIONS", {}).items():
         CORR.setdefault(page, []).extend(items)
 
 
 def corr_box(items):
-    return HTML("top", "<h4>Figures in the original text that differ from their source</h4><p>The original wikibook text is left as it is. "
+    return HTML("top", "<h4>Points in the original text that differ from their source</h4><p>The original wikibook text is left as it is. "
                 "Checked on 25 December 2026:</p><ul>" + "".join(f"<li>{i}</li>" for i in items) + "</ul>")
 
 
@@ -103,13 +107,15 @@ def main():
         out = []
         for place, g in groups.items():
             out.extend(g if place == "top" else reversed(g))
+        # A citation whose links are still being looked up leaves ". ." behind: tidy it.
+        out = [re.sub(r"\.\s+\.(?=\s|<)", ".", x) for x in out]
         ns = names.get(page, [])
         write(page, ("Added evidence: " + "; ".join(ns) + ".") if ns else "Added NeoRO evidence boxes.", D, out)
 
     order = [p for p in PAGE_LABEL if p in index]
     li = "".join(f"<li>{L(p)}: " + "; ".join(index[p]) + "</li>" for p in order)
     write("Endometrium/Randomized",
-          "Index of the randomised trials, meta-analyses and guidelines added to the uterine pages in December 2026, and two figures in the original text that differ from their source.",
+          "Index of the randomised trials, meta-analyses and guidelines added to the uterine pages in December 2026, and figures in the original text that differ from their source.",
           D, [HTML("top", "<h4>Evidence added in December 2026</h4><p>Newer trials, long-term reports and meta-analyses are in green boxes on these pages:</p><ul>"
                    + li + "</ul><p>Current guidelines are in orange boxes on the " + wiki("Endometrium/Guidelines", "Guidelines page") + ".</p>"),
               corr_box(CORR["Endometrium/Randomized"])])

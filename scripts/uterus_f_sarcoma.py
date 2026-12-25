@@ -182,13 +182,21 @@ EORTC = E("EORTC 55874, further figures (Europe; NCT00002459)", "pelvic RT vs ob
     + PL("Phase III randomised study to evaluate the role of adjuvant pelvic radiotherapy in the treatment of uterine sarcomas stages I and II: an European Organisation for Research and Treatment of Cancer Gynaecological Cancer Group Study (protocol 55874)", "Reed", 2008, pmid=18378136, doi="10.1016/j.ejca.2008.01.019") + ".",
     ("Outcomes (RT vs observation):", [
         "Local relapses 14 vs 24, p=0.004; no effect on PFS or OS.",
-        "Leiomyosarcoma, any local recurrence: 20% vs 32%; not significant, and no survival gain (figures as quoted by Wong 2013).",
-        "Carcinosarcoma, any local recurrence: 24% vs 47%, without a PFS or OS gain (figures as quoted in the GOG-261 paper).",
-        "@@EORTCHR@@",
+        "Leiomyosarcoma, any local recurrence: 20% vs 32%; not significant, and no survival gain (figures as quoted by Wong 2013). The German S2k guideline quotes local recurrence of 20% vs 24% from this trial, so secondary sources disagree.",
+        "Carcinosarcoma, any local recurrence: 24% vs 47%, without a PFS or OS gain (figures as quoted in the GOG-261 paper). OS HR 1.58 (95% CI 0.83-3.01) in 92 patients with carcinosarcoma, as quoted in a 2020 review, which counts the median follow-up as 6.8 years.",
     ]),
     "Toxicity: no unexpected toxicity of RT.",
     "Conclusion: pelvic RT improved local control in carcinosarcoma but not in leiomyosarcoma, and did not change survival.",
-], read=[("Europe PMC abstract", "https://europepmc.org/article/MED/18378136"), ("Wong 2013, PMC full text", "https://pmc.ncbi.nlm.nih.gov/articles/PMC3679953/"), ("GOG-261, PMC full text", "https://pmc.ncbi.nlm.nih.gov/articles/PMC8937015/")], tags=["Abstract only"])
+], read=[("Europe PMC abstract", "https://europepmc.org/article/MED/18378136"), ("Wong 2013, PMC full text", "https://pmc.ncbi.nlm.nih.gov/articles/PMC3679953/"), ("GOG-261, PMC full text", "https://pmc.ncbi.nlm.nih.gov/articles/PMC8937015/"), ("Vordermark 2020, PMC full text", "https://pmc.ncbi.nlm.nih.gov/articles/PMC7760981/"), ("German S2k guideline, PMC full text", "https://pmc.ncbi.nlm.nih.gov/articles/PMC9715351/")], tags=["Abstract only"])
+
+SARCGYN = E("SARCGYN, further figures (French Sarcoma Group)", "doxorubicin-ifosfamide-cisplatin then pelvic RT vs pelvic RT alone, stage I-III uterine sarcoma", [
+    "Details of the trial above, listed there under \"All stages\". Randomised phase III; 81 patients (chemotherapy then RT 39, RT alone 42), stopped for poor recruitment; powered for a 20-point gain in 3-year progression-free survival. Stage I 52, II 16, III 13; leiomyosarcoma 53, carcinosarcoma 19, undifferentiated 9. Chemotherapy: doxorubicin 50 mg/m2, ifosfamide 3 g/m2 days 1-2, cisplatin 75 mg/m2, 4 cycles. The abstract does not give the RT dose.",
+    "Pautier P, Floquet A, Gladieff L, et al. A randomized clinical trial of adjuvant chemotherapy with doxorubicin, ifosfamide, and cisplatin followed by radiotherapy versus radiotherapy alone in patients with localized uterine sarcomas (SARCGYN study). A study of the French Sarcoma Group. Ann Oncol 2013;24(4):1099-1104. "
+    + PL("A randomized clinical trial of adjuvant chemotherapy with doxorubicin, ifosfamide, and cisplatin followed by radiotherapy versus radiotherapy alone in patients with localized uterine sarcomas (SARCGYN study)", "Pautier", 2013, pmid=23139262, doi="10.1093/annonc/mds545") + ".",
+    "Outcomes (chemotherapy then RT vs RT), median follow-up 4.3 years: 3-year DFS 55% vs 41%, p=0.048; 3-year OS 81% vs 69%, p=0.41; recurrences 15 vs 26.",
+    "Toxicity of chemotherapy (37 patients): grade 3-4 thrombocytopenia 76%, febrile neutropenia 22%, two toxic deaths.",
+    "Conclusion: chemotherapy before RT improved DFS at the limit of significance, in a small mixed-histology trial, without a significant OS gain. Both arms had RT, so it does not test RT.",
+], read=[("Europe PMC abstract", "https://europepmc.org/article/MED/23139262")], tags=["Stopped early", "Abstract only"])
 
 SAMPATH = E("Sampath registry analysis (USA)", "adjuvant RT vs surgery alone, uterine sarcoma of all types", [
     "National Oncology Database; 3,650 patients, of whom 2,206 without metastases had definitive surgery. Median follow-up 59 months.",
@@ -260,6 +268,24 @@ GOG261 = E("GOG-261 (NRG Oncology; NCT00954174)", "paclitaxel-carboplatin vs pac
     "Conclusion: paclitaxel-carboplatin was not inferior and should be the standard for uterine carcinosarcoma. The authors call the role of RT, above all in early stage, unclear.",
 ], read=[PMC("PMC8937015")])
 
+GOG108 = E("GOG-108 (USA)", "ifosfamide plus cisplatin vs ifosfamide alone, advanced, persistent or recurrent uterine carcinosarcoma, no previous chemotherapy", [
+    "Randomised phase III; 224 patients entered, 194 evaluable. Ifosfamide 1.5 g/m2 days 1-5 with mesna every 3 weeks for up to 8 courses, with or without cisplatin 20 mg/m2 days 1-5.",
+    "Sutton G, Brunetto VL, Kilgore L, et al. A phase III trial of ifosfamide with or without cisplatin in carcinosarcoma of the uterus: a Gynecologic Oncology Group study. Gynecol Oncol 2000;79(2):147-153. "
+    + PL("A phase III trial of ifosfamide with or without cisplatin in carcinosarcoma of the uterus: A Gynecologic Oncology Group study", "Sutton", 2000, pmid=11063636, doi="10.1006/gyno.2000.6001") + ".",
+    "Outcomes (combination vs ifosfamide): response 54% vs 36%; pelvic response 61% vs 47%; PFS relative risk 0.73 (upper 95% confidence limit 0.94), one-sided p=0.02; OS relative risk 0.80 (upper 95% confidence limit 1.03), one-sided p=0.071.",
+    "Toxicity (combination vs ifosfamide): grade 3-4 granulocytopenia 60% vs 36%, neuropathy 12% vs 1%. Treatment may have contributed to 6 deaths with the full-dose combination.",
+    "Conclusion: a small PFS gain that, in the authors' view, may not justify the added toxicity.",
+], read=[("Penn State publication record", "https://pure.psu.edu/en/publications/a-phase-iii-trial-of-ifosfamide-with-or-without-cisplatin-in-carc/")], tags=["Abstract only"])
+
+GOG161 = E("GOG-161 (USA; NCT00003128)", "ifosfamide plus paclitaxel vs ifosfamide alone, advanced uterine carcinosarcoma", [
+    "Randomised phase III; 214 patients, 179 eligible (combination 88, ifosfamide 91). Ifosfamide 2.0 g/m2 days 1-3, or ifosfamide 1.6 g/m2 days 1-3 plus paclitaxel 135 mg/m2 with filgrastim, every 3 weeks for up to 8 cycles.",
+    "Homesley HD, Filiaci V, Markman M, et al. Phase III trial of ifosfamide with or without paclitaxel in advanced uterine carcinosarcoma: a Gynecologic Oncology Group study. J Clin Oncol 2007;25(5):526-531. "
+    + PL("Phase III trial of ifosfamide with or without paclitaxel in advanced uterine carcinosarcoma: a Gynecologic Oncology Group Study", "Homesley", 2007, pmid=17290061) + ".",
+    "Outcomes (combination vs ifosfamide): median OS 13.5 vs 8.4 months, HR 0.69 (95% CI 0.49-0.97), p=0.03; median PFS 5.8 vs 3.6 months, HR 0.71 (95% CI 0.51-0.97), p=0.03; response 45% vs 29%.",
+    "Toxicity: sensory neuropathy (any grade) 30% vs 8%.",
+    "Conclusion: paclitaxel improved OS; the combination became the control arm of GOG-261.",
+], read=[("University of Kentucky publication record", "https://scholars.uky.edu/en/publications/phase-iii-trial-of-ifosfamide-with-or-without-paclitaxel-in-advan/")], tags=["Abstract only"])
+
 COCHRANE = E("Cochrane review 2013 (Galaal)", "adjuvant RT and/or chemotherapy after surgery, uterine carcinosarcoma", [
     "3 randomised trials, 579 women, searched to November 2012: whole abdominal RT vs chemotherapy (GOG-150), and combination chemotherapy vs ifosfamide alone (2 trials, 373 women, stage III-IV, persistent or recurrent).",
     "Galaal K, et al. Adjuvant radiotherapy and/or chemotherapy after surgery for uterine carcinosarcoma. Cochrane Database Syst Rev 2013;(2):CD006812. "
@@ -310,8 +336,144 @@ ESGO = G("top", "ESGO/EURACAN/GCIG 2024 (Europe, international): uterine sarcoma
 ], "Ray-Coquard I, Casali PG, Croce S, et al. ESGO/EURACAN/GCIG guidelines for the management of patients with uterine sarcomas. Int J Gynecol Cancer 2024;34:1499-1521. "
  + PL("ESGO/EURACAN/GCIG guidelines for the management of patients with uterine sarcomas", "Ray-Coquard", 2024, doi="10.1136/ijgc-2024-005823") + ". Read at " + a("https://scholarlypublications.universiteitleiden.nl/access/item%3A4176290/view", "Leiden University repository") + ". " + TRIALREF)
 
-BOXES = []
-NAMES = {}
-UNREADABLE = []
-NO_RESULTS = []
-ORIGINAL_ERRORS = []
+ESMO = G("top", "ESMO-EURACAN-GENTURIS 2021 (Europe): soft tissue and visceral sarcomas, uterine part", [
+    ("Adjuvant RT:", "\"Adjuvant RT is not recommended\" after standard surgery, because the only randomised trial showed no gain in relapse-free or overall survival." + refs(G55874), "[I, D]"),
+    ("Postoperative RT in selected cases:", "\"can be an option in selected cases\" after multidisciplinary discussion. Factors named: local relapse, cervical or parametrial involvement, serosal involvement, undifferentiated histology." + refs(SAMP, GDIGGS, GPMH), "[IV, C]"),
+    ("Surgery:", "en bloc total hysterectomy for localised leiomyosarcoma, endometrial stromal sarcoma and undifferentiated sarcoma.", "[IV, A]"),
+    ("Morcellation, nodes and ovaries (no grades printed):", "morcellation outside endoscopic bags is discouraged; systematic lymphadenectomy has not been shown to be useful; the value of removing the ovaries is not established.", ""),
+    ("Adjuvant chemotherapy:", "not standard in leiomyosarcoma, since its value is undetermined [IV, C]. In high-grade endometrial stromal sarcoma, adenosarcoma with sarcomatous overgrowth and undifferentiated sarcoma an individual decision may be justified [V, C]." + refs(G277, GSARC), ""),
+    ("Adjuvant hormonal treatment, low-grade endometrial stromal sarcoma:", "not standard, but may be an option [IV, C]. Tamoxifen is contraindicated and oestrogen replacement should be avoided.", ""),
+    ("Dose and volume:", "the uterine part gives no RT dose, volume or technique.", ""),
+], "Gronchi A, Miah AB, Dei Tos AP, et al. Soft tissue and visceral sarcomas: ESMO-EURACAN-GENTURIS Clinical Practice Guidelines for diagnosis, treatment and follow-up. Ann Oncol 2021;32(11):1348-1365. "
+ + PL("Soft tissue and visceral sarcomas: ESMO-EURACAN-GENTURIS Clinical Practice Guidelines for diagnosis, treatment and follow-up", "Gronchi", 2021, pmid=34303806) + ". Read at " + a("https://iris.unito.it/bitstream/2318/1795615/1/Annals%20of%20Oncology.pdf", "University of Turin repository") + ". " + TRIALREF)
+
+UK = G("top", "United Kingdom 2024: soft tissue sarcoma guidelines, gynaecological part", [
+    ("Adjuvant pelvic RT:", "has not been shown to improve survival and is not routinely indicated for FIGO stage I and II disease. It could be considered for selected high-risk cases." + refs(G55874, SAMP, GPMH), "(IV,C)"),
+    ("RT by histology (no grades printed):", "leiomyosarcoma: may be considered for serosal breach or parametrial involvement. High-grade endometrial stromal and undifferentiated sarcoma: an option. Low-grade endometrial stromal sarcoma: role uncertain." + refs(GSEAG, GDIGGS), ""),
+    ("Surgery:", "total abdominal hysterectomy; lymphadenectomy is not routinely indicated [III,B]. Removal of both ovaries in endometrial stromal sarcoma, without hormone replacement afterwards [III,B]. \"Laparoscopic morcellation is contraindicated for uterine sarcoma\" (no grade printed).", ""),
+    ("Adjuvant systemic treatment:", "chemotherapy is not routinely recommended in leiomyosarcoma, and there is no proven role for adjuvant therapy in adenosarcoma (no grades printed). Adjuvant oestrogen deprivation is not indicated [III,B]." + refs(G277, GSARC), ""),
+], "Hayes AJ, Nixon IF, Strauss DC, et al. UK guidelines for the management of soft tissue sarcomas. Br J Cancer 2024;132:11-31. "
+ + PL("UK guidelines for the management of soft tissue sarcomas", "Hayes", 2024, pmid=38734790, doi="10.1038/s41416-024-02674-y") + ". Read at " + a("https://pmc.ncbi.nlm.nih.gov/articles/PMC11724041/", "PMC full text") + ". " + TRIALREF)
+
+GERMAN = G("top", "German-Austrian-Swiss S2k guideline (AWMF 015/074), April 2021 version: sarcoma of the uterus", [
+    ("Leiomyosarcoma, adjuvant RT (2.E13):", "\"Radiotherapy should not be carried out after complete resection of a stage I/II leiomyosarcoma.\" The text allows RT after R1 or R2 resection or for locally advanced disease limited to the pelvis." + refs(G55874, GPMH), "consensus strength +++"),
+    ("Low-grade endometrial stromal sarcoma (3.E11):", "\"Adjuvant radiotherapy must not be carried out.\"" + refs(GSEAG), "consensus strength +++"),
+    ("High-grade endometrial stromal and undifferentiated sarcoma (4.E26):", "RT should not be carried out after complete resection. Chemotherapy is generally not given, but may be used in individual cases." + refs(GSEAG), "consensus strength +++"),
+    ("Adenosarcoma and recurrence (text, no recommendation number):", "adjuvant RT is not currently indicated after complete resection of adenosarcoma. RT may be used palliatively for recurrence or metastases that cannot be completely resected.", ""),
+    ("Adjuvant chemotherapy, leiomyosarcoma (2.E12):", "generally not given; may be used in individual cases with further risk factors." + refs(G277, GSARC), "consensus strength ++"),
+    ("Surgery:", "complete removal of the uterus without morcellation or injury (2.E10, ++). No systematic lymphadenectomy if the nodes are unremarkable (2.E11, +++).", ""),
+], "Denschlag D, Ackermann S, Battista MJ, et al. Sarcoma of the Uterus. Guideline of the DGGG, OEGGG and SGGG (S2k-Level, AWMF Registry No. 015/074, April 2021). Geburtshilfe Frauenheilkd 2022;82(12):1337-1367. "
+ + PL("Sarcoma of the Uterus. Guideline of the DGGG, OEGGG and SGGG (S2k-Level, AWMF Registry No. 015/074, April 2021)", "Denschlag", 2022, pmid=36467974, doi="10.1055/a-1897-5124") + ". Read at " + a("https://pmc.ncbi.nlm.nih.gov/articles/PMC9715351/", "PMC full text")
+ + ". <b>A newer version of June 2024 exists</b> (" + a("https://pubmed.ncbi.nlm.nih.gov/40195954/", "PubMed") + ") but could not be read, so check it before relying on this box. " + TRIALREF)
+
+# ============================================================== short entries: morcellation, adenosarcoma, carcinosarcoma registries
+
+MORC = E("Bogani, morcellation", "uterine leiomyosarcoma found unexpectedly: morcellated vs not morcellated", [
+    "Systematic review and meta-analysis of 4 non-randomised studies; 202 patients (morcellated 75, not morcellated 127).",
+    "Bogani G, Cliby WA, Aletti GD. Impact of morcellation on survival outcomes of patients with unexpected uterine leiomyosarcoma: a systematic review and meta-analysis. Gynecol Oncol 2015;137(1):167-172. "
+    + PL("Impact of morcellation on survival outcomes of patients with unexpected uterine leiomyosarcoma: a systematic review and meta-analysis", "Bogani", 2015, pmid=25462199, doi="10.1016/j.ygyno.2014.11.011") + ".",
+    "Outcomes (morcellated vs not): recurrence 62% vs 39%, OR 3.16 (95% CI 1.38-7.26); intra-abdominal recurrence 39% vs 9%, OR 4.11 (95% CI 1.92-8.81); death 48% vs 29%, OR 2.42 (95% CI 1.19-4.92). Extra-abdominal recurrence did not differ significantly.",
+    "Conclusion: morcellation was associated with more intra-abdominal recurrence and death; the evidence is low-level.",
+], read=[("University of Milan repository abstract", "https://air.unimi.it/handle/2434/586441")], tags=["Meta-analysis", "Retrospective"])
+
+ADENO = E("Uterine adenosarcoma, MD Anderson series", "outcome by sarcomatous overgrowth and adjuvant treatment", [
+    "Carroll A, Ramirez PT, Westin SN, et al. Uterine adenosarcoma: an analysis on management, outcomes, and risk factors for recurrence. Gynecol Oncol 2014;135(3):455-461. "
+    + PL("Uterine adenosarcoma: An analysis on management, outcomes, and risk factors for recurrence", "Carroll", 2014) + ". 74 patients. Stage I recurrence 77% (17 of 22) with vs 22% (8 of 37) without sarcomatous overgrowth, p&lt;0.001; OS HR for overgrowth 2.45 (95% CI 1.26-4.76). Stage I with overgrowth, median OS with vs without adjuvant treatment of any kind 97.3 vs 55.4 months, p=0.18.",
+    "The importance of lymphovascular invasion in uterine adenosarcomas: analysis of clinical, prognostic, and treatment outcomes. Int J Gynecol Cancer 2018;28(7):1297-1310. " + a("https://ijgc.bmj.com/content/28/7/1297.full.pdf", "Journal PDF")
+    + ". Tumour registry 1982-2014, 165 patients. Adjuvant RT vs none: no significant difference in OS (p=0.17) or local recurrence-free survival (p=0.076).",
+    "Conclusion: sarcomatous overgrowth, lymphovascular invasion and myometrial invasion carry the risk; no proven benefit of adjuvant RT. The two series probably share patients.",
+], read=[("Houston Methodist publication record", "https://scholars.houstonmethodist.org/en/publications/uterine-adenosarcoma-an-analysis-on-management-outcomes-and-risk-/"), ("IJGC PDF", "https://ijgc.bmj.com/content/28/7/1297.full.pdf")], tags=["Retrospective"])
+
+VORD = E("Vordermark review of registry data", "postoperative RT vs none, uterine carcinosarcoma", [
+    "Structured review 2010 to October 2020 of prospective trials, meta-analyses and registry analyses.",
+    "Vordermark D, Medenwald D, Izaguirre V, Sieker F, Marnitz S. The role of postoperative radiotherapy for carcinosarcoma of the uterus. Cancers (Basel) 2020;12(12):3573. "
+    + PL("The Role of Postoperative Radiotherapy for Carcinosarcoma of the Uterus", "Vordermark", 2020, doi="10.3390/cancers12123573") + ".",
+    ("Survival in the registries, as quoted in the review (HR below 1 favours RT):", [
+        "SEER (Odei 2018), 3,538 patients, stage I-IV: RT HR 0.68 (95% CI 0.61-0.77). The Netherlands (Versluis 2018), 1,140 patients: RT HR 0.65 (95% CI 0.55-0.77).",
+        "NCDB (Seagle 2017), 5,614 patients, stage I: vaginal brachytherapy HR 0.83 (95% CI 0.70-0.97). NCDB (Shinde 2018), 2,701 patients, stage IA: brachytherapy HR 0.80 (p=0.047), EBRT HR 0.89 (not significant).",
+        "NCDB (Stokes 2018), 2,303 patients, stage I-III: EBRT plus brachytherapy HR 0.74 (95% CI 0.58-0.96); either alone not significant. NCDB (Wong 2017), 4,906 patients: chemotherapy plus RT HR 0.50 (95% CI 0.44-0.57).",
+        "Sweden (Sorbe 2013), 322 patients, stage I-II: loco-regional recurrence 8% with EBRT vs 19% without, p=0.01.",
+    ]),
+    "Conclusion: registry data suggest a survival benefit of RT in stage I-III; no randomised trial has shown one, and selection bias is likely.",
+], read=[PMC("PMC7760981")], tags=["Retrospective"])
+
+# ============================================================== pointers and staging
+
+OV_POINTER = HTML("top",
+    "<h4>Where to find the updates on uterine sarcoma and carcinosarcoma</h4><ul>"
+    "<li><b>Carcinosarcoma:</b> now classified and staged as an aggressive endometrial carcinoma, not as a sarcoma. Trials (GOG-150, GOG-261, GOG-161, GOG-108, Cochrane review) and registry data on RT are under Carcinosarcoma on the "
+    + wiki(EARLY, "Endometrium Early Stage page") + "; stage table on the " + wiki("Endometrium/Staging", "Endometrium Staging page") + ".</li>"
+    "<li><b>Leiomyosarcoma:</b> trials on the " + wiki(LMS, "Leiomyosarcoma page") + "; stages of all sarcomas on the " + wiki(ST, "Uterine Sarcoma Staging page") + ".</li>"
+    "<li><b>Guidelines:</b> the orange boxes on this page.</li></ul>")
+
+LMS_POINTER = HTML("top",
+    "<p>Current guidelines (ESGO/EURACAN/GCIG 2024, ESMO-EURACAN-GENTURIS 2021, UK 2024, German-Austrian-Swiss 2021) are in the orange boxes on the "
+    + wiki(OV, "Uterine Sarcoma Overview page") + ". All four advise against routine adjuvant RT after complete resection of stage I leiomyosarcoma, and leave room for RT in selected higher-risk cases. The situations named differ between them: positive margins, or cervical, parametrial or serosal involvement.</p>")
+
+STAGING = HTML("after:Current_Staging",
+    "<h4>Staging status in December 2026</h4><ul>"
+    "<li><b>Sarcomas:</b> the FIGO 2009 system described here is still the current one. The AJCC table of staging systems in use for 2026 lists the 8th edition for corpus uteri sarcoma, with no Version 9. The 8th edition (2017) replaced the 7th edition named above; the stage definitions agree with the text on this page.</li>"
+    "<li><b>Leiomyosarcoma and endometrial stromal sarcoma, stage I:</b> size only (5 cm or less IA, larger IB). <b>Adenosarcoma, stage I:</b> depth only (endometrium or endocervix IA, half the myometrium or less IB, more than half IC). Pelvic or para-aortic nodes are IIIC, bladder or rectum IVA, distant metastases IVB in both.</li>"
+    "<li><b>Carcinosarcoma:</b> staged as endometrial carcinoma. FIGO 2023 lists it among the aggressive histological types: limited to a polyp or the endometrium IC, any myometrial invasion IIC. AJCC still lists the 8th edition for corpus uteri carcinoma, so FIGO 2023 and AJCC stages can differ for the same tumour. See the "
+    + wiki("Endometrium/Staging", "Endometrium Staging page") + ".</li></ul>"
+    "<p class=\"src\">Read at: " + a("https://www.facs.org/media/c5ik5tkr/ajcc-current-staging-system-2026.pdf", "AJCC current staging systems 2026") + "; "
+    + a("https://www.msdmanuals.com/professional/multimedia/table/figo-surgical-staging-of-uterine-sarcoma-adenosarcoma", "MSD Manual, adenosarcoma stages after AJCC 8th edition") + "; "
+    + a("https://www.cancer.org/cancer/types/uterine-sarcoma/detection-diagnosis-staging/staging.html", "American Cancer Society, leiomyosarcoma and stromal sarcoma stages") + "; Berek JS, et al. FIGO staging of endometrial cancer: 2023. J Gynecol Oncol 2023;34(5):e85, "
+    + a("https://pmc.ncbi.nlm.nih.gov/articles/PMC10482588/", "PMC full text") + ".</p>")
+
+# ============================================================== output
+
+BOXES = [
+    (OV, None, None, None, [OV_POINTER, ESGO, ESMO, UK, GERMAN]),
+    (OV, "top", "Endometrial stromal sarcoma and adenosarcoma: registry and single-centre data", "No randomised trial has been done in these types alone.", [ESSNCDB, ADENO]),
+    (ST, None, None, None, [STAGING]),
+    (LMS, None, None, None, [LMS_POINTER]),
+    (LMS, "after:Overview", "Surgery: morcellation", "", [MORC]),
+    (LMS, "after:Localized_LMS", "Radiotherapy after surgery: trial updates and registry data", "", [EORTC, SARCGYN, SAMPATH, DIGGS, SEER]),
+    (LMS, "after:Localized_LMS", "Adjuvant systemic treatment of early-stage leiomyosarcoma", "", [GOG0277, GOG20, BOGANI, RIZZO, LETRO]),
+    (LMS, "after:Advanced_LMS", "Advanced or metastatic leiomyosarcoma: phase III and randomised phase II trials",
+     "No results yet from SaLuDo (NCT06088290), first-line lurbinectedin plus doxorubicin vs doxorubicin in metastatic leiomyosarcoma: 450 patients recruited by May 2026, results expected in the first half of 2027.",
+     [LMS04, GEDDIS, GOG250, TAXOGEM, TRABU, ERIB, PAZO, ANNOUNCE, A092104, CABO]),
+    (EARLY, "after:Carcinosarcoma", "Uterine carcinosarcoma: randomised trials and Cochrane review", "", [GOG150, GOG261, GOG161, GOG108, COCHRANE]),
+    (EARLY, "after:Carcinosarcoma", "Uterine carcinosarcoma: registry data on adjuvant RT and chemotherapy", "", [VORD, POLIO]),
+]
+NAMES = {
+    OV: ["ESGO/EURACAN/GCIG 2024", "ESMO-EURACAN-GENTURIS 2021", "UK 2024 sarcoma guidelines", "German-Austrian-Swiss S2k 2021", "Seagle endometrial stromal sarcoma", "adenosarcoma series"],
+    ST: ["staging status 2026 (FIGO 2009, AJCC 8th edition)"],
+    LMS: ["morcellation meta-analysis", "EORTC 55874 (further figures)", "SARCGYN (further figures)", "Sampath", "Diggs", "SEER analyses", "GOG-0277", "GOG-20", "Bogani meta-analysis", "Rizzo meta-analysis", "letrozole vs observation",
+          "LMS-04", "GeDDiS", "GOG-250", "TAXOGEM", "ET743-SAR-3007", "eribulin vs dacarbazine", "pazopanib", "ANNOUNCE", "Alliance A092104", "EORTC 62113-55115"],
+    EARLY: ["GOG-150", "GOG-261", "GOG-161", "GOG-108", "Cochrane review of carcinosarcoma", "registry review of RT in carcinosarcoma", "Polio"],
+}
+UNREADABLE = [
+    "EORTC 55874 (Reed 2008): abstract only; subgroup figures come from papers that quote the trial, and they disagree on local recurrence in leiomyosarcoma (20% vs 32% in Wong 2013; 20% vs 24% in the German guideline)",
+    "SARCGYN, GOG-20, GOG-108, GOG-161, Sampath 2010, Diggs 2022, Seagle 2017, Carroll 2014, Bogani 2015 and 2016: abstracts or publication records only",
+    "German-Austrian-Swiss S2k guideline on uterine sarcoma, June 2024 version (PMID 40195954): not read; the April 2021 version was read, without its morcellation and follow-up chapters",
+    "NCCN Uterine Neoplasms, uterine sarcoma part: log-in needed, not read, and no secondary summary of its radiotherapy advice was read",
+    "ESGO-developed review of uterine leiomyosarcoma (Bogani G, Int J Gynecol Cancer 2025;35(9):101992): record only",
+    "SaLuDo registry page at ClinicalTrials.gov: no study details in the page returned; status from the company announcement",
+]
+NO_RESULTS = [
+    "SaLuDo (NCT06088290): randomised phase III, lurbinectedin plus doxorubicin (two dose combinations) vs doxorubicin, first line, metastatic leiomyosarcoma; 450 patients, recruitment completed (announced 11 May 2026), primary endpoint PFS, results expected in the first half of 2027 (1stoncology.com, company release)",
+    "No randomised trial of adjuvant pelvic RT in uterine sarcoma or carcinosarcoma after EORTC 55874 and GOG-150 was found",
+]
+WONG_SRC = a("https://pmc.ncbi.nlm.nih.gov/articles/PMC3679953/", "Wong 2013, PMC full text")
+SARC_SRC = a("https://europepmc.org/article/MED/23139262", "Pautier 2013, abstract")
+CORRECTIONS = {
+    LMS: [
+        "<b>Princess Margaret 2013:</b> the text gives \"LR observation 39% vs RT 19%\" and then \"3-year OS 69% vs 35%\" without naming the arms. The order changes between the two: 3-year OS was 69% <b>with</b> pelvic RT and 35% without (p=0.025). On multivariate analysis RT had HR 0.44 (95% CI 0.23-0.85) for OS and HR 0.28 (95% CI 0.11-0.69) for local recurrence. Source: " + WONG_SRC + ".",
+        "<b>SARCGYN 2013:</b> the text gives leiomyosarcoma as 48% of the patients. The abstract reports 53 of 81, which is 65% (carcinosarcoma 19, undifferentiated 9). The difference in DFS (55% vs 41%) had p=0.048. Source: " + SARC_SRC + ".",
+        "<b>Staging line in the Overview:</b> the text says that staging is based on endometrial cancer and that cervical leiomyosarcoma is stage II. Since FIGO 2009 leiomyosarcoma has its own system: tumours limited to the uterus are stage I by size, and stage II means spread beyond the uterus within the pelvis. Source: "
+        + a("https://www.cancer.org/cancer/types/uterine-sarcoma/detection-diagnosis-staging/staging.html", "American Cancer Society staging page") + "; see the " + wiki(ST, "Uterine Sarcoma Staging page") + ".",
+    ],
+    ST: [
+        "The heading names the AJCC 7th edition (2009). The 8th edition is in force for uterine sarcoma in 2026; the stage definitions agree. Source: " + a("https://www.facs.org/media/c5ik5tkr/ajcc-current-staging-system-2026.pdf", "AJCC current staging systems 2026") + ".",
+    ],
+}
+ORIGINAL_ERRORS = [
+    "Uterine_Sarcoma/Leiomyosarcoma, Princess Margaret 2013: arms of the 3-year OS figures not named; 69% is with RT, 35% without (PMC3679953)",
+    "Uterine_Sarcoma/Leiomyosarcoma, SARCGYN: leiomyosarcoma 48% on the page, 53 of 81 (65%) in the abstract (PMID 23139262)",
+    "Uterine_Sarcoma/Leiomyosarcoma, Overview: staging by the endometrial system with cervical disease as stage II is out of date since FIGO 2009, and contradicts the book's own staging page",
+    "Uterine_Sarcoma/Staging: AJCC 7th edition named as current; the 8th edition is in force (same definitions)",
+    "Checked, no correction needed: GOG-150 figures on Uterine_Sarcoma/Overview agree with the paper (206 patients, 5-year recurrence 58% vs 52%, survival 35% vs 45%)",
+    "Not resolved: EORTC 55874 on the Leiomyosarcoma page gives local recurrence at any time 40% vs 21%, while the abstract gives 24 vs 14 local relapses among 112 per arm (21% vs 13%); the full text was not readable, so this is not listed as an error (the definitions may differ)",
+]
