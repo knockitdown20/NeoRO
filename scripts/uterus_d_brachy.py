@@ -242,17 +242,48 @@ DELAIR = E("DeLair 2017", "genetic classes of pure clear cell carcinoma", [
 
 #NEXT
 
+PIF = E("Pelvic insufficiency fracture after pelvic RT: two meta-analyses (2019 and 2026)", "women treated with RT for pelvic cancer", [
+    "Gao M, Qiu Z, Xu Z, et al. Pelvic insufficiency fractures after radiation therapy for pelvic cancer in female patients: an updated meta-analysis of 11,272 patients. Arch Orthop Trauma Surg 2026;146:120. " + PL("Pelvic insufficiency fractures after radiation therapy for pelvic cancer in female patients: an updated meta-analysis of 11,272 patients", "Gao", 2026, doi="10.1007/s00402-026-06269-5") + ".",
+    ("2026: 33 cohort studies, 11,272 patients:", [
+        "Fracture in 17% (95% CI 15-20); endometrial cancer 12%, cervical cancer 17%.",
+        "Definitive RT 25%, adjuvant RT 6%. Maximum dose 55 Gy or more 29%, below 55 Gy 19%. Modern techniques 12%, older techniques 30%. These are pooled rates in subgroups, not adjusted comparisons.",
+    ]),
+    "Pelvic insufficiency fractures after external beam radiation therapy for gynecologic cancers: a meta-analysis and meta-regression of 3929 patients. " + PL("Pelvic Insufficiency Fractures After External Beam Radiation Therapy for Gynecologic Cancers: A Meta-analysis and Meta-regression of 3929 Patients", "Sapienza", 2020, pmid=31580930) + ".",
+    "Earlier meta-analysis (21 studies): fracture in 14% (95% CI 10-18), with symptoms in 61% of those affected; median time to fracture 7.1-19 months; most often at the sacroiliac joint (39.7%) and sacral body (33.9%). Fewer fractures in newer series and with IMRT (p=0.03).",
+    "Limits: observational studies; imaging schedules and definitions differed.",
+], read=[("Springer, 2026 paper", "https://link.springer.com/10.1007/s00402-026-06269-5"), ("Read by QxMD abstract", "https://www.qxmd.com/r/31580930")], tags=["Meta-analysis", "Retrospective"])
+
+ALBAN = E("Alban 2021 (Dana-Farber/Brigham, USA)", "pelvic EBRT plus image-guided brachytherapy for vaginal recurrence of stage I-II endometrial cancer", [
+    "62 patients treated 2004-2017 at one institution.",
+    "Alban G, Cheng T, Adleman J, et al. Definitive radiotherapy for vaginal recurrence of early-stage endometrial cancer: survival outcomes and effect of mismatch repair status. Int J Gynecol Cancer 2021;31(7):1007. " + PL("Definitive radiotherapy for vaginal recurrence of early-stage endometrial cancer: survival outcomes and effect of mismatch repair status", "Alban", 2021) + ".",
+    ("Outcomes at 3 and 5 years:", ["Vaginal control 86% and 82%.", "Recurrence-free survival 69% and 55%; OS 80% and 61%."]),
+    "Late toxicity, grade 2 and grade 3: gastrointestinal 27% and 3%, genitourinary 15% and 2%, vaginal 16% and 2%.",
+    "Conclusion: more than 80% local control at 5 years. Distant recurrence was common, above all in grade 3, non-endometrioid and mismatch repair-deficient grade 1-2 tumours.",
+], read=[("IJGC", "https://ijgc.bmj.com/content/31/7/1007")], tags=["Retrospective"])
+
 BOXES = [
     (BT, "after:Dose_Evaluation", "Dose and fractionation of vaginal brachytherapy (2015-2026)", "", [SAVE, PORTEC4, STENOSIS25, EBRT_BOOST]),
     (BT, "after:Toxicity", "Sexual function and vaginal stenosis after RT", "", [SPARC, MARTINS, COCHRANE_DIL]),
     (REC, "after:Vaginal_and/or_nodal_recurrence", "GOG-0238: full results", "", [GOG238]),
-    (REC, "after:Vaginal_recurrence", "Salvage RT and re-irradiation: reviews", "", [RONSINI, AIRO]),
+    (REC, "after:Vaginal_recurrence", "Salvage RT and re-irradiation: reviews and an image-guided series", "", [RONSINI, AIRO, ALBAN]),
     (DEF, "after:Brachytherapy_alone", "Systematic reviews", "", [STEEN, MUTYALA]),
     (DEF, "after:External_Beam_RT_+_brachytherapy", "Newer series with image-guided planning", "", [UMASS, REICHARD, ARIANS]),
     (UPSC, "after:Stage_I", "Adjuvant treatment of early serous carcinoma", "", [SEROUS_RCT, LANCELLOTTA, RONSINI_SEIC, COOK, JEANS]),
     (CC, "after:Pathology", "Molecular classes and trial data in clear cell carcinoma", "", [CC_RCT, DELAIR]),
 ]
-NAMES = {}
-UNREADABLE = []
-NO_RESULTS = []
-ORIGINAL_ERRORS = []
+BOXES.append(("Endometrium/Early_Stage", "after:Toxicity", "Pelvic insufficiency fracture after pelvic RT", "", [PIF]))
+NAMES = {
+    BT: ["SAVE", "PORTEC-4 dose arms", "7 Gy x 3 vs 6 Gy x 5 stenosis series 2025", "Ferioli review", "SPARC", "Campinas trial", "Cochrane dilator review"],
+    REC: ["GOG-0238 (full results)", "Ronsini review of locoregional recurrence", "AIRO re-irradiation review", "Alban 2021"],
+    DEF: ["van der Steen-Banasik review", "Mutyala 2021", "UMass, Louisville and Heidelberg series"],
+    UPSC: ["serous subgroups of PORTEC-3 and GOG-0258", "Lancellotta review", "Ronsini review of non-invasive serous disease", "Henry Ford series", "Mayo series"],
+    CC: ["clear cell carcinoma in PORTEC-3", "DeLair 2017"],
+    "Endometrium/Early_Stage": ["pelvic insufficiency fracture meta-analyses"],
+}
+UNREADABLE = [
+    "Vaginal cuff brachytherapy fractionation trial NCT03785288: the ClinicalTrials.gov page showed a browser check, so it is not on the page.",
+    "NRG/GOG-0258, hazard ratio for serous carcinoma: only in a figure, not read.",
+    "UMass and Mayo brachytherapy series: abstracts only, doses or numbers by histology missing there.",
+]
+NO_RESULTS = ["PORTEC-4 dose comparison (21 Gy vs 15 Gy in 3 fractions): stopped in September 2015 and redesigned as PORTEC-4a; no results of the dose arms found."]
+ORIGINAL_ERRORS = ["Recurrence and Randomized pages, GOG 238: PFS 63% vs 57% are crude proportions; the paper's 3-year PFS is 73% vs 62% (PMC11681946)."]
