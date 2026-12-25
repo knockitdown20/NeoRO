@@ -5,6 +5,8 @@ Each wikibook page becomes one HTML page under site/, with the page body exactly
 Wikibooks rendered it. Links between book pages point inside the site; every other link
 points back to Wikibooks; pictures are shown from Wikimedia's own servers.
 Every page carries the CC BY-SA credit and a link to the revision it was copied from.
+Edits made on the site itself with the in-page editor (editor/, edit.html) are kept in edits/ and
+merged into the page last, after the updates; see page_edits.py.
 
 Only the Python standard library is used. Run: python3 scripts/build_site.py
 """
@@ -13,13 +15,17 @@ import json
 import os
 import re
 import shutil
+import sys
 import urllib.parse
+
+import page_edits
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, "original")
 OUT = os.path.join(ROOT, "site")
 BOOK = "Radiation Oncology"
 SITE_NAME = "NeoRO"
+REPO_URL = "https://github.com/knockitdown20/NeoRO"
 WB = "https://en.wikibooks.org"
 LICENSE_URL = "https://creativecommons.org/licenses/by-sa/4.0/"
 
@@ -170,6 +176,7 @@ def child_list(title, here):
 
 UPDATES = os.path.join(ROOT, "updates")
 ASSETS = os.path.join(ROOT, "assets")
+EDITOR = os.path.join(ROOT, "editor")
 SECTION = re.compile(r'<section\b([^>]*\bdata-place="([^"]+)"[^>]*)>(.*?)</section>', re.S)
 SECTION_ATTR = re.compile(r'\bdata-(kind|label)="([^"]*)"')
 SUMMARY = re.compile(r'<!--\s*summary:\s*(.*?)\s*-->', re.S)
@@ -261,18 +268,60 @@ ul.tree ul{margin:0;padding-left:1.2rem}ul.tree{padding-left:1rem}
 .gl-refs,.gl-refs a,.gl-refs a:visited{color:#00838f}.gl-refs{font-size:.88rem;margin:.1rem 0 .5rem 1.2rem}
 .neoro-tag{display:inline-block;background:#eceff1;border:1px solid #90a4ae;color:#37474f;border-radius:3px;font-size:.75rem;padding:0 .35rem;margin-left:.35rem;font-weight:600}
 .neoro-update li.src{font-size:.85rem;color:#3c4043;list-style:none}
+.neoro-img{box-sizing:border-box;max-width:100%;margin:.6rem 0}.neoro-img>a{display:block}.neoro-img img{display:block;width:100%;height:auto}
+.neoro-img figcaption{font-size:.88rem;color:#3c4043;margin-top:.3rem}.neoro-img.neoro-center{margin-left:auto;margin-right:auto}
+.neoro-img.neoro-left{float:left;clear:left;margin:.3rem 1.1rem .6rem 0}.neoro-img.neoro-right{float:right;clear:right;margin:.3rem 0 .6rem 1.1rem}
+.mw-body-content:has(.neoro-img)::after{content:"";display:block;clear:both}
 .neoro-update h3,.neoro-update h4{margin:.6rem 0 .3rem}.neoro-update .src{font-size:.85rem;color:#3c4043}
 table.changes td{vertical-align:top;padding:.3rem .6rem;border-bottom:1px solid #eaecf0}
+@media (max-width:700px){.neoro-img.neoro-left,.neoro-img.neoro-right{float:none}.neoro-img.neoro-left{margin-right:auto}.neoro-img.neoro-right{margin-left:auto}}
 @media (max-width:700px){.tright,.tleft{float:none}table{display:block;overflow-x:auto}}
 """
 
 
-def shell(title, here, body, footer, updated=False, neoro=False):
+STAGE = os.path.join(ROOT, "editor", "STAGE")
+STAGING = False
+
+
+def editor_tag(p, here, edit):
+    if os.path.exists(STAGE) and not STAGING:
+        return ""
+    """The in-page editor's first script. It does nothing in a browser without an editing key."""
+    up = rel_plain(here, "editor/loader.js")
+    return (f'\n<script src="{up}" defer data-page="{html.escape(p["path"], quote=True)}" data-root="{up[:-len("editor/loader.js")]}"'
+            f' data-title="{html.escape(p["title"], quote=True)}" data-rev="{html.escape(edit["rev"], quote=True) if edit else ""}"></script>')
+
+
+def edited_body(path, body_html, problems):
+    """Merge the edits made with the in-page editor into a page body. Returns (body, edit or None)."""
+    try:
+        edit = page_edits.apply_edit(path, body_html)
+    except Exception as e:  # a damaged edits file must never stop the site from being published
+        problems.append((path, f"its edits file could not be used ({e}); the page is shown without the edits"))
+        return body_html, None
+    if not edit:
+        return body_html, None
+    for c in edit["clashes"]:
+        problems.append((path, f"an update and an edit changed the same passage under \"{c.get('heading', '')}\"; the edit is shown"))
+    out = os.path.join(OUT, "edits", path + ".json")
+    os.makedirs(os.path.dirname(out), exist_ok=True)
+    with open(out, "w", encoding="utf-8") as f:
+        json.dump({"rev": edit["rev"], "saved": edit["saved"], "base": edit["base"], "pending": edit["clashes"]}, f, ensure_ascii=False)
+    return edit["html"], edit
+
+
+def shell(title, here, body, footer, updated=False, neoro=False, edit=None, editor=""):
     css = rel_plain(here, "neoro.css")
     book = f'<a href="{WB}/wiki/Radiation_Oncology">Radiation Oncology</a>'
     if neoro:
         notice = (f"This page was written by {SITE_NAME} and is not part of the {book} wikibook. "
                   f"Green boxes hold trial evidence and orange boxes guideline recommendations, each with its sources. "
+                  f"For education only; it is not medical advice.")
+    elif edit:
+        boxes = ("It also has NeoRO updates: green boxes for newer evidence, orange boxes for guideline recommendations, yellow boxes "
+                 "for quoted ASTRO guideline recommendations, grey boxes for figures added by NeoRO. ") if updated else ""
+        notice = (f"This page comes from the {book} wikibook as copied on {retrieved}, and NeoRO has edited it since, "
+                  f"most recently on {edit['saved']}. {boxes}Some content may be out of date. "
                   f"For education only; it is not medical advice.")
     elif updated:
         notice = (f"This page has NeoRO updates: green boxes for newer evidence, orange boxes for guideline recommendations, yellow boxes for quoted ASTRO guideline recommendations, grey boxes for figures added by NeoRO. "
@@ -293,11 +342,20 @@ def shell(title, here, body, footer, updated=False, neoro=False):
 <a href="{rel_plain(here, 'changes.html')}">Updates</a>
 <a href="{rel_plain(here, 'credits.html')}">Credits and license</a></header>
 <div class="notice">{notice}</div>
-<main>{body}{footer}</main></body></html>
+<main>{body}{footer}</main>{editor}</body></html>
 """
 
 
-def page_footer(p, here, updated=False):
+def edit_history(path):
+    return f"{REPO_URL}/commits/main/{urllib.parse.quote('edits/' + path + '.json', safe='/')}"
+
+
+def page_footer(p, here, updated=False, edit=None):
+    if edit:
+        changed = (f' NeoRO has {"added the update boxes on this page and " if updated else ""}edited its text or pictures, most recently on '
+                   f'{edit["saved"]} (<a href="{edit_history(p["path"])}">all edits</a>); the linked revision has the original text.')
+    else:
+        changed = " NeoRO has added the update boxes on this page; the rest is unchanged." if updated else ""
     c = contributors.get(p["title"], {"users": [], "anonymous_edits": 0})
     n_users = len(c["users"])
     return f"""<footer class="credit">
@@ -307,8 +365,48 @@ retrieved {retrieved}. Authors: {n_users} registered contributors and {c['anonym
 see the <a href="{wiki_url(p['title'], action='history')}">page history</a> and the
 <a href="{rel_plain(here, 'credits.html')}#p{p['pageid']}">credits page</a>.
 Text is available under the <a href="{LICENSE_URL}">Creative Commons Attribution-ShareAlike 4.0 License</a>;
-this copy is shared under the same license.{" NeoRO has added the update boxes on this page; the rest is unchanged." if updated else ""} Pictures are shown from Wikimedia Commons and Wikibooks under their own licenses.
+this copy is shared under the same license.{changed} Pictures are shown from Wikimedia Commons and Wikibooks under their own licenses.
 </footer>"""
+
+
+KEY_URL = ("https://github.com/settings/personal-access-tokens/new?name=NeoRO%20page%20editor"
+           "&description=Lets%20the%20Edit%20button%20on%20NeoRO%20save%20pages&target_name=knockitdown20&expires_in=366&contents=write")
+
+
+def editor_page(edited, problems):
+    rows = "".join(
+        f'<tr><td>{e["saved"]}</td><td><a href="{rel("edit", p["path"])}">{html.escape(p["title"][len(BOOK) + 1:] or BOOK)}</a></td>'
+        f'<td>{len(e["clashes"]) or ""}</td></tr>' for e, p in sorted(edited, key=lambda x: x[0]["saved"], reverse=True))
+    table = (f'<table class="changes"><tr><th>Last edited</th><th>Page</th><th>Passages to review</th></tr>{rows}</table>'
+             if rows else "<p>None yet.</p>")
+    lost = "".join(f"<li>{html.escape(path)}: {html.escape(what)}</li>" for path, what in problems if "edits file" in what)
+    return f"""<style>
+.nro-steps li{{margin:.6rem 0}}#nro-key{{width:100%;max-width:34rem;padding:.55rem;font-size:1rem;box-sizing:border-box}}
+.nro-page button{{font:inherit;padding:.5rem 1rem;border-radius:8px;border:1px solid #123a5c;background:#fff;color:#123a5c;cursor:pointer;margin:.5rem .4rem .2rem 0}}
+.nro-page button.main{{background:#123a5c;color:#fff}}.nro-page button:disabled{{opacity:.5}}
+#nro-result{{min-height:1.5em}}.nro-bad{{color:#a3260b}}.nro-good{{color:#1b5e20}}.nro-page [hidden]{{display:none}}
+</style>
+<div class="nro-page"><h1 class="title">Editor set-up</h1>
+<div id="nro-have" hidden>
+<p><strong>Editing is on in this browser.</strong> Open any page and press <strong>Edit</strong> at the bottom right.</p>
+<button type="button" id="nro-forget">Remove the key from this browser</button></div>
+<div id="nro-need">
+<p>Only someone with a GitHub key for NeoRO can save changes. Do this once in each browser you edit from.</p>
+<ol class="nro-steps">
+<li><a href="{html.escape(KEY_URL)}" target="_blank" rel="noopener">Open GitHub's key page</a>, signed in as the owner of NeoRO. The name, the expiry of one year and the one permission it needs are already filled in.</li>
+<li>Under <strong>Repository access</strong>, choose <strong>Only select repositories</strong> and pick <strong>NeoRO</strong>.</li>
+<li>Under <strong>Permissions</strong>, check that <strong>Contents</strong> says <strong>Read and write</strong>. Leave everything else as it is.</li>
+<li>Press <strong>Generate token</strong> and copy the key it shows. GitHub shows it only once.</li>
+<li>Paste it here.</li></ol>
+<form id="nro-form"><label for="nro-key">GitHub key</label><br>
+<input id="nro-key" type="password" autocomplete="off" spellcheck="false" placeholder="github_pat_…"><br>
+<button type="submit" class="main" id="nro-save">Save the key in this browser</button>
+<p id="nro-result" role="status"></p></form>
+<p>The key stays in this browser and is sent only to GitHub. Never paste it into a chat or a file. To cancel it, delete it on GitHub under Settings, Developer settings, Personal access tokens, Fine-grained tokens.</p>
+<h2>Try it first</h2><p>Practice mode shows the Edit button until you close the tab. You can change anything; nothing is saved.</p>
+<button type="button" id="nro-practice">Start practice mode</button></div>
+<h2>Pages you have edited</h2>{table}{f"<ul>{lost}</ul>" if lost else ""}</div>
+<script src="editor/core.js"></script><script src="editor/setup.js"></script>"""
 
 
 def write(path, text):
@@ -326,8 +424,10 @@ def main():
     write(".nojekyll", "")
     if os.path.isdir(ASSETS):
         shutil.copytree(ASSETS, os.path.join(OUT, "assets"))
+    shutil.copytree(EDITOR, os.path.join(OUT, "editor"))
 
     changes = []
+    edited, problems = [], []
     for p in pages:
         here = p["path"]
         with open(os.path.join(SRC, "html", here + ".html"), encoding="utf-8") as f:
@@ -337,10 +437,14 @@ def main():
             raw = apply_updates(raw, here, upd)
             changes.append((upd[1], p, upd[0], len(upd[2])))
         heading = SITE_NAME + " – " + BOOK if p["title"] == BOOK else short_name(p["title"])
+        page_html, edit = edited_body(here, rewrite(raw, here), problems)
+        if edit:
+            edited.append((edit, p))
         body = (f'<div class="crumbs">{breadcrumbs(p["title"], here)}</div>'
                 f'<h1 class="title">{html.escape(heading)}</h1>'
-                f'<div class="mw-body-content">{rewrite(raw, here)}</div>{child_list(p["title"], here)}')
-        write(out_file(here), shell(p["title"], here, body, page_footer(p, here, bool(upd)), updated=bool(upd)))
+                f'<div class="mw-body-content">{page_html}</div>{child_list(p["title"], here)}')
+        write(out_file(here), shell(p["title"], here, body, page_footer(p, here, bool(upd), edit), updated=bool(upd),
+                                    edit=edit, editor=editor_tag(p, here, edit)))
 
     for p in new_pages:
         here = p["path"]
@@ -356,13 +460,17 @@ def main():
         body_html = SECTION.sub(box, body_html)
         changes.append((date, p, (m_sum.group(1) if m_sum else "") + " (new NeoRO page)",
                         max(1, len(SECTION.findall(p["text"])))))
+        page_html, edit = edited_body(here, rewrite(body_html, here), problems)
+        if edit:
+            edited.append((edit, p))
         body = (f'<div class="crumbs">{breadcrumbs(p["title"], here)}</div>'
                 f'<h1 class="title">{html.escape(short_name(p["title"]))}</h1>'
-                f'<div class="mw-body-content">{rewrite(body_html, here)}</div>{child_list(p["title"], here)}')
-        footer = (f'<footer class="credit">This page was written by NeoRO on {date}; it is not part of the '
+                f'<div class="mw-body-content">{page_html}</div>{child_list(p["title"], here)}')
+        since = f' and edited most recently on {edit["saved"]} (<a href="{edit_history(here)}">all edits</a>)' if edit else ""
+        footer = (f'<footer class="credit">This page was written by NeoRO on {date}{since}; it is not part of the '
                   f'<a href="{WB}/wiki/Radiation_Oncology">Radiation Oncology</a> wikibook. It is shared under the '
                   f'<a href="{LICENSE_URL}">Creative Commons Attribution-ShareAlike 4.0 License</a>, like the rest of NeoRO.</footer>')
-        write(out_file(here), shell(p["title"], here, body, footer, updated=False, neoro=True))
+        write(out_file(here), shell(p["title"], here, body, footer, updated=False, neoro=True, editor=editor_tag(p, here, edit)))
 
     # Contents page: the whole page tree, with a filter box.
     def tree(title):
@@ -401,10 +509,22 @@ document.querySelectorAll('ul.tree li').forEach(function(li){li.style.display=li
     rows = "".join(
         f'<tr><td>{d}</td><td><a href="{rel("changes", p["path"])}">{html.escape(p["title"][len(BOOK) + 1:] or BOOK)}</a></td>'
         f'<td>{html.escape(summary)}</td><td>{n}</td></tr>' for d, p, summary, n in changes)
+    wiki_edited = [p for _, p in edited if not p.get("neoro")]
+    if edited:
+        edited.sort(key=lambda e: (e[0]["saved"], e[1]["title"]), reverse=True)
+        edit_rows = "".join(
+            f'<tr><td>{e["saved"]}</td><td><a href="{rel("changes", p["path"])}">{html.escape(p["title"][len(BOOK) + 1:] or BOOK)}</a></td>'
+            f'<td><a href="{edit_history(p["path"])}">All edits</a></td></tr>' for e, p in edited)
+        edits_html = (f'<h2>Edited pages</h2><p>NeoRO has edited the text or pictures of these pages themselves, outside the boxes too.</p>'
+                      f'<table class="changes"><tr><th>Last edited</th><th>Page</th><th>History</th></tr>{edit_rows}</table><h2>Added boxes and pages</h2>')
+    else:
+        edits_html = ""
     body = (f'<h1 class="title">Updates</h1>'
-            f'<p>NeoRO adds newer evidence in green boxes and guideline recommendations in orange and yellow boxes, on top of the unmodified wikibook text, so you can always see '
+            f'<p>NeoRO adds newer evidence in green boxes and guideline recommendations in orange and yellow boxes, on top of the '
+            f'{"wikibook text" if wiki_edited else "unmodified wikibook text"}, so you can always see '
             f'what came from the wikibook and what was added. Each update gives its sources. '
             f'{len(changes) - len(new_pages)} of {len(pages)} wikibook pages have updates so far, and NeoRO has added {len(new_pages)} pages of its own.</p>'
+            + edits_html
             + (f'<table class="changes"><tr><th>Date</th><th>Page</th><th>What changed</th><th>Boxes</th></tr>{rows}</table>'
                if changes else "<p>No pages have been updated yet.</p>"))
     write("changes.html", shell("Updates", "changes", body, ""))
@@ -423,14 +543,44 @@ document.querySelectorAll('ul.tree li').forEach(function(li){li.style.display=li
             f'by its contributors on Wikibooks, copied through the Wikibooks API on {retrieved}. '
             f'The text is licensed under <a href="{LICENSE_URL}">CC BY-SA 4.0</a>, and this copy is shared under the same license. '
             f'Text inside the green NeoRO update boxes was added by NeoRO and is shared under the same license. '
+            + (f'NeoRO has also edited {len(wiki_edited)} wikibook page{"s" if len(wiki_edited) > 1 else ""}; each says so at the top and the <a href="changes.html">Updates page</a> lists them. ' if wiki_edited else "") +
+            f''
             f'Figures in grey NeoRO figure boxes are not part of the wikibook; each caption names its source. '
             f'Pictures are not copied; they are shown from Wikimedia Commons and Wikibooks, each under its own license '
             f'(follow a picture to its description page to see it).</p>'
             f'<p>Contributor lists below come from the Wikibooks contributors API at the time of copying.</p>'
             + "".join(rows))
     write("credits.html", shell("Credits and license", "credits", body, ""))
-    print(f"Built {len(pages)} pages and {len(new_pages)} NeoRO pages into {OUT}; {len(changes)} pages have NeoRO updates or are new")
+
+    # The editor's set-up page. No page links to it, so readers don't meet it.
+    paths = {p["path"] for p in pages + new_pages}
+    for path in page_edits.all_edits():
+        if path not in paths:
+            problems.append((path, "it has an edits file but there is no such page any more"))
+    write("edit.html", shell("Editor set-up", "edit", editor_page(edited, problems), "").replace(
+        '<meta name="viewport"', '<meta name="robots" content="noindex">\n<meta name="viewport"'))
+    for path, what in problems:
+        print(f"::warning title=Page edits::{path}: {what}" if os.environ.get("GITHUB_ACTIONS") else f"EDITS {path}: {what}", file=sys.stderr)
+    print(f"Built {len(pages)} pages and {len(new_pages)} NeoRO pages into {OUT}; {len(changes)} pages have NeoRO updates or are new; "
+          f"{len(edited)} pages have edits made on the site, {len(problems)} of them to look at")
+
+
+def stage():
+    """Temporary: a few sample pages with the editor under site/editor-test/, to try it in a browser before it goes on the real pages."""
+    global OUT, STAGING
+    shutil.rmtree(os.path.join(OUT, "editor"))
+    os.remove(os.path.join(OUT, "edit.html"))
+    STAGING, OUT = True, os.path.join(OUT, "editor-test")
+    main()
+    keep = set(open(STAGE).read().split())
+    for root, _, files in os.walk(OUT):
+        for name in files:
+            f = os.path.join(root, name)
+            if name.endswith(".html") and os.path.relpath(f, OUT) not in keep:
+                os.remove(f)
 
 
 if __name__ == "__main__":
     main()
+    if os.path.exists(STAGE):
+        stage()
