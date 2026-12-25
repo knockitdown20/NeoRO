@@ -67,7 +67,9 @@ def main():
             pmid, score, s = best
             out[key] = {"pmid": pmid, "how": how, "score": round(score, 3),
                         "pubmed_title": s.get("title", ""), "source": s.get("source", ""),
-                        "pubdate": s.get("pubdate", ""), "first_author": (s.get("authors") or [{}])[0].get("name", ""),
+                        "pubdate": s.get("pubdate", ""),
+                        "volume": s.get("volume", ""), "issue": s.get("issue", ""), "pages": s.get("pages", ""),
+                        "doi": next((i.get("value", "") for i in s.get("articleids", []) if i.get("idtype") == "doi"), ""), "first_author": (s.get("authors") or [{}])[0].get("name", ""),
                         "n_hits": len(ids)}
         else:
             out[key] = {"pmid": None, "how": how}

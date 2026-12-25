@@ -1,15 +1,69 @@
 {
+ "Homesley_1986_Radiation therapy versus pelvic node res": {
+  "first": "Homesley",
+  "title": "Radiation therapy versus pelvic node resection for carcinoma of the vulva with positive groin nodes",
+  "year": "1986",
+  "term": "3785783[uid]"
+ },
+ "Kunos_2009_Radiation therapy compared with pelvic n": {
+  "first": "Kunos",
+  "title": "Radiation therapy compared with pelvic node resection for node-positive vulvar cancer: a randomized controlled trial",
+  "year": "2009",
+  "term": "19701032[uid]"
+ },
  "van der Velden_2011_Primary groin irradiation versus primary": {
   "first": "van der Velden",
   "title": "Primary groin irradiation versus primary groin surgery for early vulvar cancer",
   "year": "2011",
   "doi": "10.1002/14651858.CD002224.pub2"
  },
+ "Stehman_1992_Groin dissection versus groin radiation ": {
+  "first": "Stehman",
+  "title": "Groin dissection versus groin radiation in carcinoma of the vulva: a Gynecologic Oncology Group study",
+  "year": "1992",
+  "term": "1526880[uid]"
+ },
+ "Oonk_2021_Radiotherapy Versus Inguinofemoral Lymph": {
+  "first": "Oonk",
+  "title": "Radiotherapy Versus Inguinofemoral Lymphadenectomy as Treatment for Vulvar Cancer Patients With Micrometastases in the Sentinel Node: Results of GROINSS-V II",
+  "year": "2021",
+  "term": "34432481[uid]"
+ },
+ "Gien_2023_Phase II activity trial of high-dose rad": {
+  "first": "Gien",
+  "title": "Phase II activity trial of high-dose radiation and chemosensitization in patients with macrometastatic lymph node spread after sentinel node biopsy in vulvar cancer: GROINSS-V III/NRG-GY024",
+  "year": "2023",
+  "term": "36653060[uid]"
+ },
+ "Mahner_2015_Adjuvant therapy in lymph node-positive ": {
+  "first": "Mahner",
+  "title": "Adjuvant therapy in lymph node-positive vulvar cancer: the AGO-CaRE-1 study",
+  "year": "2015",
+  "term": "25618900[uid]"
+ },
+ "Gill_2015_Impact of adjuvant chemotherapy with rad": {
+  "first": "Gill",
+  "title": "Impact of adjuvant chemotherapy with radiation for node-positive vulvar cancer: A National Cancer Data Base (NCDB) analysis",
+  "year": "2015",
+  "term": "25868965[uid]"
+ },
+ "Thaker_2015_Survival outcomes for patients with stag": {
+  "first": "Thaker",
+  "title": "Survival outcomes for patients with stage IVB vulvar cancer with grossly positive pelvic lymph nodes: time to reconsider the FIGO staging system?",
+  "year": "2015",
+  "term": "25524458[uid]"
+ },
  "Shylasree_2011_Chemoradiation for advanced primary vulv": {
   "first": "Shylasree",
   "title": "Chemoradiation for advanced primary vulval cancer",
   "year": "2011",
   "doi": "10.1002/14651858.CD003752.pub3"
+ },
+ "Horowitz_2024_Phase II Trial of Cisplatin, Gemcitabine": {
+  "first": "Horowitz",
+  "title": "Phase II Trial of Cisplatin, Gemcitabine, and Intensity-Modulated Radiation Therapy for Locally Advanced Vulvar Squamous Cell Carcinoma: NRG Oncology/GOG Study 279",
+  "year": "2024",
+  "term": "38574312[uid]"
  },
  "Yeku_2025_Primary results of a phase 2 study of ci": {
   "first": "Yeku",
@@ -29,6 +83,24 @@
   "year": "2025",
   "doi": "10.3390/cancers17142392"
  },
+ "Trutnovsky_2022_Topical imiquimod versus surgery for vul": {
+  "first": "Trutnovsky",
+  "title": "Topical imiquimod versus surgery for vulvar intraepithelial neoplasia: a multicentre, randomised, phase 3, non-inferiority trial",
+  "year": "2022",
+  "term": "35483400[uid]"
+ },
+ "te Grootenhuis_2016_Sentinel nodes in vulvar cancer: Long-te": {
+  "first": "te Grootenhuis",
+  "title": "Sentinel nodes in vulvar cancer: Long-term follow-up of the GROningen INternational Study on Sentinel nodes in Vulvar cancer (GROINSS-V) I",
+  "year": "2016",
+  "term": "26428940[uid]"
+ },
+ "Meads_2014_Sentinel lymph node biopsy in vulval can": {
+  "first": "Meads",
+  "title": "Sentinel lymph node biopsy in vulval cancer: systematic review and meta-analysis",
+  "year": "2014",
+  "term": "24867697[uid]"
+ },
  "Ferrari_2024_Adjuvant Radiotherapy for Groin Node Met": {
   "first": "Ferrari",
   "title": "Adjuvant Radiotherapy for Groin Node Metastases Following Surgery for Vulvar Cancer: A Systematic Review",
@@ -41,11 +113,41 @@
   "year": "2008",
   "doi": "10.1016/j.ygyno.2008.03.005"
  },
+ "Nooij_2016_Tumour-free margins in vulvar squamous c": {
+  "first": "Nooij",
+  "title": "Tumour-free margins in vulvar squamous cell carcinoma: Does distance really matter?",
+  "year": "2016",
+  "term": "27497345[uid]"
+ },
+ "Chapman_2017_Adjuvant Radiation Therapy for Margin-Po": {
+  "first": "Chapman",
+  "title": "Adjuvant Radiation Therapy for Margin-Positive Vulvar Squamous Cell Carcinoma: Defining the Ideal Dose-Response Using the National Cancer Data Base",
+  "year": "2017",
+  "term": "27843030[uid]"
+ },
  "Ignatov_2016_Adjuvant radiotherapy for vulvar cancer ": {
   "first": "Ignatov",
   "title": "Adjuvant radiotherapy for vulvar cancer with close or positive surgical margins",
   "year": "2016",
   "doi": "10.1007/s00432-015-2060-9"
+ },
+ "Bedell_2019_Role of adjuvant radiation or re-excisio": {
+  "first": "Bedell",
+  "title": "Role of adjuvant radiation or re-excision for early stage vulvar squamous cell carcinoma with positive or close surgical margins",
+  "year": "2019",
+  "term": "31171409[uid]"
+ },
+ "van Triest_2021_Phase II study of definitive chemoradiat": {
+  "first": "van Triest",
+  "title": "Phase II study of definitive chemoradiation for locally advanced squamous cell cancer of the vulva: An efficacy study",
+  "year": "2021",
+  "term": "34301412[uid]"
+ },
+ "Rao_2017_Improved survival with definitive chemor": {
+  "first": "Rao",
+  "title": "Improved survival with definitive chemoradiation compared to definitive radiation alone in squamous cell carcinoma of the vulva: A review of the National Cancer Database",
+  "year": "2017",
+  "term": "28662775[uid]"
  },
  "Natesan_2017_Primary Versus Preoperative Radiation fo": {
   "first": "Natesan",
@@ -64,6 +166,18 @@
   "title": "Review effects of radiation treatment on HPV-related vulvar cancer: a meta-analysis and systematic review",
   "year": "2024",
   "doi": "10.3389/fonc.2024.1400047"
+ },
+ "Lawrie_2016_Medical and surgical interventions for t": {
+  "first": "Lawrie",
+  "title": "Medical and surgical interventions for the treatment of usual-type vulval intraepithelial neoplasia",
+  "year": "2016",
+  "term": "26728940[uid]"
+ },
+ "Tristram_2014_Activity, safety, and feasibility of cid": {
+  "first": "Tristram",
+  "title": "Activity, safety, and feasibility of cidofovir and imiquimod for treatment of vulval intraepithelial neoplasia (RT3VIN): a multicentre, open-label, randomised, phase 2 trial",
+  "year": "2014",
+  "term": "25304851[uid]"
  },
  "Hurt_2018_Recurrence of vulval intraepithelial neo": {
   "first": "Hurt",
@@ -95,11 +209,35 @@
   "year": "2018",
   "doi": "10.1097/COC.0000000000000393"
  },
+ "Pouwer_2020_Reduced morbidity by using LigaSure comp": {
+  "first": "Pouwer",
+  "title": "Reduced morbidity by using LigaSure compared to conventional inguinofemoral lymphadenectomy in vulvar cancer patients: A randomized controlled trial",
+  "year": "2020",
+  "term": "32877884[uid]"
+ },
+ "Sawan_2009_Lower-limb lymphedema and vulval cancer:": {
+  "first": "Sawan",
+  "title": "Lower-limb lymphedema and vulval cancer: feasibility of prophylactic compression garments and validation of leg volume measurement",
+  "year": "2009",
+  "term": "19955953[uid]"
+ },
  "Stankiewicz Karita_2022_Effect of Human Papillomavirus Vaccine t": {
   "first": "Stankiewicz Karita",
   "title": "Effect of Human Papillomavirus Vaccine to Interrupt Recurrence of Vulvar and Anal Neoplasia (VIVA): A Randomized, Placebo-Controlled Trial",
   "year": "2022",
   "doi": "10.1093/ofid/ofac492.179"
+ },
+ "Richman_2020_Dose-escalated intensity modulated radia": {
+  "first": "Richman",
+  "title": "Dose-escalated intensity modulated radiation therapy in patients with locally-advanced vulvar cancer - does it increase response rate?",
+  "year": "2020",
+  "term": "32981696[uid]"
+ },
+ "Rao_2017_Intensity modulated radiation therapy fo": {
+  "first": "Rao",
+  "title": "Intensity modulated radiation therapy for squamous cell carcinoma of the vulva: Treatment technique and outcomes",
+  "year": "2017",
+  "term": "28740926[uid]"
  },
  "Oleszczuk_2026_Brachytherapy in vulvar cancer: Clinical": {
   "first": "Oleszczuk",
@@ -113,11 +251,71 @@
   "year": "2025",
   "doi": "10.1016/j.brachy.2025.09.008"
  },
+ "Shapira-Frommer_2022_Efficacy and safety of pembrolizumab for": {
+  "first": "Shapira-Frommer",
+  "title": "Efficacy and safety of pembrolizumab for patients with previously treated advanced vulvar squamous cell carcinoma: Results from the phase 2 KEYNOTE-158 study",
+  "year": "2022",
+  "term": "35361487[uid]"
+ },
+ "Woelber_2021_Targeted Therapeutic Approaches in Vulva": {
+  "first": "Woelber",
+  "title": "Targeted Therapeutic Approaches in Vulvar Squamous Cell Cancer (VSCC): Case Series and Review of the Literature",
+  "year": "2021",
+  "term": "33308371[uid]"
+ },
+ "Amant_2024_Primary chemoradiation versus neoadjuvan": {
+  "first": "Amant",
+  "title": "Primary chemoradiation versus neoadjuvant chemotherapy followed by surgery as treatment strategy for locally advanced vulvar carcinoma (VULCANize2)",
+  "year": "2024",
+  "term": "38719277[uid]"
+ },
+ "Westerveld_2021_Image-Guided Adaptive Brachytherapy (IGA": {
+  "first": "Westerveld",
+  "title": "Image-Guided Adaptive Brachytherapy (IGABT) for Primary Vaginal Cancer: Results of the International Multicenter RetroEMBRAVE Cohort Study",
+  "year": "2021",
+  "term": "33806733[uid]"
+ },
  "Wang_2024_Dose-response relationship between volum": {
   "first": "Wang",
   "title": "Dose-response relationship between volume base dose and tumor local control in definitive radiotherapy for vaginal cancer",
   "year": "2024",
   "doi": "10.1186/s12885-024-12486-1"
+ },
+ "Guerri_2019_Definitive Radiotherapy in Invasive Vagi": {
+  "first": "Guerri",
+  "title": "Definitive Radiotherapy in Invasive Vaginal Carcinoma: A Systematic Review",
+  "year": "2019",
+  "term": "30139838[uid]"
+ },
+ "Gebhardt_2018_Image-based multichannel vaginal cylinde": {
+  "first": "Gebhardt",
+  "title": "Image-based multichannel vaginal cylinder brachytherapy for the definitive treatment of gynecologic malignancies in the vagina",
+  "year": "2018",
+  "term": "29929925[uid]"
+ },
+ "Rajagopalan_2014_Adoption and impact of concurrent chemor": {
+  "first": "Rajagopalan",
+  "title": "Adoption and impact of concurrent chemoradiation therapy for vaginal cancer: a National Cancer Data Base (NCDB) study",
+  "year": "2014",
+  "term": "25281493[uid]"
+ },
+ "Zhou_2020_Radiotherapy Plus Chemotherapy Is Associ": {
+  "first": "Zhou",
+  "title": "Radiotherapy Plus Chemotherapy Is Associated With Improved Survival Compared to Radiotherapy Alone in Patients With Primary Vaginal Carcinoma: A Retrospective SEER Study",
+  "year": "2020",
+  "term": "33392073[uid]"
+ },
+ "Meixner_2023_Vaginal cancer treated with curative rad": {
+  "first": "Meixner",
+  "title": "Vaginal cancer treated with curative radiotherapy with or without concomitant chemotherapy: oncologic outcomes and prognostic factors",
+  "year": "2023",
+  "term": "34724840[uid]"
+ },
+ "Tainio_2016_Randomised trial on treatment of vaginal": {
+  "first": "Tainio",
+  "title": "Randomised trial on treatment of vaginal intraepithelial neoplasia-Imiquimod, laser vaporisation and expectant management",
+  "year": "2016",
+  "term": "27428506[uid]"
  },
  "Miyamoto_2013_Concurrent chemoradiation for vaginal ca": {
   "first": "Miyamoto",
@@ -125,11 +323,29 @@
   "year": "2013",
   "doi": "10.1371/journal.pone.0065048"
  },
+ "Tung_2024_Human papillomavirus prevalence, genotyp": {
+  "first": "Tung",
+  "title": "Human papillomavirus prevalence, genotype distribution, and prognostic factors of vaginal cancer",
+  "year": "2024",
+  "term": "39046705[uid]"
+ },
  "Hellman_2014_Human papillomavirus, p16(INK4A), and Ki": {
   "first": "Hellman",
   "title": "Human papillomavirus, p16(INK4A), and Ki-67 in relation to clinicopathological variables and survival in primary carcinoma of the vagina",
   "year": "2014",
   "doi": "10.1038/bjc.2014.32"
+ },
+ "Miles_2010_Vaginal dilator therapy for women receiv": {
+  "first": "Miles",
+  "title": "Vaginal dilator therapy for women receiving pelvic radiotherapy",
+  "year": "2010",
+  "term": "20824858[uid]"
+ },
+ "Cerentini_2019_Clinical and Psychological Outcomes of t": {
+  "first": "Cerentini",
+  "title": "Clinical and Psychological Outcomes of the Use of Vaginal Dilators After Gynaecological Brachytherapy: a Randomized Clinical Trial",
+  "year": "2019",
+  "term": "31209699[uid]"
  },
  "Martins_2021_Topical estrogen, testosterone, and vagi": {
   "first": "Martins",
@@ -143,6 +359,12 @@
   "year": "2019",
   "doi": "10.1159/000496036"
  },
+ "Wierzbicka_2021_Interventions Preventing Vaginitis, Vagi": {
+  "first": "Wierzbicka",
+  "title": "Interventions Preventing Vaginitis, Vaginal Atrophy after Brachytherapy or Radiotherapy Due to Malignant Tumors of the Female Reproductive Organs-A Systematic Review",
+  "year": "2021",
+  "term": "33918070[uid]"
+ },
  "Denton_2003_Interventions for the physical aspects o": {
   "first": "Denton",
   "title": "Interventions for the physical aspects of sexual dysfunction in women following pelvic radiotherapy",
@@ -154,17 +376,137 @@
   "title": "Use of vaginal dilators and effects on vaginal volume and quality of life: a randomized clinical trial",
   "year": "2025"
  },
+ "Olawaiye_2021_FIGO staging for carcinoma of the vulva:": {
+  "first": "Olawaiye",
+  "title": "FIGO staging for carcinoma of the vulva: 2021 revision",
+  "year": "2021",
+  "term": "34520062[uid]"
+ },
+ "Adams_2021_Cancer of the vagina: 2021 update": {
+  "first": "Adams",
+  "title": "Cancer of the vagina: 2021 update",
+  "year": "2021",
+  "term": "34669198[uid]"
+ },
+ "Leath_2025_Incorporation of triapine (T) to cisplat": {
+  "first": "Leath",
+  "title": "Incorporation of triapine (T) to cisplatin chemoradiation (CRT) for locally advanced cervical and vaginal cancer: Results from NRG-GY006, a phase III randomized trial",
+  "year": "2025",
+  "term": "40101606[uid]"
+ },
+ "Moore_2012_A phase II trial of radiation therapy an": {
+  "first": "Moore",
+  "title": "A phase II trial of radiation therapy and weekly cisplatin chemotherapy for the treatment of locally-advanced squamous cell carcinoma of the vulva: a gynecologic oncology group study",
+  "year": "2012",
+  "term": "22079361[uid]"
+ },
+ "Viswanathan_2013_Relationship of margin status and radiat": {
+  "first": "Viswanathan",
+  "title": "Relationship of margin status and radiation dose to recurrence in post-operative vulvar carcinoma",
+  "year": "2013",
+  "term": "23747330[uid]"
+ },
+ "Faul_1997_Adjuvant radiation for vulvar carcinoma:": {
+  "first": "Faul",
+  "title": "Adjuvant radiation for vulvar carcinoma: improved local control",
+  "year": "1997",
+  "term": "9226327[uid]"
+ },
+ "Frank_2005_Definitive radiation therapy for squamou": {
+  "first": "Frank",
+  "title": "Definitive radiation therapy for squamous cell carcinoma of the vagina",
+  "year": "2005",
+  "term": "15850914[uid]"
+ },
+ "Orton_2016_Brachytherapy improves survival in prima": {
+  "first": "Orton",
+  "title": "Brachytherapy improves survival in primary vaginal cancer",
+  "year": "2016",
+  "term": "27036631[uid]"
+ },
+ "Oonk_2023_European Society of Gynaecological Oncol": {
+  "first": "Oonk",
+  "title": "European Society of Gynaecological Oncology Guidelines for the Management of Patients with Vulvar Cancer - Update 2023",
+  "year": "2023",
+  "term": "37369376[uid]"
+ },
+ "Abu-Rustum_2024_Vulvar Cancer, Version 3.2024, NCCN Clin": {
+  "first": "Abu-Rustum",
+  "title": "Vulvar Cancer, Version 3.2024, NCCN Clinical Practice Guidelines in Oncology",
+  "year": "2024",
+  "term": "38503056[uid]"
+ },
  "Morrison_2024_British Gynaecological Cancer Society (B": {
   "first": "Morrison",
   "title": "British Gynaecological Cancer Society (BGCS) vulval cancer guidelines: An update on recommendations for practice 2023",
   "year": "2024",
   "doi": "10.1016/j.ejogrb.2023.11.013"
  },
+ "Gaffney_2016_Consensus Recommendations for Radiation ": {
+  "first": "Gaffney",
+  "title": "Consensus Recommendations for Radiation Therapy Contouring and Treatment of Vulvar Carcinoma",
+  "year": "2016",
+  "term": "27130794[uid]"
+ },
+ "Olawaiye_2025_Cancer of the vulva: 2025 update: FIGO C": {
+  "first": "Olawaiye",
+  "title": "Cancer of the vulva: 2025 update: FIGO Cancer Report 2025",
+  "year": "2025",
+  "term": "40735881[uid]"
+ },
+ "Cordoba Largo_2023_Radiation therapy for vulvar cancer: con": {
+  "first": "Cordoba Largo",
+  "title": "Radiation therapy for vulvar cancer: consensus technical guidelines of the GINECOR working group of the Spanish Society of Radiation Oncology. Part 2: radiotherapy recommendations",
+  "year": "2023",
+  "term": "36961728[uid]"
+ },
+ "Nout_2023_ESTRO/ESGO/SIOPe guidelines for the mana": {
+  "first": "Nout",
+  "title": "ESTRO/ESGO/SIOPe guidelines for the management of patients with vaginal cancer",
+  "year": "2023",
+  "term": "37244358[uid]"
+ },
+ "Schmid_2020_Recommendations from gynaecological (GYN": {
+  "first": "Schmid",
+  "title": "Recommendations from gynaecological (GYN) GEC-ESTRO working group - ACROP: Target concept for image guided adaptive brachytherapy in primary vaginal cancer",
+  "year": "2020",
+  "term": "31874348[uid]"
+ },
+ "Schnurch_2019_Diagnosis, Therapy and Follow-up of Vagi": {
+  "first": "Schnurch",
+  "title": "Diagnosis, Therapy and Follow-up of Vaginal Cancer and Its Precursors.",
+  "year": "2019",
+  "term": "31680701[uid]"
+ },
+ "Beriwal_2012_American Brachytherapy Society consensus": {
+  "first": "Beriwal",
+  "title": "American Brachytherapy Society consensus guidelines for interstitial brachytherapy for vaginal cancer",
+  "year": "2012",
+  "term": "22265440[uid]"
+ },
  "Jiang_2025_Efficacy and safety of biweekly single-d": {
   "first": "Jiang",
   "title": "Efficacy and safety of biweekly single-dose actinomycin D versus multiday methotrexate in low-risk gestational trophoblastic neoplasia: a prospective multicenter randomized trial",
   "year": "2025",
   "doi": "10.1016/j.annonc.2025.06.006"
+ },
+ "Osborne_2011_Phase III trial of weekly methotrexate o": {
+  "first": "Osborne",
+  "title": "Phase III trial of weekly methotrexate or pulsed dactinomycin for low-risk gestational trophoblastic neoplasia: a gynecologic oncology group study",
+  "year": "2011",
+  "term": "21263100[uid]"
+ },
+ "Schink_2020_An international randomized phase III tr": {
+  "first": "Schink",
+  "title": "An international randomized phase III trial of pulse actinomycin-D versus multi-day methotrexate for the treatment of low risk gestational trophoblastic neoplasia; NRG/GOG 275",
+  "year": "2020",
+  "term": "32460997[uid]"
+ },
+ "Lawrie_2016_First-line chemotherapy in low-risk gest": {
+  "first": "Lawrie",
+  "title": "First-line chemotherapy in low-risk gestational trophoblastic neoplasia",
+  "year": "2016",
+  "term": "27281496[uid]"
  },
  "Hao_2021_Direct comparisons of efficacy and safet": {
   "first": "Hao",
@@ -178,11 +520,35 @@
   "year": "2017",
   "doi": "10.1002/14651858.CD007289.pub3"
  },
+ "Hemida_2019_Second Uterine Curettage and the Number ": {
+  "first": "Hemida",
+  "title": "Second Uterine Curettage and the Number of Chemotherapy Courses in Postmolar Gestational Trophoblastic Neoplasia: A Randomized Controlled Trial",
+  "year": "2019",
+  "term": "30969220[uid]"
+ },
+ "Osborne_2016_Second Curettage for Low-Risk Nonmetasta": {
+  "first": "Osborne",
+  "title": "Second Curettage for Low-Risk Nonmetastatic Gestational Trophoblastic Neoplasia",
+  "year": "2016",
+  "term": "27500329[uid]"
+ },
  "Ji_2022_Efficacies of FAEV and EMA/CO regimens a": {
   "first": "Ji",
   "title": "Efficacies of FAEV and EMA/CO regimens as primary treatment for gestational trophoblastic neoplasia",
   "year": "2022",
   "doi": "10.1038/s41416-022-01809-3"
+ },
+ "You_2020_Avelumab in Patients With Gestational Tr": {
+  "first": "You",
+  "title": "Avelumab in Patients With Gestational Trophoblastic Tumors With Resistance to Single-Agent Chemotherapy: Cohort A of the TROPHIMMUN Phase II Trial",
+  "year": "2020",
+  "term": "32716740[uid]"
+ },
+ "Cheng_2021_Camrelizumab plus apatinib in patients w": {
+  "first": "Cheng",
+  "title": "Camrelizumab plus apatinib in patients with high-risk chemorefractory or relapsed gestational trophoblastic neoplasia (CAP 01): a single-arm, open-label, phase 2 trial",
+  "year": "2021",
+  "term": "34624252[uid]"
  },
  "Barcellini_2023_Radiation Therapy for Gestational Tropho": {
   "first": "Barcellini",
@@ -190,16 +556,46 @@
   "year": "2023",
   "doi": "10.3390/cancers15194817"
  },
+ "Borella_2022_From Uterus to Brain: An Update on Epide": {
+  "first": "Borella",
+  "title": "From Uterus to Brain: An Update on Epidemiology, Clinical Features, and Treatment of Brain Metastases From Gestational Trophoblastic Neoplasia",
+  "year": "2022",
+  "term": "35493999[uid]"
+ },
+ "Lok_2025_Practical Guidelines for the Treatment o": {
+  "first": "Lok",
+  "title": "Practical Guidelines for the Treatment of Gestational Trophoblastic Disease: Collaboration of the European Organisation for the Treatment of Trophoblastic Disease (EOTTD)-European Society of Gynaecologic Oncology (ESGO)-Gynecologic Cancer InterGroup (GCIG)-International Society for the Study of Trophoblastic Diseases (ISSTD)",
+  "year": "2025",
+  "term": "40359461[uid]"
+ },
  "Ngan_2025_Diagnosis and management of gestational ": {
   "first": "Ngan",
   "title": "Diagnosis and management of gestational trophoblastic disease: 2025 update",
   "year": "2025",
   "doi": "10.1002/ijgo.70275"
  },
+ "Maggioni_2006_Randomised study of systematic lymphaden": {
+  "first": "Maggioni",
+  "title": "Randomised study of systematic lymphadenectomy in patients with epithelial ovarian cancer macroscopically confined to the pelvis",
+  "year": "2006",
+  "term": "16940979[uid]"
+ },
  "Trimbos_2003_International Collaborative Ovarian Neop": {
   "first": "Trimbos",
   "title": "International Collaborative Ovarian Neoplasm trial 1 and Adjuvant ChemoTherapy In Ovarian Neoplasm trial: two parallel randomized phase III trials of adjuvant chemotherapy in patients with early-stage ovarian carcinoma",
   "year": "2003"
+ },
+ "Collinson_2014_Optimal treatment of early-stage ovarian": {
+  "first": "Collinson",
+  "title": "Optimal treatment of early-stage ovarian cancer",
+  "year": "2014",
+  "term": "24631948[uid]"
+ },
+ "Trimbos_2010_Surgical staging and treatment of early ": {
+  "first": "Trimbos",
+  "title": "Surgical staging and treatment of early ovarian cancer: long-term analysis from a randomized trial",
+  "year": "2010",
+  "term": "20445161[uid]"
  },
  "Lawrie_2015_Adjuvant (post-surgery) chemotherapy for": {
   "first": "Lawrie",
@@ -207,10 +603,46 @@
   "year": "2015",
   "doi": "10.1002/14651858.CD004706.pub5"
  },
+ "Bell_2006_Randomized phase III trial of three vers": {
+  "first": "Bell",
+  "title": "Randomized phase III trial of three versus six cycles of adjuvant carboplatin and paclitaxel in early stage epithelial ovarian carcinoma: a Gynecologic Oncology Group study",
+  "year": "2006",
+  "term": "16860852[uid]"
+ },
+ "Mannel_2011_A randomized phase III trial of IV carbo": {
+  "first": "Mannel",
+  "title": "A randomized phase III trial of IV carboplatin and paclitaxel x 3 courses followed by observation versus weekly maintenance low-dose paclitaxel in patients with early-stage ovarian carcinoma: a Gynecologic Oncology Group study",
+  "year": "2011",
+  "term": "21529904[uid]"
+ },
  "Young_1990_Adjuvant therapy in stage I and stage II": {
   "first": "Young",
   "title": "Adjuvant therapy in stage I and stage II epithelial ovarian cancer. Results of two prospective randomized trials",
   "year": "1990"
+ },
+ "Bolis_1995_Adjuvant treatment for early epithelial ": {
+  "first": "Bolis",
+  "title": "Adjuvant treatment for early epithelial ovarian cancer: results of two randomised clinical trials comparing cisplatin to no further treatment or chromic phosphate (32P)",
+  "year": "1995",
+  "term": "8624291[uid]"
+ },
+ "Young_2003_Adjuvant treatment for early ovarian can": {
+  "first": "Young",
+  "title": "Adjuvant treatment for early ovarian cancer: a randomized phase III trial of intraperitoneal 32P or intravenous cyclophosphamide and cisplatin--a gynecologic oncology group study",
+  "year": "2003",
+  "term": "14645424[uid]"
+ },
+ "Vergote_2010_Neoadjuvant chemotherapy or primary surg": {
+  "first": "Vergote",
+  "title": "Neoadjuvant chemotherapy or primary surgery in stage IIIC or IV ovarian cancer",
+  "year": "2010",
+  "term": "20818904[uid]"
+ },
+ "Kehoe_2015_Primary chemotherapy versus primary surg": {
+  "first": "Kehoe",
+  "title": "Primary chemotherapy versus primary surgery for newly diagnosed advanced ovarian cancer (CHORUS): an open-label, randomised, controlled, non-inferiority trial",
+  "year": "2015",
+  "term": "26002111[uid]"
  },
  "Vergote_2018_Neoadjuvant chemotherapy versus debulkin": {
   "first": "Vergote",
@@ -228,6 +660,12 @@
   "title": "Comparison of survival between primary debulking surgery and neoadjuvant chemotherapy for stage III/IV ovarian, tubal and peritoneal cancers in phase III randomised trial",
   "year": "2020",
   "doi": "10.1016/j.ejca.2020.02.020"
+ },
+ "Elderfield_2026_Neoadjuvant chemotherapy before surgery ": {
+  "first": "Elderfield",
+  "title": "Neoadjuvant chemotherapy before surgery versus surgery followed by chemotherapy for initial treatment in advanced epithelial ovarian cancer",
+  "year": "2026",
+  "term": "42522792[uid]"
  },
  "Tius_2025_Surgical timing in advanced ovarian canc": {
   "first": "Tius",
@@ -247,6 +685,12 @@
   "year": "2023",
   "doi": "10.3802/jgo.2023.34.e82"
  },
+ "van der Burg_1995_The effect of debulking surgery after in": {
+  "first": "van der Burg",
+  "title": "The effect of debulking surgery after induction chemotherapy on the prognosis in advanced epithelial ovarian cancer",
+  "year": "1995",
+  "term": "7845426[uid]"
+ },
  "Rose_2004_Secondary surgical cytoreduction for adv": {
   "first": "Rose",
   "title": "Secondary surgical cytoreduction for advanced ovarian carcinoma",
@@ -258,10 +702,247 @@
   "title": "Interval debulking surgery for advanced epithelial ovarian cancer",
   "year": "2013"
  },
+ "Harter_2019_A Randomized Trial of Lymphadenectomy in": {
+  "first": "Harter",
+  "title": "A Randomized Trial of Lymphadenectomy in Patients with Advanced Ovarian Neoplasms",
+  "year": "2019",
+  "term": "30811909[uid]"
+ },
+ "Benedetti Panici_2005_Systematic aortic and pelvic lymphadenec": {
+  "first": "Benedetti Panici",
+  "title": "Systematic aortic and pelvic lymphadenectomy versus resection of bulky nodes only in optimally debulked advanced ovarian cancer: a randomized clinical trial",
+  "year": "2005",
+  "term": "15840878[uid]"
+ },
  "Rutten_2017_Laparoscopy to Predict the Result of Pri": {
   "first": "Rutten",
   "title": "Laparoscopy to Predict the Result of Primary Cytoreductive Surgery in Patients With Advanced Ovarian Cancer: A Randomized Controlled Trial",
   "year": "2017"
+ },
+ "Rauh-Hain_2024_Laparoscopic Cytoreduction After Neoadju": {
+  "first": "Rauh-Hain",
+  "title": "Laparoscopic Cytoreduction After Neoadjuvant Chemotherapy in High-Grade Epithelial Ovarian Cancer: A LANCE Randomized Clinical Trial",
+  "year": "2024",
+  "term": "39570589[uid]"
+ },
+ "Aronson_2023_Cytoreductive surgery with or without hy": {
+  "first": "Aronson",
+  "title": "Cytoreductive surgery with or without hyperthermic intraperitoneal chemotherapy in patients with advanced ovarian cancer (OVHIPEC-1): final survival analysis of a randomised, controlled, phase 3 trial",
+  "year": "2023",
+  "term": "37708912[uid]"
+ },
+ "Lim_2022_Survival After Hyperthermic Intraperiton": {
+  "first": "Lim",
+  "title": "Survival After Hyperthermic Intraperitoneal Chemotherapy and Primary or Interval Cytoreductive Surgery in Ovarian Cancer: A Randomized Clinical Trial",
+  "year": "2022",
+  "term": "35262624[uid]"
+ },
+ "Antonio_2022_Cytoreductive Surgery With or Without HI": {
+  "first": "Antonio",
+  "title": "Cytoreductive Surgery With or Without HIPEC After Neoadjuvant Chemotherapy in Ovarian Cancer: A Phase 3 Clinical Trial",
+  "year": "2022",
+  "term": "34812982[uid]"
+ },
+ "Villarejo Campos_2024_Paclitaxel as HIPEC-Drug after Surgical ": {
+  "first": "Villarejo Campos",
+  "title": "Paclitaxel as HIPEC-Drug after Surgical Cytoreduction for Ovarian Peritoneal Metastases: A Randomized Phase III Clinical Trial (HIPECOVA)",
+  "year": "2024",
+  "term": "38392042[uid]"
+ },
+ "Sun_2025_Hyperthermic intraperitoneal chemotherap": {
+  "first": "Sun",
+  "title": "Hyperthermic intraperitoneal chemotherapy enhances survival outcomes in primary ovarian cancer following cytoreductive surgery: a systematic review and meta-analysis",
+  "year": "2025",
+  "term": "41415552[uid]"
+ },
+ "Tewari_2019_Final Overall Survival of a Randomized T": {
+  "first": "Tewari",
+  "title": "Final Overall Survival of a Randomized Trial of Bevacizumab for Primary Treatment of Ovarian Cancer",
+  "year": "2019",
+  "term": "31216226[uid]"
+ },
+ "Oza_2015_Standard chemotherapy with or without be": {
+  "first": "Oza",
+  "title": "Standard chemotherapy with or without bevacizumab for women with newly diagnosed ovarian cancer (ICON7): overall survival results of a phase 3 randomised trial",
+  "year": "2015",
+  "term": "26115797[uid]"
+ },
+ "Pfisterer_2023_Optimal Treatment Duration of Bevacizuma": {
+  "first": "Pfisterer",
+  "title": "Optimal Treatment Duration of Bevacizumab as Front-Line Therapy for Advanced Ovarian Cancer: AGO-OVAR 17 BOOST/GINECO OV118/ENGOT Ov-15 Open-Label Randomized Phase III Trial",
+  "year": "2023",
+  "term": "36332161[uid]"
+ },
+ "Ray-Coquard_2020_Final results from GCIG/ENGOT/AGO-OVAR 1": {
+  "first": "Ray-Coquard",
+  "title": "Final results from GCIG/ENGOT/AGO-OVAR 12, a randomised placebo-controlled phase III trial of nintedanib combined with chemotherapy for newly diagnosed advanced ovarian cancer",
+  "year": "2020",
+  "term": "31381147[uid]"
+ },
+ "Vergote_2019_Overall survival results of AGO-OVAR16: ": {
+  "first": "Vergote",
+  "title": "Overall survival results of AGO-OVAR16: A phase 3 study of maintenance pazopanib versus placebo in women who have not progressed after first-line chemotherapy for advanced ovarian cancer",
+  "year": "2019"
+ },
+ "Vergote_2019_Trebananib or placebo plus carboplatin a": {
+  "first": "Vergote",
+  "title": "Trebananib or placebo plus carboplatin and paclitaxel as first-line treatment for advanced ovarian cancer (TRINOVA-3/ENGOT-ov2/GOG-3001): a randomised, double-blind, phase 3 trial",
+  "year": "2019",
+  "doi": "10.1016/S1470-2045(19)30178-0"
+ },
+ "Gaitskell_2023_Angiogenesis inhibitors for the treatmen": {
+  "first": "Gaitskell",
+  "title": "Angiogenesis inhibitors for the treatment of epithelial ovarian cancer",
+  "year": "2023",
+  "doi": "10.1002/14651858.CD007930.pub3"
+ },
+ "ICON Group_2002_Paclitaxel plus carboplatin versus stand": {
+  "first": "ICON Group",
+  "title": "Paclitaxel plus carboplatin versus standard chemotherapy with either single-agent carboplatin or cyclophosphamide, doxorubicin, and cisplatin in women with ovarian cancer: the ICON3 randomised trial",
+  "year": "2002",
+  "doi": "10.1016/S0140-6736(02)09738-6"
+ },
+ "Ozols_2003_Phase III trial of carboplatin and pacli": {
+  "first": "Ozols",
+  "title": "Phase III trial of carboplatin and paclitaxel compared with cisplatin and paclitaxel in patients with optimally resected stage III ovarian cancer: a Gynecologic Oncology Group study",
+  "year": "2003",
+  "term": "12860964[uid]"
+ },
+ "Vasey_2004_Phase III randomized trial of docetaxel-": {
+  "first": "Vasey",
+  "title": "Phase III randomized trial of docetaxel-carboplatin versus paclitaxel-carboplatin as first-line chemotherapy for ovarian carcinoma",
+  "year": "2004",
+  "doi": "10.1093/jnci/djh323"
+ },
+ "Bookman_2009_Evaluation of new platinum-based treatme": {
+  "first": "Bookman",
+  "title": "Evaluation of new platinum-based treatment regimens in advanced-stage ovarian cancer: a Phase III Trial of the Gynecologic Cancer Intergroup",
+  "year": "2009",
+  "term": "19224846[uid]"
+ },
+ "Katsumata_2013_Long-term results of dose-dense paclitax": {
+  "first": "Katsumata",
+  "title": "Long-term results of dose-dense paclitaxel and carboplatin versus conventional paclitaxel and carboplatin for treatment of advanced epithelial ovarian, fallopian tube, or primary peritoneal cancer (JGOG 3016): a randomised, controlled, open-label trial",
+  "year": "2013",
+  "term": "23948349[uid]"
+ },
+ "Pignata_2014_Carboplatin plus paclitaxel once a week ": {
+  "first": "Pignata",
+  "title": "Carboplatin plus paclitaxel once a week versus every 3 weeks in patients with advanced ovarian cancer (MITO-7): a randomised, multicentre, open-label, phase 3 trial",
+  "year": "2014",
+  "term": "24582486[uid]"
+ },
+ "Chan_2016_Weekly vs. Every-3-Week Paclitaxel and C": {
+  "first": "Chan",
+  "title": "Weekly vs. Every-3-Week Paclitaxel and Carboplatin for Ovarian Cancer",
+  "year": "2016",
+  "term": "26933849[uid]"
+ },
+ "Clamp_2022_Weekly dose-dense chemotherapy in first-": {
+  "first": "Clamp",
+  "title": "Weekly dose-dense chemotherapy in first-line epithelial ovarian, fallopian tube, or primary peritoneal cancer treatment (ICON8): overall survival results from an open-label, randomised, controlled, phase 3 trial",
+  "year": "2022",
+  "term": "35690073[uid]"
+ },
+ "Walker_2019_Randomized Trial of Intravenous Versus I": {
+  "first": "Walker",
+  "title": "Randomized Trial of Intravenous Versus Intraperitoneal Chemotherapy Plus Bevacizumab in Advanced Ovarian Carcinoma: An NRG Oncology/Gynecologic Oncology Group Study",
+  "year": "2019",
+  "term": "31002578[uid]"
+ },
+ "Nagao_2023_Intraperitoneal Carboplatin for Ovarian ": {
+  "first": "Nagao",
+  "title": "Intraperitoneal Carboplatin for Ovarian Cancer - A Phase 2/3 Trial",
+  "year": "2023",
+  "term": "38320049[uid]"
+ },
+ "Tewari_2015_Long-term survival advantage and prognos": {
+  "first": "Tewari",
+  "title": "Long-term survival advantage and prognostic factors associated with intraperitoneal chemotherapy treatment in advanced ovarian cancer: a Gynecologic Oncology Group study",
+  "year": "2015"
+ },
+ "Provencher_2018_OV21/PETROC: a randomized Gynecologic Ca": {
+  "first": "Provencher",
+  "title": "OV21/PETROC: a randomized Gynecologic Cancer Intergroup phase II study of intraperitoneal versus intravenous chemotherapy following neoadjuvant chemotherapy and optimal debulking surgery in epithelial ovarian cancer",
+  "year": "2018",
+  "term": "29186319[uid]"
+ },
+ "Jaaback_2016_Intraperitoneal chemotherapy for the ini": {
+  "first": "Jaaback",
+  "title": "Intraperitoneal chemotherapy for the initial management of primary epithelial ovarian cancer",
+  "year": "2016",
+  "doi": "10.1002/14651858.CD005340.pub4"
+ },
+ "Sugiyama_2016_Randomized Phase III Trial of Irinotecan": {
+  "first": "Sugiyama",
+  "title": "Randomized Phase III Trial of Irinotecan Plus Cisplatin Compared With Paclitaxel Plus Carboplatin As First-Line Chemotherapy for Ovarian Clear Cell Carcinoma: JGOG3017/GCIG Trial",
+  "year": "2016",
+  "doi": "10.1200/JCO.2016.66.9010"
+ },
+ "Gore_2019_An international, phase III randomized t": {
+  "first": "Gore",
+  "title": "An international, phase III randomized trial in patients with mucinous epithelial ovarian cancer (mEOC/GOG 0241) with long-term follow-up: and experience of conducting a clinical trial in a rare gynecological tumor",
+  "year": "2019",
+  "term": "31005287[uid]"
+ },
+ "Falandry_2021_Efficacy and Safety of First-line Single": {
+  "first": "Falandry",
+  "title": "Efficacy and Safety of First-line Single-Agent Carboplatin vs Carboplatin Plus Paclitaxel for Vulnerable Older Adult Women With Ovarian Cancer: A GINECO/GCIG Randomized Clinical Trial",
+  "year": "2021",
+  "term": "33885718[uid]"
+ },
+ "Copeland_2022_Phase III Randomized Trial of Maintenanc": {
+  "first": "Copeland",
+  "title": "Phase III Randomized Trial of Maintenance Taxanes Versus Surveillance in Women With Advanced Ovarian/Tubal/Peritoneal Cancer: A Gynecologic Oncology Group 0212:NRG Oncology Study",
+  "year": "2022",
+  "term": "35759733[uid]"
+ },
+ "ICON Collaborators_1998_ICON2: randomised trial of single-agent ": {
+  "first": "ICON Collaborators",
+  "title": "ICON2: randomised trial of single-agent carboplatin against three-drug combination of CAP (cyclophosphamide, doxorubicin, and cisplatin) in women with ovarian cancer",
+  "year": "1998",
+  "doi": "10.1016/S0140-6736(98)04119-1"
+ },
+ "Pfisterer_2006_Randomized phase III trial of topotecan ": {
+  "first": "Pfisterer",
+  "title": "Randomized phase III trial of topotecan following carboplatin and paclitaxel in first-line treatment of advanced ovarian cancer: a gynecologic cancer intergroup trial of the AGO-OVAR and GINECO",
+  "year": "2006",
+  "term": "16882940[uid]"
+ },
+ "du Bois_2010_Phase III trial of carboplatin plus pacl": {
+  "first": "du Bois",
+  "title": "Phase III trial of carboplatin plus paclitaxel with or without gemcitabine in first-line treatment of epithelial ovarian cancer",
+  "year": "2010",
+  "term": "20733132[uid]"
+ },
+ "Hoskins_2010_Advanced ovarian cancer: phase III rando": {
+  "first": "Hoskins",
+  "title": "Advanced ovarian cancer: phase III randomized study of sequential cisplatin-topotecan and carboplatin-paclitaxel vs carboplatin-paclitaxel",
+  "year": "2010",
+  "term": "20937992[uid]"
+ },
+ "Mobus_2007_Phase III trial of high-dose sequential ": {
+  "first": "Mobus",
+  "title": "Phase III trial of high-dose sequential chemotherapy with peripheral blood stem cell support compared with standard dose chemotherapy for first-line treatment of advanced ovarian cancer: intergroup trial of the AGO-Ovar/AIO and EBMT",
+  "year": "2007",
+  "term": "17698804[uid]"
+ },
+ "Sabbatini_2013_Abagovomab as maintenance therapy in pat": {
+  "first": "Sabbatini",
+  "title": "Abagovomab as maintenance therapy in patients with epithelial ovarian cancer: a phase III trial of the AGO OVAR, COGI, GINECO, and GEICO--the MIMOSA study",
+  "year": "2013",
+  "term": "23478059[uid]"
+ },
+ "Vergote_2014_Randomized phase III study of erlotinib ": {
+  "first": "Vergote",
+  "title": "Randomized phase III study of erlotinib versus observation in patients with no evidence of disease progression after first-line platin-based chemotherapy for ovarian carcinoma: a European Organisation for Research and Treatment of Cancer-Gynaecological Cancer Group, and Gynecologic Cancer Intergroup study",
+  "year": "2014"
+ },
+ "Moore_2018_Maintenance Olaparib in Patients with Ne": {
+  "first": "Moore",
+  "title": "Maintenance Olaparib in Patients with Newly Diagnosed Advanced Ovarian Cancer",
+  "year": "2018",
+  "term": "30345884[uid]"
  },
  "Banerjee_2021_Maintenance olaparib for patients with n": {
   "first": "Banerjee",
@@ -269,11 +950,107 @@
   "year": "2021",
   "doi": "10.1016/S1470-2045(21)00531-3"
  },
+ "DiSilvestro_2023_Overall Survival With Maintenance Olapar": {
+  "first": "DiSilvestro",
+  "title": "Overall Survival With Maintenance Olaparib at a 7-Year Follow-Up in Patients With Newly Diagnosed Advanced Ovarian Cancer and a BRCA Mutation: The SOLO1/GOG 3004 Trial",
+  "year": "2023",
+  "term": "36082969[uid]"
+ },
+ "Ray-Coquard_2019_Olaparib plus Bevacizumab as First-Line ": {
+  "first": "Ray-Coquard",
+  "title": "Olaparib plus Bevacizumab as First-Line Maintenance in Ovarian Cancer",
+  "year": "2019",
+  "term": "31851799[uid]"
+ },
+ "Ray-Coquard_2023_Olaparib plus bevacizumab first-line mai": {
+  "first": "Ray-Coquard",
+  "title": "Olaparib plus bevacizumab first-line maintenance in ovarian cancer: final overall survival results from the PAOLA-1/ENGOT-ov25 trial",
+  "year": "2023",
+  "term": "37211045[uid]"
+ },
+ "Lorusso_2024_Olaparib plus bevacizumab as maintenance": {
+  "first": "Lorusso",
+  "title": "Olaparib plus bevacizumab as maintenance therapy: PAOLA-1 final overall survival by clinical risk and HRD status",
+  "year": "2024",
+  "term": "38129136[uid]"
+ },
+ "Gonzalez-Martin_2019_Niraparib in Patients with Newly Diagnos": {
+  "first": "Gonzalez-Martin",
+  "title": "Niraparib in Patients with Newly Diagnosed Advanced Ovarian Cancer",
+  "year": "2019",
+  "term": "31562799[uid]"
+ },
+ "Monk_2024_Niraparib first-line maintenance therapy": {
+  "first": "Monk",
+  "title": "Niraparib first-line maintenance therapy in patients with newly diagnosed advanced ovarian cancer: final overall survival results from the PRIMA/ENGOT-OV26/GOG-3012 trial",
+  "year": "2024",
+  "term": "39284381[uid]"
+ },
+ "Li_2023_Treatment With Niraparib Maintenance The": {
+  "first": "Li",
+  "title": "Treatment With Niraparib Maintenance Therapy in Patients With Newly Diagnosed Advanced Ovarian Cancer: A Phase 3 Randomized Clinical Trial",
+  "year": "2023",
+  "term": "37440217[uid]"
+ },
+ "Monk_2022_A Randomized, Phase III Trial to Evaluat": {
+  "first": "Monk",
+  "title": "A Randomized, Phase III Trial to Evaluate Rucaparib Monotherapy as Maintenance Treatment in Patients With Newly Diagnosed Ovarian Cancer (ATHENA-MONO/GOG-3020/ENGOT-ov45)",
+  "year": "2022",
+  "term": "35658487[uid]"
+ },
+ "Kristeleit_2026_Rucaparib maintenance for newly diagnose": {
+  "first": "Kristeleit",
+  "title": "Rucaparib maintenance for newly diagnosed advanced ovarian cancer: interim overall survival, progression-free survival, and safety at 5 years from the phase III ATHENA-MONO/GOG-3020/ENGOT-ov45 study",
+  "year": "2026",
+  "term": "41115469[uid]"
+ },
+ "Coleman_2019_Veliparib with First-Line Chemotherapy a": {
+  "first": "Coleman",
+  "title": "Veliparib with First-Line Chemotherapy and as Maintenance Therapy in Ovarian Cancer",
+  "year": "2019",
+  "term": "31562800[uid]"
+ },
+ "Coleman_2025_Veliparib concomitant with first-line ch": {
+  "first": "Coleman",
+  "title": "Veliparib concomitant with first-line chemotherapy and as maintenance therapy in ovarian cancer: Final overall survival and disease-related symptoms results",
+  "year": "2025",
+  "term": "40561681[uid]"
+ },
+ "Wu_2024_Senaparib as first-line maintenance ther": {
+  "first": "Wu",
+  "title": "Senaparib as first-line maintenance therapy in advanced ovarian cancer: a randomized phase 3 trial",
+  "year": "2024",
+  "term": "38750351[uid]"
+ },
+ "Wu_2025_Fuzuloparib with or without apatinib as ": {
+  "first": "Wu",
+  "title": "Fuzuloparib with or without apatinib as maintenance therapy in newly diagnosed, advanced ovarian cancer (FZOCUS-1): A multicenter, randomized, double-blind, placebo-controlled phase 3 trial",
+  "year": "2025",
+  "term": "41287969[uid]"
+ },
+ "Pujade-Lauraine_2017_Olaparib tablets as maintenance therapy ": {
+  "first": "Pujade-Lauraine",
+  "title": "Olaparib tablets as maintenance therapy in patients with platinum-sensitive, relapsed ovarian cancer and a BRCA1/2 mutation (SOLO2/ENGOT-Ov21): a double-blind, randomised, placebo-controlled, phase 3 trial",
+  "year": "2017",
+  "term": "28754483[uid]"
+ },
+ "Poveda_2021_Olaparib tablets as maintenance therapy ": {
+  "first": "Poveda",
+  "title": "Olaparib tablets as maintenance therapy in patients with platinum-sensitive relapsed ovarian cancer and a BRCA1/2 mutation (SOLO2/ENGOT-Ov21): a final analysis of a double-blind, randomised, placebo-controlled, phase 3 trial",
+  "year": "2021",
+  "term": "33743851[uid]"
+ },
  "Friedlander_2018_Long-term efficacy, tolerability and ove": {
   "first": "Friedlander",
   "title": "Long-term efficacy, tolerability and overall survival in patients with platinum-sensitive, recurrent high-grade serous ovarian cancer treated with maintenance olaparib capsules following response to chemotherapy",
   "year": "2018",
   "doi": "10.1038/s41416-018-0271-y"
+ },
+ "Mirza_2016_Niraparib Maintenance Therapy in Platinu": {
+  "first": "Mirza",
+  "title": "Niraparib Maintenance Therapy in Platinum-Sensitive, Recurrent Ovarian Cancer",
+  "year": "2016",
+  "term": "27717299[uid]"
  },
  "Matulonis_2025_ENGOT-OV16/NOVA trial of niraparib in re": {
   "first": "Matulonis",
@@ -281,11 +1058,41 @@
   "year": "2025",
   "doi": "10.1016/j.ygyno.2025.03.018"
  },
+ "Coleman_2025_Rucaparib for maintenance treatment of p": {
+  "first": "Coleman",
+  "title": "Rucaparib for maintenance treatment of platinum-sensitive, recurrent ovarian carcinoma: Final results of the phase 3, randomized, placebo-controlled ARIEL3 trial",
+  "year": "2025",
+  "term": "40580808[uid]"
+ },
+ "Wu_2024_Niraparib maintenance therapy using an i": {
+  "first": "Wu",
+  "title": "Niraparib maintenance therapy using an individualised starting dose in patients with platinum-sensitive recurrent ovarian cancer (NORA): final overall survival analysis of a phase 3 randomised, placebo-controlled trial",
+  "year": "2024",
+  "term": "38745967[uid]"
+ },
+ "Li_2022_Fuzuloparib Maintenance Therapy in Patie": {
+  "first": "Li",
+  "title": "Fuzuloparib Maintenance Therapy in Patients With Platinum-Sensitive, Recurrent Ovarian Carcinoma (FZOCUS-2): A Multicenter, Randomized, Double-Blind, Placebo-Controlled, Phase III Trial",
+  "year": "2022",
+  "term": "35404684[uid]"
+ },
+ "Penson_2020_Olaparib Versus Nonplatinum Chemotherapy": {
+  "first": "Penson",
+  "title": "Olaparib Versus Nonplatinum Chemotherapy in Patients With Platinum-Sensitive Relapsed Ovarian Cancer and a Germline BRCA1/2 Mutation (SOLO3): A Randomized Phase III Trial",
+  "year": "2020",
+  "term": "32073956[uid]"
+ },
  "Scambia_2024_Final Overall Survival Results From SOLO": {
   "first": "Scambia",
   "title": "Final Overall Survival Results From SOLO3: Phase III Trial Assessing Olaparib Monotherapy Versus Nonplatinum Chemotherapy in Heavily Pretreated Patients With Germline BRCA1/2-Mutated Platinum-Sensitive Relapsed Ovarian Cancer",
   "year": "2024",
   "doi": "10.1200/JCO.24.00933"
+ },
+ "Pujade-Lauraine_2023_Maintenance olaparib rechallenge in pati": {
+  "first": "Pujade-Lauraine",
+  "title": "Maintenance olaparib rechallenge in patients with platinum-sensitive relapsed ovarian cancer previously treated with a PARP inhibitor (OReO/ENGOT-ov38): a phase IIIb trial",
+  "year": "2023",
+  "term": "37797734[uid]"
  },
  "Liu_2022_Olaparib With or Without Cediranib Versu": {
   "first": "Liu",
@@ -293,11 +1100,35 @@
   "year": "2022",
   "doi": "10.1200/JCO.21.02011"
  },
+ "Rustin_2010_Early versus delayed treatment of relaps": {
+  "first": "Rustin",
+  "title": "Early versus delayed treatment of relapsed ovarian cancer (MRC OV05/EORTC 55955): a randomised trial",
+  "year": "2010",
+  "term": "20888993[uid]"
+ },
+ "Harter_2021_Randomized Trial of Cytoreductive Surger": {
+  "first": "Harter",
+  "title": "Randomized Trial of Cytoreductive Surgery for Relapsed Ovarian Cancer",
+  "year": "2021",
+  "term": "34874631[uid]"
+ },
+ "Shi_2021_Secondary cytoreduction followed by chem": {
+  "first": "Shi",
+  "title": "Secondary cytoreduction followed by chemotherapy versus chemotherapy alone in platinum-sensitive relapsed ovarian cancer (SOC-1): a multicentre, open-label, randomised, phase 3 trial",
+  "year": "2021",
+  "term": "33705695[uid]"
+ },
  "Jiang_2024_Surgery versus no surgery in platinum-se": {
   "first": "Jiang",
   "title": "Surgery versus no surgery in platinum-sensitive relapsed ovarian cancer: final overall survival analysis of the SOC-1 randomized phase 3 trial",
   "year": "2024",
   "doi": "10.1038/s41591-024-02981-0"
+ },
+ "Coleman_2019_Secondary Surgical Cytoreduction for Rec": {
+  "first": "Coleman",
+  "title": "Secondary Surgical Cytoreduction for Recurrent Ovarian Cancer",
+  "year": "2019",
+  "term": "31722153[uid]"
  },
  "van de Laar_2017_Correspondence: Premature Stop of the SO": {
   "first": "van de Laar",
@@ -317,6 +1148,24 @@
   "year": "2025",
   "doi": "10.1016/j.ijgc.2025.102756"
  },
+ "Classe_2024_Hyperthermic intraperitoneal chemotherap": {
+  "first": "Classe",
+  "title": "Hyperthermic intraperitoneal chemotherapy for recurrent ovarian cancer (CHIPOR): a randomised, open-label, phase 3 trial",
+  "year": "2024",
+  "term": "39549720[uid]"
+ },
+ "Fagotti_2025_Hyperthermic Intraperitoneal Chemotherap": {
+  "first": "Fagotti",
+  "title": "Hyperthermic Intraperitoneal Chemotherapy in Platinum-Sensitive Recurrent Ovarian Cancer: A Randomized Trial on Survival Evaluation (HORSE; MITO-18)",
+  "year": "2025",
+  "term": "39571127[uid]"
+ },
+ "Zivanovic_2021_Secondary Cytoreduction and Carboplatin ": {
+  "first": "Zivanovic",
+  "title": "Secondary Cytoreduction and Carboplatin Hyperthermic Intraperitoneal Chemotherapy for Platinum-Sensitive Recurrent Ovarian Cancer: An MSK Team Ovary Phase II Study",
+  "year": "2021",
+  "term": "34019431[uid]"
+ },
  "Taliento_2025_Cytoreductive Surgery Plus HIPEC in Recu": {
   "first": "Taliento",
   "title": "Cytoreductive Surgery Plus HIPEC in Recurrent or Newly Diagnosed Advanced Epithelial Ovarian Cancer: a Meta-analysis",
@@ -329,6 +1178,60 @@
   "year": "2025",
   "doi": "10.1186/s12957-025-04076-7"
  },
+ "Parmar_2003_Paclitaxel plus platinum-based chemother": {
+  "first": "Parmar",
+  "title": "Paclitaxel plus platinum-based chemotherapy versus conventional platinum-based chemotherapy in women with relapsed ovarian cancer: the ICON4/AGO-OVAR-2.2 trial",
+  "year": "2003",
+  "term": "12826431[uid]"
+ },
+ "Pfisterer_2006_Gemcitabine plus carboplatin compared wi": {
+  "first": "Pfisterer",
+  "title": "Gemcitabine plus carboplatin compared with carboplatin in patients with platinum-sensitive recurrent ovarian cancer: an intergroup trial of the AGO-OVAR, the NCIC CTG, and the EORTC GCG",
+  "year": "2006",
+  "term": "16966687[uid]"
+ },
+ "Wagner_2012_Final overall survival results of phase ": {
+  "first": "Wagner",
+  "title": "Final overall survival results of phase III GCIG CALYPSO trial of pegylated liposomal doxorubicin and carboplatin vs paclitaxel and carboplatin in platinum-sensitive ovarian cancer patients",
+  "year": "2012",
+  "term": "22836511[uid]"
+ },
+ "Sehouli_2016_Topotecan plus carboplatin versus standa": {
+  "first": "Sehouli",
+  "title": "Topotecan plus carboplatin versus standard therapy with paclitaxel plus carboplatin (PC) or gemcitabine plus carboplatin (GC) or pegylated liposomal doxorubicin plus carboplatin (PLDC): a randomized phase III trial of the NOGGO-AGO-Study Group-AGO Austria and GEICO-ENGOT-GCIG intergroup study (HECTOR)",
+  "year": "2016",
+  "term": "27789470[uid]"
+ },
+ "Monk_2012_Trabectedin plus pegylated liposomal dox": {
+  "first": "Monk",
+  "title": "Trabectedin plus pegylated liposomal doxorubicin (PLD) versus PLD in recurrent ovarian cancer: overall survival analysis",
+  "year": "2012",
+  "term": "22541893[uid]"
+ },
+ "Colombo_2023_INOVATYON/ ENGOT-ov5 study: Randomized p": {
+  "first": "Colombo",
+  "title": "INOVATYON/ ENGOT-ov5 study: Randomized phase III international study comparing trabectedin/pegylated liposomal doxorubicin (PLD) followed by platinum at progression vs carboplatin/PLD in patients with recurrent ovarian cancer progressing within 6-12 months after last platinum line",
+  "year": "2023",
+  "term": "36759720[uid]"
+ },
+ "Pignata_2017_Randomized Controlled Trial Testing the ": {
+  "first": "Pignata",
+  "title": "Randomized Controlled Trial Testing the Efficacy of Platinum-Free Interval Prolongation in Advanced Ovarian Cancer: The MITO-8, MaNGO, BGOG-Ov1, AGO-Ovar2.16, ENGOT-Ov1, GCIG Study",
+  "year": "2017",
+  "term": "28825853[uid]"
+ },
+ "Aghajanian_2015_Final overall survival and safety analys": {
+  "first": "Aghajanian",
+  "title": "Final overall survival and safety analysis of OCEANS, a phase 3 trial of chemotherapy with or without bevacizumab in patients with platinum-sensitive recurrent ovarian cancer",
+  "year": "2015",
+  "term": "26271155[uid]"
+ },
+ "Coleman_2017_Bevacizumab and paclitaxel-carboplatin c": {
+  "first": "Coleman",
+  "title": "Bevacizumab and paclitaxel-carboplatin chemotherapy and secondary cytoreduction in recurrent, platinum-sensitive ovarian cancer (NRG Oncology/Gynecologic Oncology Group study GOG-0213): a multicentre, open-label, randomised, phase 3 trial",
+  "year": "2017",
+  "term": "28438473[uid]"
+ },
  "Pignata_2021_Carboplatin-based doublet plus bevacizum": {
   "first": "Pignata",
   "title": "Carboplatin-based doublet plus bevacizumab beyond progression versus carboplatin-based doublet alone in patients with platinum-sensitive ovarian cancer: a randomised, phase 3 trial",
@@ -339,11 +1242,101 @@
   "title": "Bevacizumab and platinum-based combinations for recurrent ovarian cancer: a randomised, open-label, phase 3 trial",
   "year": "2020"
  },
- "Gaitskell_2023_Angiogenesis inhibitors for the treatmen": {
-  "first": "Gaitskell",
-  "title": "Angiogenesis inhibitors for the treatment of epithelial ovarian cancer",
+ "Ledermann_2016_Cediranib in patients with relapsed plat": {
+  "first": "Ledermann",
+  "title": "Cediranib in patients with relapsed platinum-sensitive ovarian cancer (ICON6): a randomised, double-blind, placebo-controlled phase 3 trial",
+  "year": "2016",
+  "term": "27025186[uid]"
+ },
+ "Ledermann_2021_Cediranib in addition to chemotherapy fo": {
+  "first": "Ledermann",
+  "title": "Cediranib in addition to chemotherapy for women with relapsed platinum-sensitive ovarian cancer (ICON6): overall survival results of a phase III randomised trial",
+  "year": "2021",
+  "term": "33610123[uid]"
+ },
+ "Pujade-Lauraine_2014_Bevacizumab combined with chemotherapy f": {
+  "first": "Pujade-Lauraine",
+  "title": "Bevacizumab combined with chemotherapy for platinum-resistant recurrent ovarian cancer: The AURELIA open-label randomized phase III trial",
+  "year": "2014",
+  "term": "24637997[uid]"
+ },
+ "Monk_2016_Final results of a phase 3 study of treb": {
+  "first": "Monk",
+  "title": "Final results of a phase 3 study of trebananib plus weekly paclitaxel in recurrent ovarian cancer (TRINOVA-1): Long-term survival, impact of ascites, and progression-free survival-2",
+  "year": "2016",
+  "term": "27546885[uid]"
+ },
+ "Marth_2017_ENGOT-ov-6/TRINOVA-2: Randomised, double": {
+  "first": "Marth",
+  "title": "ENGOT-ov-6/TRINOVA-2: Randomised, double-blind, phase 3 study of pegylated liposomal doxorubicin plus trebananib or placebo in women with recurrent partially platinum-sensitive or resistant ovarian cancer",
+  "year": "2017",
+  "term": "27914241[uid]"
+ },
+ "Wang_2022_Effect of Apatinib Plus Pegylated Liposo": {
+  "first": "Wang",
+  "title": "Effect of Apatinib Plus Pegylated Liposomal Doxorubicin vs Pegylated Liposomal Doxorubicin Alone on Platinum-Resistant Recurrent Ovarian Cancer: The APPROVE Randomized Clinical Trial",
+  "year": "2022",
+  "term": "35771546[uid]"
+ },
+ "Pignata_2015_Pazopanib plus weekly paclitaxel versus ": {
+  "first": "Pignata",
+  "title": "Pazopanib plus weekly paclitaxel versus weekly paclitaxel alone for platinum-resistant or platinum-refractory advanced ovarian cancer (MITO 11): a randomised, open-label, phase 2 trial",
+  "year": "2015",
+  "term": "25882986[uid]"
+ },
+ "Chekerov_2018_Sorafenib plus topotecan versus placebo ": {
+  "first": "Chekerov",
+  "title": "Sorafenib plus topotecan versus placebo plus topotecan for platinum-resistant ovarian cancer (TRIAS): a multicentre, randomised, double-blind, placebo-controlled, phase 2 trial",
+  "year": "2018",
+  "term": "30100379[uid]"
+ },
+ "Gaillard_2021_Lurbinectedin versus pegylated liposomal": {
+  "first": "Gaillard",
+  "title": "Lurbinectedin versus pegylated liposomal doxorubicin or topotecan in patients with platinum-resistant ovarian cancer: A multicenter, randomized, controlled, open-label phase 3 study (CORAIL)",
+  "year": "2021",
+  "term": "34521554[uid]"
+ },
+ "Moore_2021_Phase III, randomized trial of mirvetuxi": {
+  "first": "Moore",
+  "title": "Phase III, randomized trial of mirvetuximab soravtansine versus chemotherapy in patients with platinum-resistant ovarian cancer: primary analysis of FORWARD I",
+  "year": "2021",
+  "term": "33667670[uid]"
+ },
+ "Moore_2023_Mirvetuximab Soravtansine in FRalpha-Pos": {
+  "first": "Moore",
+  "title": "Mirvetuximab Soravtansine in FRalpha-Positive, Platinum-Resistant Ovarian Cancer",
   "year": "2023",
-  "doi": "10.1002/14651858.CD007930.pub3"
+  "term": "38055253[uid]"
+ },
+ "Olawaiye_2025_Relacorilant and nab-paclitaxel in patie": {
+  "first": "Olawaiye",
+  "title": "Relacorilant and nab-paclitaxel in patients with platinum-resistant ovarian cancer (ROSELLA): an open-label, randomised, controlled, phase 3 trial",
+  "year": "2025",
+  "term": "40473448[uid]"
+ },
+ "Lorusso_2026_Overall survival with relacorilant and n": {
+  "first": "Lorusso",
+  "title": "Overall survival with relacorilant and nab-paclitaxel in patients with platinum-resistant ovarian cancer (ROSELLA): a phase 3 randomised controlled trial",
+  "year": "2026",
+  "term": "41974149[uid]"
+ },
+ "Colombo_2012_Randomized, open-label, phase III study ": {
+  "first": "Colombo",
+  "title": "Randomized, open-label, phase III study comparing patupilone (EPO906) with pegylated liposomal doxorubicin in platinum-refractory or -resistant patients with recurrent epithelial ovarian, primary fallopian tube, or primary peritoneal cancer",
+  "year": "2012",
+  "term": "22987083[uid]"
+ },
+ "Mutch_2007_Randomized phase III trial of gemcitabin": {
+  "first": "Mutch",
+  "title": "Randomized phase III trial of gemcitabine compared with pegylated liposomal doxorubicin in patients with platinum-resistant ovarian cancer",
+  "year": "2007",
+  "term": "17602086[uid]"
+ },
+ "Ferrandina_2008_Phase III trial of gemcitabine compared ": {
+  "first": "Ferrandina",
+  "title": "Phase III trial of gemcitabine compared with pegylated liposomal doxorubicin in progressive or recurrent ovarian cancer",
+  "year": "2008",
+  "term": "18281662[uid]"
  },
  "Hreshchyshyn_1980_The role of adjuvant therapy in Stage I ": {
   "first": "Hreshchyshyn",
@@ -351,10 +1344,22 @@
   "year": "1980",
   "doi": "10.1016/0002-9378(80)90024-1"
  },
+ "Vergote_1992_Randomized trial comparing cisplatin wit": {
+  "first": "Vergote",
+  "title": "Randomized trial comparing cisplatin with radioactive phosphorus or whole-abdomen irradiation as adjuvant treatment of ovarian cancer",
+  "year": "1992",
+  "term": "1730124[uid]"
+ },
  "Dent_2000_Second primary malignancies following th": {
   "first": "Dent",
   "title": "Second primary malignancies following the treatment of early stage ovarian cancer: update of a study by the National Cancer Institute of Canada-Clinical Trials Group (NCIC-CTG)",
   "year": "2000"
+ },
+ "Pickel_1999_Consolidation radiotherapy after carbopl": {
+  "first": "Pickel",
+  "title": "Consolidation radiotherapy after carboplatin-based chemotherapy in radically operated advanced ovarian cancer",
+  "year": "1999",
+  "term": "10021304[uid]"
  },
  "Varia_2003_Intraperitoneal radioactive phosphorus (": {
   "first": "Varia",
@@ -362,10 +1367,34 @@
   "year": "2003",
   "doi": "10.1200/JCO.2003.11.018"
  },
+ "Verheijen_2006_Phase III trial of intraperitoneal thera": {
+  "first": "Verheijen",
+  "title": "Phase III trial of intraperitoneal therapy with yttrium-90-labeled HMFG1 murine monoclonal antibody in patients with epithelial ovarian cancer after a surgically defined complete remission",
+  "year": "2006",
+  "term": "16446329[uid]"
+ },
+ "Arians_2019_Adjuvant intensity modulated whole-abdom": {
+  "first": "Arians",
+  "title": "Adjuvant intensity modulated whole-abdominal radiation therapy for high-risk patients with ovarian cancer FIGO stage III: final results of a prospective phase 2 study",
+  "year": "2019",
+  "term": "31639066[uid]"
+ },
  "Einhorn_2003_A systematic overview of radiation thera": {
   "first": "Einhorn",
   "title": "A systematic overview of radiation therapy effects in ovarian cancer",
   "year": "2003"
+ },
+ "Swenerton_2011_Histotype predicts the curative potentia": {
+  "first": "Swenerton",
+  "title": "Histotype predicts the curative potential of radiotherapy: the example of ovarian cancers",
+  "year": "2011",
+  "term": "20693298[uid]"
+ },
+ "Patel_2016_Impact on survival with adjuvant radioth": {
+  "first": "Patel",
+  "title": "Impact on survival with adjuvant radiotherapy for clear cell, mucinous, and endometriod ovarian cancer: the SEER experience from 2004 to 2011",
+  "year": "2016",
+  "term": "27329193[uid]"
  },
  "Yu_2021_Survival Analysis of Radiation Therapy i": {
   "first": "Yu",
@@ -379,6 +1408,12 @@
   "year": "2021",
   "doi": "10.6004/jnccn.2020.7609"
  },
+ "Maiorano_2025_Stereotactic body radiotherapy (SBRT) in": {
+  "first": "Maiorano",
+  "title": "Stereotactic body radiotherapy (SBRT) in oligometastatic ovarian cancer (OMOC): a systematic review and meta-analysis of clinical outcomes and toxicity profiles",
+  "year": "2025",
+  "term": "41221047[uid]"
+ },
  "Macchia_2025_Stereotactic Ablative Radiation Therapy ": {
   "first": "Macchia",
   "title": "Stereotactic Ablative Radiation Therapy for Oligometastatic Ovarian Cancer Lymph Node Disease: The MITO-RT3/RAD Phase II Trial",
@@ -391,6 +1426,18 @@
   "year": "2025",
   "doi": "10.1016/j.ijrobp.2025.03.032"
  },
+ "Macchia_2020_A Large, Multicenter, Retrospective Stud": {
+  "first": "Macchia",
+  "title": "A Large, Multicenter, Retrospective Study on Efficacy and Safety of Stereotactic Body Radiotherapy (SBRT) in Oligometastatic Ovarian Cancer (MITO RT1 Study)",
+  "year": "2020",
+  "term": "32043791[uid]"
+ },
+ "Durante_2024_Stereotactic radiotherapy for managing o": {
+  "first": "Durante",
+  "title": "Stereotactic radiotherapy for managing ovarian cancer oligoprogression under poly (ADP-ribose) polymerase inhibitors (PARPi)",
+  "year": "2024",
+  "term": "38821546[uid]"
+ },
  "Jiang_2018_Palliative Radiation Therapy for Recurre": {
   "first": "Jiang",
   "title": "Palliative Radiation Therapy for Recurrent Ovarian Cancer: Efficacy and Predictors of Clinical Response",
@@ -402,11 +1449,47 @@
   "year": "2024",
   "doi": "10.3390/diagnostics14050547"
  },
+ "Kim_2023_Study protocol for prospective multi-ins": {
+  "first": "Kim",
+  "title": "Study protocol for prospective multi-institutional phase III trial of standard of care therapy with or without stereotactic ablative radiation therapy for recurrent ovarian cancer (SABR-ROC)",
+  "year": "2023",
+  "term": "37864152[uid]"
+ },
  "Lee_2023_Radiotherapy in recurrent ovarian cancer": {
   "first": "Lee",
   "title": "Radiotherapy in recurrent ovarian cancer: updated results of involved-field radiation therapy",
   "year": "2023",
   "doi": "10.1136/ijgc-2022-004200"
+ },
+ "Ray-Coquard_2020_Effect of Weekly Paclitaxel With or With": {
+  "first": "Ray-Coquard",
+  "title": "Effect of Weekly Paclitaxel With or Without Bevacizumab on Progression-Free Rate Among Patients With Relapsed Ovarian Sex Cord-Stromal Tumors: The ALIENOR/ENGOT-ov7 Randomized Clinical Trial",
+  "year": "2020",
+  "term": "33030515[uid]"
+ },
+ "Brown_2024_Results of a randomized phase II trial o": {
+  "first": "Brown",
+  "title": "Results of a randomized phase II trial of paclitaxel and carboplatin versus bleomycin, etoposide and cisplatin for newly diagnosed and recurrent chemonaive stromal ovarian tumors: An NRG Oncology/Gynecologic Oncology Group study",
+  "year": "2024",
+  "term": "39265466[uid]"
+ },
+ "Homesley_1999_Bleomycin, etoposide, and cisplatin comb": {
+  "first": "Homesley",
+  "title": "Bleomycin, etoposide, and cisplatin combination therapy of ovarian granulosa cell tumors and other stromal malignancies: A Gynecologic Oncology Group study",
+  "year": "1999",
+  "term": "10021290[uid]"
+ },
+ "Banerjee_2021_A phase 2 study of anastrozole in patien": {
+  "first": "Banerjee",
+  "title": "A phase 2 study of anastrozole in patients with oestrogen receptor and/or progesterone receptor positive recurrent/metastatic granulosa cell tumours/sex-cord stromal tumours of the ovary: The PARAGON/ANZGOG 0903 trial",
+  "year": "2021",
+  "term": "34412908[uid]"
+ },
+ "van Meurs_2014_Hormone therapy in ovarian granulosa cel": {
+  "first": "van Meurs",
+  "title": "Hormone therapy in ovarian granulosa cell tumors: a systematic review",
+  "year": "2014",
+  "term": "24713548[uid]"
  },
  "Zhuang_2023_The Prognostic Significance of Adjuvant ": {
   "first": "Zhuang",
@@ -431,17 +1514,41 @@
   "year": "2009",
   "doi": "10.1056/NEJMoa0902542"
  },
+ "Menon_2021_Ovarian cancer population screening and ": {
+  "first": "Menon",
+  "title": "Ovarian cancer population screening and mortality after long-term follow-up in the UK Collaborative Trial of Ovarian Cancer Screening (UKCTOCS): a randomised controlled trial",
+  "year": "2021",
+  "term": "33991479[uid]"
+ },
+ "Pinsky_2016_Extended mortality results for ovarian c": {
+  "first": "Pinsky",
+  "title": "Extended mortality results for ovarian cancer screening in the PLCO trial with median 15years follow-up",
+  "year": "2016",
+  "term": "27615399[uid]"
+ },
  "Kobayashi_2008_A randomized study of screening for ovar": {
   "first": "Kobayashi",
   "title": "A randomized study of screening for ovarian cancer: a multicenter study in Japan",
   "year": "2008",
   "doi": "10.1111/j.1525-1438.2007.01035.x"
  },
+ "Rosenthal_2017_Evidence of Stage Shift in Women Diagnos": {
+  "first": "Rosenthal",
+  "title": "Evidence of Stage Shift in Women Diagnosed With Ovarian Cancer During Phase II of the United Kingdom Familial Ovarian Cancer Screening Study",
+  "year": "2017",
+  "term": "28240969[uid]"
+ },
  "Eleje_2018_Risk-reducing bilateral salpingo-oophore": {
   "first": "Eleje",
   "title": "Risk-reducing bilateral salpingo-oophorectomy in women with BRCA1 or BRCA2 mutations",
   "year": "2018",
   "doi": "10.1002/14651858.CD012464.pub2"
+ },
+ "Steenbeek_2021_Association of Salpingectomy With Delaye": {
+  "first": "Steenbeek",
+  "title": "Association of Salpingectomy With Delayed Oophorectomy Versus Salpingo-oophorectomy With Quality of Life in BRCA1/2 Pathogenic Variant Carriers: A Nonrandomized Controlled Trial",
+  "year": "2021",
+  "term": "34081085[uid]"
  },
  "Tang_2025_Prophylactic salpingectomy as a preventa": {
   "first": "Tang",
@@ -453,6 +1560,18 @@
   "title": "Outcomes From Opportunistic Salpingectomy for Ovarian Cancer Prevention",
   "year": "2022",
   "doi": "10.1001/jamanetworkopen.2021.47343"
+ },
+ "Ledermann_2024_ESGO-ESMO-ESP consensus conference recom": {
+  "first": "Ledermann",
+  "title": "ESGO-ESMO-ESP consensus conference recommendations on ovarian cancer: pathology and molecular biology and early, advanced and recurrent disease",
+  "year": "2024",
+  "term": "38307807[uid]"
+ },
+ "González-Martín_2023_Newly diagnosed and relapsed epithelial ": {
+  "first": "González-Martín",
+  "title": "Newly diagnosed and relapsed epithelial ovarian cancer: ESMO Clinical Practice Guideline for diagnosis, treatment and follow-up",
+  "year": "2023",
+  "term": "37597580[uid]"
  },
  "Gaillard_2025_Neoadjuvant Chemotherapy for Newly Diagn": {
   "first": "Gaillard",
@@ -466,10 +1585,34 @@
   "year": "2026",
   "doi": "10.1200/JCO-26-01591"
  },
+ "Moss_2024_British Gynaecological Cancer Society (B": {
+  "first": "Moss",
+  "title": "British Gynaecological Cancer Society (BGCS) ovarian, tubal and primary peritoneal cancer guidelines: Recommendations for practice update 2024",
+  "year": "2024",
+  "term": "39002401[uid]"
+ },
+ "Berek_2021_Cancer of the ovary, fallopian tube, and": {
+  "first": "Berek",
+  "title": "Cancer of the ovary, fallopian tube, and peritoneum: 2021 update",
+  "year": "2021",
+  "term": "34669199[uid]"
+ },
+ "Tokunaga_2021_The 2020 Japan Society of Gynecologic On": {
+  "first": "Tokunaga",
+  "title": "The 2020 Japan Society of Gynecologic Oncology guidelines for the treatment of ovarian cancer, fallopian tube cancer, and primary peritoneal cancer",
+  "year": "2021",
+  "term": "33650343[uid]"
+ },
  "Liu_2024_NCCN Guidelines Insights: Ovarian Cancer": {
   "first": "Liu",
   "title": "NCCN Guidelines Insights: Ovarian Cancer/Fallopian Tube Cancer/Primary Peritoneal Cancer, Version 3.2024",
   "year": "2024",
   "doi": "10.6004/jnccn.2024.0052"
+ },
+ "Köbel_2022_The Evolution of Ovarian Carcinoma Subcl": {
+  "first": "Köbel",
+  "title": "The Evolution of Ovarian Carcinoma Subclassification",
+  "year": "2022",
+  "term": "35053578[uid]"
  }
 }

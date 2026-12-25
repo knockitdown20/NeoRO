@@ -1,8 +1,7 @@
 """Shared helpers for the vulva, vagina, ovary and fallopian tube chapter generators (December 2026).
 
 Modules scripts/vvo_<topic>.py define BOXES, NAMES and UNREADABLE; scripts/gen_vvo.py merges them.
-PL() links a trial citation and GR() a guideline supporting paper. Where no PubMed ID is given, the
-reference is queued in data/refs_vvo.json; GitHub Actions (pmids_vvo.yml) looks it up and writes
+PL() links a trial citation and GR() a guideline supporting paper. Every reference is listed in data/refs_vvo.json; GitHub Actions (pmids_vvo.yml) looks it up and writes
 data/pmids_vvo.json, which is used when the title match is 0.85 or more.
 """
 import json
@@ -11,7 +10,8 @@ import os
 from neoro_lib import ROOT, a, esc
 
 D = "2026-12-25"
-REFS = {}
+REFS = {}   # no PubMed ID yet
+ALL = {}    # every reference; the lookup also returns journal, volume and pages, to check citations
 # Matches below 0.85 that were checked by hand: each was found by the DOI given in the source read, and journal,
 # year and first author agree (the lookup title was a short description, so the title score is low).
 HAND_CHECKED = {}
@@ -25,7 +25,9 @@ except FileNotFoundError:
 def _lookup(title, first, year, pmid, doi):
     key = f"{first}_{year}_{title[:40]}"
     if pmid:
+        ALL[key] = {"first": first, "title": title, "year": str(year), "term": f"{pmid}[uid]"}
         return str(pmid)
+    ALL[key] = {"first": first, "title": title, "year": str(year), **({"doi": doi} if doi else {})}
     hit = _PM.get(key)
     if hit and hit.get("pmid") and ((hit.get("score") or 0) >= 0.85 or hit["pmid"] == HAND_CHECKED.get(key)):
         return hit["pmid"]
@@ -67,5 +69,5 @@ def refs(*items):
 def dump_refs():
     f = os.path.join(ROOT, "data", "refs_vvo.json")
     with open(f, "w", encoding="utf-8") as fh:
-        json.dump(REFS, fh, indent=1, ensure_ascii=False)
+        json.dump(ALL, fh, indent=1, ensure_ascii=False)
     print("refs still without a PubMed ID:", len(REFS))
