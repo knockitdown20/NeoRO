@@ -1,0 +1,472 @@
+{
+"jsgo": {
+"term": "(Japan Society of Gynecologic Oncology[tiab]) AND guideline*[ti] AND cervical[ti] AND 2018:2026[dp]",
+"count": "4",
+"recs": [
+{
+"pmid": "38037547",
+"title": "Japan Society of Gynecologic Oncology 2022 guidelines for uterine cervical neoplasm treatment.",
+"au": "Seino M, Nagase S, Tokunaga H, et al.",
+"cite": "J Gynecol Oncol 2024;35(1):e15",
+"doi": "10.3802/jgo.2024.35.e15",
+"pmc": "PMC10792216",
+"types": [
+"Journal Article",
+"Practice Guideline",
+"Research Support, Non-U.S. Gov't"
+],
+"ab": "The Japan Society of Gynecologic Oncology (JSGO) Guidelines 2022 for the Treatment of Uterine Cervical Cancer are revised from the 2017 guideline. This guideline aimed to provide standard care for cervical cancer, indicate appropriate current treatment methods for cervical cancer, minimize variances in treatment methods among institutions, improve disease prognosis and treatment safety, reduce the economic and psychosomatic burden of patients by promoting the performance of appropriate treatment, and enhance mutual understanding between patients and healthcare professionals. The guidelines were prepared through the consensus of the JSGO Guideline Committee, based on a careful review of evidence gathered through the literature searches and the medical health insurance system and actual clinical practice situations in Japan. The guidelines comprise seven chapters and 5 algorithms. The main features of the 2022 revision are as follows: 1) added discussed points at the final consensus meeting; 2) revised the treatment methods based on the International Federation of Gynecology and Obstetrics 2018 staging system; 3) examined minimally invasive surgery based on Laparoscopic Approach to Cervical Cancer trial; 4) added clinical question (CQ) for treatments of rare histological types, gastric type, and small-cell neuroendocrine carcinoma; 5) added CQ for intensity-modulated radiation therapy; 6) added CQ for cancer genomic profiling test; and 7) added CQ for cancer survivorship. Each recommendation is accompanied by a classification of recommendation categories based on the consensus reached by the Guideline Committee members. Here, we present the English version of the JSGO Guidelines 2022 for the Treatment of Uterine Cervical Cancer."
+},
+{
+"pmid": "33825359",
+"title": "The trend and outcome of postsurgical therapy for high-risk early-stage cervical cancer with lymph node metastasis in Japan: a report from the Japan Society of Gynecologic Oncology (JSGO) guidelines evaluation committee.",
+"au": "Ikeda M, Shida M, Shigeta S, et al.",
+"cite": "J Gynecol Oncol 2021;32(3):e44",
+"doi": "10.3802/jgo.2021.32.e44",
+"pmc": "PMC8039172",
+"types": [
+"Journal Article"
+],
+"ab": "OBJECTIVE: The Japan Society of Gynecologic Oncology published the first guidelines for the treatment of cervical cancer in 2007. The aim of this research was to evaluate the influence of the introduction of the first guideline on clinical trends and outcomes of patients with early-stage cervical cancer who underwent surgery. METHODS: This analysis included 9,756 patients who were diagnosed based on the pathological Tumor-Node-Metastasis (pTNM) classification (i.e., pT1b1, pT1b2, pT2b and pN0, pN1, pNX) and received surgery as a primary treatment between 2004 and 2009. Data of these patients were retrospectively reviewed, and clinicopathological trends were assessed. The influence of the introduction of the guideline on survival was determined by using a competing risk model. RESULTS: For surgery cases, the estimated subdistribution hazard ratio (HR) by the competing risk model for the influence of the guideline adjusted for age, year of registration, pT classification, pN classification, histological type, and treatment methods was 1.024 (p=0.864). Following the introduction of the first guideline in 2007, for patients with lymph node metastasis, the use of chemotherapy (CT) as a postsurgical therapy increased, whereas that of concurrent chemoradiotherapy (CCRT)/radiotherapy (RT) decreased (p<0.010). For pN1 cases, the estimated subdistribution HR by the competing risk model for the influence of the guideline was 1.094 (p=0.634). There was no significance in the postsurgical therapy between CT and CCRT/RT (p=0.078). CONCLUSIONS: Survival of surgical cases was not improved by the introduction of the guidelines. It is necessary to consider more effective postsurgical therapy for high-risk early-stage cervical cancer."
+},
+{
+"pmid": "32718728",
+"title": "Epidemiological guideline influence on the therapeutic trend and patient outcome of uterine cervical cancer in Japan: Japan society of gynecologic oncology guideline evaluation committee project.",
+"au": "Shigeta S, Shida M, Nagase S, et al.",
+"cite": "Gynecol Oncol 2020;159(1):248-255",
+"doi": "10.1016/j.ygyno.2020.07.023",
+"pmc": "",
+"types": [
+"Journal Article",
+"Research Support, Non-U.S. Gov't"
+],
+"ab": "OBJECTIVE: The Japan Society of Gynecologic Oncology published its first clinical guidelines for uterine cervical cancer in 2007 which has been revised twice in 2011 and 2017. The aim of this study was to investigate the influence of the first guideline publication on the therapeutic trend and patient outcome by analyzing uterine cervical cancer cases registered to the cancer registry organized by the Japan Society of Obstetrics and Gynecology. METHODS: Data of uterine cervical cancer cases registered to the cancer registry from 2000 to 2012 were provided. Epidemiological and clinical trend were analyzed by the Chi-squared test with subsequent standardized residual analysis. Overall survival among the patients registered between 2004 and 2009 was analyzed using the Fine and Gray competing risk model. RESULTS: 68,707 cases were registered during the study period. A trend analysis revealed that the guideline publication may have led to a decrease in neoadjuvant chemotherapy in parallel with an increase in radiation therapy mainly in stage II and III patients undergoing primary treatment. A survival analysis indicated that the introduction of the guideline may have improved overall survival among stage III uterine cervical cancer patients, even though a significant difference was not observed in all of the cases. CONCLUSIONS: This study demonstrated the potential influence of the guideline publication on the clinical trend and patient outcome. As this is the first assessment of the guideline for uterine cervical cancer in Japan, continuous evaluation is necessary to further comprehend the significance of this guideline."
+},
+{
+"pmid": "30291468",
+"title": "Japan Society of Gynecologic Oncology guidelines 2017 for the treatment of uterine cervical cancer.",
+"au": "Ebina Y, Mikami M, Nagase S, et al.",
+"cite": "Int J Clin Oncol 2019;24(1):1-19",
+"doi": "10.1007/s10147-018-1351-y",
+"pmc": "",
+"types": [
+"Journal Article",
+"Practice Guideline"
+],
+"ab": "The Japan Society of Gynecologic Oncology (JSGO) Guidelines 2017 for the Treatment of Uterine Cervical Cancer are for the purpose of providing standard treatment strategies for cervical cancer, indicating treatment methods currently considered appropriate for cervical cancer, minimizing variances in treatment methods among institutions, improving the safety of treatment and prognosis of diseases, reducing the economic and psychosomatic burden of patients by promoting performance of appropriate treatment, and enhancing mutual understanding between patients and healthcare professionals. The guidelines were prepared through consensus of the JSGO Guideline Committee, based on careful review of evidence gathered through the literature searches and in view of the medical health insurance system and actual clinical practice situations in Japan. The guidelines comprise eight chapters and five algorithms. The main features of the 2017 revision are as follows: (1) evidence was collected using a search formula and with cooperation of the Japan Library Association. The bibliographical search formula was placed at the end of the book; (2) regarding clinical questions (CQs) where evidence or clinical inspection in Japan was lacking, opinions of the Guidelines Committee were described as \"proposals for future directions\"; (3) cervical intraepithelial neoplasia (CIN) 3 and adenocarcinoma in situ (AIS) were treated as a cervical precancerous lesion; (4) the CQs of endoscopic surgery, radical trachelectomy, and sentinel node biopsy were newly added in Chapter 3, \"primary treatment for stage IB-II cervical cancer\"; and (5) the CQ about hormone replacement therapy after cancer treatment was newly established. Each recommendation is accompanied by a classification of recommendation categories based on the consensus reached by the Guideline Committee members. Here, we present the English version of the JSGO Guidelines 2017 for the Treatment of Uterine Cervical Cancer."
+}
+]
+},
+"ids": {
+"recs": [
+{
+"pmid": "11704321",
+"title": "Long-term follow-up of RTOG 92-10: cervical cancer with positive para-aortic lymph nodes.",
+"au": "Grigsby PW, Heydon K, Mutch DG, et al.",
+"cite": "Int J Radiat Oncol Biol Phys 2001;51(4):982-7",
+"doi": "10.1016/s0360-3016(01)01723-0",
+"pmc": "",
+"types": [
+"Journal Article"
+],
+"ab": "PURPOSE: The purpose of this study was to evaluate the late toxicity and efficacy of twice-daily external irradiation to the pelvis and lumbar para-aortic region with brachytherapy and concurrent chemotherapy for carcinoma of the cervix with positive para-aortic lymph nodes. PATIENTS AND METHODS: This study was designed to administer twice-daily radiation doses of 1.2 Gy to the pelvis and lumbar para-aortic lymph nodes (simultaneously) at 4-6-h intervals, 5 days per week. The total external radiation doses were 24-48 Gy to the whole pelvis, 12-36 Gy parametrial boost, and 48 Gy to the lumbar para-aortic region with an additional boost to a total dose 54-58 Gy to the positive para-aortic lymph node(s). One or two intracavitary implants were performed to deliver a minimum total dose of 85 Gy to point A. Cisplatin (75 mg/m(2); Days 1, 22, and 43) and 5-fluorouracil (1,000 mg/m(2)/24 h x 4 consecutive days, beginning on Days 1, 22, and 43) were given for two or three cycles. RESULTS: Thirty patients with clinical Stages I-IV carcinoma of the cervix with biopsy-proven para-aortic lymph node metastases were enrolled in this study. Hyperfractionated external irradiation was completed in 87% (26 of 30). Brachytherapy was given in two implants to 47% (14 of 30) and in one implant to 33% (10 of 30); 13% (4 of 30) did not receive brachytherapy, 1 patient had three implants, and 1 had five high-dose-rate implants. Radiotherapy was completed per protocol in 70%. Three cycles of chemotherapy were given to 23% (7 of 30); 73% (22 of 30) received two cycles, and 1 patient did not receive chemotherapy. The acute toxicity from chemotherapy was Grade 1 in 3%, Grade 2 in 17%, Grade 3 in 48%, and Grade 4 in 28%. Acute toxicity from radiotherapy was Grade 1 in 7%, Grade 2 in 34%, Grade 3 in 21%, and Grade 4 in 28%. Late toxicity was Grade 1 in 10%, Grade 2 in 17%, Grade 3 in 7%, and Grade 4 in 17%. Grade 5 toxicity occurred in 1 patient during the course of therapy, but none had a late Grade 5 toxicity. The median follow-up time for the 7 patients alive at the time of last follow-up was 57 months. The overall survival estimates were 46% at 2 years and 29% at 4 years. The probability of local-regional failure was 40% at 1 year and 50% at 2 and 3 years. The probability of disease failure at any site was 46% at 1 year, 60% at 2 years, and 63% at 3 years. CONCLUSION: The results suggest that twice-daily external irradiation to the pelvis and lumbar para-aortic region with brachytherapy and concurrent chemotherapy resulted in an unacceptably high rate (17%, 5 of 29) of Grade 4 late toxicity. One patient died of acute complications of therapy. The survival estimates seem no better than standard fractionation irradiation without chemotherapy."
+},
+{
+"pmid": "17531904",
+"title": "Clinical impact of MRI assisted dose volume adaptation and dose escalation in brachytherapy of locally advanced cervix cancer.",
+"au": "Pötter R, Dimopoulos J, Georg P, et al.",
+"cite": "Radiother Oncol 2007;83(2):148-55",
+"doi": "10.1016/j.radonc.2007.04.012",
+"pmc": "",
+"types": [
+"Journal Article"
+],
+"ab": "BACKGROUND: To investigate the clinical impact of MRI based cervix cancer brachytherapy combined with external beam radiochemotherapy applying dose volume adaptation and dose escalation in a consecutive group of patients with locally advanced cervix cancer. METHODS: In the period 1998-2003, 145 patients with cervix cancer stages IB-IVA were treated with definitive radiotherapy +/- cisplatin chemotherapy. Median age was 60 years. In 67 patients, the tumour size was 2-5 cm, in 78 patients it was >5 cm. In 29 cases the standard intracavitary technique was combined with interstitial brachytherapy. Total prescribed dose was 80-85 Gy (total biologically equivalent dose in 2 Gy fractions). Since 2001, MRI based treatment planning integrated systematic concepts for High Risk Clinical Target Volume (HR CTV) and organs at risk (OAR), biological modelling, Dose-Volume-Histogram analysis, dose-volume-adaptation (D90, D 2 cm(3)), and dose escalation, if appropriate and feasible. FINDINGS: Dose volume adaptation was performed in 130/145 patients. The mean D90 during the whole period was 86 Gy, with a mean D90 of 81 Gy and 90 Gy during the first and second period, respectively (p<<0.01). Median follow-up was 51 months. Complete remission at 3 months was achieved in 138/145 patients (95%). Actuarial continuous complete remission for true pelvis (CCRtp) was 88% at 3 years. For tumours 2-5 cm, CCRtp was 96% both in 1998-2000 and 2001-2003. For tumours >5 cm it was 71% in 1998-2000 and 90% in 2001-2003 (p=0.05). Progression free survival (PFS) for true pelvis (local control) was 85%, PFS for distant metastases was 80%, both at 3 years. Local control for tumours >5 cm was 64% in 1998-2000 and 82% in 2001-2003 (p=0.09) and 100% and 96%, respectively, for tumours 2-5 cm. PFS for distant metastases remained the same during the two treatment periods with 79% and 80%. Overall survival (OS) was 58%, and cancer-specific survival (CSS) was 68% at 3 years. In the two different periods improvement in OS was from 53% to 64% (p=0.03) and in CSS from 62% to 74% (p=0.13). Improvement occurred only in tumours >5 cm: OS 28% versus 58% (p=0.003); CSS 40% versus 62% (p=0.07). Actuarial late morbidity rate (LENT SOMA, grades 3 and 4) at 3 years was gastrointestinal 4%, urinary 4% and vaginal 5% (stage IIA/IIIA). Gastrointestinal and urinary late morbidity (G3,G4) was 10% in 1998-2000 and 2% in 2001-2003. INTERPRETATION: In locally advanced extensive cervix cancer, local control of > or = 85% can be achieved with low treatment related morbidity (G3/G4), when exploiting the potential of MRI based 3D treatment planning including dose volume adaptation and dose escalation and a combined intracavitary/interstitial brachytherapy, if appropriate. A significant impact of this improvement of local control on survival is to be expected. For locally advanced limited disease the MRI based approach will likely result in assuring excellent local control (> or = 95%) and in minimizing treatment related morbidity."
+},
+{
+"pmid": "21821305",
+"title": "Clinical outcome of protocol based image (MRI) guided adaptive brachytherapy combined with 3D conformal radiotherapy with or without chemotherapy in patients with locally advanced cervical cancer.",
+"au": "Pötter R, Georg P, Dimopoulos JC, et al.",
+"cite": "Radiother Oncol 2011;100(1):116-23",
+"doi": "10.1016/j.radonc.2011.07.012",
+"pmc": "PMC3165100",
+"types": [
+"Journal Article",
+"Research Support, Non-U.S. Gov't"
+],
+"ab": "BACKGROUND: To analyse the overall clinical outcome and benefits by applying protocol based image guided adaptive brachytherapy combined with 3D conformal external beam radiotherapy (EBRT)±chemotherapy (ChT). METHODS: Treatment schedule was EBRT with 45-50.4Gy±concomitant cisplatin chemotherapy plus 4×7Gy High Dose Rate (HDR) brachytherapy. Patients were treated in the \"protocol period\" (2001-2008) with the prospective application of the High Risk CTV concept (D90) and dose volume constraints for organs at risk including biological modelling. Dose volume adaptation was performed with the aim of dose escalation in large tumours (prescribed D90>85Gy), often with inserting additional interstitial needles. Dose volume constraints (D(2cc)) were 70-75Gy for rectum and sigmoid and 90Gy for bladder. Late morbidity was prospectively scored, using LENT/SOMA Score. Disease outcome and treatment related late morbidity were evaluated and compared using actuarial analysis. FINDINGS: One hundred and fifty-six consecutive patients (median age 58years) with cervix cancer FIGO stages IB-IVA were treated with definitive radiotherapy in curative intent. Histology was squamous cell cancer in 134 patients (86%), tumour size was >5cm in 103 patients (66%), lymph node involvement in 75 patients (48%). Median follow-up was 42months for all patients. Interstitial techniques were used in addition to intracavitary brachytherapy in 69/156 (44%) patients. Total prescribed mean dose (D90) was 93±13Gy, D(2cc) 86±17Gy for bladder, 65±9Gy for rectum and 64±9Gy for sigmoid. Complete remission was achieved in 151/156 patients (97%). Overall local control at 3years was 95%; 98% for tumours 2-5cm, and 92% for tumours >5cm (p=0.04), 100% for IB, 96% for IIB, 86% for IIIB. Cancer specific survival at 3years was overall 74%, 83% for tumours 2-5cm, 70% for tumours >5cm, 83% for IB, 84% for IIB, 52% for IIIB. Overall survival at 3years was in total 68%, 72% for tumours 2-5cm, 65% for tumours >5cm, 74% for IB, 78% for IIB, 45% for IIIB. In regard to late morbidity in total 188 grade 1+2 and 11 grade 3+4 late events were observed in 143 patients. G1+2/G3+4 events for bladder were n=32/3, for rectum n=14/5, for bowel (including sigmoid) n=3/0, for vagina n=128/2, respectively. INTERPRETATION: 3D conformal radiotherapy±chemotherapy plus image (MRI) guided adaptive intracavitary brachytherapy including needle insertion in advanced disease results in local control rates of 95-100% at 3years in limited/favourable (IB/IIB) and 85-90% in large/poor response (IIB/III/IV) cervix cancer patients associated with a moderate rate of treatment related morbidity. Compared to the historical Vienna series there is relative reduction in pelvic recurrence by 65-70% and reduction in major morbidity. The local control improvement seems to have impact on CSS and OS. Prospective clinical multi-centre studies are mandatory to evaluate these challenging mono-institutional findings."
+},
+{
+"pmid": "23849695",
+"title": "Trends in the utilization of brachytherapy in cervical cancer in the United States.",
+"au": "Han K, Milosevic M, Fyles A, et al.",
+"cite": "Int J Radiat Oncol Biol Phys 2013;87(1):111-9",
+"doi": "10.1016/j.ijrobp.2013.05.033",
+"pmc": "",
+"types": [
+"Journal Article",
+"Research Support, Non-U.S. Gov't"
+],
+"ab": "PURPOSE: To determine the trends in brachytherapy use in cervical cancer in the United States and to identify factors and survival benefits associated with brachytherapy treatment. METHODS AND MATERIALS: Using the Surveillance, Epidemiology, and End Results (SEER) database, we identified 7359 patients with stages IB2-IVA cervical cancer treated with external beam radiation therapy (EBRT) between 1988 and 2009. Propensity score matching was used to adjust for differences between patients who received brachytherapy and those who did not from 2000 onward (after the National Cancer Institute alert recommending concurrent chemotherapy). RESULTS: Sixty-three percent of the 7359 women received brachytherapy in combination with EBRT, and 37% received EBRT alone. The brachytherapy utilization rate has decreased from 83% in 1988 to 58% in 2009 (P<.001), with a sharp decline of 23% in 2003 to 43%. Factors associated with higher odds of brachytherapy use include younger age, married (vs single) patients, earlier years of diagnosis, earlier stage and certain SEER regions. In the propensity score-matched cohort, brachytherapy treatment was associated with higher 4-year cause-specific survival (CSS; 64.3% vs 51.5%, P<.001) and overall survival (OS; 58.2% vs 46.2%, P<.001). Brachytherapy treatment was independently associated with better CSS (hazard ratio [HR], 0.64; 95% confidence interval [CI], 0.57-0.71), and OS (HR 0.66; 95% CI, 0.60 to 0.74). CONCLUSIONS: This population-based analysis reveals a concerning decline in brachytherapy utilization and significant geographic disparities in the delivery of brachytherapy in the United States. Brachytherapy use is independently associated with significantly higher CSS and OS and should be implemented in all feasible cases."
+},
+{
+"pmid": "25216857",
+"title": "National Cancer Data Base analysis of radiation therapy consolidation modality for cervical cancer: the impact of new technological advancements.",
+"au": "Gill BS, Lin JF, Krivak TC, et al.",
+"cite": "Int J Radiat Oncol Biol Phys 2014;90(5):1083-90",
+"doi": "10.1016/j.ijrobp.2014.07.017",
+"pmc": "",
+"types": [
+"Journal Article"
+],
+"ab": "PURPOSE: To utilize the National Cancer Data Base to evaluate trends in brachytherapy and alternative radiation therapy utilization in the treatment of cervical cancer, to identify associations with outcomes between the various radiation therapy modalities. METHODS AND MATERIALS: Patients with International Federation of Gynecology and Obstetrics stage IIB-IVA cervical cancer in the National Cancer Data Base who received treatment from January 2004 to December 2011 were analyzed. Overall survival was estimated by the Kaplan-Meier method. Univariate and multivariable analyses were performed to identify factors associated with type of boost radiation modality used and its impact on survival. RESULTS: A total of 7654 patients had information regarding boost modality. A predominant proportion of patients were Caucasian (76.2%), had stage IIIB (48.9%) disease with squamous (82.0%) histology, were treated at academic/research centers (47.7%) in the South (34.8%), and lived 0 to 5 miles (27.9%) from the treating facility. A majority received brachytherapy (90.3%). From 2004 to 2011, brachytherapy use decreased from 96.7% to 86.1%, whereas intensity modulated radiation therapy (IMRT) and stereotactic body radiation therapy (SBRT) use increased from 3.3% to 13.9% in the same period (P<.01). Factors associated with decreased brachytherapy utilization included older age, stage IVA disease, smaller tumor size, later year of diagnosis, lower-volume treatment centers, and facility type. After controlling for significant factors from survival analyses, IMRT or SBRT boost resulted in inferior overall survival (hazard ratio, 1.86; 95% confidence interval, 1.35-2.55; P<.01) as compared with brachytherapy. In fact, the survival detriment associated with IMRT or SBRT boost was stronger than that associated with excluding chemotherapy (hazard ratio, 1.61' 95% confidence interval, 1.27-2.04' P<.01). CONCLUSIONS: Consolidation brachytherapy is a critical treatment component for locally advanced cervical cancer; however, there has been declining utilization of brachytherapy. Increased use of IMRT and SBRT boost coupled with increased mortality risk should raise concerns about utilizing these approaches over brachytherapy."
+},
+{
+"pmid": "25575481",
+"title": "High versus low-dose rate brachytherapy for cervical cancer.",
+"au": "Patankar SS, Tergas AI, Deutsch I, et al.",
+"cite": "Gynecol Oncol 2015;136(3):534-41",
+"doi": "10.1016/j.ygyno.2014.12.038",
+"pmc": "PMC4355179",
+"types": [
+"Comparative Study",
+"Evaluation Study",
+"Journal Article",
+"Research Support, N.I.H., Extramural"
+],
+"ab": "OBJECTIVES: Brachytherapy plays an important role in the treatment of cervical cancer. While small trials have shown comparable survival outcomes between high (HDR) and low-dose rate (LDR) brachytherapy, little data is available in the US. We examined the utilization of HDR brachytherapy and analyzed the impact of type of brachytherapy on survival for cervical cancer. METHODS: Women with stages IB2-IVA cervical cancer treated with primary (external beam and brachytherapy) radiotherapy between 2003-2011 and recorded in the National Cancer Database (NCDB) were analyzed. Generalized linear mixed models and Cox proportional hazards regression were used to examine predictors of HDR brachytherapy use and the association between HDR use and survival. RESULTS: A total of 10,564 women including 2681 (25.4%) who received LDR and 7883 (74.6%) that received HDR were identified. Use of HDR increased from 50.2% in 2003 to 83.9% in 2011 (P<0.0001). In a multivariable model, year of diagnosis was the strongest predictor of use of HDR. While patients in the Northeast were more likely to receive HDR therapy, there were no other clinical or socioeconomic characteristics associated with receipt of HDR. In a multivariable Cox model, survival was similar between the HDR and LDR groups (HR=0.93; 95% CI 0.83-1.03). Similar findings were noted in analyses stratified by stage and histology. Kaplan-Meier analyses demonstrated no difference in survival based on type of brachytherapy for stage IIB (P=0.68), IIIB (P=0.17), or IVA (P=0.16) tumors. CONCLUSIONS: The use of HDR therapy has increased rapidly. Overall survival is similar for LDR and HDR brachytherapy."
+},
+{
+"pmid": "26780997",
+"title": "Dose-effect relationship and risk factors for vaginal stenosis after definitive radio(chemo)therapy with image-guided brachytherapy for locally advanced cervical cancer in the EMBRACE study.",
+"au": "Kirchheiner K, Nout RA, Lindegaard JC, et al.",
+"cite": "Radiother Oncol 2016;118(1):160-6",
+"doi": "10.1016/j.radonc.2015.12.025",
+"pmc": "",
+"types": [
+"Journal Article",
+"Research Support, Non-U.S. Gov't"
+],
+"ab": "BACKGROUND/PURPOSE: To identify risk factors for vaginal stenosis and to establish a dose-effect relationship for image-guided brachytherapy in locally advanced cervical cancer. MATERIALS/METHODS: Patients from the ongoing EMBRACE study with prospectively assessed morbidity (CTCAEv3.0) at baseline and at least one follow-up were selected. Patient-, disease- and treatment characteristics were tested as risk factors for vaginal stenosis G ⩾ 2 in univariate and multivariable analyses (Cox proportional hazards model) and a dose-effect curve was deduced from the estimates. The ICRU rectum point was used to derive the recto-vaginal reference point dose. RESULTS: In 630 patients included (median follow-up 24months), 2-year actuarial estimate for vaginal stenosis G ⩾ 2 was 21%. Recto-vaginal reference point dose (HR=1.025, p=0.029), external beam radiotherapy (EBRT) dose >45 Gy/25 fractions (HR=1.770, p=0.056) and tumor extension in the vagina (HR=2.259, p ⩽ 0.001) were risk factors for vaginal stenosis, adjusted for center reporting effects. Based on the model curve, the risk was 20% at 65 Gy, 27% at 75 Gy and 34% at 85 Gy (recto-vaginal reference point dose). CONCLUSION: Keeping the EBRT dose at 45 Gy/25 fractions and decreasing the dose contribution of brachytherapy to the vagina decrease the risk of stenosis. A planning aim of ⩽65 Gy EQD2 (EBRT+brachytherapy dose) to the recto-vaginal reference point is therefore proposed."
+},
+{
+"pmid": "26996595",
+"title": "Pulsed-dose-rate vs. high-dose-rate intracavitary radiotherapy for locally advanced carcinoma of cervix: A prospective randomized study.",
+"au": "Kumar P, Sharma DN, Kumar S, et al.",
+"cite": "Brachytherapy 2016;15(3):327-332",
+"doi": "10.1016/j.brachy.2016.02.006",
+"pmc": "",
+"types": [
+"Comparative Study",
+"Journal Article",
+"Randomized Controlled Trial"
+],
+"ab": "PURPOSE: To compare late radiation toxicities in patients with carcinoma of cervix treated with pulsed-dose-rate (PDR) vs. high-dose-rate (HDR) intracavitary radiotherapy (ICRT). METHODS AND MATERIALS: Between July 2010 to April 2012, 37 patients with Stage IIB-IIIB (International Federation of Gynecology and Obstetrics 2009) squamous cell carcinoma of cervix were randomized to receive either HDR (7 Gy each in three fractions, repeated weekly) or PDR (70 cGy hourly pulses for 39 hours, total 27 Gy) ICRT after external beam radiotherapy. Late rectal and bladder toxicities were assessed using Radiation Therapy Oncology Group criteria, and vaginal toxicity was graded as per common terminology criteria for adverse events. Overall survival and disease-free survival were estimated using Kaplan-Meier method. RESULTS: Nineteen patients received HDR and 18 received PDR ICRT with median followup 34 and 29 months, respectively. In HDR vs. PDR arm, late rectal toxicities grade ≥2 (16.7% vs. 21.1%, p = 1.000), grade ≥3 (10.5% vs. 0%, p = 0.486), late bladder toxicities grade ≥2 (10.5% vs. 0%, p = 0.486), and late vaginal toxicities grade ≥2 (15.8% vs. 5.6%, p = 0.604) were not statistically different. For HDR and PDR ICRT groups, 4-year disease-free survival was 67.1% vs. 71.8% (p = 0.195) and overall survival was 77% vs. 75% (p = 0.322), respectively. CONCLUSION: In this small group of patients, there were fewer events in form of late radiation toxicities in PDR arm, although statistically not significant. Further studies are required to define role of PDR compared to HDR ICRT in cervical carcinoma."
+},
+{
+"pmid": "27113795",
+"title": "Image guided adaptive brachytherapy with combined intracavitary and interstitial technique improves the therapeutic ratio in locally advanced cervical cancer: Analysis from the retroEMBRACE study.",
+"au": "Fokdal L, Sturdza A, Mazeron R, et al.",
+"cite": "Radiother Oncol 2016;120(3):434-440",
+"doi": "10.1016/j.radonc.2016.03.020",
+"pmc": "",
+"types": [
+"Journal Article",
+"Multicenter Study"
+],
+"ab": "BACKGROUND AND PURPOSE: Image guided adaptive brachytherapy (IGABT) using intracavitary applicators (IC) has led to a significant improvement of local control in locally advanced cervical cancer (LACC). Further improvement has been obtained with combined intracavitary/interstitial (IC/IS) applicators. The aim of this analysis was to evaluate the impact on local control and late morbidity of application of combined IS/IC brachytherapy in a large multicentre population. MATERIAL/METHODS: 610 patients with LACC from the retroEMBRACE study were included. Patients were divided into an IC group (N=310) and an IC/IS group (N=300). The IC/IS group was defined from the time point, when a centre performed IC/IS brachytherapy in more than 20% of cases. RESULTS: With systematic usage of IC/IS the D90 of CTVHR increased from 83±14Gy to 92±13Gy (p<0.01). No difference in doses to organs at risk was found. The 3-year local control rate in patients having a CTVHR volume⩾30cm3 was 10% higher (p=0.02) in the IC/IS group. No difference was found for CTVHR<30cm3 (p=0.50). No significant difference in late morbidity was found between the IC/IS group and IC group. CONCLUSION: Combined IC/IS brachytherapy improves the therapeutic ratio in LACC by enabling a tumour specific dose escalation resulting in significantly higher local control in large tumours without adding treatment related late morbidity."
+},
+{
+"pmid": "27134181",
+"title": "Image guided brachytherapy in locally advanced cervical cancer: Improved pelvic control and survival in RetroEMBRACE, a multicenter cohort study.",
+"au": "Sturdza A, Pötter R, Fokdal LU, et al.",
+"cite": "Radiother Oncol 2016;120(3):428-433",
+"doi": "10.1016/j.radonc.2016.03.011",
+"pmc": "",
+"types": [
+"Journal Article",
+"Multicenter Study",
+"Observational Study"
+],
+"ab": "PURPOSE: Image guided brachytherapy (IGBT) for locally advanced cervical cancer allows dose escalation to the high-risk clinical target volume (HRCTV) while sparing organs at risk (OAR). This is the first comprehensive report on clinical outcome in a large multi-institutional cohort. PATIENTS AND METHODS: From twelve centres 731 patients, treated with definitive EBRT±concurrent chemotherapy followed by IGBT, were analysed. Kaplan-Meier estimates at 3/5years were calculated for local control (LC, primary endpoint), pelvic control (PC), overall survival (OS), cancer specific survival (CSS). In 610 patients, G3-4 late toxicity (CTCAEv3.0) was reported. RESULTS: Median follow up was 43months, percent of patients per FIGO stage IA/IB/IIA 22.8%, IIB 50.4%, IIIA-IVB 26.8%. 84.8% had squamous cell carcinomas; 40.5% lymph node involvement. Mean EBRT dose was 46±2.5Gy; 77.4% received concurrent chemotherapy. Mean D90 HRCTV was 87±15Gy (EQD210), mean D2cc was: bladder 81±22Gy, rectum 64±9Gy, sigmoid 66±10Gy and bowel 64±9Gy (all EQD23). The 3/5-year actuarial LC, PC, CSS, OS were 91%/89%, 87%/84%, 79%/73%, 74%/65%. Actuarial LC at 3/5years for IB, IIB, IIIB was 98%/98%, 93%/91%, 79%/75%. Actuarial PC at 3/5years for IB, IIB, IIIB was 96%/96%, 89%/87%, 73%/67%. Actuarial 5-year G3-G5 morbidity was 5%, 7%, 5% for bladder, gastrointestinal tract, vagina. CONCLUSION: IGBT combined with radio-chemotherapy leads to excellent LC (91%), PC (87%), OS (74%), CSS (79%) with limited severe morbidity."
+},
+{
+"pmid": "27350396",
+"title": "Effect of tumor dose, volume and overall treatment time on local control after radiochemotherapy including MRI guided brachytherapy of locally advanced cervical cancer.",
+"au": "Tanderup K, Fokdal LU, Sturdza A, et al.",
+"cite": "Radiother Oncol 2016;120(3):441-446",
+"doi": "10.1016/j.radonc.2016.05.014",
+"pmc": "",
+"types": [
+"Journal Article",
+"Multicenter Study"
+],
+"ab": "BACKGROUND AND PURPOSE: Currently, there is no consensus on dose prescription in image guided adaptive brachytherapy (IGABT) in locally advanced cervical cancer. The purpose of this study was to provide evidence based recommendations for tumor dose prescription based on results from a multi-center patient series (retroEMBRACE). MATERIALS AND METHODS: This study analyzed 488 locally advanced cervical cancer patients treated with external beam radiotherapy±chemotherapy combined with IGABT. Brachytherapy contouring and reporting was according to ICRU/GEC-ESTRO recommendations. The Cox Proportional Hazards model was applied to analyze the effect on local control of dose-volume metrics as well as overall treatment time (OTT), dose rate, chemotherapy, and tumor histology. RESULTS: With a median follow up of 46months, 43 local failures were observed. Dose (D90) to the High Risk Clinical Target Volume (CTVHR) (p=0.022, HR=0.967 per Gy) was significant for local control, whereas increasing CTVHR volume (p=0.004, HR=1.017 per cm3), and longer OTT (p=0.004, HR=1.023 per day) were associated with worse local control. Histology (p=0.084), chemotherapy (p=0.49) and dose rate (p=1.00) did not have significant impact on local control. Separate analyses according to stage of disease showed that dose to CTVHR, residual gross tumor volume (GTVres), and Intermediate Risk CTV (CTVIR) has significant impact on local control. CONCLUSION: CTVHR dose of ⩾85Gy (D90) delivered in 7weeks provides 3-year local control rates of >94% in limited size CTVHR (20cm3), >93% in intermediate size (30cm3) and >86% in large size (70cm3) CTVHR. CTVIR and GTVres dose of ⩾60Gy and ⩾95Gy (D98) leads to similar local control. A dose of 5Gy (CTVHR) is required to compensate an increase of OTT by one week. Increased CTVHR volume by 10cm3 requires additional 5Gy for equivalent local control."
+},
+{
+"pmid": "27396811",
+"title": "Dose-volume effect relationships for late rectal morbidity in patients treated with chemoradiation and MRI-guided adaptive brachytherapy for locally advanced cervical cancer: Results from the prospective multicenter EMBRACE study.",
+"au": "Mazeron R, Fokdal LU, Kirchheiner K, et al.",
+"cite": "Radiother Oncol 2016;120(3):412-419",
+"doi": "10.1016/j.radonc.2016.06.006",
+"pmc": "",
+"types": [
+"Journal Article",
+"Multicenter Study",
+"Observational Study"
+],
+"ab": "PURPOSE: To establish dose volume-effect relationships predicting late rectal morbidity in cervix cancer patients treated with concomitant chemoradiation and MRI-guided adaptive brachytherapy (IBABT) within the prospective EMBRACE study. MATERIAL AND METHOD: All patients were treated with curative intent according to institutional protocols with chemoradiation and IGABT. Reporting followed the GEC-ESTRO recommendations ( [Formula: see text] , [Formula: see text] ), applying bioeffect modeling (linear quadratic model) with equieffective doses (EQD23). Morbidity was scored according to the CTC-AE 3.0. Dose-effect relationships were assessed using comparisons of mean doses, the probit model and log rank tests on event-free periods. RESULTS: 960 patients were included. The median follow-up was 25.4months. Twenty point one percent of the patients had grade 1 events, 6.0% grade 2, 1.6% grade 3 and 0.1%, grade 4. The mean DICRU, [Formula: see text] , and [Formula: see text] were respectively: 66.2±9.1Gy, 72.9±11.9Gy, and 62.8±7.6Gy. Increase of dose was associated with increase in severity of single endpoints and overall rectal morbidity (grade 1-4) (p<0.001-0.026), except for stenosis (p=0.24-0.31). The probit model showed significant relationships between the [Formula: see text] , [Formula: see text] , and DICRU and the probability of grade 1-4, 2-4, and 3-4 rectal events. The equieffective [Formula: see text] for a 10% probability for overall rectal grade⩾2 morbidity was 69.5Gy (p<0.0001). After sorting patients according to 6 [Formula: see text] levels, less favorable outcome was observed in the high dose subgroups, for bleeding, proctitis, fistula, and overall rectal morbidity. A [Formula: see text] ⩾75Gy was associated with a 12.5% risk of fistula at 3years versus 0-2.7% for lower doses (p>0.001). A [Formula: see text] <65Gy was associated with a two times lower risk of proctitis than [Formula: see text] ⩾65Gy. CONCLUSIONS: Significant correlations were established between late rectal morbidity, overall and single endpoints, and dose-volume ( [Formula: see text] , [Formula: see text] ) and dose-point (DICRU) parameters. A [Formula: see text] ⩽65Gy is associated with more minor and less frequent rectal morbidity, whereas a [Formula: see text] ⩾75Gy is associated with more major and more frequent rectal morbidity."
+},
+{
+"pmid": "27486131",
+"title": "Impact of postoperative intensity-modulated radiation therapy (IMRT) on the rate of bowel obstruction in gynecologic malignancy.",
+"au": "Shih KK, Hajj C, Kollmeier M, et al.",
+"cite": "Gynecol Oncol 2016;143(1):18-21",
+"doi": "10.1016/j.ygyno.2016.07.116",
+"pmc": "PMC5031532",
+"types": [
+"Journal Article",
+"Research Support, N.I.H., Extramural"
+],
+"ab": "OBJECTIVE: The purpose was to determine the potential impact of IMRT on the rate of bowel obstruction (BO), in patients with gynecologic malignancies undergoing postoperative pelvic RT. METHODS: We performed a retrospective review of all patients with endometrial or cervical cancer who received postoperative pelvic RT at our institution from 2000 to 2012. Patients who received definitive or palliative RT, or those with BO due to disease progression, were excluded. Standard two-sided statistical tests were used to evaluate for associated risk factors. Kaplan-Meier, Log rank and Cox proportional hazards regression analysis tests were performed for actuarial analysis. RESULTS: A total of 224 patients were identified, 120 (54%) received postoperative pelvic IMRT and 104 (46%) 3-dimentional (3-D) RT. Median follow-up time was 67months. BO was grade 1 (asymptomatic) in 2/228 (0.9%), grade 2 (conservative management) in 4 (1.8%), and grade 3≥ in 4 (1.8%). Overall, the 5-year actuarial rate of BO was 4.8%. The 5-year rate of BO in the IMRT group was 0.9% compared to 9.3% for 3-D RT (p=0.006). Patients with BMI≥30kg/m(2) were less likely to develop BO (2.6% vs. 8.3; p=0.03). On multivariate analysis, only IMRT retained its significance as an independent predictor of less BO (p=0.022). CONCLUSIONS: The use of postoperative IMRT for cervical and endometrial cancer was associated with significant reduction in the rate of bowel obstruction. This difference maintained its statistical significance on multivariate analysis. Such finding if confirmed by others will help further solidify the benefit of IMRT in gynecologic cancers."
+},
+{
+"pmid": "27651645",
+"title": "High-Dose-Rate Orthogonal Intracavitary Brachytherapy with 9 Gy/Fraction in Locally Advanced Cervical Cancer: Is it Feasible??",
+"au": "Ghosh S, Rao P.",
+"cite": "J Obstet Gynaecol India 2016;66(Suppl 1):452-8",
+"doi": "10.1007/s13224-015-0812-8",
+"pmc": "PMC5016425",
+"types": [
+"Journal Article"
+],
+"ab": "INTRODUCTION: Though high dose rate (HDR) intracavitary brachytherapy (ICBT) is now an integral part in the treatment of cervical cancer, the quest for optimum dose and fractionation schedule is still ongoing. While the American Brachytherapy Society recommends individual fraction size of <7.5 Gy, there are few studies where the authors obtained similar results with higher dose per fraction. OBJECTIVE: To compare and analyse two high-dose-rate intracavitary brachytherapy schedules-7 Gy per fraction for three fractions with 9 Gy per fraction for two fractions. MATERIALS AND METHODS: This is a prospective institutional study in Southern India carried on from 1 June 2012 to 31 March 2013. In this period, 124 patients of cervical cancer satisfying our inclusion criteria were treated with concurrent chemo-radiation, following which patients were randomized to one of the treatment arms, with 62 patients in each arm. The ICBT dose in Control Arm A was 7 Gy per fraction in three fractions, 1 week apart. While in Study Arm B, the ICBT dose was 9 Gy per fraction in two fractions, again 1 week apart. One patient in Arm A and three patients in Arm B discontinued the treatment even after repeated counselling and hence were excluded from the study analysis. RESULTS: The median follow-up period in the study was 25.2 months. In the Control Arm A, the 2-year actuarial local control rate, disease-free survival and overall survival were 88.5, 86.9 and 92.6 %, respectively, while in the Study Arm B, the 2-year actuarial local control rate, disease-free survival and overall survival were 91.5, 88.1 and 86.4 %, respectively. CONCLUSION: In our experience, HDR brachytherapy with 9 Gy per fraction in two fractions is an effective dose fractionation when compared to 7 Gy per fraction in three fractions."
+},
+{
+"pmid": "27836496",
+"title": "Differences in outcome for cervical cancer patients treated with or without brachytherapy.",
+"au": "Karlsson J, Dreifaldt AC, Mordhorst LB, et al.",
+"cite": "Brachytherapy 2017;16(1):133-140",
+"doi": "10.1016/j.brachy.2016.09.011",
+"pmc": "",
+"types": [
+"Comparative Study",
+"Journal Article"
+],
+"ab": "PURPOSE: To compare the clinical outcome of cervical cancer patients treated with primary radiotherapy with and without the addition of brachytherapy. METHODS AND MATERIALS: In all, 220 patients with cervical cancer stage I-IV treated between 1993 and 2009 were included. Three or five 6.0 Gy fractions of brachytherapy were given in addition to the external beam radiotherapy to 134 patients, whereas 86 patients received external beam radiotherapy alone (EBRTA). In the EBRTA group, the patients received external boost instead of brachytherapy with a total dose to the tumor of 64-72 Gy. RESULTS: The 5-year overall survival and cancer-specific survival rates of the complete series were 42.5% and 55.5%, respectively. The rates of primary complete remission, 5-year cancer-specific survival, and recurrence were 92.5%, 68.5%, and 31.3% for the brachytherapy group vs. 73.3%, 35.4%, and 37.2% for the EBRTA group. The survival (all types) of the patients receiving brachytherapy was significantly (p < 0.0001) better than for the patients treated with external boost, but the difference was most pronounced in FIGO stage II tumors. Higher FIGO stage, nonsquamous cell carcinoma histology, treatment with EBRTA, and lower total equal 2-Gy (EQD2) external dose were significantly associated with poorer survival, lower rate of remission, and higher recurrence rate in multivariate models. CONCLUSIONS: Primary tumor remission rate, recurrence rate, and all types of survival rates were improved in the brachytherapy group. Brachytherapy is important to achieve sufficient doses to the periphery and central part of the tumor and should always be considered in treatment of cervical carcinomas."
+},
+{
+"pmid": "29880222",
+"title": "Bowel morbidity following radiochemotherapy and image-guided adaptive brachytherapy for cervical cancer: Physician- and patient reported outcome from the EMBRACE study.",
+"au": "Jensen NBK, Pötter R, Kirchheiner K, et al.",
+"cite": "Radiother Oncol 2018;127(3):431-439",
+"doi": "10.1016/j.radonc.2018.05.016",
+"pmc": "",
+"types": [
+"Journal Article",
+"Multicenter Study",
+"Observational Study",
+"Research Support, Non-U.S. Gov't"
+],
+"ab": "BACKGROUND/PURPOSE: This study describes late bowel morbidity prospectively assessed in the multi-institutional EMBRACE study on MRI-guided adaptive brachytherapy in locally advanced cervical cancer (LACC). MATERIALS/METHODS: A total of 1176 patients were analyzed. Physician reported morbidity (CTCAE v.3.0) and patient reported outcome (PRO) (EORTC QLQ C30/CX24) were assessed at baseline and at regular follow-up. RESULTS: At 3/5 years the actuarial incidence of bowel morbidity grade 3-4 was 5.0%/5.9%, including incidence of stenosis/stricture/fistula of 2.0%/2.6%. Grade 1-2 morbidity was pronounced with prevalence rates of 28-33% during follow-up. Diarrhea and flatulence were most frequently reported, significantly increased after 3 months and remained elevated during follow-up. Incontinence gradually worsened with time. PRO revealed high prevalence rates. Diarrhea ≥\"a little\" increased from 26% to 37% at baseline to 3 months and remained elevated, difficulty in controlling bowel increased from 11% to 26% at baseline to 3 months gradually worsening with time. Constipation and abdominal cramps improved after treatment. CONCLUSION: Bowel morbidity reported in this large cohort of LACC patients was limited regarding severe/life-threatening events. Mild-moderate diarrhea, flatulence and incontinence were prevalent after treatment with PROs indicating a considerable and clinically relevant burden. Critical knowledge based on the extent and manifestation pattern of treatment-related morbidity will serve future patient management."
+},
+{
+"pmid": "29890264",
+"title": "Survival Benefit of Adjuvant Brachytherapy After Hysterectomy With Positive Surgical Margins in Cervical Cancer.",
+"au": "Li R, Shinde A, Chen YJ, et al.",
+"cite": "Int J Radiat Oncol Biol Phys 2018;102(2):373-382",
+"doi": "10.1016/j.ijrobp.2018.05.076",
+"pmc": "",
+"types": [
+"Journal Article"
+],
+"ab": "PURPOSE: We evaluated the use of brachytherapy (BT) in addition to external beam radiation therapy (EBRT) and the resulting effect on survival in patients with cervical cancer after hysterectomy with positive surgical margins. METHODS AND MATERIALS: Patients with cervical cancer diagnosed from 2004 to 2015 who underwent hysterectomy followed by adjuvant EBRT were identified using the National Cancer Database. Only patients with positive surgical margins were included for analysis. Logistic regression was used to evaluate predictors of BT use and for propensity score matching. Survival was compared between patients receiving EBRT alone and those receiving EBRT combined with BT for adjuvant treatment. Survival analysis using log-rank test and Cox proportional hazards modeling was performed in the overall and propensity score-matched cohorts. RESULTS: We identified 1719 patients who underwent hysterectomy with positive surgical margins followed by adjuvant radiation therapy, of whom 778 (45.3%) received additional BT. Predictors of increased receipt of BT included age >55 years, private rather than government insurance, radiation treatment duration ≥7 weeks, EBRT dose ≥4500 cGy, and time between radiation and surgery ≤9 weeks. With a median follow-up of 3.8 years, 3-year overall survival was 79.4% in patients receiving BT compared with 71.9% in patients receiving EBRT alone (log-rank P < .001). On multivariate analysis, EBRT and BT were associated with significantly improved survival (hazard ratio 0.77; 95% confidence interval 0.64-0.92; P = .003) compared with EBRT alone. The survival benefit of combining EBRT and BT persisted on propensity score-matched analysis (log-rank P = .005). CONCLUSIONS: In women with positive margins after hysterectomy for cervical cancer, the combination of EBRT and BT showed significantly improved overall survival compared with EBRT alone. However, only 45.3% of patients in our cohort received BT."
+},
+{
+"pmid": "30419309",
+"title": "Risk Factors for Ureteral Stricture After Radiochemotherapy Including Image Guided Adaptive Brachytherapy in Cervical Cancer: Results From the EMBRACE Studies.",
+"au": "Fokdal L, Tanderup K, Pötter R, et al.",
+"cite": "Int J Radiat Oncol Biol Phys 2019;103(4):887-894",
+"doi": "10.1016/j.ijrobp.2018.11.006",
+"pmc": "",
+"types": [
+"Journal Article",
+"Research Support, Non-U.S. Gov't"
+],
+"ab": "PURPOSE: Ureteral stricture is a rare but severe side effect of radiation therapy for locally advanced cervical cancer. This report describes the incidence and risk factors for ureteral stricture in a large patient cohort treated with 3-dimensional image guided adaptive brachytherapy and radiochemotherapy within the EMBRACE studies. METHODS AND MATERIALS: A total of 1860 patients were included. Treatment consisted of external beam radiation therapy (45-50 Gy in 25-30 fractions), concomitant cisplatin, and image guided adaptive brachytherapy. Grade 3 to 4 ureteral strictures were assessed with Common Terminology Criteria for Adverse Events v. 3.0. Risk factors for grade 3 to 4 ureteral stricture were analyzed. These factors included age, hydronephrosis on imaging at time of diagnosis, TNM stage, high-risk clinical target volume, laparoscopic staging, chemotherapy, radiation therapy doses to targets and organs at risk, applicator type, intracavitary versus intracavitary/interstitial technique, and dose rate. RESULTS: At a median follow-up of 34 months (range, 2-163), 31 patients received diagnoses of grade 3 to 4 ureteral stricture. Actuarial 3- and 5-year risk for ureteral stricture grade 3 to 4 was 1.7% and 2.1%, respectively, for all patients. Advanced tumor stage T3-4 with hydronephrosis at diagnosis was the only independent risk factors for ureteral stricture (P = .01). Patients with TNM stage T1 (n = 359) had a low risk of 0.4% and 1.0% at 3 and 5 years, and those with T2 (n = 1085) had a low risk of 1.0% and 1.0% at 3 and 5 years, respectively. Patients (n = 274) with T3-T4 without hydronephrosis at diagnosis had a 3- and 5-year risk of 2.2% and 4.8%, respectively, compared with 11.5% and 11.5%, respectively, in those with baseline hydronephrosis (n = 142). CONCLUSIONS: Severe to life-threatening ureteral stricture occurs rarely in patients with locally advanced cervical cancer with T1-2 tumors. The risk for ureteral stricture is significantly increased in patients with T3-T4 tumors with hydronephrosis at diagnosis."
+},
+{
+"pmid": "31005214",
+"title": "Nodal failure after chemo-radiation and MRI guided brachytherapy in cervical cancer: Patterns of failure in the EMBRACE study cohort.",
+"au": "Nomden CN, Pötter R, de Leeuw AAC, et al.",
+"cite": "Radiother Oncol 2019;134:185-190",
+"doi": "10.1016/j.radonc.2019.02.007",
+"pmc": "",
+"types": [
+"Journal Article",
+"Multicenter Study",
+"Research Support, Non-U.S. Gov't"
+],
+"ab": "PURPOSE/OBJECTIVE(S): To investigate the patterns of nodal failure in patients enrolled in the international multicentre EMBRACE study. MATERIALS/METHODS: Nodal disease at diagnosis (N-, N+) and nodal failure were analysed per region (NF) (pelvic (parametrial, common iliac, internal/external iliac), inguinal and para-aortic (PAO)) in 1338 patients. Treatment consisted of chemo-radiation and MRI guided brachytherapy. PAO radiotherapy and/or nodal boost was left to the treating centre. At time of diagnosis 52% of patients had pathologic nodes. Frequency analyses were performed in relation to patient, primary tumour and nodal disease characteristics, and treatment related factors. RESULTS: Median follow up was 34 months and 83% of NF occurred within 24 months. At diagnosis 99% of the N+ patients had pathologic nodes in the pelvis and 14% in the PAO. NFpelvic and NFPAO were reported in 55% and 68% of patients with NF, respectively. Overall NF was reported in 152 patients (11%); 7 and 16% for N- and N+ patients. Of the patients with NF, 41% were located outside the elective target (39% PAO), 40% inside and 35% inside the nodal boost target. Twelve percent of N+ patients that received a nodal boost had a NF inside the nodal boost target. CONCLUSION: Within the EMBRACE study cohort the overall number of patients developing nodal failure is low, significantly lower for N- compared to N+ patients. Pathological nodes at diagnosis are mainly located in the pelvis, whereas nodal failures are more often reported in the PAO region. About 40% of all nodal failures were reported outside the treatment targets."
+},
+{
+"pmid": "32788262",
+"title": "SUCCOR study: an international European cohort observational study comparing minimally invasive surgery versus open abdominal radical hysterectomy in patients with stage IB1 cervical cancer.",
+"au": "Chiva L, Zanagnolo V, Querleu D, et al.",
+"cite": "Int J Gynecol Cancer 2020;30(9):1269-1277",
+"doi": "10.1136/ijgc-2020-001506",
+"pmc": "",
+"types": [
+"Journal Article",
+"Observational Study"
+],
+"ab": "BACKGROUND: Minimally invasive surgery in cervical cancer has demonstrated in recent publications worse outcomes than open surgery. The primary objective of the SUCCOR study, a European, multicenter, retrospective, observational cohort study was to evaluate disease-free survival in patients with stage IB1 (FIGO 2009) cervical cancer undergoing open vs minimally invasive radical hysterectomy. As a secondary objective, we aimed to investigate the association between protective surgical maneuvers and the risk of relapse. METHODS: We obtained data from 1272 patients that underwent a radical hysterectomy by open or minimally invasive surgery for stage IB1 cervical cancer (FIGO 2009) from January 2013 to December 2014. After applying all the inclusion-exclusion criteria, we used an inverse probability weighting to construct a weighted cohort of 693 patients to compare outcomes (minimally invasive surgery vs open). The first endpoint compared disease-free survival at 4.5 years in both groups. Secondary endpoints compared overall survival among groups and the impact of the use of a uterine manipulator and protective closure of the colpotomy over the tumor in the minimally invasive surgery group. RESULTS: Mean age was 48.3 years (range; 23-83) while the mean BMI was 25.7 kg/m2 (range; 15-49). The risk of recurrence for patients who underwent minimally invasive surgery was twice as high as that in the open surgery group (HR, 2.07; 95% CI, 1.35 to 3.15; P=0.001). Similarly, the risk of death was 2.42-times higher than in the open surgery group (HR, 2.45; 95% CI, 1.30 to 4.60, P=0.005). Patients that underwent minimally invasive surgery using a uterine manipulator had a 2.76-times higher hazard of relapse (HR, 2.76; 95% CI, 1.75 to 4.33; P<0.001) and those without the use of a uterine manipulator had similar disease-free-survival to the open surgery group (HR, 1.58; 95% CI, 0.79 to 3.15; P=0.20). Moreover, patients that underwent minimally invasive surgery with protective vaginal closure had similar rates of relapse to those who underwent open surgery (HR, 0.63; 95% CI, 0.15 to 2.59; P<0.52). CONCLUSIONS: Minimally invasive surgery in cervical cancer increased the risk of relapse and death compared with open surgery. In this study, avoiding the uterine manipulator and using maneuvers to avoid tumor spread at the time of colpotomy in minimally invasive surgery was associated with similar outcomes to open surgery. Further prospective studies are warranted."
+},
+{
+"pmid": "33545254",
+"title": "Risk factors and dose-effects for bladder fistula, bleeding and cystitis after radiotherapy with imaged-guided adaptive brachytherapy for cervical cancer: An EMBRACE analysis.",
+"au": "Spampinato S, Fokdal LU, Pötter R, et al.",
+"cite": "Radiother Oncol 2021;158:312-320",
+"doi": "10.1016/j.radonc.2021.01.019",
+"pmc": "",
+"types": [
+"Journal Article",
+"Research Support, Non-U.S. Gov't"
+],
+"ab": "PURPOSE: To identify patient- and treatment-related risk factors for fistula, bleeding, cystitis, pain and difficulty in voiding in locally advanced cervical cancer patients treated with radio(chemo)therapy and image-guided adaptive brachytherapy (IGABT). MATERIAL AND METHODS: Morbidity within the EMBRACE-I study was prospectively reported for physician-assessed (CTCAE) fistula, bleeding and cystitis and patient-reported (EORTC) pain and difficulty in voiding. Analysis of risk factors was performed in patients without bladder infiltration. Risk factors were tested with Cox regression for grade (G) ≥ 3 cystitis, for G ≥ 2 fistula, bleeding and cystitis, and for EORTC \"very much\" and \"quite a bit\" or worse. RESULTS: Of 1416 patients enrolled, 1153 and 884 patients without bladder infiltration were evaluable for the analysis of CTCAE and EORTC items, respectively. Median follow-up was 48[3-120] months. Crude incidence rates for G ≥ 2 fistula, bleeding and cystitis were 0.7%, 2.7% and 8.8%, respectively, and 16% and 14% for \"quite a bit\" or worse pain and difficulty in voiding, respectively. Baseline urinary morbidity and overweight/obesity were significant risk factors for most endpoints. Bladder D2cm3 correlated with G ≥ 2 fistula, bleeding and cystitis, while ICRU bladder point dose correlated with EORTC pain \"quite a bit\" or worse. An increase from 75 Gy to 80 Gy in bladder D2cm3 resulted in an increase from 8% to 13% for 4-year actuarial estimate of G ≥ 2 cystitis. CONCLUSION: Clinical and treatment-related risk factors for bladder fistula, bleeding and cystitis were identified within a prospective and multi-institutional setting. A dose-effect was established with bladder D2cm3, reinforcing the importance of continued optimization during individualized IGABT planning."
+},
+{
+"pmid": "33794207",
+"title": "MRI-guided adaptive brachytherapy in locally advanced cervical cancer (EMBRACE-I): a multicentre prospective cohort study.",
+"au": "Pötter R, Tanderup K, Schmid MP, et al.",
+"cite": "Lancet Oncol 2021;22(4):538-547",
+"doi": "10.1016/S1470-2045(20)30753-1",
+"pmc": "",
+"types": [
+"Clinical Trial",
+"Journal Article",
+"Multicenter Study",
+"Research Support, Non-U.S. Gov't"
+],
+"ab": "BACKGROUND: The concept of the use of MRI for image-guided adaptive brachytherapy (IGABT) in locally advanced cervical cancer was introduced 20 years ago. Here, we report on EMBRACE-I, which aimed to evaluate local tumour control and morbidity after chemoradiotherapy and MRI-based IGABT. METHODS: EMBRACE-I was a prospective, observational, multicentre cohort study. Data from patients from 24 centres in Europe, Asia, and North America were prospectively collected. The inclusion criteria were patients older than 18 years, with biopsy-proven squamous cell carcinoma, adenocarcinoma, or adenosquamous carcinoma of the uterine cervix, The International Federation of Gynecology and Obstetrics (FIGO) stage IB-IVA disease or FIGO stage IVB disease restricted to paraaortic lymph metastasis below the L1-L2 interspace, suitable for curative treatment. Treatment consisted of chemoradiotherapy (weekly intravenous cisplatin 40 mg/m2, 5-6 cycles, 1 day per cycle, plus 45-50 Gy external-beam radiotherapy delivered in 1·8-2 Gy fractions) followed by MRI-based IGABT. The MRI-based IGABT target volume definition and dose reporting was according to Groupe Européen de Curiethérapie European Society for Radiation Oncology recommendations. IGABT dose prescription was open according to institutional practice. Local control and late morbidity were selected as primary endpoints in all patients available for analysis. The study was registered with ClinicalTrials.gov, NCT00920920. FINDINGS: Patient accrual began on July 30, 2008, and closed on Dec 29, 2015. A total of 1416 patients were registered in the database. After exclusion for not meeting patient selection criteria before treatment, being registered but not entered in the database, meeting the exclusion criteria, and being falsely excluded, data from 1341 patients were available for analysis of disease and data from 1251 patients were available for assessment of morbidity outcome. MRI-based IGABT including dose optimisation was done in 1317 (98·2%) of 1341 patients. Median high-risk clinical target volume was 28 cm3 (IQR 20-40) and median minimal dose to 90% of the clinical target volume (D90%) was 90 Gy (IQR 85-94) equi-effective dose in 2 Gy per fraction. At a median follow-up of 51 months (IQR 20-64), actuarial overall 5-year local control was 92% (95% CI 90-93). Actuarial cumulative 5-year incidence of grade 3-5 morbidity was 6·8% (95% CI 5·4-8·6) for genitourinary events, 8·5% (6·9-10·6) for gastrointestinal events, 5·7% (4·3-7·6) for vaginal events, and 3·2% (2·2-4·5) for fistulae. INTERPRETATION: Chemoradiotherapy and MRI-based IGABT result in effective and stable long-term local control across all stages of locally advanced cervical cancer, with a limited severe morbidity per organ. These results represent a positive breakthrough in the treatment of locally advanced cervical cancer, which might be used as a benchmark for clinical practice and all future studies. FUNDING: Medical University of Vienna, Aarhus University Hospital, Elekta AB, and Varian Medical Systems."
+},
+{
+"pmid": "34480958",
+"title": "Risk factors for nodal failure after radiochemotherapy and image guided brachytherapy in locally advanced cervical cancer: An EMBRACE analysis.",
+"au": "Peters M, de Leeuw AAC, Nomden CN, et al.",
+"cite": "Radiother Oncol 2021;163:150-158",
+"doi": "10.1016/j.radonc.2021.08.020",
+"pmc": "",
+"types": [
+"Journal Article"
+],
+"ab": "OBJECTIVE: To assess risk factors for nodal failure (NF) after definitive (chemo)radiotherapy and image-guided brachytherapy for locally advanced cervical cancer (LACC) for patients treated in the EMBRACE I study. MATERIALS AND METHODS: Data for pelvic NF and para-aortic (PAO) NF (NFPAO) were analysed. After multiple imputation, univariable and multivariable Cox-regression was performed for clinical and treatment-related variables. For patients with affected pelvic nodes but no PAO nodes at diagnosis, additional analyses were performed for two subgroups: 1. 'small pelvis' nodes in internal and external iliac, obturator, parametrial, presacral and/or common iliac (CI) region and 2. any CI nodes (subgroup of 1). RESULTS: 1338 patients with 152 NF and 104 NFPAO events were analysed with a median follow-up of 34.2 months (IQR 16.4-52.7). For the entire group, larger tumour width, nodal risk groups (in particular any CI nodes without PAO nodes), local failure, and lower Hb-nadir increased the risk of NF. Elective PAO-irradiation was independently associated with a decreased risk of NFPAO (HR 0.53, 95%-CI 0.28-1.00, p = 0.05). For subgroup 1, having 'any CI nodes without PAO nodes' and local failure significantly increased NF risk. Additionally, elective PAO-irradiation was associated with less risk of NFPAO (HR 0.38, 95%-CI 0.17-0.86, p = 0.02). For subgroup 2 only local failure was associated with higher risk of NF. CONCLUSION: In this patient cohort, nodal disease and tumour width at diagnosis, as well as local failure, are risk factors for NF after definitive treatment. Having either 'any PAO nodes' (with or without pelvic nodes) or 'any CI nodes' (without PAO nodes) are stronger risk factors than involvement of nodes in the small pelvis alone. Elective PAO-irradiation was associated with significantly less NFPAO, particularly in patients with nodal disease in the 'small pelvis' and/or CI region at time of diagnosis."
+},
+{
+"pmid": "34669203",
+"title": "Cancer of the cervix uteri: 2021 update.",
+"au": "Bhatla N, Aoki D, Sharma DN, et al.",
+"cite": "Int J Gynaecol Obstet 2021;155 Suppl 1(Suppl 1):28-44",
+"doi": "10.1002/ijgo.13865",
+"pmc": "PMC9298213",
+"types": [
+"Journal Article"
+],
+"ab": "Since the publication of the 2018 FIGO Cancer Report, giant strides have been made in the global effort to reduce the burden of cervical cancer, with the World Health Organization (WHO) rolling out a global strategy for cervical cancer elimination, aiming for implementation by 2030. In over 130 countries, including low- and middle-income countries, HPV vaccination is now included in the national program. Screening has seen major advances with wider implementation of HPV testing. These interventions will take a few years to show their impact. Meanwhile, over half a million new cases are added each year. FIGO's revised staging of cervical cancer (2018) has been widely implemented and retrospective analyses of data based on the new staging have been published. Minimally invasive surgery has been shown to be disadvantageous in women with cervical cancer. This chapter discusses the management of cervical cancer based on the stage of disease, including attention to palliation and quality of life issues."
+},
+{
+"pmid": "35860574",
+"title": "Four-Dimensional Image-Guided Adaptive Brachytherapy for Cervical Cancer: A Systematic Review and Meta-Regression Analysis.",
+"au": "Li F, Shi D, Bu M, et al.",
+"cite": "Front Oncol 2022;12:870570",
+"doi": "10.3389/fonc.2022.870570",
+"pmc": "PMC9291247",
+"types": [
+"Systematic Review",
+"Journal Article"
+],
+"ab": "PURPOSE: The ICRU/GEC-ESTRO released the ICRU Report No. 89, which introduced the concept of four-dimensional brachytherapy and ushered in a new era of brachytherapy for cervical cancer. The purpose of this study was to evaluate the local control and late toxicity of four-dimensional brachytherapy in cervical cancer through a systematic review and to reveal the dose-response relationship between the volumetric dose paraments and the local control rate via a probit model. MATERIAL AND METHODS: We identified studies that reported the HR-CTV D90 and local control probabilities by searching the PubMed Database, the Web of Science Core Collection and the Cochrane Library Database through February 1st, 2022. Regression analyses were performed between the HR-CTV D90 and the local control probability using a probit model. RESULTS: Nineteen studies enrolling 3,616 patients were included. The probit model showed a significant relationship between the HR-CTV D90 value and IR-CTV D90 Vs. the local control probability, P < 0.001 and P = 0.003, respectively. The D90 for HR-CTV and IR-CTV corresponding to a probability of 90% local control was 79.1 GyEQD2,10 (95% CI:69.8 - 83.7 GyEQD2,10) and 66.5 GyEQD2,10 (95% CI: 62.8 - 67.9 GyEQD2,10), respectively. The limits for the prescribed dose of 85 GyEQD2,10 for HR-CTV D90 theoretically warranted a 92.1% (95% CI: 90.2% - 95.3%) local control rate, and 87.2% (95% CI: 82.4% - 91.8%) local control probability was expected for 65 GyEQD2,10 to IR-CTV D90. The probit model showed no significant relationship between the D2cc to organs at risk and the probability of grade 3 and above gastrointestinal or genitourinary toxicity. CONCLUSIONS: Four-dimensional brachytherapy takes into account uncertain factors such as tumour regression, internal organ motion and organ filling, and provides a more accurate and more therapeutic ratio delivery through adaptive delineation and replanning, replacement of the applicator, and the addition of interstitial needles. The dose volume effect relationship of four-dimensional brachytherapy between the HR-CTV D90 and the local control rate provides an objective planning aim dose."
+},
+{
+"pmid": "36599120",
+"title": "Risk Factors for Local Failure Following Chemoradiation and Magnetic Resonance Image-Guided Brachytherapy in Locally Advanced Cervical Cancer: Results From the EMBRACE-I Study.",
+"au": "Schmid MP, Lindegaard JC, Mahantshetty U, et al.",
+"cite": "J Clin Oncol 2023;41(10):1933-1942",
+"doi": "10.1200/JCO.22.01096",
+"pmc": "",
+"types": [
+"Multicenter Study",
+"Journal Article",
+"Research Support, Non-U.S. Gov't"
+],
+"ab": "PURPOSE: To report clinical and treatment characteristics, remission and failure patterns, and risk factors for local failure (LF) from the EMBRACE-I study. MATERIALS AND METHODS: EMBRACE-I was a prospective, observational, multicenter cohort study on magnetic resonance imaging-based image-guided adaptive brachytherapy (MR-IGABT) in locally advanced cervical cancer. Treatment consisted of external beam radiotherapy, concurrent chemotherapy, and MR-IGABT. LF was defined as progressive or recurrent disease in the cervix, uterus, parametria, pelvic wall, or vagina. Competing risk analysis was used to estimate local tumor control (LC) and Cox proportional regression models for multivariable analysis and dose-response analysis. RESULTS: One thousand three hundred eighteen patients with a median follow-up of 52 months were available for this analysis. Eighty-one patients had persistent disease 3 months after end of treatment. Of those, 60 patients achieved LC at 6-9 months without further treatment, whereas 21 patients had progressive disease. In addition, 77 patients developed a local recurrence after complete remission comprising a total number of 98 LFs. LFs were located inside the MR-IGABT target volumes in 90% of patients with LF. In multivariable analysis, histology, minimal dose to 90% of high-risk clinical target volume (CTVHR), maximum tumor dimension, CTVHR > 45 cm3, overall treatment time, tumor necrosis on magnetic resonance imaging at diagnosis, uterine corpus infiltration at diagnosis and at MR-IGABT, and mesorectal infiltration at MR-IGABT had significant impact on LF. Dose-response analysis showed that a minimal dose to 90% of 85 Gy to the CTVHR led to 95% (95% CI, 94 to 97) LC 3 years postintervention for squamous cell in comparison to 86% (95% CI, 81 to 90) for adeno/adenosquamous carcinoma histology. CONCLUSION: The present study demonstrates the safety and validity of the GYN GEC-ESTRO/ICRU-89 target concept and provides large-scale evidence for dose prescription and new risk factors for LF in MR-IGABT in locally advanced cervical cancer."
+},
+{
+"pmid": "36641039",
+"title": "Overall Severe Morbidity After Chemo-Radiation Therapy and Magnetic Resonance Imaging-Guided Adaptive Brachytherapy in Locally Advanced Cervical Cancer: Results From the EMBRACE-I Study.",
+"au": "Vittrup AS, Kirchheiner K, Pötter R, et al.",
+"cite": "Int J Radiat Oncol Biol Phys 2023;116(4):807-824",
+"doi": "10.1016/j.ijrobp.2023.01.002",
+"pmc": "",
+"types": [
+"Journal Article",
+"Research Support, Non-U.S. Gov't"
+],
+"ab": "PURPOSE: To evaluate overall severe late morbidity (grade ≥3) in patients with locally advanced cervical cancer treated with chemo-radiation therapy and magnetic resonance image guided adaptive brachytherapy within the prospective EMBRACE-I study, and to compare the results with published literature after standard radiograph based brachytherapy (BT). METHODS AND MATERIALS: From 2008 to 2015 the EMBRACE-I study enrolled 1416 patients. Morbidity was assessed (Common Terminology Criteria for Adverse Events version 3.0) every 3 months the 1st year, every 6 months the second and third year, and yearly thereafter and 1251 patients had available follow-up on late morbidity. Morbidity events (grade 3-5) were summarized as the maximum grade during follow-up (crude incidence rates) and actuarial estimates at 3 and 5 years. To compare with the published literature on standard radiograph based BT, Common Terminology Criteria for Adverse Events scores from the EMBRACE-I study were retrospectively converted into a corresponding score in the Radiation Therapy Oncology Group and European Organization for Research and Treatment of Cancer system. RESULTS: In total, 534 severe events occurred in 270 patients; 429 events were grade 3 and 105 were grade 4 events. Actuarial estimates for grade ≥3 gastrointestinal (GI), genitourinary (GU), vaginal and fistula events at 5 years were 8.5% (95% confidence interval [CI], 6.9%-10.6%), 6.8% (95% CI, 5.4%-8.6%), 5.7% (95% CI, 4.3%-7.6%), and 3.2% (95% CI, 2.2%-4.5%), respectively. The 5-year actuarial estimate for organ-related events (GI, GU, vaginal, or fistula) was 18.4% (95% CI, 16.0%-21.2%). The 5-year actuarial estimate when aggregating all G≥3 endpoints (GI, GU, vaginal, fistulas, and non-GI/GU/vaginal) was 26.6% (95% CI, 23.8%-29.6%). Thirteen patients had a treatment-related death, 8 of which were associated with GI morbidity. CONCLUSIONS: This report assesses severe morbidity from the largest prospective study on chemo-radiation therapy and image guided adaptive brachytherapy for locally advanced cervical cancer to date. Severe late morbidity was limited per endpoint and organ category, but considerable when aggregated across organs and all endpoints. The late morbidity results in the EMBRACE-I study compare favorably with published literature on standard radiograph based BT for GI morbidity, vaginal morbidity, and fistulas."
+},
+{
+"pmid": "39278418",
+"title": "Association Between the Regular Use of Vaginal Dilators and/or Sexual Activity and Vaginal Morbidity in Locally Advanced Cervical Cancer Survivors: An EMBRACE-I Study Report.",
+"au": "Kirchheiner K, Zaharie A, Smet S, et al.",
+"cite": "Int J Radiat Oncol Biol Phys 2025;121(2):452-464",
+"doi": "10.1016/j.ijrobp.2024.09.011",
+"pmc": "",
+"types": [
+"Journal Article",
+"Multicenter Study",
+"Research Support, Non-U.S. Gov't"
+],
+"ab": "PURPOSE: The purpose of this study was to provide risk estimations for vaginal morbidity with regard to vaginal dilation (summarizing the use of dilators and/or sexual activity) in patients with locally advanced cervical cancer treated with definitive radiochemotherapy and image guided adaptive brachytherapy within the prospective, multi-institutional EMBRACE-I study. METHODS AND MATERIALS: Physician-assessed vaginal morbidity (National Cancer Institute Common Terminology Criteria for Adverse Events version 3.0), use of vaginal dilators, and patient-reported sexual activity (EORTC-CX24) were prospectively assessed at baseline and during regular follow-ups. Frequency analysis for vaginal dilation was performed in a subcohort of patients with ≥3 follow-ups. Regular dilation was defined if reported in ≥50% of follow-ups, and no/infrequent dilation if reported in <50%. Actuarial estimates were calculated with Kaplan-Meier method; comparisons were evaluated with the log-rank test. Univariate and multivariable Cox proportional hazard regressions were used to evaluate risk factors for vaginal stenosis G≥2. RESULTS: The EMBRACE-I study included a total of 1416 patients (2008-2015); 882 were evaluated in the present report with a median follow-up of 60 months. Of those, 565 (64%) reported regular dilation. This was associated with a significantly lower 5-year risk of vaginal stenosis G≥2 compared with no/infrequent dilation (23% vs 37%, P ≤ .001). This univariate finding was confirmed by multivariable analysis, after adjusting for other risk factors (hazard ratio, 0.630; P = .001). Regular vaginal dilation was also associated with a significantly higher risk for vaginal dryness G≥1 (72% vs 67%, P = .028) and bleeding G≥1 (61% vs 34%, P ≤ .001). CONCLUSIONS: Vaginal stenosis represents irreversible fibrotic changes that can cause pain during gynecologic examination and dyspareunia in locally advanced cervical cancer patients survivors. Regular vaginal dilation (defined as the use of dilators and/or sexual activity) is associated with a significantly lower risk for G≥2 vaginal stenosis, suggesting a potential improvement of vaginal patency. It is also associated with a significantly higher risk for mild G≥1 dryness and bleeding (no higher risk for G≥2), which can be clinically managed."
+},
+{
+"pmid": "40449684",
+"title": "Evaluation of brachytherapy applicators and their association with morbidity and local control in cervix cancer: An EMBRACE I analysis.",
+"au": "Serban M, Spampinato S, de Leeuw A, et al.",
+"cite": "Radiother Oncol 2025;210:110954",
+"doi": "10.1016/j.radonc.2025.110954",
+"pmc": "",
+"types": [
+"Journal Article",
+"Multicenter Study",
+"Research Support, Non-U.S. Gov't"
+],
+"ab": "PURPOSE: To investigate the effects of brachytherapy (BT) applicator and implant type on morbidity and local control (LC) in locally advanced cervix cancer patients. METHODS: 1071 patients treated with radiochemotherapy including MRI-guided BT using tandem&ring (T&R) or tandem&ovoids (T&O) from 19 EMBRACE-I centers were analyzed. Intracavitary (IC) or intracavitary/interstitial (IC/IS) implants were used. Centers came from different brachytherapy traditions and followed their institutional dose aims and planning strategies. LC and physician-assessed morbidity (median follow-up 48 months) was compared between applicator/implant types using Cox proportional hazard model adjusting for patient characteristics and treatment-related potential confounders. Moderate-to-severe (G ≥ 2) genito-urinary (cystitis/frequency/incontinence), gastro-intestinal (proctitis/bleeding/diarrhea) and vaginal (stenosis/mucositis) symptoms were analysed individually. Severe events (G ≥ 3) were pooled per organ. RESULTS: The T&O (n = 346) compared to T&R (n = 725) had a higher risk of morbidity, with HRs > 1.3 in 14/16 individual G ≥ 2 symptoms and in 3/4 G ≥ 3 pooled organ symptoms. Patients treated with IC/IS (n = 512) compared to IC (n = 559) were not at higher risk of G ≥ 2 symptoms, with HRs < 1 in 6/8 MVAs. Crude incidence of local failure was 7.3 % (25/343) for T&O and 6.6 % (47/712) for T&R. CONCLUSIONS: In this patient cohort, treated between 2008-2015, T&R and T&O demonstrated comparable LC. However, a higher risk of morbidity is reported for T&O. This increased risk was partly explained by hotspot doses, with factors such as irradiated volumes and organ irradiation length also contributing. Additionally, implant quality, dose planning aims and strategies, and morbidity reporting may have impacted the observed differences in morbidity. IC/IS applicators did not increase morbidity risk compared to IC applicators."
+},
+{
+"pmid": "40460895",
+"title": "Impact of Patient Selection on Real-World Outcomes by Using the EMBRACE-II Treatment Protocol in Locally Advanced Cervical Cancer.",
+"au": "Lindegaard JC, Kirisits C, Schmid MP, et al.",
+"cite": "Int J Radiat Oncol Biol Phys 2025;123(3):669-680",
+"doi": "10.1016/j.ijrobp.2025.05.068",
+"pmc": "",
+"types": [
+"Journal Article",
+"Research Support, Non-U.S. Gov't"
+],
+"ab": "PURPOSE: External beam radiation therapy (EBRT), concomitant cisplatin, and magnetic resonance image guided adaptive brachytherapy performed according to the EMBRACE-II study protocol (IntErnational study on MRI-guided BRAchytherapy in locally advanced CErvical cancer) is considered state-of-the-art for the treatment of locally advanced cervical cancer. The aim of the present study was to evaluate the possibilities for realizing the planning aims and to assess the clinical outcome of using the EMBRACE-II treatment principles in real-world patients. METHODS AND MATERIALS: The EMBRACE-II treatment protocol was implemented in 2015 at Aarhus University Hospital as standard for all patients. The present analysis comprises a consecutive cohort treated from 2015 to 2019. RESULTS: In total 209 of 215 (97%) patients completed radiation therapy according to EMBRACE-II. Compared with 96 of 209 (46%) patients recruited in EMBRACE, major patient and disease related prognostic factors, were all significantly in disfavor for 113 of 209 (54%) patients treated according to EMBRACE-II, but not included in the trial. Nonetheless, the planning aims for EBRT and image guided adaptive brachytherapy were largely fulfilled in all patients. In contrast, the completion rate of 5 courses of concomitant cisplatin was reduced from 69% to 27% according to ± trial participation (P < .001) and was significantly influenced by age, comorbidity, performance status, and local tumor stage (P < .001). Overall 5-year local control was high (89%) and the rate of severe radiation-related side effects was low (7%). Advanced local tumor stage was a negative prognostic factor for loco-regional control, systemic control, and survival (P < .001), whereas concomitant cisplatin was important for EBRT-target control (P < .002). CONCLUSIONS: The dose-volume planning aims derived from EMBRACE-II for combining EBRT and brachytherapy are achievable in real-world patients while delivery of concomitant cisplatin is challenging. The use of carboplatin or increasing the dose of EBRT in patients unfit for concomitant cisplatin may be relevant for adjusting EMBRACE-II to the real world. In addition, wider indications for elective paraortic EBRT may be appropriate for patients with large primary tumors, irrespective of nodal status."
+},
+{
+"pmid": "43240872",
+"title": "Acute adverse events in locally advanced cervical cancer patients treated with image-guided intensity-modulated external beam radiotherapy and MRI guided adaptive brachytherapy: results from the EMBRACE-II study.",
+"au": "Charnalia M, Spampinato S, Pötter R, et al.",
+"cite": "Radiother Oncol 2026;:111913",
+"doi": "10.1016/j.radonc.2026.111913",
+"pmc": "",
+"types": [
+"Journal Article"
+],
+"ab": "PURPOSE: To evaluate acute adverse events (AE) and the impact of elective target volume and lymph node boost in locally advanced cervical cancer patients treated with radiochemotherapy and MRI-guided brachytherapy. MATERIALS AND METHODS: This analysis included 1415 patients from the EMBRACE-II study. AEs (CTCAEv4.0) were assessed at baseline, fourth week of treatment, end of treatment, and 3-month follow-up. Gastrointestinal, urinary, vaginal, and general AEs were analysed for incidence, prevalence, persistence, and impact on treatment completion. The elective target volumes were defined by a risk-stratified protocol. RESULTS: Organ-related (gastrointestinal, urinary, vaginal) grade ≥ 2, ≥3, ≥4, and grade 5 events occurred in 44.8%, 5.1%, 0.5%, and 0.1% of patients, respectively. Medical reasons prevented 1% of patients from completing radiotherapy. Diarrhea, urinary frequency, and fatigue peaked during EBRT (grade ≥ 2 incidence: 21.2%, 15.6%, 45.2%, respectively). Most of these AEs resolved at 3-month (93%, 85%, 79%). Pelvic field plus prophylactic para-aortic lymph node (PAN) irradiation was not associated with more gastrointestinal AEs than pelvic field alone, whereas patients with PAN boost had more diarrhea (p = 0.005) abdominal pain/cramping (p < 0.001), proctitis (p = 0.02), and fecal urgency (p = 0.035). Chemotherapy modification due to hematological AEs occurred more frequently in patients with any PAN irradiation (15.6% versus 6.9%, p < 0.001). CONCLUSION: The EMBRACE-II radiotherapy approach showed rare acute grade ≥ 3 organ-related AEs which were generally transient and with minimal impact on radiotherapy completion. Prophylactic para-aortic irradiation is not associated with significantly higher GI AEs but with more chemotherapy dose reduction due to haematologic AEs. Patients with PAN boosting have more GI AEs."
+}
+]
+}
+}
