@@ -65,6 +65,10 @@ def main():
         "</ul>\n</section>", f"</ul><p>Ovarian germ cell tumours are covered on {wiki('Germ_cell', 'Germ cell tumours')} and "
         f"{wiki('Germ_cell/Guidelines', 'its guidelines page')}; tubal cancer on {wiki('Fallopian_tube', 'Fallopian tube')}.</p>\n</section>")]
 
+    pages["GYN"].insert(0, HTML("top", "<h4>Updated in December 2026</h4><p>All chapters of this section have new boxes with trials, meta-analyses, staging and guidelines: "
+        + ", ".join([wiki("Vulva", "Vulva"), wiki("Vagina", "Vagina"), wiki("Cervix", "Cervix"), wiki("Endometrium", "Endometrial carcinoma"), wiki("Uterine_Sarcoma", "Uterine sarcomas"),
+                     wiki("Fallopian_tube", "Fallopian tube"), wiki("Ovary", "Ovary")]) + ". Gestational trophoblastic disease, which has no page in the wikibook, is covered below.</p>"))
+
     # Epithelial page: jump list at the top, radiotherapy first
     eoc = pages["Ovary/Epithelial_ovarian"]
     links = []
