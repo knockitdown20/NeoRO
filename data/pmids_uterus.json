@@ -504,5 +504,25 @@
   "pubdate": "2020 Nov 30",
   "first_author": "Vordermark D",
   "n_hits": 1
+ },
+ "Gao_2026_Pelvic insufficiency fractures after rad": {
+  "pmid": "41872553",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Pelvic insufficiency fractures after radiation therapy for pelvic cancer in female patients: an updated meta-analysis of 11,272 patients.",
+  "source": "Arch Orthop Trauma Surg",
+  "pubdate": "2026 Mar 24",
+  "first_author": "Gao M",
+  "n_hits": 1
+ },
+ "Alban_2021_Definitive radiotherapy for vaginal recu": {
+  "pmid": "33858956",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Definitive radiotherapy for vaginal recurrence of early-stage endometrial cancer: survival outcomes and effect of mismatch repair status.",
+  "source": "Int J Gynecol Cancer",
+  "pubdate": "2021 Jul",
+  "first_author": "Alban G",
+  "n_hits": 1
  }
 }
