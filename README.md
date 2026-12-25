@@ -18,6 +18,7 @@ NeoRO adds newer evidence and guideline recommendations in marked boxes, has som
 - `scripts/page_edits.py` – merges `edits/` into the pages at build time; `scripts/check_edits.py [path]` lists the edits and any clash with the sources
 - `updates/` – NeoRO's additions, one file per updated page, inserted into the page as marked boxes
 - `assets/` – NeoRO's own figures, copied into `site/assets/`; an update file shows one with `src="asset:<file name>"`
+- `figures/` – slide figures, one file per page, in the same format as `updates/` and merged with it at build time. Kept apart because the generator scripts rewrite `updates/`; edit these files by hand. Added December 2026 from the RadOncTalks slides of Ria Mulherkar Kraft, MD (pictures in `assets/radonctalks/`)
 - `scripts/neoro_lib.py`, `scripts/gen_cns_glioma.py`, `scripts/gen_cns_other.py`, `scripts/gen_cns_pcnsl.py`, `scripts/gen_cns_brainmets.py`, `scripts/gen_cns_spine.py`, `scripts/gen_cns_paeds.py`, `scripts/gen_cns_benign.py` – write the CNS update files
 - `scripts/gen_breast.py` with `scripts/breast_common.py` and `scripts/gen_breast_a.py` to `gen_breast_x.py` – write the breast update files (one module per topic); `scripts/check_breast.py` checks each module's pages and heading ids
 - `neoro_pages/` – NeoRO's own pages for subsections the wikibook lacks (for example Palliation/Oligometastases). Each file starts with `<!-- title: ... -->`, `<!-- summary: ... -->` and `<!-- updated: ... -->`; the builder adds them to the page tree, the section's page list and the Updates page, with a notice that NeoRO wrote them
@@ -47,6 +48,6 @@ Saving makes one commit: `edits/<page path>.json`, plus any new pictures in `ass
 
 The text comes from the Radiation Oncology wikibook by its contributors on Wikibooks and is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). This copy, including any changes made to it, is shared under the same license. Every page on the site links to the exact Wikibooks revision it was copied from and to that page's history. The site's credits page lists the contributors to each page.
 
-The wikibook's pictures are not copied into this repository. They are shown from Wikimedia Commons and Wikibooks, each under its own license. Pictures in `assets/` were added by NeoRO.
+The wikibook's pictures are not copied into this repository. They are shown from Wikimedia Commons and Wikibooks, each under its own license. Pictures in `assets/` were added by NeoRO. Those in `assets/radonctalks/` are crops of Ria Mulherkar Kraft's RadOncTalks slides, used with the author's permission; they are not part of the CC BY-SA text. The few pictures there that come from someone else (National Cancer Institute charts, one Cancer Research UK drawing under CC BY-SA 4.0) are credited in their captions.
 
 NeoRO is for education. It is not medical advice.

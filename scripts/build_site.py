@@ -175,6 +175,7 @@ def child_list(title, here):
 
 
 UPDATES = os.path.join(ROOT, "updates")
+FIGURES = os.path.join(ROOT, "figures")
 ASSETS = os.path.join(ROOT, "assets")
 EDITOR = os.path.join(ROOT, "editor")
 SECTION = re.compile(r'<section\b([^>]*\bdata-place="([^"]+)"[^>]*)>(.*?)</section>', re.S)
@@ -183,24 +184,40 @@ SUMMARY = re.compile(r'<!--\s*summary:\s*(.*?)\s*-->', re.S)
 UPDATED_ON = re.compile(r'<!--\s*updated:\s*(\d{4}-\d{2}-\d{2})\s*-->')
 
 
-def load_update(path):
-    """Return (summary, date, [(place, html)]) for a page's update file, or None."""
-    f = os.path.join(UPDATES, path + ".html")
+def read_blocks(folder, path):
+    """Return (summary, date, [(attrs, place, html)]) for updates/<path>.html or figures/<path>.html, or None."""
+    f = os.path.join(folder, path + ".html")
     if not os.path.exists(f):
         return None
     with open(f, encoding="utf-8") as fh:
         text = fh.read()
     summary = SUMMARY.search(text)
     date = UPDATED_ON.search(text)
-    blocks = [(dict(SECTION_ATTR.findall(attrs)), place, inner) for attrs, place, inner in SECTION.findall(text)]
-    if not blocks or not date:
-        raise SystemExit(f"{f}: needs an '<!-- updated: YYYY-MM-DD -->' line and at least one <section data-place=...>")
+    if not date:
+        raise SystemExit(f"{f}: needs an '<!-- updated: YYYY-MM-DD -->' line")
+    blocks = [(dict(SECTION_ATTR.findall(attrs), date=date.group(1)), place, inner)
+              for attrs, place, inner in SECTION.findall(text)]
+    if not blocks:
+        raise SystemExit(f"{f}: needs at least one <section data-place=...>")
     return (summary.group(1) if summary else ""), date.group(1), blocks
+
+
+def load_update(path):
+    """Return (summary, date, [(attrs, place, html)]) for a page, or None.
+
+    A page's boxes come from updates/<path>.html and from figures/<path>.html, which holds slide figures and is kept
+    apart because the generator scripts rewrite the files in updates/. Figure boxes stand right under their heading,
+    before the other boxes there; at the top of a page they come after the other boxes."""
+    found = [u for u in (read_blocks(UPDATES, path), read_blocks(FIGURES, path)) if u]
+    if not found:
+        return None
+    return "; ".join(u[0] for u in found if u[0]), max(u[1] for u in found), [b for u in found for b in u[2]]
 
 
 def update_box(inner, date, attrs=None):
     """A green evidence box, an orange box for guideline recommendations (data-kind="guideline"), or a yellow box for quoted ASTRO recommendations (data-kind="astro")."""
     attrs = attrs or {}
+    date = attrs.get("date") or date
     if attrs.get("kind") == "figure":
         label = attrs.get("label") or "NeoRO figure"
         return (f'<aside class="neoro-update neoro-figure"><div class="neoro-update-label">{label} · added {date}</div>'
@@ -265,6 +282,9 @@ ul.tree ul{margin:0;padding-left:1.2rem}ul.tree{padding-left:1rem}
 .neoro-figure{border-color:#455a64;border-left-color:#455a64;background:#f5f7f8}.neoro-figure .neoro-update-label{color:#37474f}
 .neoro-figure figure{margin:.3rem 0}.neoro-figure img{max-width:100%;height:auto;border:1px solid #cfd8dc;background:#fff}
 .neoro-figure figcaption{font-size:.85rem;color:#3c4043;margin-top:.35rem}
+.neoro-crops{display:flex;flex-wrap:wrap;gap:1rem 1.6rem;align-items:flex-start}.neoro-crops figure{margin:0;max-width:100%}.neoro-crops img{display:block}
+.fig-fix{border-left:4px solid #c62828;background:#fdecea;color:#202122;padding:.35rem .6rem;margin:0 0 .4rem;font-size:.88rem}
+.fig-note{display:block;border-left:4px solid #f9a825;background:#fffde7;color:#202122;padding:.3rem .6rem;margin-top:.35rem}
 .gl-refs,.gl-refs a,.gl-refs a:visited{color:#00838f}.gl-refs{font-size:.88rem;margin:.1rem 0 .5rem 1.2rem}
 .neoro-tag{display:inline-block;background:#eceff1;border:1px solid #90a4ae;color:#37474f;border-radius:3px;font-size:.75rem;padding:0 .35rem;margin-left:.35rem;font-weight:600}
 .neoro-update li.src{font-size:.85rem;color:#3c4043;list-style:none}
@@ -493,12 +513,12 @@ document.querySelectorAll('ul.tree li').forEach(function(li){li.style.display=li
 
     # Updates page: every page NeoRO has changed.
     known = {(p["path"]) for p in pages}
-    if os.path.isdir(UPDATES):
-        for root, _, files in os.walk(UPDATES):
+    for folder in (UPDATES, FIGURES):
+        for root, _, files in os.walk(folder):
             for name in files:
-                rel_path = os.path.relpath(os.path.join(root, name), UPDATES)
+                rel_path = os.path.relpath(os.path.join(root, name), folder)
                 if name.endswith(".html") and rel_path[:-5] not in known:
-                    raise SystemExit(f"updates/{rel_path} does not match any page in the book")
+                    raise SystemExit(f"{os.path.basename(folder)}/{rel_path} does not match any page in the book")
     changes.sort(key=lambda c: (c[0], c[1]["title"]), reverse=True)
     rows = "".join(
         f'<tr><td>{d}</td><td><a href="{rel("changes", p["path"])}">{html.escape(p["title"][len(BOOK) + 1:] or BOOK)}</a></td>'
