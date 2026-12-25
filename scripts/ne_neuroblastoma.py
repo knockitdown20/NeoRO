@@ -165,7 +165,7 @@ MIBGCOCH = E("Cochrane review, 131I-MIBG in newly diagnosed high-risk disease (K
 ANBL1221 = E("COG ANBL1221 (Mody 2017; NCT01767194)", "irinotecan and temozolomide with temsirolimus or with dinutuximab and GM-CSF, first relapse or refractory disease", [
     "Randomised selection phase II; 35 eligible patients. Mody R, Naranjo A, Van Ryn C, et al. Lancet Oncol 2017;18(7):946-957."
     + sp(PL("Irinotecan-temozolomide with temsirolimus or dinutuximab in children with refractory or relapsed neuroblastoma (COG ANBL1221): an open-label, randomised, phase 2 trial", "Mody", 2017, pmid=28549783)),
-    "Objective response 5.6% with temsirolimus vs 53% (95% CI 29.2-76.7) with dinutuximab.",
+    "Objective response in 1 of 18 (6%) with temsirolimus vs 9 of 17 (53%; 95% CI 29.2-76.7) with dinutuximab.",
 ], read=[("PubMed abstract", PM + "28549783/")], tags=[RP2, ABS])
 
 BEACON = E("BEACON-Neuroblastoma (Europe; ITCC/SIOPEN)", "bevacizumab added to temozolomide-based chemotherapy, and dinutuximab beta added to chemotherapy, relapsed or refractory disease", [
@@ -274,8 +274,9 @@ CASEYM = E("Memorial Sloan Kettering, metastatic sites (Casey 2018)", "consolida
 HOLMES = E("HR-NBL1/SIOPEN, extent of surgery (Holmes 2020)", "complete vs incomplete macroscopic excision of the primary, stage 4", [
     "1531 patients of the trial; excision was not randomised. J Clin Oncol 2020." + sp(PL("Influence of Surgical Excision on the Survival of Patients With Stage 4 High-Risk Neuroblastoma: A Report From the HR-NBL1/SIOPEN Study", "Holmes", 2020, doi="10.1200/JCO.19.03117")),
     "5-year EFS 40% vs 33% (p&lt;0.001); OS 45% vs 37% (p=0.004); local progression 17% vs 30% (p&lt;0.001).",
-    "Multivariate, incomplete vs complete: local progression HR 2.0 (95% CI 1.5-2.5); EFS HR 1.3 (p=0.005).",
-], read=[("ASCO Post", "https://ascopost.com/articles/2020/07-july/effect-of-complete-vs-incomplete-macroscopic-excision-on-survival-in-stage-iv-high-risk-neuroblastoma/")], tags=["Secondary analysis", "News report only"])
+    "Incomplete vs complete: EFS HR 1.3, before (p=0.030) and after (p=0.038) immunotherapy was introduced. With immunotherapy: 5-year EFS 47% vs 39%, local progression 14% vs 27%.",
+    "Severe operative complications 9.7%, nephrectomy 8.8%, surgical mortality 0.46%.",
+], read=[("PubMed abstract", PM + "32639845/"), ("ASCO Post", "https://ascopost.com/articles/2020/07-july/effect-of-complete-vs-incomplete-macroscopic-excision-on-survival-in-stage-iv-high-risk-neuroblastoma/")], tags=["Secondary analysis", ABS])
 
 QI = E("Extent of surgery, meta-analysis (Qi 2021)", "gross total or complete resection vs subtotal resection or biopsy, high-risk disease", [
     "14 studies, 1915 patients. Qi Y, Zhan J. Front Pediatr 2021;9:706800." + sp(PL("Roles of Surgery in the Treatment of Patients With High-Risk Neuroblastoma in the Children Oncology Group Study: A Systematic Review and Meta-Analysis", "Qi", 2021, pmid=34722415, doi="10.3389/fped.2021.706800")),

@@ -13,7 +13,11 @@ from neoro_lib import ROOT, a, esc
 D = "2026-12-25"
 REFS = {}
 # Matches below 0.85 that were checked by hand (journal, year, first author and DOI agree).
-HAND_CHECKED = {}
+HAND_CHECKED = {
+    "Dowler Nygaard_2023_Stereotactic body radiotherapy for neuro": "37287267",
+    "Garcia-Carbonero_2026_Axitinib and Long-Acting Octreotide in A": "41719493",
+    "Yan_2024_Treatment strategies for limited-stage s": "39678850",
+}
 _PMIDS_FILE = os.path.join(ROOT, "data", "pmids_neuroendocrine.json")
 try:
     _PM = json.load(open(_PMIDS_FILE, encoding="utf-8"))

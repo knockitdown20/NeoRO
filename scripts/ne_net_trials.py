@@ -256,7 +256,7 @@ P_PRIME = E("PRIME (Netherlands; NCT05037461) and systematic review", "MR-guided
   "Its systematic review found 4 studies with 33 patients: complete response 5, partial 10, stable 14, progression 4, so disease control in 29 of 33 (87.9%)."],
   read=[("PMC full text", "https://pmc.ncbi.nlm.nih.gov/articles/PMC10250693/")], tags=[SYS])
 
-P_SBRT = E("SBRT for small pancreatic NET (2024)", "tumours below 2 cm", [
+P_SBRT = E("SBRT for small pancreatic NET (Lopez Gonzalez 2024)", "tumours below 2 cm", [
   "Prospective series, January 2017 to June 2023, 20 patients. Clin Transl Oncol 2024" + sp(PL("Prospective study on stereotactic body radiotherapy for small pancreatic neuroendocrine tumors: tolerance and effectiveness analysis", "", 2024, pmid=38907097, doi="10.1007/s12094-024-03538-w")) + ".",
   "Median follow-up 30 months: response 40%, stable 55%, no local progression, no toxicity above grade 2."],
   read=[("PubMed abstract", "https://pubmed.ncbi.nlm.nih.gov/38907097/")], tags=[PROSP, ABS])

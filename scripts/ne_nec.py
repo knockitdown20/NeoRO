@@ -183,9 +183,9 @@ AGEO = E("AGEO (France; Brieau 2015)", "surgery vs chemotherapy with or without 
 ], read=[("PMC full text", PMC + "PMC4620767")], tags=[RETRO])
 
 NCDB_RECT = E("US National Cancer Database (2024)", "neoadjuvant treatment vs none, radically resected rectal neuroendocrine neoplasms", [
-    "Registry cohort 2004-2019; 1873 patients with radical resection, all grades; the figures below are the high-grade subgroup and its neoadjuvant comparison. Regimens and recurrence not recorded.",
-    "When is neoadjuvant chemotherapy indicated in rectal neuroendocrine tumors? An analysis of the National Cancer Database. Tech Coloproctol 2024 (authors not read). " + PL("When is neoadjuvant chemotherapy indicated in rectal neuroendocrine tumors? An analysis of the National Cancer Database", "NCDB", 2024, pmid=38772962, doi="10.1007/s10151-024-02927-1") + ".",
-    "Outcomes: high-grade tumours, median OS 30.8 months with neoadjuvant chemotherapy vs 15.9 without (p=0.006); neoadjuvant chemotherapy with radiotherapy 37.9 months vs chemotherapy alone 25.9 (p=0.024).",
+    "Registry cohort 2004-2019; 1837 patients with radical resection, all grades; the figures below are the high-grade subgroup and its neoadjuvant comparison. Regimens and recurrence not recorded.",
+    "When is neoadjuvant chemotherapy indicated in rectal neuroendocrine tumors? An analysis of the National Cancer Database. Tech Coloproctol 2024 (first author Gefen). " + PL("When is neoadjuvant chemotherapy indicated in rectal neuroendocrine tumors? An analysis of the National Cancer Database", "Gefen", 2024, pmid=38772962, doi="10.1007/s10151-024-02927-1") + ".",
+    "Outcomes: high-grade tumours, mean OS 30.9 months with neoadjuvant chemotherapy vs 15.9 without (p=0.006); neoadjuvant chemotherapy with radiotherapy 37.9 months vs chemotherapy alone 25.9 (p=0.024).",
 ], read=[("article page (Springer)", "https://link.springer.com/article/10.1007/s10151-024-02927-1")], tags=[REG])
 
 # ================================================================== systemic treatment
@@ -330,7 +330,7 @@ ZHAO = E("Zhao 2018", "outcome and brain recurrence, LCNEC", [
 
 YONSEI = E("Yonsei (2021)", "brain metastases after resection without PCI, LCNEC vs small cell carcinoma", [
     "Retrospective, 2005-2018; 39 patients with resected stage I-III LCNEC, none given PCI, and 108 with small cell carcinoma.",
-    "Clinical features and treatment outcomes of resected large cell neuroendocrine carcinoma of the lung. Radiat Oncol J 2021 (authors not read)." + sp(PL("Clinical features and treatment outcomes of resected large cell neuroendocrine carcinoma of the lung", "Yonsei", 2021, pmid=34986550, doi="10.3857/roj.2021.00423")),
+    "Clinical features and treatment outcomes of resected large cell neuroendocrine carcinoma of the lung. Radiat Oncol J 2021 (first author Moon)." + sp(PL("Clinical features and treatment outcomes of resected large cell neuroendocrine carcinoma of the lung", "Moon", 2021, pmid=34986550, doi="10.3857/roj.2021.00423")),
     "Outcomes: brain metastases 15% vs 24.1%; LCNEC by stage I, II, III: 6%, 23%, 25%.",
     "Conclusion: early PCI did not appear necessary in LCNEC.",
 ], read=[("PMC full text", PMC + "PMC8743456")], tags=[RETRO])
