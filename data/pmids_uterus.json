@@ -444,5 +444,65 @@
   "pubdate": "2024 Oct 7",
   "first_author": "Ray-Coquard I",
   "n_hits": 1
+ },
+ "Zhao_2025_2023 FIGO Staging of Endometrial Cancer ": {
+  "pmid": "41323786",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "2023 FIGO Staging of Endometrial Cancer with Molecular Classification: Dawn and Challenges.",
+  "source": "J Cancer",
+  "pubdate": "2025",
+  "first_author": "Zhao W",
+  "n_hits": 1
+ },
+ "Schwameis_2023_Verification of the prognostic precision": {
+  "pmid": "37748967",
+  "how": "doi",
+  "score": 0.764,
+  "pubmed_title": "Verification of the prognostic precision of the new 2023 FIGO staging system in endometrial cancer patients - An international pooled analysis of three ESGO accredited centres.",
+  "source": "Eur J Cancer",
+  "pubdate": "2023 Nov",
+  "first_author": "Schwameis R",
+  "n_hits": 1
+ },
+ "Raffone_2019_TCGA molecular groups of endometrial can": {
+  "pmid": "31472940",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "TCGA molecular groups of endometrial cancer: Pooled data about prognosis.",
+  "source": "Gynecol Oncol",
+  "pubdate": "2019 Nov",
+  "first_author": "Raffone A",
+  "n_hits": 1
+ },
+ "Hurmuz_2026_Prognostic Impact of POLE Exonuclease-Do": {
+  "pmid": "41749849",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "Prognostic Impact of POLE Exonuclease-Domain Mutations in Endometrial Cancer: A Systematic Review and Meta-Analysis.",
+  "source": "Cancers (Basel)",
+  "pubdate": "2026 Feb 11",
+  "first_author": "Hurmuz I",
+  "n_hits": 1
+ },
+ "Carroll_2014_Uterine adenosarcoma: An analysis on man": {
+  "pmid": "25449308",
+  "how": "author+words",
+  "score": 1.0,
+  "pubmed_title": "Uterine adenosarcoma: an analysis on management, outcomes, and risk factors for recurrence.",
+  "source": "Gynecol Oncol",
+  "pubdate": "2014 Dec",
+  "first_author": "Carroll A",
+  "n_hits": 1
+ },
+ "Vordermark_2020_The Role of Postoperative Radiotherapy f": {
+  "pmid": "33265910",
+  "how": "doi",
+  "score": 1.0,
+  "pubmed_title": "The Role of Postoperative Radiotherapy for Carcinosarcoma of the Uterus.",
+  "source": "Cancers (Basel)",
+  "pubdate": "2020 Nov 30",
+  "first_author": "Vordermark D",
+  "n_hits": 1
  }
 }
