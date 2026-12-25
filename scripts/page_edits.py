@@ -6,7 +6,7 @@ The editor (editor/) saves one file per page, edits/<page path>.json:
   base     the page body as it was built, before the edit
   edited   the same body after the edit
   pending  clashes from earlier builds that have not been looked at yet
-  rev      a random id for this save; saved: when it was saved (UTC)
+  rev      a random id for this save; saved: when it was saved (UTC); day: the date where the editor was
 
 original/, updates/ and neoro_pages/ are never touched, so deleting an edits file brings the page back.
 
@@ -535,6 +535,8 @@ def load_edit(path):
     if not d.get("rev") or not DATE.match(d.get("saved", "")):
         raise ValueError("no 'rev' or 'saved'")
     d["pending"] = d.get("pending") or []
+    if not DATE.fullmatch(str(d.get("day"))):
+        d["day"] = d["saved"][:10]
     return d
 
 
@@ -556,4 +558,4 @@ def apply_edit(path, current):
     merged, clashes = merge(d["base"], d["edited"], current)
     seen = {c["id"] for c in clashes}
     clashes += [c for c in d["pending"] if c.get("id") not in seen]
-    return {"html": make_safe(merged), "base": current, "rev": d["rev"], "saved": d["saved"][:10], "clashes": clashes}
+    return {"html": make_safe(merged), "base": current, "rev": d["rev"], "saved": d["day"], "clashes": clashes}

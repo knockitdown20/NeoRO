@@ -48,6 +48,7 @@
     var d = new Date(iso);
     return d.toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric' }) + ', ' + d.toLocaleTimeString(undefined, { hour: '2-digit', minute: '2-digit' });
   }
+  function today() { var d = new Date(); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); }
   function rectOf(nodes) {
     var r = document.createRange();
     r.setStartBefore(nodes[0]); r.setEndAfter(nodes[nodes.length - 1]);
@@ -279,6 +280,8 @@
   area.addEventListener('beforeinput', function (e) {
     if (S.mode !== 'editing') return;
     if (e.inputType === 'historyUndo' || e.inputType === 'historyRedo') { e.preventDefault(); step(e.inputType === 'historyUndo' ? -1 : 1); }
+    var at = getSelection().anchorNode, cap = at && (at.nodeType === 1 ? at : at.parentElement);
+    if (e.inputType === 'insertParagraph' && cap && cap.closest('figcaption')) e.preventDefault(); // a caption is one line
   });
   document.addEventListener('keydown', function (e) {
     if (S.mode !== 'editing') return;
@@ -874,7 +877,7 @@
     area.contentEditable = 'false'; B.save.disabled = B.cancel.disabled = true;
     say('Saving…');
     var same = html === S.base && !S.pending.length;
-    var doc = same ? null : { page: P.page, title: P.title, rev: C.newRev(), saved: new Date().toISOString(), base: S.base, edited: html, pending: S.pending };
+    var doc = same ? null : { page: P.page, title: P.title, rev: C.newRev(), saved: new Date().toISOString(), day: today(), base: S.base, edited: html, pending: S.pending };
     try {
       var pics = [];
       for (var path in S.images) if (html.indexOf(path) >= 0) pics.push({ path: path, base64: await base64(S.images[path].blob) });

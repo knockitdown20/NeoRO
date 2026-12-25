@@ -2,7 +2,7 @@
 
 NeoRO is a copy of the [Radiation Oncology](https://en.wikibooks.org/wiki/Radiation_Oncology) wikibook, published as a website with GitHub Pages.
 
-At this stage it is an **unmodified copy**. Updates to bring chapters in line with current evidence will come later, and each change will be marked.
+NeoRO adds newer evidence and guideline recommendations in marked boxes, has some pages of its own, and its owner can edit any page on the site itself. Edited pages say so at the top, and every page links to the wikibook revision it came from.
 
 ## What is in this repository
 
@@ -13,6 +13,9 @@ At this stage it is an **unmodified copy**. Updates to bring chapters in line wi
   - `redirects.json`, `images.json`, `contributors.json`, `FETCH_INFO.json`
 - `scripts/fetch_book.py` – downloads the copy (run by GitHub Actions)
 - `scripts/build_site.py` – turns the copy into the website in `site/`
+- `editor/` – the in-page editor, copied into `site/editor/`. `loader.js` is on every page and does nothing unless the browser holds an editing key; `edit.html` on the site is the set-up page
+- `edits/` – edits made on the site, one JSON file per page (written by the editor, see below)
+- `scripts/page_edits.py` – merges `edits/` into the pages at build time; `scripts/check_edits.py [path]` lists the edits and any clash with the sources
 - `updates/` – NeoRO's additions, one file per updated page, inserted into the page as marked boxes
 - `assets/` – NeoRO's own figures, copied into `site/assets/`; an update file shows one with `src="asset:<file name>"`
 - `scripts/neoro_lib.py`, `scripts/gen_cns_glioma.py`, `scripts/gen_cns_other.py`, `scripts/gen_cns_pcnsl.py`, `scripts/gen_cns_brainmets.py`, `scripts/gen_cns_spine.py`, `scripts/gen_cns_paeds.py`, `scripts/gen_cns_benign.py` – write the CNS update files
@@ -27,10 +30,23 @@ At this stage it is an **unmodified copy**. Updates to bring chapters in line wi
 - `scripts/gen_toxicity.py` with `scripts/tox_common.py` and the topic modules `tox_second.py` (second malignancies), `tox_cns.py` (brain, brainstem, hypothalamic-pituitary axis; its brain and brainstem boxes are written by `gen_cns_benign.py`), `tox_spine.py` (spinal cord), `tox_liver.py`, `tox_bowel.py` (small bowel and rectum) – write the Toxicity section updates (December 2026); `.github/workflows/pmids_toxicity.yml` looks up PubMed IDs for their references
 - `.github/workflows/publish.yml` – copies the book if no copy is saved yet, then builds and publishes the site. Run it by hand with **refetch** ticked to take a fresh copy.
 
+## Editing pages on the site
+
+Open <https://knockitdown20.github.io/NeoRO/edit.html>, add a fine-grained GitHub key for this repository only (Contents: read and write), and an **Edit** button appears on every page in that browser. The key is kept in the browser and is sent only to GitHub. Never put a key in this repository.
+
+Saving makes one commit: `edits/<page path>.json`, plus any new pictures in `assets/edits/`. `original/`, `updates/` and `neoro_pages/` are not touched, so deleting an edits file brings the page back as it was.
+
+**When you update a chapter:**
+
+1. Change `updates/`, `neoro_pages/` or the generator scripts as before. Never delete or rewrite files in `edits/` or `assets/edits/`.
+2. Run `python3 scripts/check_edits.py <path>` first, to see what the owner has edited there, and again before pushing. Edits and updates to different passages are both kept. Where both changed the same passage the owner's edit stays on the page, the update's version waits in the editor for the owner to review, and the script and the build print a clash.
+3. Report every clash. If an edited passage is now wrong or out of date, say so; don't change it in `edits/`.
+4. `git pull --rebase` before pushing: the owner may have saved a page in the meantime.
+
 ## License and credit
 
 The text comes from the Radiation Oncology wikibook by its contributors on Wikibooks and is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). This copy, including any changes made to it, is shared under the same license. Every page on the site links to the exact Wikibooks revision it was copied from and to that page's history. The site's credits page lists the contributors to each page.
 
-Pictures are not copied into this repository. They are shown from Wikimedia Commons and Wikibooks, each under its own license.
+The wikibook's pictures are not copied into this repository. They are shown from Wikimedia Commons and Wikibooks, each under its own license. Pictures in `assets/` were added by NeoRO.
 
 NeoRO is for education. It is not medical advice.
