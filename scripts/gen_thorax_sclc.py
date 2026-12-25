@@ -326,7 +326,7 @@ AIZER = E("Brigham and Women's / Dana-Farber (Aizer 2025; NCT03391362)", "SRS fo
     "Aizer AA, Tanguturi SK, Shi DD, et al. Stereotactic radiosurgery in patients with small cell lung cancer and 1-10 brain metastases: a multi-institutional, phase II, prospective clinical trial. J Clin Oncol 2025 (published online 11 July 2025). "
     + doi("10.1200/JCO-25-00056") + ".",
     "Outcomes: neurological death 11.0% (95% CI 5.8-18.1%) at 1 year and 20.3% (12.7-29.1%) at 2 years; median overall survival 10.2 months; new brain metastases 61.0%, salvage SRS 39.0%, salvage WBRT 22.0%; symptomatic necrosis 5.0%.",
-    "Not level-1 evidence (no randomised control); listed because no phase III trial of SRS vs WBRT in SCLC has reported.",
+    "Not level-1 evidence (no randomised control); the randomised comparison is NRG CC009, on this page.",
 ], read=[("report (CancerNetwork)", "https://www.cancernetwork.com/view/srs-lessens-rate-of-neurologic-death-vs-wbrt-in-sclc-and-brain-metastases")],
    tags=["Single-arm phase II", "Not randomised"])
 
@@ -378,7 +378,7 @@ LS_TOP = HTML("top", "<h4>What's new (NeoRO, December 2026)</h4><ul>"
     "<li>Higher twice-daily doses improved survival in a Nordic randomised phase II (60 vs 45 Gy) and a Chinese phase III (54 vs 45 Gy, TRISS); a Chinese phase III found 45 Gy in 15 once-daily fractions similar to 60 Gy in 30 (congress report).</li>"
     "<li>ADRIATIC: consolidation durvalumab after chemoradiotherapy prolonged overall survival (median 55.9 vs 33.4 months); NRG LU005: concurrent atezolizumab did not.</li>"
     "<li>Timing: an IPD meta-analysis links the benefit of early RT to delivery of the planned chemotherapy.</li>"
-    "<li>Guidelines: ASTRO 2020, ASCO 2021 endorsement, ESMO 2021, ASCO-Ontario Health 2023 and ESTRO-ACROP 2020 target volumes. PCI and MRI surveillance: see " + PCI + ".</li></ul>")
+    "<li>Guidelines: ASTRO 2020, ASCO 2021 endorsement, ESMO 2021, ASCO-Ontario Health 2023, ESTRO-ACROP 2020 target volumes and, new, ESTRO-EORTC 2026 (stage I-III). PCI and MRI surveillance: see " + PCI + ".</li></ul>")
 
 LS_PAGE = [
     LS_TOP,
@@ -393,7 +393,8 @@ LS_PAGE = [
 
 ES_TOP = HTML("top", "<h4>What's new (NeoRO, December 2026)</h4><ul>"
     "<li>First-line chemo-immunotherapy (IMpower133, CASPIAN) is the systemic standard; CASPIAN excluded planned consolidation thoracic RT.</li>"
-    "<li>In the chemo-immunotherapy era two randomised trials of adding thoracic RT were stopped early with more deaths in the RT arm and no survival gain: TREASURE (randomised phase II, consolidation with atezolizumab maintenance) and TRIPLEX (phase III, early RT with durvalumab; congress report). NRG LU007 (RAPTOR) was still accruing in November 2025.</li>"
+    "<li>In the chemo-immunotherapy era two randomised trials of adding thoracic RT were stopped early with more deaths in the RT arm and no survival gain: TREASURE (randomised phase II, consolidation with atezolizumab maintenance) and TRIPLEX (phase III, early RT with durvalumab; congress report). NRG LU007 (RAPTOR) has not reported; it has been temporarily closed to accrual since September 2026.</li>"
+    "<li>Since then: maintenance lurbinectedin plus atezolizumab (IMforte) and maintenance tarlatamab plus durvalumab (DeLLphi-305) prolonged overall survival.</li>"
     "<li>A meta-analysis of the three pre-immunotherapy RCTs: thoracic RT improved progression-free but not overall survival.</li>"
     "<li>PCI vs MRI surveillance: see " + PCI + ". Guidelines below.</li></ul>")
 
@@ -402,8 +403,8 @@ ES_PAGE = [
     S("top", "Systemic context: first-line chemo-immunotherapy (phase III)", [IMPOWER133, CASPIAN]),
     G_ES,
     S("after:Consolidation_Thoracic_Radiotherapy", "Consolidation RT: newer randomised trials and meta-analysis", [RATHOD, TRIPLEX, TREASURE, RTOG0937],
-      intro="NRG LU007 (RAPTOR; consolidative RT to up to 5 sites before atezolizumab maintenance) had not reported; NRG Oncology described it as close to its accrual target in November 2025 ("
-      + a("https://www.nrgoncology.org/?p=31346", "NRG Oncology") + ")."),
+      intro="NRG LU007 (RAPTOR; consolidative RT to up to 5 sites before atezolizumab maintenance) has not reported; NRG Oncology lists it as temporarily closed to accrual since 1 September 2026 ("
+      + a("https://www.nrgoncology.org/Clinical-Trials/Protocol/nrg-lu007/", "NRG Oncology") + ")."),
 ]
 
 PCI_TOP = HTML("top", "<h4>What's new (NeoRO, December 2026)</h4><ul>"
@@ -422,15 +423,15 @@ PCI_PAGE = [
 
 BM_PAGE = [
     S("after:Stereotactic_Radiosurgery", "SRS vs WBRT in SCLC: prospective data", [ENCEPHALON, AIZER],
-      intro="No phase III trial or meta-analysis of randomised trials comparing SRS with WBRT in SCLC brain metastases has reported (December 2026). The only randomised data are from a small phase II trial reported at a congress. For brain metastases in general see " + PALL_BM + "."),
+      intro="The first phase III trial of SRS vs WBRT in SCLC, NRG CC009, was presented in September 2026 and has its own box on this page. Before it, the only randomised data came from a small phase II trial reported at a congress. For brain metastases in general see " + PALL_BM + "."),
 ]
 
 RND_PAGE = [
     HTML("top", "<h4>Randomised evidence added by NeoRO (December 2026)</h4><p>Newer phase III trials, meta-analyses and randomised phase II trials are described with full figures on the topic pages:</p><ul>"
          "<li>" + LS + ": CALGB 30610/RTOG 0538 (70 Gy QD vs 45 Gy BID), TRISS (54 vs 45 Gy BID), Chinese phase III (45 Gy/15 vs 60 Gy/30), Grønberg 2021 (60 vs 45 Gy BID; randomised phase II), Qiu 2021 (65 Gy/26 QD vs 45 Gy BID; randomised phase II); timing IPD meta-analysis (De Ruysscher 2016) and Korean phase III (cycle 1 vs cycle 3); ADRIATIC (durvalumab consolidation) and NRG LU005 (atezolizumab).</li>"
-         "<li>" + ES + ": IMpower133, CASPIAN; thoracic RT: RTOG 0937 (randomised phase II), Rathod 2019 meta-analysis, TREASURE (randomised phase II), TRIPLEX (phase III, congress report).</li>"
+         "<li>" + ES + ": IMpower133, CASPIAN, IMforte, DeLLphi-305, DeLLphi-304; thoracic RT: RTOG 0937 (randomised phase II), Rathod 2019 meta-analysis, TREASURE (randomised phase II), TRIPLEX (phase III, congress report).</li>"
          "<li>" + PCI + ": Takahashi 2017 (PCI vs MRI surveillance, extensive stage), MAVERICK (congress report), meta-analyses (Wang 2023, Gaebe 2024); hippocampal avoidance: Belderbos 2021, PREMER, NRG CC003.</li>"
-         "<li>" + BM + ": ENCEPHALON (SRS vs WBRT; randomised phase II, congress report).</li></ul>"),
+         "<li>" + BM + ": NRG CC009 (SRS vs hippocampal-avoidance WBRT; phase III, congress report), ENCEPHALON (SRS vs WBRT; randomised phase II, congress report).</li></ul>"),
 ]
 
 RTOG_PAGE = [
@@ -440,7 +441,8 @@ RTOG_PAGE = [
          "<li><b>NRG/Alliance LU005</b>: chemoradiotherapy with or without atezolizumab, 544 patients; overall survival HR 1.03 (0.80-1.32). Higgins KA et al., J Clin Oncol 2026;44:630-640, " + pm(41529214) + ". Details: " + LS + ".</li>"
          "<li><b>NRG CC003</b>: hippocampal-avoidance vs standard PCI, 393 patients; intracranial relapse non-inferior, delayed recall endpoint not met, fewer neurocognitive failures (HR 0.78). Gondi V et al., J Clin Oncol 2025, " + doi("10.1200/JCO-25-00221") + ". Details: " + PCI + ".</li>"
          "<li><b>SWOG S1827 (MAVERICK)</b>: MRI surveillance with or without PCI, 304 patients; cognitive failure-free survival HR 0.60 favouring MRI alone (congress report, 2026). Details: " + PCI + ".</li>"
-         "<li><b>NRG LU007 (RAPTOR)</b>: consolidative RT with atezolizumab maintenance in extensive stage; still accruing in November 2025, no results.</li></ul>"),
+         "<li><b>NRG LU007 (RAPTOR)</b>: consolidative RT with atezolizumab maintenance in extensive stage; temporarily closed to accrual since September 2026, no results.</li>"
+         "<li><b>NRG CC009</b>: SRS vs hippocampal-avoidance WBRT for SCLC brain metastases, 151 patients; no difference in time to neurocognitive failure, longer overall survival with SRS as a secondary endpoint (congress report, 2026). Details: " + BM + ".</li></ul>"),
 ]
 
 REVIEW_PAGE = [
@@ -460,29 +462,33 @@ OV_PAGE = [
     HTML("after:Survival", "<h4>Survival in recent phase III trials (NeoRO, December 2026)</h4><ul>"
          "<li>Limited stage with concurrent chemoradiotherapy: median overall survival 28.5-30.1 months and 5-year survival 29-33% in CALGB 30610/RTOG 0538; 33.4 months with placebo vs 55.9 months with consolidation durvalumab in ADRIATIC (patients without progression after chemoradiotherapy). See " + LS + ".</li>"
          "<li>Extensive stage: median overall survival 12.3 months with atezolizumab (IMpower133) and 12.9-13.0 months with durvalumab (CASPIAN) added to platinum-etoposide, vs about 10.3-10.5 months with chemotherapy alone. See " + ES + ".</li></ul>"),
-    HTML("top", "<h4>Current guidelines (NeoRO, December 2026)</h4><p>Radiotherapy: ASTRO 2020 clinical practice guideline (endorsed by ASCO in 2021) and ESTRO-ACROP 2020 target volume guideline. Overall management: ESMO 2021 Clinical Practice Guidelines; ASCO-Ontario Health 2023 guideline on systemic therapy. The recommendations are summarised on the " + LS + ", " + ES + " and " + PCI + " pages. NCCN guidelines were not read.</p>"),
+    HTML("top", "<h4>Current guidelines (NeoRO, December 2026)</h4><p>Radiotherapy: ASTRO 2020 clinical practice guideline (endorsed by ASCO in 2021) and the ESTRO-EORTC 2026 guideline on target delineation and radiotherapy for stage I-III disease, more recent than ESTRO-ACROP 2020. Overall management: ESMO 2021 Clinical Practice Guidelines; ASCO-Ontario Health 2023 guideline on systemic therapy. The recommendations are summarised on the " + LS + ", " + ES + " and " + PCI + " pages. NCCN guidelines were not read.</p>"),
 ]
 
 PARENT_PAGE = [
     HTML("top", "<h3>NeoRO updates in this section (December 2026)</h3><p>Newer trials, meta-analyses and guidelines have been added to these pages:</p><ul>"
-         "<li>" + LS + ": CALGB 30610/RTOG 0538, TRISS, Grønberg 2021, Qiu 2021, Chinese hypofractionation phase III, timing IPD meta-analysis, ADRIATIC, NRG LU005; guidelines.</li>"
-         "<li>" + ES + ": IMpower133, CASPIAN, TREASURE, TRIPLEX, RTOG 0937, meta-analysis; guidelines.</li>"
+         "<li>" + LS + ": CALGB 30610/RTOG 0538, TRISS, Grønberg 2021, Qiu 2021, Chinese hypofractionation phase III, timing IPD meta-analysis, ADRIATIC, NRG LU005, immunotherapy meta-analysis; guidelines, including ESTRO-EORTC 2026.</li>"
+         "<li>" + ES + ": IMpower133, CASPIAN, IMforte, DeLLphi-305 and -304, TREASURE, TRIPLEX, RTOG 0937, meta-analyses; guidelines.</li>"
          "<li>" + PCI + ": Takahashi 2017, MAVERICK, hippocampal-avoidance trials (Belderbos, PREMER, NRG CC003), meta-analyses; guidelines.</li>"
-         "<li>" + BM + ": ENCEPHALON (randomised phase II) and a prospective SRS trial.</li>"
+         "<li>" + BM + ": NRG CC009 (phase III), ENCEPHALON (randomised phase II) and a prospective SRS trial.</li>"
          "<li>" + OV + ", " + RND + ", " + RTOG + ", " + REV + ": summaries and pointers.</li></ul>"),
 ]
+
+from ne_merge import extra  # noqa: E402  (boxes added on 25 December 2026 with the neuroendocrine section)
+
+D = "2026-12-25"
 
 
 def main():
     write("SCLC", "SCLC section: list of NeoRO-updated pages", D, PARENT_PAGE)
-    write("SCLC/Overview", "Current SCLC guidelines and survival in recent phase III trials", D, OV_PAGE)
-    write("SCLC/Limited_Stage", "Added CALGB 30610/RTOG 0538, TRISS, Grønberg 2021, Qiu 2021, Chinese hypofractionation phase III, timing IPD meta-analysis and Korean phase III, ADRIATIC, NRG LU005, and ASTRO, ASCO, ESMO, ASCO-OH and ESTRO-ACROP guidelines", D, LS_PAGE)
-    write("SCLC/Extensive_Stage", "Added IMpower133, CASPIAN, RTOG 0937, Rathod meta-analysis, TREASURE, TRIPLEX, and ASTRO, ASCO, ESMO, ASCO-OH and ESTRO-ACROP guidelines", D, ES_PAGE)
-    write("SCLC/PCI", "Added Takahashi 2017, MAVERICK, Wang and Gaebe meta-analyses, hippocampal-avoidance PCI trials (Belderbos, PREMER, NRG CC003), and ASTRO, ASCO and ESMO guidelines", D, PCI_PAGE)
-    write("SCLC/Brain_Metastases", "Added ENCEPHALON (SRS vs WBRT, randomised phase II) and the Aizer 2025 prospective SRS trial", D, BM_PAGE)
+    write("SCLC/Overview", "Current SCLC guidelines and survival in recent phase III trials", D, extra("SCLC/Overview", OV_PAGE))
+    write("SCLC/Limited_Stage", "Added CALGB 30610/RTOG 0538, TRISS, Grønberg 2021, Qiu 2021, Chinese hypofractionation phase III, timing IPD meta-analysis and Korean phase III, ADRIATIC, NRG LU005, and ASTRO, ASCO, ESMO, ASCO-OH and ESTRO-ACROP guidelines; 25 December 2026: ESTRO-EORTC 2026 guideline and a meta-analysis of immunotherapy with chemoradiotherapy", D, extra("SCLC/Limited_Stage", LS_PAGE))
+    write("SCLC/Extensive_Stage", "Added IMpower133, CASPIAN, RTOG 0937, Rathod meta-analysis, TREASURE, TRIPLEX, and ASTRO, ASCO, ESMO, ASCO-OH and ESTRO-ACROP guidelines; 25 December 2026: IMforte, DeLLphi-305, DeLLphi-304 and two meta-analyses of consolidation RT", D, extra("SCLC/Extensive_Stage", ES_PAGE))
+    write("SCLC/PCI", "Added Takahashi 2017, MAVERICK, Wang and Gaebe meta-analyses, hippocampal-avoidance PCI trials (Belderbos, PREMER, NRG CC003), and ASTRO, ASCO and ESMO guidelines; 25 December 2026: two meta-analyses in MRI-staged limited disease", D, extra("SCLC/PCI", PCI_PAGE))
+    write("SCLC/Brain_Metastases", "Added ENCEPHALON (SRS vs WBRT, randomised phase II) and the Aizer 2025 prospective SRS trial; 25 December 2026: NRG CC009 (phase III)", D, extra("SCLC/Brain_Metastases", BM_PAGE))
     write("SCLC/Randomized", "Index of randomised trials added by NeoRO to the SCLC pages", D, RND_PAGE)
     write("SCLC/RTOG_Lung", "SCLC trials of NRG/RTOG, Alliance and SWOG reported since the table", D, RTOG_PAGE)
-    write("SCLC/Review", "Short updates on limited stage, extensive stage and PCI", D, REVIEW_PAGE)
+    write("SCLC/Review", "Short updates on limited stage, extensive stage and PCI", "2026-12-23", REVIEW_PAGE)
 
 
 if __name__ == "__main__":

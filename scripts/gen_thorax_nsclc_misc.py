@@ -397,10 +397,12 @@ JCOG1205 = E("JCOG1205/1206 (Japan)", "adjuvant irinotecan-cisplatin (IP) vs eto
          ("final OS abstract (ESMO OncologyPRO)", "https://oncologypro.esmo.org/meeting-resources/esmo-congress-2024/final-overall-survival-analysis-of-jcog1205-1206-phase-iii-study-of-irinotecan-cisplatin-ip-versus-etoposide-cisplatin-ep-for-completely-resec")],
    tags=["Abstract only", "Stopped for futility"])
 
+from ne_merge import extra  # noqa: E402  (boxes added on 25 December 2026 with the neuroendocrine section)
+
 write("NSCLC/LCNEC",
-      "Added JCOG1205/1206, the phase III of adjuvant irinotecan-cisplatin vs etoposide-cisplatin in resected high-grade neuroendocrine carcinoma including LCNEC, with its final overall survival.",
-      D, [S("after:Treatment_Overview", "Randomised evidence: adjuvant chemotherapy (NeoRO, December 2026)", [JCOG1205],
-            intro="No randomised trial of radiotherapy specific to LCNEC was found. The ENETS 2025 guidance covers lung carcinoids, not LCNEC.")])
+      "Added JCOG1205/1206, the phase III of adjuvant irinotecan-cisplatin vs etoposide-cisplatin in resected high-grade neuroendocrine carcinoma including LCNEC, with its final overall survival; 25 December 2026: SBRT, chemoradiotherapy, PCI and chemotherapy evidence (registries, series and one meta-analysis).",
+      "2026-12-25", extra("NSCLC/LCNEC", [S("after:Treatment_Overview", "Randomised evidence: adjuvant chemotherapy (NeoRO, December 2026)", [JCOG1205],
+            intro="No randomised trial of radiotherapy specific to LCNEC was found. The ENETS 2025 guidance covers lung carcinoids, not LCNEC.")]))
 
 # ================================================================== Randomized (index)
 

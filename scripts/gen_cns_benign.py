@@ -234,8 +234,8 @@ def paraganglioma():
     ], "From: Ahmad M, Amar L, Bourdeau I, et al. Clinical guideline on the management of pheochromocytoma and paraganglioma in patients harboring germline pathogenic variants in the succinate dehydrogenase subunit D gene. Lancet Diabetes Endocrinol 2023;11(5):345-361 ("
        + doi("10.1016/S2213-8587(23)00038-4") + ", " + pm(37011647) + ", " + a("https://pmc.ncbi.nlm.nih.gov/articles/PMC10182476", "PMC") + "). Written for SDHD carriers, but its RT evidence concerns head and neck paragangliomas in general. No randomised trials exist. Summarised in NeoRO's words.")
     write("Paraganglioma",
-          "Paraganglioma: Fatima 2021 meta-analysis of radiosurgery (local control 94.2%); 2023 international SDHD guideline RT recommendations",
-          D, [guide, S("after:Stereotactic_Radiosurgery", "Meta-analysis", [fatima])])
+          "Paraganglioma: Fatima 2021 meta-analysis of radiosurgery (local control 94.2%); 2023 international SDHD guideline RT recommendations; 25 December 2026: Alberta 2026 guideline with RT doses, NANETS 2021, ESMO-EURACAN 2020, AAES 2022, further meta-analyses (Campbell, Dharnipragada, Suarez, Ivan, Guss), the Sheehan multicentre series, and metastatic phaeochromocytoma and paraganglioma (FIRSTMAPPP, 131I-MIBG, 177Lu-DOTATATE, belzutifan, cabozantinib, EBRT)",
+          "2026-12-25", extra("Paraganglioma", [guide, S("after:Stereotactic_Radiosurgery", "Meta-analysis", [fatima])]))
 
 
 # ---------------------------------------------------------------- Solitary fibrous tumour
@@ -410,6 +410,9 @@ def rtog():
     write("CNS/RTOG_Brain",
           "RTOG brain trials: results for 0837, 0627, 0625, 0614, 0320, 0227, 0513 and 0424, with links to pages holding CATNON, 0825, 0525, 0539, 9802, 9402 and 9508",
           D, [HTML("top", body)])
+
+
+from ne_merge import extra  # noqa: E402  (boxes added on 25 December 2026 with the neuroendocrine section)
 
 
 def main():
