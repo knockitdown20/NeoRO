@@ -25,6 +25,7 @@ import ne_merkel
 import ne_neuroblastoma
 import ne_ppgl
 import ne_acc
+import hn_rare_anaplastic  # its Thyroid/Medullary boxes (26 December 2026)
 
 MODULES = [ne_net_guidelines, ne_net_trials, ne_nec, ne_mtc, ne_merkel, ne_neuroblastoma, ne_ppgl, ne_acc]
 ELSEWHERE = ("Paraganglioma", "NSCLC/", "SCLC/")  # written by the older generators
@@ -131,10 +132,13 @@ def main():
                 pages.setdefault(page, []).append(sec)
         for page, ns in m.NAMES.items():
             names.setdefault(page, []).extend(n for n in ns if n not in names.get(page, []))
+    pages[MTC] += [sec for page, sec in hn_rare_anaplastic.BOXES if page == MTC]
+    names[MTC] += [n for n in hn_rare_anaplastic.NAMES[MTC] if n not in names[MTC]]
+    TOPS[MTC] = TOPS[MTC].replace("</ul>", "".join(f"<li>{x}</li>" for x in hn_rare_anaplastic.NEWS[MTC]) + "</ul>", 1)
     for page, secs in pages.items():
         if page in TOPS:
             secs = [TOPS[page]] + secs
-        write(page, "Added: " + "; ".join(names[page]), D, order(secs))
+        write(page, "Added: " + "; ".join(names[page]), "2026-12-26" if page == MTC else D, order(secs))
     write("Neuroendocrine", "Neuroendocrine section: list of the pages updated in December 2026", D, [SECTION])
     write("Carcinoid", "Pointers to the updated carcinoid pages", D, [CARCINOID])
     dump_refs()
