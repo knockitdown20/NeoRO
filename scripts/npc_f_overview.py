@@ -316,7 +316,7 @@ EBVGEN = E("EBV strains and inherited susceptibility", "genome-wide meta-analyse
         L(11903375, "southern Chinese, 13 studies: HLA-A2, B14, B46 positively and A11, B13, B22 negatively associated"),
     ]),
     "Family history: systematic review of EBV-directed testing in relatives (10 cross-sectional studies, n=7,436; 3 cohorts, n=4,306): VCA-IgA positivity RR 2.79 (95% CI 1.37-5.68) vs people without a family history; NPC incidence 90.2-266 per 100,000 person-years; EBV-positive relatives had a 2.5 to 30.7-fold risk compared with EBV-negative relatives. " + C(35908365),
-    "Risk scores: adding a polygenic risk score to EBV serology raised the positive predictive value of screening from 4.84% to 11.91% in the top 5% " + C(35414057) + " and a combined EBV and host genetic score from 4.70% to 43.24% in the top quintile. " + C(34465768),
+    "Risk scores: adding a polygenic risk score to EBV serology raised the positive predictive value of screening from 4.84% to 11.91% in the top 5%. " + C(35414057) + " A combined EBV and host genetic score raised it from 4.70% to 43.24% in the top quintile. " + C(34465768),
 ], read=[AB(x) for x in (42900724, 38805547, 26545403, 27535842, 11903375, 35908365, 35414057, 34465768)], tags=[META])
 
 # ------------------------------------------------------------------ OV: screening
