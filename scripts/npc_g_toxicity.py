@@ -326,10 +326,10 @@ EDAR = E("Edaravone (China; NCT01865201)", "edaravone plus steroids vs steroids 
 ], read=[ab(25142813), ft(25142813)])
 
 THAL = E("Thalidomide for radiation-induced brain injury (China; NCT03208413)", "single arm, after radiotherapy for head and neck cancer", [
-    "Phase II, 58 patients; primary outcome: less oedema on MRI. There was no control group. The university report does not say how many had NPC.",
-    "A phase 2 study of thalidomide for the treatment of radiation-induced blood-brain barrier injury. Sci Transl Med 2023." + sp(PL("A phase 2 study of thalidomide for the treatment of radiation-induced blood-brain barrier injury", "Cheng", 2023, pmid=36812346, doi="10.1126/scitranslmed.abm6543")) + ".",
+    "Phase II, 58 patients; primary outcome: less oedema on MRI. Patients had not responded to, or could not have, bevacizumab and corticosteroids. There was no control group; the abstract does not say how many had NPC.",
+    "Cheng J, Jiang J, He B, et al. A phase 2 study of thalidomide for the treatment of radiation-induced blood-brain barrier injury. Sci Transl Med 2023;15(684):eabm6543." + sp(PL("A phase 2 study of thalidomide for the treatment of radiation-induced blood-brain barrier injury", "Cheng", 2023, pmid=36812346, doi="10.1126/scitranslmed.abm6543")) + ".",
     "MRI response 27 of 58 (46.6%, 95% CI 33.3-60.1%); LENT/SOMA improvement 43.1%; better cognition on MoCA 62.1%.",
-], read=[("Sun Yat-sen University news page", "https://www.sysu.edu.cn/sysuen/info/1012/1851.htm")], tags=[SA2])
+], read=[("PubMed abstract", "https://pubmed.ncbi.nlm.nih.gov/36812346/")], tags=[SA2, ABS])
 
 TLNTP = E("Registry NTCP model (China)", "temporal lobe injury after IMRT", [
     "Retrospective, 8,194 patients, median follow-up 66.8 months; injury on MRI in 12.1% (989), median latency 36 months.",
@@ -390,11 +390,11 @@ OPTIC = E("Relaxed optic constraints in T4 disease (China)", "near-maximum dose 
 ], read=[ab(33692949)], tags=[ABS, RETRO])
 
 PREG = E("Pregabalin for neuropathic pain after radiotherapy (China; NCT01869569)", "pregabalin vs placebo, head and neck cancer", [
-    "Randomised, 128 patients. Not limited to NPC; the source does not give the share of NPC.",
-    "Effect of pregabalin on radiotherapy-related neuropathic pain in patients with head and neck cancer: a randomized controlled trial. J Clin Oncol." + sp(PL("Effect of Pregabalin on Radiotherapy-Related Neuropathic Pain in Patients With Head and Neck Cancer: A Randomized Controlled Trial", "Jiang", 2019, pmid=30457920)) + ".",
+    "Randomised, double-blind, 4 centres, 128 patients, 16 weeks. Not limited to NPC; the abstract does not give the share of NPC.",
+    "Jiang J, Li Y, Shen Q, et al. Effect of pregabalin on radiotherapy-related neuropathic pain in patients with head and neck cancer: a randomized controlled trial. J Clin Oncol 2019;37(2):135-143." + sp(PL("Effect of Pregabalin on Radiotherapy-Related Neuropathic Pain in Patients With Head and Neck Cancer: A Randomized Controlled Trial", "Jiang", 2019, pmid=30457920, doi="10.1200/JCO.18.00896")) + ".",
     "Mean fall in pain score at 16 weeks 2.44 vs 1.58; adjusted difference 0.87 (95% CI 0.30-1.44), p=0.003.",
     "At least 30% relief 59.4% vs 32.8% (p=0.006); at least 50% relief 29.7% vs 7.8% (p=0.003). Adverse events 54.7% vs 45.3% (p=0.29).",
-], read=[("Institut national du cancer (France), abstract", "https://en-www.cancer.fr/professionnels-de-sante/veille/nota-bene-cancer/bulletin-n-391/effect-of-pregabalin-on-radiotherapy-related-neuropathic-pain-in-patients-with-head-and-neck-cancer-a-randomized-controlled-trial")], tags=[ABS])
+], read=[("PubMed abstract", "https://pubmed.ncbi.nlm.nih.gov/30457920/")], tags=[ABS])
 
 COG = E("Cognition and motor function", "small trials and cohorts; one line each", [
     l(32294652) + ": randomised, 60 patients with radiation brain injury; vinpocetine plus dexamethasone vs dexamethasone for 14 days gave a higher Mini-Mental State score (no figures in the abstract).",
@@ -894,10 +894,8 @@ NAMES = {EARLY: ["bevacizumab vs steroids for brain necrosis", "Delphi consensus
                  "Prince of Wales 15-year follow-up", "dose constraint table for organs at risk"]}
 
 UNREADABLE = [
-    "Thalidomide for radiation brain injury (Sci Transl Med 2023): science.org page not reachable; numbers from the Sun Yat-sen University news page, which does not give the share of NPC.",
     "Nerve growth factor for cerebral radiation necrosis, randomised phase II (Wang, Radiother Oncol 2016): only cited in another paper; sample size, results and share of NPC not read, so no entry.",
     "Tympanostomy tubes after radiotherapy (Xian 2013, PMID 23937016): record without abstract.",
-    "Pregabalin trial: only an abstract page of the French cancer institute was read; share of NPC, authors, volume and pages not shown there.",
     "Acupuncture phase III (JAMA Netw Open 2019): number of nasopharyngeal carcinomas not found in the text as read.",
     "ClinicalTrials.gov records of NCT01869569 and NCT04152681 (apatinib for radiation brain injury) did not load.",
 ]
