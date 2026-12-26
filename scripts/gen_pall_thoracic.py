@@ -7,8 +7,12 @@ December 2026 research session (research notes B: thoracic, head and neck, oesop
 Run: python3 scripts/gen_pall_thoracic.py
 """
 from neoro_lib import E, S, G, HTML, write, write_page, pm, doi, a, wiki
+from hn_general_common import CIT
+from hn_general_reirr import BOXES
 
 D = "2026-12-22"
+D_HN = "2026-12-26"   # head and neck page: gap check of 26 December 2026
+HN_MORE = "\n".join(s for p, s in BOXES if p == "Head_&_Neck/Palliation")
 
 NSCLC_PALL = wiki("NSCLC/Palliation", "NSCLC palliation")
 LUNG_G = wiki("Palliation/Lung_tumor/Guidelines", "Palliative lung guidelines")
@@ -373,9 +377,9 @@ JIPMER = E("JIPMER, India (ESTRO 2026 abstract 663)", "hypofractionated palliati
 ], read=[("abstract book p. S544", "https://online.flippingbook.com/view/701322381/552/"), ("title page", "https://online.flippingbook.com/view/701322381/551/")],
    tags=["Congress report only", "Abstract only"])
 
-CHAKRABARTI = E("King George's Medical University, Lucknow, India (Chakrabarti 2022)", "20 Gy in 5 fractions (1 week) vs 30 Gy in 10 fractions (2 weeks), advanced non-metastatic HNSCC with poor performance status", [
+CHAKRABARTI = E("King George's Medical University, Lucknow, India (Prakash 2022)", "20 Gy in 5 fractions (1 week) vs 30 Gy in 10 fractions (2 weeks), advanced non-metastatic HNSCC with poor performance status", [
     "Randomised, single centre; 110 randomised, 95 analysed (30 Gy in 10: 49; 20 Gy in 5: 46). Stage IVA-B non-metastatic HNSCC, WHO performance status 2 or more. Primary endpoint: EORTC QLQ-C30 global health status; secondary endpoints functional and symptom scores, response and acute toxicity.",
-    "Chakrabarti D, Kumar R, Bhatt MLB, et al. Palliative radiotherapy: a one-week course in advanced head and neck cancer - quality of life outcomes. BMJ Support Palliat Care, published online 15 April 2022 (bmjspcare-2021-002908). Volume, pages, DOI and the full author list were not seen.",
+    CIT("35428653"),
     "Global health status no different (p=0.82); functional and symptom scores improved in both arms (no significant difference). Treatment time shorter (p<0.01) and financial difficulty lower (p<0.001) with 20 Gy in 5. Median overall survival 7 months and median PFS 5 months overall, with no difference between arms.",
     "Toxicity: no figures in the text read.",
     "Conclusion: one-week 20 Gy in 5 fractions gives similar quality of life and clinical outcomes with less treatment time and financial toxicity.",
@@ -452,7 +456,7 @@ LOK = E("MSKCC (Lok 2015)", "RTOG 8502 QUAD shot, 3.7 Gy twice daily for 2 days 
 
 ELAN = E("ELAN-RT (GORTEC, 30 centres in France and Monaco; NCT01864850)", "hypofractionated split-course 55 Gy in 20 fractions vs standard 70 Gy in 35 fractions in frail older patients (curative intent)", [
     "Non-inferiority, open-label randomised trial, October 2013-August 2018; 202 randomised (101 vs 100). Age 70 or over, frail on geriatric evaluation, stage II-IV unresectable HNSCC, treated with curative intent. 55 Gy in 20 fractions in two 2-week courses with a 2-week break vs 70 Gy in 35 fractions over 7 weeks. Primary endpoint: alive with complete locoregional response at 6 months; non-inferiority margin 16%.",
-    "Hypofractionated split-course versus standard radiotherapy in frail older patients with head and neck squamous-cell carcinoma (ELAN-RT trial): a non-inferiority, multicentre, open-label, randomised controlled trial. Lancet Healthy Longev 2026. Authors and DOI not read.",
+    CIT("41713468"),
     "Primary endpoint 35% vs 33%, difference +2% (95% CI -11 to 15): non-inferior. Median overall survival 13.0 vs 18.9 months, HR 1.32 (0.97-1.81).",
     "Toxicity: acute grade 3-5 adverse events 36% vs 47% (p=0.13); early deaths 5% vs 3%.",
     "Conclusion: the split course is an option for frail older patients judged unsuitable for standard RT after geriatric assessment, bearing in mind the survival signal.",
@@ -724,8 +728,8 @@ def svc():
 def head_neck():
     top = HTML("top", """<h3>Where the evidence stands now (December 2026)</h3>
 <ul>
-<li><b>Schedules:</b> the only phase III trial (Al-Mamgani 2020, closed after 34 of 300 patients) found less grade 3 toxicity with 36 Gy in 6 twice-weekly fractions than with 50 Gy in 16 fractions (17% vs 57%) and no significant difference in locoregional control. Small Indian randomised trials found that 20 Gy in 5 fractions gave the same quality of life as 30 Gy in 10 in poor-performance-status patients (Chakrabarti 2022), that 30 Gy in 10 relieved pain faster and 40 Gy in 16 more durably (Asian Pac J Cancer Care 2023), and that QUAD shot, 50 Gy in 16 and a 20 Gy in 5 split course all improved quality of life (Malik 2025).</li>
-<li><b>Adding chemotherapy:</b> two small randomised trials found no gain: weekly cisplatin with 40 Gy in 10 fractions (Uttam 2023) added mucositis, and capecitabine with 52.5 Gy in 15 fractions (JIPMER, ESTRO 2026 abstract) did not improve progression-free or overall survival. As systemic context, a Tata Memorial phase III trial found longer survival with metronomic chemotherapy than with supportive care in poor-performance-status, platinum-refractory disease (median 223 vs 77.5 days).</li>
+<li><b>Schedules:</b> the largest phase III trial (OpRAH, 2025, 305 patients analysed) found no gain in progression-free or overall survival from 30 Gy over 20 Gy, both in 5 fractions. A Dutch phase III trial (Al-Mamgani 2020, closed after 34 of 300 patients) found less grade 3 toxicity with 36 Gy in 6 twice-weekly fractions than with 50 Gy in 16 fractions (17% vs 57%) and no significant difference in locoregional control. Small Indian randomised trials found that 20 Gy in 5 fractions gave the same quality of life as 30 Gy in 10 in poor-performance-status patients (Prakash 2022), that 30 Gy in 10 relieved pain faster and 40 Gy in 16 more durably (Asian Pac J Cancer Care 2023), and that QUAD shot, 50 Gy in 16 and a 20 Gy in 5 split course all improved quality of life (Malik 2025).</li>
+<li><b>Adding chemotherapy:</b> the results differ. A randomised phase II trial in 114 patients found longer survival with low-dose cisplatin (Kumar 2015, median 10.1 vs 5.9 months). Two smaller trials found no gain: weekly cisplatin with 40 Gy in 10 fractions (Uttam 2023) added mucositis, and capecitabine with 52.5 Gy in 15 fractions (JIPMER, ESTRO 2026 abstract) did not improve progression-free or overall survival. As systemic context, a Tata Memorial phase III trial found longer survival with metronomic chemotherapy than with supportive care in poor-performance-status, platinum-refractory disease (median 223 vs 77.5 days).</li>
 <li><b>Meta-analysis:</b> Viani 2023 (28 studies, mostly non-randomised) found response 72% overall and higher with BED above 60 Gy10; median survival about 6.5 months.</li>
 <li><b>Guidance:</b> no society guideline on palliative head and neck RT was found; the RCR 4th edition (2024) lists example schedules from 8 Gy x1 to 40 Gy in 10 fractions split course and QUAD shot, with no schedule shown to be best. The 2026 ReCOG/ESTRO/ASTRO re-irradiation consensus advises against re-irradiation within 6 months of the first course except for urgent palliation (box below; full statements on """ + wiki("Reirradiation", "Reirradiation") + """).</li>
 <li><b>QUAD shot:</b> the original phase II study (Corry 2005, 30 patients; figures from a later paper) reported tumour response in 53% and symptom response in 56%; later series are in the context box at the end, with ELAN-RT for frail older patients treated with curative intent.</li>
@@ -737,8 +741,8 @@ def head_neck():
     ctx = S("top", "Context: QUAD shot studies and frail older patients", [CORRY, QUAD24, LOK, ELAN],
             intro="Not level 1 evidence for palliation: the original QUAD shot phase II study and later series, and a randomised trial in frail older patients treated with curative intent.")
     write("Head_&_Neck/Palliation",
-          "Head and neck palliation: Al-Mamgani 2020, Chakrabarti 2022, Asian Pac J Cancer Care 2023, Malik 2025, Uttam 2023 and JIPMER (ESTRO 2026 abstract) randomised trials; Tata Memorial metronomic chemotherapy phase III (context); Viani 2023 meta-analysis, Shahid Iqbal 2018 and Fabian 2021 reviews; Corry 2005 QUAD shot and later series, ELAN-RT; RCR 4th edition; ReCOG/ESTRO/ASTRO 2026 re-irradiation consensus (palliative points)",
-          D, [top, trials, meta, syst, RCR_HN, HN_REIRR_G, ctx])
+          "Head and neck palliation: OpRAH 2025, Kumar 2015, Al-Mamgani 2020, Prakash 2022, Asian Pac J Cancer Care 2023, Malik 2025, Uttam 2023 and JIPMER (ESTRO 2026 abstract) randomised trials; Tata Memorial metronomic chemotherapy phase III (context); Viani 2023 meta-analysis, Shahid Iqbal 2018 and Fabian 2021 reviews; Corry 2005 QUAD shot and later series, ELAN-RT; RCR 4th edition; ReCOG/ESTRO/ASTRO 2026 re-irradiation consensus (palliative points)",
+          D_HN, [top, HN_MORE, trials, meta, syst, RCR_HN, HN_REIRR_G, ctx])
 
 
 def dysphagia():

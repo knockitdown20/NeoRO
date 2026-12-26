@@ -406,8 +406,8 @@ BOXES = [
           "found outside the nasopharynx.")),
     (P, S("after:Pattern_of_Failure", "Pattern of failure after postoperative re-irradiation (added December 2026)", FAIL)),
     (PAL, S("top", "Further palliative trials (added 26 December 2026)", PALL,
-            intro="These trials add to the box dated earlier in December 2026. The phase III OpRAH trial found no gain from 30 Gy over 20 Gy, both in 5 fractions, which supports the lower dose "
-            "(305 patients analysed). Unlike the two trials in the earlier box, a randomised phase II trial (Kumar 2015) found longer survival when low-dose cisplatin was added to 20 Gy in 5 fractions, with further "
+            intro="The phase III OpRAH trial found no gain from 30 Gy over 20 Gy, both in 5 fractions, which supports the lower dose "
+            "(305 patients analysed). Unlike two smaller trials (next box), a randomised phase II trial (Kumar 2015) found longer survival when low-dose cisplatin was added to 20 Gy in 5 fractions, with further "
             "RT for responders. In small trials grade 3 mucositis was rarer with QUAD shot than with 30 Gy in 10 or 50 Gy in 16 fractions.")),
 ]
 

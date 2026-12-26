@@ -296,7 +296,7 @@ ICI_CIS = [
   CIT("38561010"),
   "Median EFS not reached vs 46.6 months, HR 0.83 (95% CI 0.68-1.03), p = 0.043 against a threshold of 0.024: negative",
   "Grade 3 or higher adverse events 92% vs 88%; serious 62% vs 49%",
-  ("Long-term results, ASCO 2025 (Machiels JP, et al. J Clin Oncol 2025;43(16 suppl):6013), median follow-up 74.4 months:", [
+  ("Long-term results, ASCO 2025 (J Clin Oncol 2025;43(16 suppl):6013), median follow-up 74.4 months:", [
     "EFS HR 0.79 (95% CI 0.65-0.96), 5-year 54.7% vs 47.2%; OS HR 0.86 (0.70-1.07), 5-year 64.4% vs 59.8%",
     "PD-L1 CPS 20 or higher: EFS HR 0.70 (95% CI 0.49-1.00), OS HR 0.73 (0.49-1.07). Exploratory. Figures read in a conference summary, not in the abstract itself",
   ]),
@@ -387,9 +387,9 @@ ICI_HPV = [
   "Phase II randomized trial of radiotherapy with pembrolizumab vs cisplatin for unfavorable-risk p16+ head and neck squamous cell carcinoma (KEYCHAIN). J Clin Oncol 2026;44(16 suppl):6016 (ASCO 2026)",
   "2-year PFS 84% vs 70%, HR 0.57 (95% CI 0.25-1.31), one-sided p = 0.09: significant only at the trial's lenient threshold",
   "2-year OS 98% vs 85%, HR 0.33 (95% CI 0.09-1.28); grade 3 or higher treatment-related events 36% vs 46%",
-  "Small trial, wide intervals. The figures come from a third-party summary, because the abstract page could not be opened; a published ASCO review confirms the positive PFS result",
+  "Small trial, wide intervals. The figures come from two summaries that agree, because the abstract page could not be opened; a published ASCO review confirms the positive PFS result",
   CIT("42955318"),
- ], read=[("Summary of ASCO 2026 abstract 6016 (Sagely Health)", KEYCH), ABSTRACT("42955318")], tags=[RP2, CONG]),
+ ], read=[("Summary of ASCO 2026 abstract 6016 (Sagely Health)", KEYCH), ("OncoDaily, ASCO 2026", "https://oncodaily.com/voices/pablo-jimenez-508376"), ABSTRACT("42955318")], tags=[RP2, CONG]),
  E("Other HPV-positive trials", "RT + checkpoint inhibitor in place of cisplatin", [
   "NRG-HN005 (nivolumab with reduced-dose RT) and CCTG HN.9 (durvalumab with RT; negative for its primary endpoint at ASCO 2026): see " + OPX,
  ], read=[ABSTRACT("42955318")]),

@@ -318,13 +318,7 @@ B_OLD = S(STD, "Older patients (added December 2026)", [
    "Phase III, 250 patients planned in 59 centres over 5 years; 70 Gy IMRT; primary endpoint overall survival. Protocol only, no results.",
    CIT("42341154")],
    read=[ABSTRACT("42341154"), FULL("42341154")], tags=["Ongoing"]),
- E("ELAN-RT, GORTEC (France/Monaco; NCT01864850)", "split-course 55 Gy vs standard 70 Gy without chemotherapy, frail patients aged 70 or over", [
-   "Phase III non-inferiority (margin 16%), 202 patients, 2013-2018, median age 82. 55 Gy/20 fractions in two 2-week courses with a 2-week gap vs 70 Gy/35 fractions; median follow-up 56.6 months.",
-   CIT("41713468"),
-   "Alive with complete locoregional response at 6 months 35% vs 33% (difference 2%, 95% CI -11 to 15).",
-   "Median overall survival 13.0 vs 18.9 months, HR 1.32 (95% CI 0.97-1.81). Acute grade 3-5 events 36% vs 47% (p = 0.13).",
-   "Conclusion: because of the survival figures, split-course RT is for patients judged unsuitable for standard RT after geriatric assessment."],
-   read=[ABSTRACT("41713468")], tags=[ABS]),
+ "<li><b>Frail patients, RT without chemotherapy (ELAN-RT)</b>: see " + wiki("Head_&_Neck/General", "General Head and Neck") + ".</li>",
  ])
 
 # ---------------------------------------------------------------- 6. hyperthermia

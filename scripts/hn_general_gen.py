@@ -103,33 +103,10 @@ BOXES += [
     ], intro="Elective nodal volumes and doses are on the " + wiki("Head_&_Neck/RT_Technique", "RT Technique") + " page.")),
 
     # ------------------------------------------------------------------ time factors
-    (P, S("after:Effect_of_surgery_to_radiotherapy_interval_(SRI)", "Interval from surgery to radiotherapy and package time" + H, [
-        E("NDURE (USA; NCT04030130)", "enhanced navigation vs usual navigation to start postoperative radiotherapy in time", [
-            "Randomised, 176 patients assigned, 145 evaluable (operated, with an indication for radiotherapy); primary endpoint start within 6 weeks of surgery",
-            CIT("39761486"),
-            "Start within 6 weeks 74% vs 39%: risk difference 35% (90% CI 23-48)",
-            "Time to radiotherapy HR 1.82 (90% CI 1.32-2.50) and completion of the treatment package HR 1.67 (1.22-2.29), both in favour of enhanced navigation",
-            "Conclusion: a navigation programme makes timely radiotherapy more likely; survival was not an endpoint of this report",
-        ], read=ab("39761486"), tags=["Randomised trial"]),
-        E("Villemure-Poliquin", "postoperative radiotherapy within 42 days vs later", [
-            "52 studies included",
-            CIT("39744810"),
-            "Later start: adjusted HR for death 1.04 (95% CI 1.03-1.06; 254,189 patients, 16 studies); without overlapping National Cancer Database studies HR 1.10 (1.01-1.20; 52,003 patients, 5 studies)",
-            "Conclusion: starting within 42 days goes with lower mortality; the effect of other cut-offs is unclear",
-        ], read=ab("39744810"), tags=[META]),
-        E("Sanchez-Canteli", "treatment package time (surgery to end of radiotherapy) and surgery-to-radiotherapy interval", [
-            "22 cohort studies, 322,569 patients; mean thresholds 95.21 days for the package and 6.9 weeks for the interval",
-            CIT("40542897"),
-            "Longer package time HR 1.25 and longer interval HR 1.03 (both p&lt;0.0001) for worse survival, with substantial heterogeneity",
-        ], read=ab("40542897"), tags=[META, ABS]),
-        E("Other data on the interval", "size of the problem, and studies with a different result", [
-            ("Meta-analysis of US series: 48.6% (95% CI 41.4-55.9) of patients started more than 6 weeks after surgery; median 45.8 days:", [CIT("37731255")]),
-            ("National Cancer Database, 15,064 patients: mortality rose with each day between day 40 and day 70 after surgery (HR 1.14, 1.01-1.28) and with longer radiotherapy up to 55 days (HR 1.25, 1.11-1.41); time from diagnosis to treatment lost its effect once these were included:", [CIT("29742280")]),
-            ("One series, 386 patients, interval analysed as a continuous variable: no association with OS (HR 1.00, 0.99-1.02):", [CIT("39708715")]),
-        ], read=ab("37731255", "29742280", "39708715"), tags=[META, RETRO]),
-    ], intro="Observational data on hundreds of thousands of patients link a start later than 6 weeks after surgery with slightly higher mortality; the total package time has a larger effect. "
-             "About half of US patients start later than that, and one randomised trial shows that organised navigation can change this. None of it proves cause and effect.")),
-
+    (P, HTML("after:Effect_of_surgery_to_radiotherapy_interval_(SRI)", "<h4>Interval from surgery to radiotherapy (added December 2026)</h4><p>Observational data link a start later than 6 weeks after surgery "
+        "with slightly higher mortality (adjusted HR 1.04, 95% CI 1.03-1.06), and a long total package time with a larger effect. One randomised trial (NDURE) shows that organised navigation makes a timely start more frequent. "
+        "One series of 386 patients found no association with survival (HR 1.00, 95% CI 0.99-1.02; " + GR("Price 2025", "39708715") + "). The trial and the meta-analyses are described on "
+        + wiki("Head_&_Neck/Post-op", "Post-operative Head and Neck") + ".</p>")),
     (P, S("after:Effect_of_surgery_to_radiotherapy_interval_(SRI)", "Treatment interruptions, overall time and time to treatment start" + H, [
         E("RTOG 0129, 0522 and 1016 (NRG; NCT00047008, NCT00265941, NCT01302834)", "interruption of radiotherapy vs none", [
             "1,549 patients: 1,048 p16-positive oropharynx, 501 other locally advanced cancers; 439 (28.3%) had an interruption",

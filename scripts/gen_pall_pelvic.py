@@ -6,6 +6,7 @@ Numbers were read at the sources linked in each entry's "Read at" line during th
 research session for the palliative section. Run: python3 scripts/gen_pall_pelvic.py
 """
 from neoro_lib import E, S, G, HTML, write, write_page, pm, doi, a, wiki
+from hn_general_common import CIT, ABSTRACT
 
 D = "2026-12-22"
 
@@ -297,7 +298,7 @@ BEDDOK = E("ESTRO re-irradiation focus group (Beddok 2026)", "clinical evidence 
     "Median adherence to the 10 mandatory ESTRO-EORTC reporting items 5 of 10 (IQR 4-7); organ function, cumulative organ-at-risk doses and dose-summation methods were often omitted, and only a minority stated type 1 or type 2. Grade 3 or worse toxicity was generally under 10% in the reported series.",
 ], read=[("abstract (University of Glasgow)", "https://eprints.gla.ac.uk/376334")], tags=["Review of congress abstracts", "Abstract only"])
 
-GORTEC = E("GORTEC/GETTEC 98-03 (France and Belgium)", "postoperative re-irradiation with chemotherapy vs observation after salvage surgery for recurrent or second primary head and neck SCC", [
+GORTEC = E("GETTEC-GORTEC salvage surgery trial (France and Belgium; Janot 2008)", "postoperative re-irradiation with chemotherapy vs observation after salvage surgery for recurrent or second primary head and neck SCC", [
     "Randomised phase III, 1999-2005; 130 patients (65 per arm) with a recurrence or second primary in a previously irradiated area, macroscopically complete resection, no distant metastases and good general condition. RT arm: 60 Gy over 11 weeks with concomitant 5-FU and hydroxyurea. Control: wait and see.",
     "Janot F, de Raucourt D, Benhamou E, Ferron C, Dolivet G, Bensadoun RJ, Hamoir M, Gery B, Julieron M, Castaing M, Bardet E, Gregoire V, Bourhis J. Randomized trial of postoperative reirradiation combined with chemotherapy after salvage surgery compared with salvage surgery alone in head and neck carcinoma. J Clin Oncol 2008;26(34):5518-5523. " + pm(18936479) + ".",
     "Disease-free survival significantly improved with re-irradiation, HR 1.68 (95% CI 1.13-2.50), p=0.01 (HR as expressed in the abstract, favouring the RT arm). Overall survival not significantly different (figures not given in the abstract).",
@@ -309,10 +310,10 @@ GORTEC = E("GORTEC/GETTEC 98-03 (France and Belgium)", "postoperative re-irradia
 
 NIVO = E("CA209-9KY (USA, 3 institutions; NCT03521570)", "IMRT re-irradiation 60-66 Gy with concurrent and adjuvant nivolumab for recurrent or second primary head and neck SCC", [
     "Single-arm phase II, 51 patients; previous RT above 40 Gy; RPA class I-II; salvage resection allowed. IMRT 60-66 Gy in 30-33 fractions; nivolumab 240 mg from 2 weeks before RT every 2 weeks x5, then 480 mg every 4 weeks for up to 52 weeks. Primary endpoint: 1-year PFS (40% to 55%).",
-    "Saba NF, McDonald MW, McCook-Veal A, et al. J Clin Oncol 2022;40(16 suppl):6029 (ASCO 2022 poster). Median follow-up 12.5 months.",
-    "1-year PFS 57.8% (95% CI 41.3-71.1%); 1-year overall survival 81.7% (65.2-90.9%). Quality of life stable.",
-    "Toxicity: fatigue 78%, dermatitis 58%, dysphagia 54%; treatment-related lymphopenia above grade 3 in 4%, and colitis, diarrhoea, mucositis and nausea 2% each.",
-], read=[("abstract (ASCO)", "https://ace.asco.org/content/368132/abstract/207070")], tags=["Congress report only", "Not randomised"])
+    CIT("38780927") + " Median follow-up 24.5 months.",
+    "1-year PFS 61.7% (95% CI 49.2-77.4%), above the historical 43.8% (p=0.002). Quality of life stable. The ASCO 2022 report had given 57.8%, and 1-year overall survival 81.7%.",
+    "Toxicity: the most common treatment-related event of grade 3 or higher was lymphopenia (12%).",
+], read=[ABSTRACT("38780927"), ("abstract (ASCO 2022)", "https://ace.asco.org/content/368132/abstract/207070")], tags=["Abstract only", "Not randomised"])
 
 HN_CONSENSUS = G("after:General", "ReCOG, ESTRO re-irradiation focus group and ASTRO 2026: re-irradiation for recurrent head and neck SCC", [
     ("Patient selection", "Review the previous plan to separate in-field from marginal failure (high, 100%). Avoid re-irradiation for recurrence within 6 months except for urgent palliation (high, 100%); at 6-12 months only in highly selected cases (high, 88%). Postoperative re-irradiation for RPA class I (resected recurrence more than 2 years after the first RT) with positive margins or extracapsular extension (high, 100%); consider it when R0 resection is unlikely even without clearly positive margins (moderate, 82%). Generally no curative-intent re-irradiation for RPA class III (moderate, 76%).", ""),
@@ -581,7 +582,7 @@ def reirradiation():
 <li><b>Definitions and reporting:</b> the ESTRO-EORTC 2022 consensus separates re-irradiation type 1 (overlapping volumes) and type 2 (no overlap but cumulative-dose concern) from repeat organ and repeat irradiation, lists required reporting items, and advises summing doses as EQD2 or BED. A 2026 review of ESTRO 2025 abstracts found that studies reported a median of only 5 of the 10 mandatory items.</li>
 <li><b>UK practice:</b> the RCR 2024 principles ask for MDT and RT-forum review, ideally 6 months or more after the first course, and advise against SABR re-irradiation where tumour infiltrates the lumen of a hollow viscus outside trials.</li>
 <li><b>Palliative intent:</b> with limited life expectancy, re-irradiation for symptom control may be considered despite excessive cumulative doses (ESTRO-EORTC, 76% agreement).</li>
-<li><b>Head and neck:</b> GORTEC 98-03 is the one randomised phase III re-irradiation trial listed here: postoperative re-irradiation with chemotherapy improved disease-free survival but not overall survival, with more late toxicity. The randomised phase II SOAR-HN trial (ASTRO 2026 congress report, no figures) reported less grade 3 or worse toxicity with SBRT than with conventional re-irradiation and no survival difference.</li>
+<li><b>Head and neck:</b> in the GETTEC-GORTEC randomised phase III trial (Janot 2008), postoperative re-irradiation with chemotherapy improved disease-free survival but not overall survival, with more late toxicity. Further trials are on """ + HN_REC + """. The randomised phase II SOAR-HN trial (ASTRO 2026 congress report, no figures) reported less grade 3 or worse toxicity with SBRT than with conventional re-irradiation and no survival difference.</li>
 <li><b>ReCOG/ESTRO/ASTRO 2026 head and neck consensus:</b> no re-irradiation within 6 months of the first course except for urgent palliation (100% agreement); SBRT about 40 Gy in 5 fractions; IMRT preferred over SBRT for tumours over 25 cc; cumulative carotid dose below 120-125 Gy EQD2 where feasible, cord D0.1cc 50 Gy or less and brainstem 55 Gy or less. See also """ + HN_REC + """.</li>
 <li>Site guidance: the ESTRO 2026 thoracic guideline, the American Radium Society 2025 lung criteria and a 2026 pooled oesophageal dose-toxicity analysis on """ + REIRR_LUNG + ", the pelvic SABR Delphi limits on " + REIRR_PELVIS + """.</li>
 </ul>""")
@@ -592,7 +593,7 @@ def reirradiation():
     pelvis = HTML("after:Pelvic_Reirradiation", "<p>The <b>2021 international Delphi consensus on pelvic SABR re-irradiation</b>, with cumulative EQD2 limits for the bladder, bowel and sacral plexus, and systematic reviews of rectal re-irradiation are summarised on " + REIRR_PELVIS + ".</p>")
     abd = HTML("after:Abdominal_Reirradiation", "<p>Guideline statements on abdominal re-irradiation (ASTRO 2026 gastric guideline, RCR 2024) are on " + REIRR_ABD + "; haemostatic re-irradiation for gastric bleeding is on " + HEMO + ".</p>")
     write("Reirradiation",
-          "Reirradiation: ESTRO-EORTC 2022 consensus (definitions, reporting, decision statements; accepted manuscript); RCR 2024 principles; Beddok 2026 reporting review; GORTEC 98-03; SOAR-HN (ASTRO 2026 congress report); nivolumab re-irradiation phase II; ReCOG/ESTRO/ASTRO 2026 head and neck consensus (full statements, agreement levels, cumulative dose limits)",
+          "Reirradiation: ESTRO-EORTC 2022 consensus (definitions, reporting, decision statements; accepted manuscript); RCR 2024 principles; Beddok 2026 reporting review; GETTEC-GORTEC salvage surgery trial; SOAR-HN (ASTRO 2026 congress report); nivolumab re-irradiation phase II; ReCOG/ESTRO/ASTRO 2026 head and neck consensus (full statements, agreement levels, cumulative dose limits)",
           D, [top, hn, HN_CONSENSUS, report, RCR, ESTRO_EORTC, abd, lung, pelvis])
 
 

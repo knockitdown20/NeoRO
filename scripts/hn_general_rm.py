@@ -287,13 +287,11 @@ METRO = [
       read=[ABSTRACT("41604598")], tags=[ABS]),
     E("Other randomised trials from India", "related questions in recurrent or metastatic disease", [
         "Poor performance status (ECOG 2-3), drug treatment vs best supportive care: see " + wiki("Head_&_Neck/Palliation", "Head and neck palliation"),
-        L("RMAC, 6 months of metronomic adjuvant therapy vs observation after salvage surgery, not fit for reirradiation: no gain, "
-          "2-year OS 48% vs 65.5% (HR 1.7, 95% CI 0.94-3.08)", "35367787"),
         L("Early palliative care added to palliative systemic therapy (phase III, n=180): no effect on quality of life or OS (HR 1.01, 95% CI 0.74-1.35)", "33606023"),
         L("Pantoprazole added to chemotherapy (phase II, n=120): median OS 5.6 vs 5.4 months, no gain", "38129716"),
         L("Triple metronomic therapy + low-dose nivolumab vs paclitaxel/carboplatin (phase IV; allocation not described as random in the abstract, n=154): "
           "median OS 15.13 vs 9.8 months (p&lt;0.01)", "41104574")],
-      read=[ABSTRACT("35367787"), ABSTRACT("33606023"), ABSTRACT("38129716"), ABSTRACT("41104574")], tags=[ABS]),
+      read=[ABSTRACT("33606023"), ABSTRACT("38129716"), ABSTRACT("41104574")], tags=[ABS]),
 ]
 
 FIRST_IO += [
