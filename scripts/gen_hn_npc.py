@@ -60,7 +60,7 @@ NEWS = {
         "<b>Metronomic capecitabine</b> for one year after chemoradiotherapy improved overall survival (HR 0.53, 95% CI 0.31-0.91).",
         "<b>PD-1 inhibitors</b> improved 3-year event- or progression-free survival in three phase III trials (HR 0.51-0.59), without an overall survival benefit so far. With toripalimab throughout, leaving out concurrent cisplatin was non-inferior.",
         "<b>Smaller volumes:</b> phase III trials support upper-neck radiotherapy in N0-1, sparing of the medial retropharyngeal nodes, and planning on the tumour left after induction chemotherapy.",
-        "<b>Recurrence:</b> endoscopic surgery beat IMRT in resectable disease (3-year OS 85.8% vs 68.0%), and twice-daily small fractions beat standard fractions in advanced recurrence (74.6% vs 55.0%), with fewer fatal late complications.",
+        "<b>Recurrence:</b> endoscopic surgery gave better survival than IMRT in resectable disease (3-year OS 85.8% vs 68.0%), and twice-daily small fractions better survival than standard fractions in advanced recurrence (74.6% vs 55.0%), with fewer fatal late complications.",
         "<b>De novo metastatic disease:</b> the benefit of locoregional radiotherapy rests on one trial from before the PD-1 era; randomised results with PD-1 inhibitors are awaited.",
     ],
 }
@@ -111,7 +111,7 @@ def title(sec):
 
 
 def slug(t):
-    return "npc-" + re.sub(r"[^a-z0-9]+", "-", t.lower()).strip("-")[:60]
+    return "npc-" + re.sub(r"[^a-z0-9]+", "-", t.lower())[:60].strip("-")
 
 
 def heading_order(page):
