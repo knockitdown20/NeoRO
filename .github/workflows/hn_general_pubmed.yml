@@ -1,6 +1,10 @@
 name: PubMed search for the head and neck update
+run-name: "HN general PubMed ${{ inputs.tag }}"
 on:
   workflow_dispatch:
+    inputs:
+      tag: {description: "label for this run", default: ""}
+      q: {description: "query JSON (same form as data/hn_general_queries.json); empty = use that file", default: ""}
   push:
     branches: [main]
     paths: ["data/hn_general_queries.json"]
@@ -11,7 +15,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: python3 -u scripts/hn_general_pubmed.py data/hn_general_queries.json out
+      - env:
+          Q: ${{ inputs.q }}
+        run: |
+          if [ -n "$Q" ]; then printf '%s' "$Q" > q.json; else cp data/hn_general_queries.json q.json; fi
+          python3 -u scripts/hn_general_pubmed.py q.json out
       - env:
           GH_TOKEN: ${{ github.token }}
         run: |
