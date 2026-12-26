@@ -1,0 +1,19 @@
+name: PubMed search for the head and neck update
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["data/hn_general_queries.json"]
+permissions:
+  contents: read
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -u scripts/hn_general_pubmed.py data/hn_general_queries.json out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hn-general-pubmed
+          path: out
+          retention-days: 14
