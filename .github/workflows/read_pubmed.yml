@@ -1,0 +1,28 @@
+name: Read PubMed records for an update
+run-name: read-${{ inputs.tag }}
+on:
+  workflow_dispatch:
+    inputs:
+      request:
+        description: "JSON request, see scripts/read_pubmed.py"
+        required: true
+      tag:
+        description: "Name for the result"
+        default: "x"
+permissions:
+  contents: read
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: scripts
+      - env:
+          REQUEST: ${{ inputs.request }}
+        run: python3 -u scripts/read_pubmed.py result.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: read-${{ inputs.tag }}
+          path: result.json
+          retention-days: 3
