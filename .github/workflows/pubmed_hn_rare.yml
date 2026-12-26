@@ -1,22 +1,37 @@
 name: PubMed search for the head and neck rare-site updates
 run-name: "pubmed ${{ inputs.tag }}"
+# Puts each result on a temporary branch tmp-hn-rare/<tag>; a run with tag "cleanup" deletes all of those branches.
 on:
   workflow_dispatch:
     inputs:
-      tag: {description: "label for this request", required: true}
+      tag: {description: "label for this request (letters and digits), or cleanup", required: true}
       req: {description: "JSON with queries and/or pmids", required: true}
 permissions:
-  contents: read
+  contents: write
 jobs:
   search:
+    if: inputs.tag != 'cleanup'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - run: python3 -u scripts/hn_rare_pubmed.py
         env:
           REQ: ${{ inputs.req }}
-      - uses: actions/upload-artifact@v4
-        with:
-          name: pubmed
-          path: pubmed_out.json
-          retention-days: 1
+      - run: |
+          case "$TAG" in *[!a-z0-9]*|"") exit 1;; esac
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -q --orphan "tmp-hn-rare/$TAG"
+          git rm -rq --cached .
+          git add -f pubmed_out.json
+          git commit -qm "Temporary PubMed search result"
+          git push -q origin "tmp-hn-rare/$TAG"
+        env:
+          TAG: ${{ inputs.tag }}
+  cleanup:
+    if: inputs.tag == 'cleanup'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          for b in $(git ls-remote --heads origin 'refs/heads/tmp-hn-rare/*' | awk '{print $2}'); do git push origin ":$b"; done
