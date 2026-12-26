@@ -595,7 +595,7 @@ TRANSF = S("after:Transfusion", "Transfusion: final analyses of DAHANCA 5 and 7"
     ], read=ab(21790306, 20970213), tags=[RND, ABS]),
 ], intro="This answers the question left open in the text below.")
 
-ETA = S("after:Etanidazole", "The second randomised trial", [
+ETA = S("after:Etanidazole", "Etanidazole: the European randomised trial", [
     E("European etanidazole trial (Eschwege 1997)", "66-74 Gy with vs without etanidazole 2 g/m2 three times a week, 17 doses", [
         "Randomised, 27 centres, 1987-1990, 374 patients.",
         "Eschwege F, Sancho-Garnier H, Chassagne D, Brisgand D, et al. Int J Radiat Oncol Biol Phys 1997;39(2):275-281." + sp(PL("Results of a European randomized trial of Etanidazole combined with radiotherapy in head and neck carcinomas", "Eschwege", 1997, pmid=9308928, doi="10.1016/s0360-3016(97)00327-1")) + ".",
