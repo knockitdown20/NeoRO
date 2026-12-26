@@ -41,10 +41,15 @@ def CIT(pmid):
     return f"{_t(au)}. {_t(x['title'].rstrip('.'))}. {_t(ref)}. " + ", ".join(links) + "."
 
 
+def _surname(x):
+    """First author's surname; keeps compound names ('van Zandwijk') whole."""
+    return x['authors'][0].rsplit(' ', 1)[0] if x['authors'] else ''
+
+
 def ABSTRACT(pmid):
     """'Read at' link for a PubMed abstract."""
     x = _rec(pmid)
-    return (f"PubMed abstract ({x['authors'][0].split()[0] if x['authors'] else ''} {x['year']})", f"https://pubmed.ncbi.nlm.nih.gov/{pmid}/")
+    return (f"PubMed abstract ({_surname(x)} {x['year']})", f"https://pubmed.ncbi.nlm.nih.gov/{pmid}/")
 
 
 def FULL(pmid):
@@ -52,7 +57,7 @@ def FULL(pmid):
     x = _rec(pmid)
     if not x["pmc"]:
         raise SystemExit(f"PMID {pmid} has no PMC full text")
-    return (f"PMC full text ({x['authors'][0].split()[0] if x['authors'] else ''} {x['year']})", f"https://pmc.ncbi.nlm.nih.gov/articles/{x['pmc']}/")
+    return (f"PMC full text ({_surname(x)} {x['year']})", f"https://pmc.ncbi.nlm.nih.gov/articles/{x['pmc']}/")
 
 
 def GR(label, pmid):

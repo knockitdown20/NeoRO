@@ -207,7 +207,7 @@ COMBO_INTRO = ("Adding a taxane to cisplatin/5-FU improves survival over cisplat
 
 KN = [
  E("KEYNOTE-689 (international; NCT03765918)", "perioperative pembrolizumab + standard treatment vs standard treatment alone, resectable stage III-IVA", [
-  "Open-label randomised phase III, n = 714 (363 vs 351), randomised December 2018 to October 2023; oral cavity 61%, larynx 22%, oropharynx 10%, hypopharynx 8%; HPV-positive oropharynx 4%, CPS below 1 3.8%; stage IVA about 74% of those operated on",
+  "Open-label randomised phase III, n = 714 (363 vs 351), randomised December 2018 to October 2023; oral cavity 61%, larynx 22%, oropharynx 10%, hypopharynx 8%; HPV-positive oropharynx 4%, CPS below 1 in 3.8%; stage IVA about 74% of those operated on",
   ("Treatment:", ["pembrolizumab 200 mg every 3 weeks: 2 cycles before surgery, 3 with postoperative RT, then 12 alone",
    "both arms: surgery, then RT 60 Gy in 30 fractions (low risk), 66 Gy in 33 fractions with cisplatin 100 mg/m2 every 3 weeks x3 (high risk), or 70 Gy in 35 fractions with cisplatin (gross residual disease)"]),
   "Primary endpoint event-free survival (EFS), tested in turn in CPS 10 or more, CPS 1 or more, then all patients; first interim analysis, median follow-up 38.3 months",
