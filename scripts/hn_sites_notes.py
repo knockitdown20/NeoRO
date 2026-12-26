@@ -38,7 +38,7 @@ NEW = {
     "Hypopharynx": [
         "EORTC 24891, 10 years: induction chemotherapy with RT for responders was non-inferior to immediate surgery for survival (HR 0.88).",
         "GORTEC 2000-01, 10 years: adding docetaxel to induction improved larynx preservation (70.3% vs 46.5%), not overall survival.",
-        "Induction chemotherapy with a PD-1 inhibitor preserved about 70% of larynges in single-arm phase II trials; no randomised trial has reported on larynx preservation.",
+        "Induction chemotherapy with a PD-1 inhibitor: single-arm phase II trials report larynx preservation from 70.0% to 93.3%, with different definitions and short follow-up. No randomised trial has reported on this endpoint.",
     ],
     "Larynx/Staging": [
         "The eighth edition of AJCC stays in force for the larynx in 2026.",

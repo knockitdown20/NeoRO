@@ -99,6 +99,8 @@ def main():
             if new:
                 sec = sec.replace(f'data-place="{place_of(sec)}"', f'data-place="{new}"', 1)
             sec = re.sub(r"\s*\((?:added|updated) December 2026\)", "", sec)
+            # the grade belongs on the line of the recommendation, not after its supporting papers
+            sec = re.sub(r'(<div class="gl-refs">(?:(?!</div>).)*</div>)\s*(<span class="lvl">[^<]*</span>)', r" \2\1", sec)
             pages.setdefault(page, []).append(sec)
         for page, ns in m.NAMES.items():
             page = page[len(HN):]
