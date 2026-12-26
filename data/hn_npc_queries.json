@@ -18,5 +18,6 @@
   "y2026": "(nasopharyn*[ti] OR nasopharyngeal carcinoma[majr] OR NPC[ti]) AND (carcinoma OR cancer) AND 2026:2027[dp] AND (radiotherapy[tiab] OR chemoradiotherapy[tiab] OR trial[tiab])"
  },
  "pmids": [],
- "fulltext": []
+ "fulltext": [],
+ "round": 2
 }

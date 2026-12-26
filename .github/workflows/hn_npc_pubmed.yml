@@ -5,15 +5,18 @@ on:
     branches: [main]
     paths: ["data/hn_npc_queries.json"]
 permissions:
-  contents: read
+  contents: write
 jobs:
   read:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - run: python3 -u scripts/hn_npc_pubmed.py data/hn_npc_queries.json out
-      - uses: actions/upload-artifact@v4
-        with:
-          name: hn-npc-records
-          path: out
-          retention-days: 3
+      - name: Put the result on the working branch tmp-hn-npc (not part of the site)
+        run: |
+          mkdir /tmp/w && cp -r out/. /tmp/w/ && cd /tmp/w
+          git init -q -b tmp-hn-npc .
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A && git commit -qm "PubMed records read for the nasopharynx pages (temporary)"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" tmp-hn-npc
