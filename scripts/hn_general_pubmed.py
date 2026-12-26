@@ -4,7 +4,8 @@
 Usage: python3 scripts/hn_general_pubmed.py data/hn_general_queries.json out/
 queries: {"searches": {name: PubMed term}, "pmids": [...], "pmc": [PMC ids for open-access full text], "dois": [...]}
 Writes out/records.json (pmid -> citation and abstract), out/hits.json (name -> pmids) and out/pmc/<id>.txt.
-The result is kept as a workflow artifact, not in the repository, because abstracts belong to their publishers.
+The result is stored as an unattached git blob (its id is in the run's notice), not committed, because abstracts
+belong to their publishers.
 """
 import json, os, re, sys, time, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
