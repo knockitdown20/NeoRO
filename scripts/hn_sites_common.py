@@ -12,8 +12,10 @@ from neoro_lib import ROOT, a, esc
 
 D = "2026-12-26"
 REFS = {}
-# Matches below 0.85 that were checked by hand (journal, year, first author and DOI agree).
+# Looked up by pmids_hn_sites.yml and checked by hand (title, journal, year, first author and DOI agree). Kept here because
+# the workflow rewrites its result file each time the list of references changes.
 HAND_CHECKED = {
+    "Jang_2025_Guidelines for the Treatment of Laryngea": "40199514",
 }
 _PMIDS_FILE = os.path.join(ROOT, "data", "pmids_hn_sites.json")
 try:
@@ -26,8 +28,10 @@ def _lookup(title, first, year, pmid, doi):
     key = f"{first}_{year}_{title[:40]}"
     if pmid:
         return str(pmid)
+    if key in HAND_CHECKED:
+        return HAND_CHECKED[key]
     hit = _PM.get(key)
-    if hit and hit.get("pmid") and ((hit.get("score") or 0) >= 0.85 or hit["pmid"] == HAND_CHECKED.get(key)):
+    if hit and hit.get("pmid") and (hit.get("score") or 0) >= 0.85:
         return hit["pmid"]
     REFS[key] = {"first": first, "title": title, "year": str(year), **({"doi": doi} if doi else {})}
     return None
