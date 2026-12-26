@@ -1,0 +1,22 @@
+{
+ "queries": {
+  "rct": "(nasopharyn*[ti] OR nasopharyngeal carcinoma[majr] OR NPC[ti]) AND (carcinoma OR cancer) AND randomized controlled trial[pt]",
+  "phase3": "(nasopharyn*[ti] OR nasopharyngeal carcinoma[majr] OR NPC[ti]) AND (carcinoma OR cancer) AND (\"phase III\"[tiab] OR \"phase 3\"[tiab] OR randomised[tiab] OR randomized[ti] OR \"randomized trial\"[tiab] OR \"randomized clinical trial\"[tiab] OR \"randomized controlled\"[tiab] OR \"non-inferiority\"[tiab] OR noninferiority[tiab])",
+  "meta": "(nasopharyn*[ti] OR nasopharyngeal carcinoma[majr] OR NPC[ti]) AND (carcinoma OR cancer) AND (meta-analysis[pt] OR meta-analysis[ti] OR metaanalysis[ti] OR \"systematic review\"[ti] OR \"pooled analysis\"[ti] OR \"individual patient data\"[tiab] OR \"Cochrane Database Syst Rev\"[ta])",
+  "guide": "(nasopharyn*[ti] OR nasopharyngeal carcinoma[majr] OR NPC[ti]) AND (carcinoma OR cancer) AND (guideline*[ti] OR guideline[pt] OR practice guideline[pt] OR consensus[ti] OR recommendation*[ti] OR delphi[tiab] OR atlas[ti])",
+  "particle": "(nasopharyn*[ti] OR nasopharyngeal carcinoma[majr] OR NPC[ti]) AND (carcinoma OR cancer) AND (proton*[ti] OR carbon[ti] OR \"intensity-modulated proton\"[tiab])",
+  "recurrent": "(nasopharyn*[ti] OR nasopharyngeal carcinoma[majr] OR NPC[ti]) AND (carcinoma OR cancer) AND recurren*[ti] AND (radiotherapy[tiab] OR reirradiation[tiab] OR re-irradiation[tiab] OR nasopharyngectomy[tiab] OR stereotactic[tiab]) AND 2010:2027[dp]",
+  "stage": "(nasopharyn*[ti] OR nasopharyngeal carcinoma[majr] OR NPC[ti]) AND (carcinoma OR cancer) AND (staging[ti] OR TNM[ti] OR AJCC[ti] OR \"9th edition\"[tiab] OR \"ninth edition\"[tiab] OR \"eighth edition\"[ti] OR \"8th edition\"[ti])",
+  "volume": "(nasopharyn*[ti] OR nasopharyngeal carcinoma[majr] OR NPC[ti]) AND (carcinoma OR cancer) AND (\"elective\"[ti] OR \"target volume\"[ti] OR contour*[ti] OR delineation[ti] OR \"reduced-volume\"[tiab] OR \"reduced volume\"[tiab] OR \"de-escalat*\"[tiab] OR \"reduced-dose\"[tiab] OR \"reduced dose\"[tiab])",
+  "ebv": "(nasopharyn*[ti] OR nasopharyngeal carcinoma[majr] OR NPC[ti]) AND (carcinoma OR cancer) AND (screening[ti] OR \"EBV DNA\"[ti] OR \"Epstein-Barr virus DNA\"[ti]) AND 2012:2027[dp]",
+  "meta_npc": "(nasopharyn*[ti] OR nasopharyngeal carcinoma[majr] OR NPC[ti]) AND (carcinoma OR cancer) AND metastatic[ti] AND (radiotherapy[tiab] OR \"PD-1\"[tiab] OR gemcitabine[tiab]) AND 2012:2027[dp]",
+  "io": "(nasopharyn*[ti] OR nasopharyngeal carcinoma[majr] OR NPC[ti]) AND (carcinoma OR cancer) AND (toripalimab OR camrelizumab OR tislelizumab OR sintilimab OR pembrolizumab OR nivolumab OR penpulimab OR \"PD-1\"[ti] OR cadonilimab OR ivonescimab OR avelumab OR atezolizumab) AND (trial[tiab] OR phase[tiab]) AND 2016:2027[dp]",
+  "brachy": "(nasopharyn*[ti] OR nasopharyngeal carcinoma[majr] OR NPC[ti]) AND (carcinoma OR cancer) AND (brachytherapy[ti] OR \"dose escalation\"[tiab] OR boost[ti] OR hypofraction*[tiab] OR \"simultaneous integrated boost\"[ti])",
+  "tox": "(nasopharyn*[ti] OR nasopharyngeal carcinoma[majr] OR NPC[ti]) AND (carcinoma OR cancer) AND (\"temporal lobe\"[ti] OR hearing[ti] OR xerostomia[ti] OR hypothyroid*[ti] OR \"carotid blowout\"[tiab]) AND 2010:2027[dp]",
+  "early": "(nasopharyn*[ti] OR nasopharyngeal carcinoma[majr] OR NPC[ti]) AND (carcinoma OR cancer) AND (\"stage II\"[ti] OR \"stage I\"[ti] OR \"early-stage\"[ti] OR \"low-risk\"[ti])",
+  "epi": "(nasopharyn*[ti] OR nasopharyngeal carcinoma[majr] OR NPC[ti]) AND (carcinoma OR cancer) AND (incidence[ti] OR epidemiology[ti] OR GLOBOCAN[tiab]) AND 2018:2027[dp]",
+  "y2026": "(nasopharyn*[ti] OR nasopharyngeal carcinoma[majr] OR NPC[ti]) AND (carcinoma OR cancer) AND 2026:2027[dp] AND (radiotherapy[tiab] OR chemoradiotherapy[tiab] OR trial[tiab])"
+ },
+ "pmids": [],
+ "fulltext": []
+}

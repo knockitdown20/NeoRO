@@ -1,0 +1,19 @@
+name: Read PubMed records for the nasopharynx pages
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["data/hn_npc_queries.json"]
+permissions:
+  contents: read
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -u scripts/hn_npc_pubmed.py data/hn_npc_queries.json out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hn-npc-records
+          path: out
+          retention-days: 3
