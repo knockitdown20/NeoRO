@@ -6,6 +6,7 @@ A page path is either a wikibook page with updates/<path>.html or figures/<path>
 Checks that every data-place anchor exists, that the summary and date lines are there, and that
 every /wiki/ link in the additions points to a page in the book (or a NeoRO page).
 """
+import html
 import os
 import re
 import sys
@@ -36,7 +37,7 @@ for path in sys.argv[1:]:
                 print(f"FAIL {path}: missing '<!-- {need} ... -->'"); bad += 1
     else:
         print(f"FAIL {path}: no updates/, figures/ or neoro_pages/ file"); bad += 1; continue
-    for url in LINK.findall(text):
+    for url in map(html.unescape, LINK.findall(text)):
         if not b.resolve_title(url[6:]):
             print(f"FAIL {path}: link {url} does not point to a book or NeoRO page"); bad += 1
     for name in re.findall(r'src="asset:([^"]+)"', text):
