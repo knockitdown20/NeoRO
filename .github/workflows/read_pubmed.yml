@@ -10,7 +10,7 @@ on:
         description: "Name for the result"
         default: "x"
 permissions:
-  contents: read
+  contents: write   # only to store the unattached blob
 jobs:
   read:
     runs-on: ubuntu-latest
@@ -21,8 +21,10 @@ jobs:
       - env:
           REQUEST: ${{ inputs.request }}
         run: python3 -u scripts/read_pubmed.py result.json
-      - uses: actions/upload-artifact@v4
-        with:
-          name: read-${{ inputs.tag }}
-          path: result.json
-          retention-days: 3
+      - name: Hand the result over as an unattached git blob (nothing is committed)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gzip -9 result.json
+          python3 -c "import base64,json;json.dump({'content':base64.b64encode(open('result.json.gz','rb').read()).decode(),'encoding':'base64'},open('b.json','w'))"
+          echo "::notice title=blob::$(gh api repos/${{ github.repository }}/git/blobs --input b.json -q .sha)"

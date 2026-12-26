@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Read PubMed records, open-access full texts and trial registrations through the official APIs.
 
-Runs on GitHub Actions (.github/workflows/read_pubmed.yml, started by hand or with `gh api`); the result is a
-workflow artifact, nothing is committed. Request (JSON in the REQUEST environment variable):
+Runs on GitHub Actions (.github/workflows/read_pubmed.yml, started by hand or with `gh api`); the result is
+stored as an unattached git blob (its id is in the run's notice), nothing is committed. Request (JSON in the REQUEST environment variable):
   {"search": ["PubMed query", ...], "n": 15,          titles and abstracts of the best matches
    "pmid": ["12345678", ...],                         titles and abstracts
    "pmc": ["PMC1234567", ...],                        open-access full text (E-utilities, db=pmc)
