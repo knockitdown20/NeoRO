@@ -451,7 +451,7 @@ SEQ_SMALL = E("Small randomised trials of how to give induction chemotherapy bef
 # ====================================================== induction + CRT vs CRT
 
 SUN = E("Sun Yat-sen TPF trial (China; NCT01245959) - long-term results", "TPF induction then chemoradiotherapy vs chemoradiotherapy alone, stage III-IVB except T3-4N0", [
-    "Updates the 'China; 2016' entry above. Randomised phase III, 10 centres, March 2011 - August 2013; 480 patients aged 18-59 (241 vs 239). TPF: docetaxel 60 mg/m2 day 1, cisplatin 60 mg/m2 day 1, 5-FU 600 mg/m2/day days 1-5, every 3 weeks for 3 cycles. Both arms: IMRT with cisplatin 100 mg/m2 every 3 weeks x3. Primary endpoint: failure-free survival (FFS).",
+    "Updates the 'China; 2016' entry below. Randomised phase III, 10 centres, March 2011 - August 2013; 480 patients aged 18-59 (241 vs 239). TPF: docetaxel 60 mg/m2 day 1, cisplatin 60 mg/m2 day 1, 5-FU 600 mg/m2/day days 1-5, every 3 weeks for 3 cycles. Both arms: IMRT with cisplatin 100 mg/m2 every 3 weeks x3. Primary endpoint: failure-free survival (FFS).",
     C("27686945") + " Long-term: " + C("30613964"),
     ("Outcomes (TPF vs none):", [
         "Median follow-up 45 months: 3-year FFS 80% (95% CI 75-85) vs 72% (66-78), HR 0.68 (0.48-0.97), p=0.034.",
@@ -838,6 +838,12 @@ EPSTAR = E("EP-STAR (China; NCT04072107)", "treatment adapted to EBV DNA clearan
     "Conclusion: a promising strategy; because the comparison was not randomised it does not prove that adapting treatment helps.",
 ], read=[PA("41813900"), ("Trial record (doses)", EPREC), ("NSFC news (risk groups)", NSFC)], tags=["Non-randomised phase II", ABS])
 
+EGCG = E("EGCG after treatment (Taiwan, TCOG T2312; NCT01744587)", "green tea extract epigallocatechin gallate vs placebo for 3 years in patients in remission with negative plasma EBV DNA", [
+    "Randomised, multicentre, 353 patients, 327 evaluable (161 vs 166). Primary endpoint: EBV reactivation.",
+    "Tsai HJ, Cheng SH, Yang SN, et al. A randomized trial to evaluate the effect of epigallocatechin gallate (EGCG) on EBV reactivation in patients with nasopharyngeal carcinoma in remission - the TCOG T2312 study. Eur J Cancer 2026;248:117445." + sp(PL("A randomized trial to evaluate the effect of epigallocatechin gallate (EGCG) on EBV reactivation in patients with nasopharyngeal carcinoma in remission", "Tsai", 2026, pmid=42833136, doi="10.1016/j.ejca.2026.117445")),
+    "No difference in EBV DNA reactivation or recurrence. Plasma EBV DNA turning positive during follow-up went with a high recurrence rate and shorter survival; the authors suggest it for surveillance.",
+], read=[("PubMed abstract", "https://pubmed.ncbi.nlm.nih.gov/42833136/")], tags=[ABS])
+
 TWO = E("Two vs three cycles of concurrent cisplatin in EBV DNA-selected low-risk disease (China; NCT02871518)", "stage III-IVB with EBV DNA below 4,000 copies/mL, no induction", [
     "Randomised phase II non-inferiority trial (margin 10%), September 2016 - October 2018; 332 patients (166 vs 166). IMRT with cisplatin 100 mg/m2 every 3 weeks x2 or x3. Primary endpoint: PFS.",
     C("34990291") + " 5-year results: " + C("41245547"),
@@ -876,7 +882,7 @@ BOXES = [
             intro="No randomised trial met its primary endpoint for one sequence over the other; induction is completed more often and, in N2-3 disease, gave better distant control.")),
     (ADV, S(ADJ, "Adjuvant chemotherapy after chemoradiotherapy: later trials", [METRO, MIAO, LIU, CHEN, ADJ_SMALL, ORAL, ADJ_META],
             intro="Adjuvant cisplatin-5-FU does not improve outcome after chemoradiotherapy; capecitabine does (FFS in two trials, OS in the metronomic trial).")),
-    (ADV, S(ADJ, "Treatment guided by plasma EBV DNA", [N0502, EPSTAR, TWO, TIL, WHO_BEN],
+    (ADV, S(ADJ, "Treatment guided by plasma EBV DNA", [N0502, EPSTAR, TIL, EGCG, WHO_BEN],
             intro="Plasma EBV DNA is strongly prognostic; no randomised trial has yet shown that treatment changed because of it improves survival, but it can select patients for less cisplatin.")),
 ]
 

@@ -229,6 +229,11 @@ def c(pmid):
     return f"{_t(au)}. {_t(ti)}. {_t(ref)}." + sp(PL(ti, au.split()[0], yr, pmid=pmid, doi=doi)) + "."
 
 
+def x(pmid, label, title, first, year):
+    """Short link for papers added after the coverage check."""
+    return GR(label, title, first, year, pmid=pmid)
+
+
 def l(pmid):
     """Short link for grouped entries: 'Surname, Journal Year'."""
     au, ti, jo, yr = C[str(pmid)][:4]
@@ -247,6 +252,9 @@ def ft(pmid):
 
 CHOWL = GR("Chow, Radiother Oncol 2019", "Radiation-induced hypoglossal nerve palsy after definitive radiotherapy for nasopharyngeal carcinoma: Clinical predictors and dose-toxicity relationship", "Chow", 2019, pmid=31252300)
 SET = "after:Side_Effect_Trials"
+
+
+
 
 # ================================================================== dose table
 
@@ -428,6 +436,8 @@ TUBES = E("Ventilation tubes: randomised trials", "adds to the Hong Kong 2002 tr
     l(12512893) + ": the 2002 trial below; its abstract adds that both groups had a smaller air-bone gap after radiotherapy and that tubes had no harmful effect on hearing up to 4 years. The number of patients is not in the abstract.",
     l(12838861) + ": China, randomised, 58 patients with effusion before radiotherapy (51 evaluated at 6 months). Nasal cleansing plus tympanic puncture vs myringotomy or tube: effective in 82.1% vs 57.1% (p less than 0.05); complications 3.6% vs 28.6% (p less than 0.05).",
     l(23937016) + ": China, tympanostomy tube to prevent effusion after radiotherapy; no abstract, results not read.",
+    x(28540514, "Charusripan, Eur Arch Otorhinolaryngol 2017", "The effectiveness of myringotomy and ventilation tube insertion versus observation in post-radiation otitis media with effusion", "Charusripan", 2017) + ": Thailand, randomised, 43 patients with effusion that persisted after radiotherapy, tube vs observation. Mean air conduction threshold 38.15 vs 52.04 dB (p=0.01), air-bone gap 9.30 vs 27.30 dB (p less than 0.001); complications in 10%; effusion returned in all 6 patients whose tube fell out.",
+    x(18818551, "Xu, Laryngoscope 2008", "The treatment for postirradiation otitis media with effusion: a study of three methods", "Xu", 2008) + ": quasi-randomised, 96 patients (135 ears). Cured at 2 years: puncture and aspiration 37.8%, fenestration 46.7%, grommet 51.1%; chronic suppurative otitis media 4.4%, 6.7% and 11.1%.",
 ], read=[ab(3281542), ab(12512893), ab(12838861)], tags=[ABS])
 
 OMEMA = E("Otitis media with effusion after radiotherapy: meta-analysis", "observational studies in NPC", [
@@ -441,6 +451,7 @@ HEARRCT = E("Other randomised studies on hearing", "one line each", [
     l(23937010) + ": 60 patients, standardised myrtol 0.3 g three times daily for 3 months vs nothing; effusion after radiotherapy 23.33% vs 56.67% (p less than 0.01).",
     l(26112091) + ": 36 patients; TPF induction then carboplatin chemoradiotherapy vs conventional concurrent chemoradiotherapy. Sensorineural loss at speech frequencies 10% vs 50% (p=0.0027).",
     l(26309227) + ": not randomised, 53 patients; IV methylprednisolone for 14 days during radiotherapy went with better hearing thresholds at 1 year.",
+    x(16622266, "Low, J Clin Oncol 2006", "Sensorineural hearing loss after radiotherapy and chemoradiotherapy: a single, blinded, randomized study", "Low", 2006) + ": Singapore, blinded, randomised, 115 evaluated; concurrent and adjuvant cisplatin with RT vs RT alone. Hearing was worse with cisplatin at 0.5-2 kHz at 1 year (p=0.001) and 2 years (p=0.03), and at 4 kHz at every visit; the authors ask for separate inner ear limits when chemotherapy is given.",
 ], read=[ab(23937010), ab(26112091), ab(26309227)], tags=[ABS])
 
 HEARDOSE = E("Dose-response series for hearing", "one line each", [
@@ -460,7 +471,7 @@ HEAR = S(SET, "Hearing loss and otitis media", [TUBES, OMEMA, HEARRCT, HEARDOSE]
 
 ACU3 = E("True vs sham acupuncture, phase III (USA and China; NCT01266044)", "acupuncture during radiotherapy vs sham vs standard care, mainly oropharyngeal or nasopharyngeal carcinoma", [
     "Randomised, 2 centres (MD Anderson; Fudan University, Shanghai); 399 randomised, 339 analysed (112, 115, 112). The share of NPC is not stated in the source as read. Xerostomia Questionnaire at 12 months (lower is better).",
-    "Garcia MK, Meng Z, Rosenthal DI, et al. Effect of true and sham acupuncture on radiation-induced xerostomia among patients with head and neck cancer: a randomized clinical trial. JAMA Netw Open 2019;2(12):e1916910." + sp(PL("Effect of True and Sham Acupuncture on Radiation-Induced Xerostomia Among Patients With Head and Neck Cancer: A Randomized Clinical Trial", "Garcia", 2019, doi="10.1001/jamanetworkopen.2019.16910")) + ".",
+    "Garcia MK, Meng Z, Rosenthal DI, et al. Effect of true and sham acupuncture on radiation-induced xerostomia among patients with head and neck cancer: a randomized clinical trial. JAMA Netw Open 2019;2(12):e1916910." + sp(PL("Effect of True and Sham Acupuncture on Radiation-Induced Xerostomia Among Patients With Head and Neck Cancer: A Randomized Clinical Trial", "Garcia", 2019, pmid=31808921, doi="10.1001/jamanetworkopen.2019.16910")) + ".",
     "Score at 12 months: true 26.6, sham 31.3, standard care 34.8; true vs standard p=0.001, true vs sham p=0.06.",
     "Clinically significant xerostomia (score above 30): 34.6% vs 47.8% vs 55.1% (p=0.009).",
     "Shanghai patients alone: 22.7% vs 46.4% vs 48.7% (p=0.003); true acupuncture differed from sham only there.",
@@ -641,6 +652,8 @@ MUCOTH = E("Other randomised mucositis trials", "small or single-centre; one lin
     l(41973719) + ": Thailand, double-blind, IV vitamin C 2 g vs placebo before chemotherapy; no difference in mucositis, nausea or dysphagia, smaller fall in platelets.",
     l(17650803) + ": 195 patients, Chinese medicine by syndrome with radiotherapy vs radiotherapy alone; lower total acute reaction score (p less than 0.05).",
     l(41158262) + ": Taiwan (NCT03578575), double-blind, 24 patients, Danggui Buxue Tang vs placebo; trend to less grade 2 or higher neutropenia only.",
+    x(37731218, "Li, Oral Dis 2024", "Randomised controlled trial of Jiandu granule in preventing chemoradiotherapy-induced oral mucositis", "Li", 2024) + ": 138 patients, open label, Chinese herbal Jiandu granule vs standard care; grade 3-4 mucositis 20.3% vs 44.9% (p=0.002).",
+    x(30046225, "Chang, Chin J Cancer Res 2018", "Effectiveness and safety of different amifostine regimens: Preliminary results of a phase II multicenter randomized controlled trial", "Chang", 2018) + ": randomised phase II, 187 patients with IMRT, no amifostine vs daily vs every other day; mucositis 96.8% without vs 79.1% with daily amifostine (p=0.002), more hypocalcaemia with the drug; survival unchanged.",
 ], read=[("PubMed abstracts (linked above)", "https://pubmed.ncbi.nlm.nih.gov/41878529/")], tags=[ABS])
 
 PIRF = E("Pirfenidone (China; ChiCTR2400081900)", "single arm, locally advanced NPC", [
@@ -740,6 +753,7 @@ SWAL = E("Trials of swallowing, trismus and voice rehabilitation", "one line eac
     l(29798149) + ": randomised, 50 patients; contouring and sparing swallowing structures in IMRT vs routine contouring, earlier recovery of dysphagia and better quality of life at 24 weeks (p less than 0.05).",
     l(30966802) + ": 20 patients, 3D conformal vs IMRT; no difference in endoscopic swallowing tests.",
     l(40773044) + ": cohort, 15 patients, botulinum toxin into the cricopharyngeus; better oral intake scale (p=0.0002), overall effect on swallowing uncertain.",
+    x(21136031, "Tang, Strahlenther Onkol 2011", "A randomized prospective study of rehabilitation therapy in the treatment of radiation-induced dysphagia and trismus", "Tang", 2011) + ": randomised, 43 patients, 3 months of rehabilitation vs routine care; swallowing improved in 77% vs 43% (p=0.02), trismus treatment effective in 64% vs 28% (p=0.02).",
 ], read=[ab(22762238), ab(41805548), ab(27859286), ab(29798149), ab(30966802), ab(40773044)], tags=[ABS])
 
 SWLT = E("Late swallowing function and pneumonia", "series", [
@@ -828,7 +842,12 @@ HAEM = E("Blood counts and venous access", "randomised trials; one line each", [
     l(43106517) + ": cohort, 107 patients; grade 3-4 lymphopenia in 87.9% during 70 Gy chemoradiotherapy, no significant link with survival.",
 ], read=[ab(39813291), ft(39813291), ab(40994374), ab(41267197), ab(43106517)])
 
-SUPP = S(SET, "Exercise, psychosocial and haematological support", [EXER, PSY, HAEM],
+EMET = E("Antiemetics during concurrent chemoradiotherapy", "fosaprepitant trials", [
+    x(37498596, "Yang, JAMA Netw Open 2023", "Fosaprepitant Weekly vs Every 3 Weeks for the Prevention of Concurrent Chemoradiotherapy-Induced Nausea and Vomiting: A Pilot Randomized Clinical Trial", "Yang", 2023) + " (NCT04636632): 100 NPC patients, weekly vs every 3 weeks. Emesis or rescue treatment: subhazard ratio 0.66 (95% CI 0.43-1.02), p=0.06 (primary endpoint not met); no emesis at all in 38% vs 14% (p=0.003). The effect was seen with a mean brainstem dose of 36 Gy or more (HR 0.32, 95% CI 0.15-0.69) and not below it (0.95, 0.55-1.63).",
+    x(37851143, "Xie, Support Care Cancer 2023", "Efficacy of fosaprepitant combined with tropisetron plus dexamethasone in preventing nausea and emesis during fractionated radiotherapy with weekly cisplatin chemotherapy: interim analysis of a randomized, prospective, clinical trial using competing risk analysis", "Xie", 2023) + " (NCT05564286): 103 patients with NPC or cervical cancer, weekly cisplatin, interim analysis; fosaprepitant added to tropisetron and dexamethasone lowered emesis over 5 weeks, 25% vs 59%, HR 0.35 (95% CI 0.19-0.64).",
+], read=[("PubMed abstract (Yang 2023)", "https://pubmed.ncbi.nlm.nih.gov/37498596/"), ("PubMed abstract (Xie 2023)", "https://pubmed.ncbi.nlm.nih.gov/37851143/")], tags=[ABS])
+
+SUPP = S(SET, "Exercise, psychosocial, haematological and antiemetic support", [EXER, PSY, HAEM, EMET],
          intro="Small open-label trials, mostly single-centre, with patient-reported endpoints.")
 
 # ================================================================== late toxicity, QoL, second cancers

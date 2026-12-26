@@ -1,23 +1,12 @@
 {
- "round": 4,
- "pmids": [
-  "30797141",
-  "1587745",
-  "15752890",
-  "31553639",
-  "36812346",
-  "31252300",
-  "30457920"
+ "round": 5,
+ "pmids": [],
+ "fulltext": [
+  "PMC9641961"
  ],
- "fulltext": [],
  "queries": {
-  "tagi": "(tagitanlimab OR KL-A167) AND nasopharyngeal",
-  "garcia": "Garcia MK[au] AND acupuncture AND xerostomia AND 2019[dp]",
-  "gill": "Gill A[au] AND (nasopharynx OR nasopharyngeal OR temporal lobe OR hearing) AND 2022[dp]",
-  "gpoh": "nasopharyngeal carcinoma AND children AND (GPOH OR NPC-2003 OR \"interferon-beta\") AND 2005:2024[dp]",
-  "chua09": "Chua DT[au] AND nasopharyngeal AND stereotactic",
-  "liuf": "Liu F[1au] AND nasopharyngeal AND 2013[dp] AND Radiat Oncol[ta]",
-  "cao24": "nimotuzumab AND elderly AND nasopharyngeal",
-  "new": "(nasopharyngeal[tiab] OR nasopharynx[tiab]) AND (randomized controlled trial[pt] OR meta-analysis[pt] OR \"phase 3\"[ti] OR \"phase III\"[ti] OR randomized[ti] OR randomised[ti]) AND (carcinoma OR cancer) NOT nasopharyn*[ti]"
+  "gill": "10.1186/s40463-022-00593-7[aid]",
+  "gill2": "nasopharyngeal carcinoma AND longitudinal functional outcomes AND late effects",
+  "late26": "(nasopharyn*[ti]) AND 2026/11/01:2027/12/31[edat] AND (random*[tiab] OR meta-analysis[ti] OR phase[ti] OR guideline*[ti])"
  }
 }

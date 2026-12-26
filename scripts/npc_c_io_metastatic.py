@@ -290,7 +290,7 @@ IOTOX = E("Toxicity of PD-1 inhibitors given with radiotherapy", "mucositis and 
 # ================================================================== metastatic: radiotherapy
 
 YOU = E("You 2020 (NCT02111460) - extra details", "locoregional RT after cisplatin/5-FU vs cisplatin/5-FU alone, de novo metastatic", [
-    "Adds to the trial report above. No longer-term report was found. RT began 21 days after the last cycle: IMRT 70 Gy to the primary tumour, 60-66 Gy to the nodes, 56-66 Gy and 50-60 Gy to the elective volumes, all in 33 fractions (the entry above says 25). Closed at 126 of 204 planned patients because of the imbalance in deaths.",
+    "Adds to the trial report above. No longer-term report was found. RT began 21 days after the last cycle: IMRT 70 Gy to the primary tumour, 60-66 Gy to the nodes, 56-66 Gy and 50-60 Gy to the elective volumes, all in 33 fractions (the original entry below says 25). Closed at 126 of 204 planned patients because of the imbalance in deaths.",
     c(32701129),
     ("Outcomes (with vs without RT):", [
         "Overall survival HR 0.42 (95% CI 0.23-0.77), p=0.004; 2-year rate 76.4% (64.4-88.4) vs 54.5% (41.0-68.0).",

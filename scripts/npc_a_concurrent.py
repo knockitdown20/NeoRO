@@ -96,7 +96,7 @@ SERVAL = ("Author manuscript page, University of Lausanne (full text)", "https:/
 # ================================================================== MAC-NPC and other meta-analyses
 
 MAC21 = E("MAC-NPC, second update (26 trials)", "chemotherapy added to radiotherapy (with or without another chemotherapy timing in both arms) vs not, non-metastatic NPC", [
-    "Individual-patient-data meta-analysis, an update of the 2006 MAC-NPC meta-analysis above: 26 trials, 7,080 patients; median follow-up 7.4 years. Primary endpoint: overall survival (OS).",
+    "Individual-patient-data meta-analysis, an update of the 2006 MAC-NPC meta-analysis in the original text below: 26 trials, 7,080 patients; median follow-up 7.4 years. Primary endpoint: overall survival (OS).",
     c(34935776),
     ("OS, HR of death with chemotherapy:", [
         "All timings: 0.79 (95% CI 0.73-0.85); absolute gain 6.1% at 5 years and 8.4% at 10 years.",
@@ -140,6 +140,13 @@ MACTRIALS = E("Long-term OS of the individual trials in the MAC-NPC database", "
         "Guangzhou 2001 (oxaliplatin): 0.54 (0.31-0.93). Guangzhou 2003 (stage II, weekly cisplatin): 0.34 (0.18-0.66).",
     ]),
 ], read=[ft("PMC6463649")], tags=[META, "Individual patient data"])
+
+SURROG = E("Surrogate endpoints (MAC-NPC data, 2017)", "progression-free survival (PFS) and distant metastasis-free survival (DMFS) as stand-ins for OS in chemotherapy trials", [
+    "Individual-patient-data meta-analysis of 19 MAC-NPC trials plus one more, 5,144 patients.",
+    "Rotolo F, Pignon JP, Bourhis J, et al. Surrogate End Points for Overall Survival in Loco-Regionally Advanced Nasopharyngeal Carcinoma: An Individual Patient Data Meta-analysis. J Natl Cancer Inst 2017;109(4)." + sp(PL("Surrogate End Points for Overall Survival in Loco-Regionally Advanced Nasopharyngeal Carcinoma: An Individual Patient Data Meta-analysis", "Rotolo", 2017, pmid=27927756, doi="10.1093/jnci/djw239")),
+    "Correlation with OS: PFS 0.93 (95% CI 0.93-0.94) at the level of patients and R2 0.95 (0.47-1.00) at the level of trials; DMFS 0.98 (0.98-0.98) and an unadjusted R2 of 0.96 (0.94-0.99). PFS at 2 years against OS at 5 years: R2 0.85 (0.46-1.00).",
+    "Conclusion: both are valid surrogates for OS when chemotherapy is tested; PFS can be measured earlier. The trials predate PD-1 inhibitors.",
+], read=[("PubMed abstract", "https://pubmed.ncbi.nlm.nih.gov/27927756/")], tags=[META, ABS])
 
 OTHERMETA = E("Other aggregate-data meta-analyses", "concurrent chemoradiotherapy (CCRT) vs radiotherapy (RT)", [
     ("CCRT vs RT:", [
@@ -247,6 +254,8 @@ SMALLRT = E("Smaller randomised trials", "RT alone vs RT with concurrent chemoth
         n(15201093, "Feng, Di Yi Jun Yi Da Xue Xue Bao 2004") + " (China): 80 patients, stage III-IVa, RT 66-76 Gy; cisplatin/fluorouracil/leucovorin x2; complete response of the primary 92.5% vs 72.5% at 3 months (p less than 0.05); no survival data.",
         n(20427350, "Sharma, Ann Oncol 2010") + " (India, phase II): 153 patients with stage II-IV cancer of the oropharynx or nasopharynx, 70 Gy in 35 fractions; weekly cisplatin 40 mg/m2; 3-year OS 62% vs 42% (p=0.02); grade 3-4 toxicity 40% vs 16%. NPC not reported apart in the abstract.",
         n(12838857, "Chen, Lin Chuang Er Bi Yan Hou Ke Za Zhi 2003") + " (China): 87 patients in three arms; 3-year survival 88.5% with intra-arterial chemotherapy and embolisation plus RT, 69.0% with chemotherapy plus RT and 62.5% with RT alone (p less than 0.05).",
+        n(25778317, "Kong F, J BUON 2015") + " (China): 200 patients, stage III-IV, conventional RT; concurrent cisplatin/fluorouracil; 5-year OS 76% vs 51% (p less than 0.05); more haematological and gastrointestinal toxicity.",
+        n(11776799, "Liu M, Zhonghua Zhong Liu Za Zhi 1999") + " (China): 64 patients, N2-3; cisplatin/vindesine before and after RT; response at 3 months 84.4% vs 75.0%; no survival data.",
     ]),
     "Stage II and low-risk T3N0 disease: see " + wiki("Head_&_Neck/Nasopharynx/Early_Stage", "Early Stage") + ". Whether concurrent chemotherapy can be left out after induction chemotherapy is covered further down this page.",
 ], read=[("PubMed abstracts (links above)", "https://pubmed.ncbi.nlm.nih.gov/17430659/")], tags=["Small trials", ABS])
@@ -345,6 +354,7 @@ SMALLREG = E("Smaller randomised trials of concurrent regimens", "other drugs an
         "S-1 vs weekly cisplatin (" + n(26137288, "Wen 2015") + ", 105 patients): PFS and OS not different; less grade 3-4 leucopenia, mucositis, dermatitis and nausea with S-1.",
         "Docetaxel/cisplatin vs docetaxel vs cisplatin after induction docetaxel/cisplatin (" + n(35770295, "Luo 2022") + ", phase II, NCT03177174, 25, 50 and 50 patients, tomotherapy): 3-year PFS 92.0%, 79.7% and 76.9% (not significant); grade 3-4 toxicity 88%, 72% and 56%.",
         "Docetaxel/nedaplatin induction then weekly nedaplatin vs docetaxel/cisplatin then weekly cisplatin (" + n(27725911, "Tang 2016") + ", phase II, NCT01479504, 223 patients): 3-year survival endpoints not different; less vomiting and anaemia, more neutropenia and thrombocytopenia with nedaplatin.",
+        "Cisplatin 100 mg/m2 x2 as chronomodulated vs flat infusion, both after induction (" + n(29215933, "Zhang PX 2018") + ", phase II, 148 patients, median follow-up 20 months): mucositis 73.9% vs 87.7%, vomiting 47.9% vs 71.2%; no difference in 2-year OS, PFS or distant control.",
     ]),
     "Together: no concurrent combination has been shown to be more effective than cisplatin alone.",
 ], read=[("PubMed abstracts (links above)", "https://pubmed.ncbi.nlm.nih.gov/31087135/"), ft("PMC7476844", "Yan 2020, full text"), ft("PMC9251964", "Luo 2022, full text")], tags=["Small trials"])
@@ -450,6 +460,7 @@ SENS = E("Glycididazole, p53 gene therapy and other radiosensitisers", "small ra
         n(17533747, "Liu 2006") + ": 211 patients, RT with vs without the drug, median follow-up 52 months: 5-year OS 77.7% vs 62.4% (p=0.010), recurrence-free survival 75.8% vs 63.0% (p=0.013); no more nerve or heart toxicity.",
         n(24761877, "Li 2014") + ": 91 patients with chemoradiotherapy: 5-year OS 70.4% vs 48.4% (p=0.011), DFS 54.5% vs 38.6% (p=0.015).",
         n(19033122, "He 2008") + ": 60 patients with weekly cisplatin and RT: complete response 93.3% vs 73.33% (p=0.038).",
+        "Meta-analysis of the same drug under the name metronidazole amino acidum natrium (" + n(26506881, "Wei 2015") + "): 16 trials of poor quality by the authors' own rating; 5-year survival RR 1.27 (95% CI 1.05-1.53).",
     ]),
     ("Recombinant adenovirus-p53 (see the Beijing trial below):", [
         n(14703410, "Chen 2003") + ": 29 patients, first randomised phase II trial: complete regression at 12 weeks 75% vs 15%.",
@@ -458,6 +469,7 @@ SENS = E("Glycididazole, p53 gene therapy and other radiosensitisers", "small ra
     ("Other drugs:", [
         "Arsenic trioxide (" + n(17879533, "Lin 2007") + "): 74 patients; complete regression of the primary at 40 Gy 43.6% vs 20.0%; no survival data.",
         "Zinc 75 mg/day for 2 months (" + n(19402154, "Lin 2009") + "): survival follow-up of 34 patients from a double-blind trial; better 5-year OS (p=0.044) and DFS (p=0.033), too few patients to act on.",
+        "Transfer factor, an immunotherapy (" + n(2990711, "Goldenberg 1985") + "): double-blind, 100 patients with stage III disease, RT with vs without 18 months of transfer factor; no difference in disease-free or overall survival after at least 5 years.",
     ]),
     "None of these has been tested in a large multicentre trial with IMRT.",
 ], read=[("PubMed abstracts (links above)", "https://pubmed.ncbi.nlm.nih.gov/17533747/")], tags=["Small trials", ABS])
@@ -481,8 +493,8 @@ TCM = E("Traditional Chinese medicine with (chemo)radiotherapy", "no phase III t
 # ================================================================== boxes
 
 BOXES = [
-    (ADV, S("after:Chemotherapy_with_radiation", "Meta-analyses of chemotherapy with radiotherapy (2004-2025)", [MAC23, MAC21, MAC15, MACTRIALS, OTHERMETA],
-            intro="Chemotherapy added to radiotherapy lowers the risk of death by about a fifth (8.4% more survivors at 10 years). The benefit comes from treatment that includes concurrent chemotherapy, grows when induction or adjuvant chemotherapy is added, and shrinks with age. The statement above that induction chemotherapy is not indicated dates from before these data.")),
+    (ADV, S("after:Chemotherapy_with_radiation", "Meta-analyses of chemotherapy with radiotherapy (2004-2025)", [MAC23, MAC21, MAC15, MACTRIALS, SURROG, OTHERMETA],
+            intro="Chemotherapy added to radiotherapy lowers the risk of death by about a fifth (8.4% more survivors at 10 years). The benefit comes from treatment that includes concurrent chemotherapy, grows when induction or adjuvant chemotherapy is added, and shrinks with age. The statement in the original text that induction chemotherapy is not indicated dates from before these data.")),
     (ADV, S("after:Concurrent_chemo-RT_vs_RT_alone", "Radiotherapy vs concurrent chemoradiotherapy: long-term results and later trials", [HKPOOL, N9901, N9902, INT, SQNP, PWH, GZ, OXA, SMALLRT],
             intro="With follow-up beyond 10 years the Hong Kong trials show better overall survival with concurrent-adjuvant chemotherapy (60% vs 50%) without more late toxicity or non-cancer deaths overall. Almost all of this evidence comes from the era before IMRT.")),
     (ADV, S("after:Concurrent_chemo-RT_vs_RT_alone", "Concurrent chemotherapy: schedule, dose and drug", [XIA, TWO3, KCSG, CUMDOSE, WEEKMETA, NEDA, LOBA, CARBO, TP26, SMALLREG, REGMETA],

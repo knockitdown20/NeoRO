@@ -140,6 +140,11 @@ CIT = {
 }
 
 
+def D(pmid, first, year, title, src, doi):
+    """Short linked citation for the lines added after the coverage check."""
+    return f"{src}." + sp(PL(title, first, year, pmid=pmid, doi=doi))
+
+
 def C(pmid, short=False):
     """Citation with links; short=True leaves out the title (for grouped one-line entries)."""
     au, title, src, year, doi = CIT[pmid]
@@ -161,7 +166,7 @@ GUIDE_EARLY = E("Guideline comparison, stage I to T3N0 (Liu Q, 2026)", "systemat
 ], read=[("PMC full text", "https://pmc.ncbi.nlm.nih.gov/articles/PMC13568505/"), ("PubMed abstract", "https://pubmed.ncbi.nlm.nih.gov/42726913/")], tags=[REV])
 
 CHEN10 = E("Chinese stage II trial: 10-year results (Chen QY 2011, Li XY 2019)", "RT alone vs RT plus weekly cisplatin 30 mg/m2, Chinese 1992 stage II", [
-    "Update of the Chinese stage II trial above. Randomised phase III; 230 patients (RT 114, chemoradiotherapy 116), two-dimensional RT. Primary endpoint: OS.",
+    "Update of the Chinese stage II trial below. Randomised phase III; 230 patients (RT 114, chemoradiotherapy 116), two-dimensional RT. Primary endpoint: OS.",
     C("30739837") + " First report: " + C("22056739"),
     ("Outcomes at a median follow-up of 125 months (chemoradiotherapy vs RT), 10-year rates:", [
         "OS 83.6% vs 65.8%, p=0.001; cancer-specific survival 86.2% vs 71.9%, p=0.002.",
@@ -221,6 +226,7 @@ METAS_II = E("Other aggregate-data meta-analyses", "concurrent chemoradiotherapy
     "Xu YC 2022: 9 studies, 4092 patients. With two-dimensional RT: OS HR 0.61 (95% CI 0.44-0.82), PFS 0.65 (0.54-0.79). With IMRT: OS HR 0.84 (0.62-1.15), PFS 0.96 (0.66-1.37). N1 subgroup: OS HR 1.04 (0.37-2.96). Grade 3-4 leucopenia RR 4.00 (2.29-6.97), mucositis RR 1.43 (1.16-1.77). " + C("35903695", 1),
     "Liu F 2018 (IMRT only): 7 studies, 1302 patients. OS HR 1.17 (0.73-1.89), PFS 0.76 (0.38-1.50), distant metastasis-free survival 0.89 (0.33-2.41); grade 3-4 leucopenia OR 4.432 (2.195-8.952). " + C("29566078", 1),
     "Xu C 2017: 11 studies, 2138 patients. OS HR 0.67 (0.45-0.98), locoregional relapse-free survival 0.61 (0.46-0.80), distant metastasis-free survival 0.83 (0.52-1.31); against IMRT alone no significant difference (p=0.14, 0.06 and 0.89). " + C("28243333", 1),
+    "Wang S 2018: 16 studies, 3038 patients, risk ratios of survival. Against conventional RT: OS 1.09 (1.03-1.15), PFS 1.20 (1.08-1.35). Against IMRT: OS 1.01 (0.99-1.03), PFS 0.99 (0.95-1.03). " + D("29759802", "Wang", 2018, "Combined chemoradiation vs radiation therapy alone in stage-II nasopharyngeal carcinoma: A meta-analysis of the published literature", "Curr Probl Cancer 2018;42(3):302-318", "10.1016/j.currproblcancer.2018.03.004"),
 ], read=[("PubMed abstract, Xu YC", "https://pubmed.ncbi.nlm.nih.gov/35903695/"), ("Liu F", "https://pubmed.ncbi.nlm.nih.gov/29566078/"), ("Xu C", "https://pubmed.ncbi.nlm.nih.gov/28243333/")], tags=[META])
 
 COHORTS_II = E("Large cohorts outside the trial criteria", "RT alone vs chemoradiotherapy where randomised data are lacking", [
@@ -391,6 +397,9 @@ METAS_R = E("Other meta-analyses and pooled reviews", "local recurrence, almost 
     "Vlantis 2017: pooled analysis of 300 endoscopic resections; OS 82.9%, local recurrence 20.1%, negative margins 90.2%, major complications 13.6%. " + C("27865062", 1),
     "Daloiso 2025, resection margins: 45 studies, 12 pooled; positive margins worsened 5-year disease-free survival, OR 2.21 (95% CI 1.55-3.14); positive in 16.9% of endoscopic and 20.6% of open operations. " + C("40400377", 1),
     "Yue 2018, prognostic factors with IMRT: 7 studies, 783 patients; worse OS with higher rT stage, HR 1.77 (1.15-2.39), and larger tumour volume, HR 2.12 (1.42-2.82); re-irradiation dose and interval not significant. " + C("29884418", 1),
+    "Peng 2021, rT3-4 only: 23 publications, 1611 patients with rT3-4 (endoscopic surgery 358, IMRT 1253); 5-year OS 52% vs 31%, 2-year OS 64% vs 65%; the authors ask for more studies before concluding. " + D("34381725", "Peng", 2021, "Comparing the Effectiveness of Endoscopic Surgeries With Intensity-Modulated Radiotherapy for Recurrent rT3 and rT4 Nasopharyngeal Carcinoma: A Meta-Analysis", "Front Oncol 2021;11:703954", "10.3389/fonc.2021.703954"),
+    "Li G 2020, endoscopic vs open surgery: 2-year OS 93% vs 87% for rT1, 77% vs 63% for rT2, 67% vs 53% for rT3 and 35% vs 35% for rT4; local recurrence 27% vs 32%. " + D("33463833", "Li", 2020, "Comparing endoscopic surgeries with open surgeries in terms of effectiveness and safety in salvaging residual or recurrent nasopharyngeal cancer: Systematic review and meta-analysis", "Head Neck 2020;42(11):3415-3426", "10.1002/hed.26397"),
+    "Na'ara 2014, salvage surgery: 17 studies, 779 patients; 5-year OS 51.2%, local recurrence-free survival 63.4%; 5-year OS 63% with vs 39% without adjuvant RT (p=0.05), unlike Feng 2021. " + D("24743908", "Na'ara", 2014, "Outcome of patients undergoing salvage surgery for recurrent nasopharyngeal carcinoma: a meta-analysis", "Ann Surg Oncol 2014;21(9):3056-3062", "10.1245/s10434-014-3683-9"),
 ], read=[("PubMed abstracts, linked in each line", "https://pubmed.ncbi.nlm.nih.gov/34403174/")], tags=[META])
 
 IMAGING = E("Imaging for residual or recurrent NPC", "FDG PET(-CT) vs MRI at the primary site, diagnostic meta-analyses", [
@@ -461,7 +470,7 @@ PROTON = E("Protons, neutrons and the particle meta-analysis", "small series", [
 
 SBRT = E("Stereotactic radiotherapy", "retrospective series; see also the Guangzhou 2007 series on this page", [
     "Single vs multiple fractions, 43 matched pairs (Hong Kong and Guangzhou): median 12.5 Gy in 1 vs 34 Gy in 2-6 fractions. 3-year local failure-free rate 51% vs 83% (p=0.003), OS 66% vs 61% (p=0.31); severe late complications 33% vs 21%. Chua DT, Wu SX, Lee V, et al. Comparison of single versus fractionated dose of stereotactic radiotherapy for salvaging local failures of nasopharyngeal carcinoma: a matched-cohort analysis. Head Neck Oncol 2009;1:13."
-    + sp(PL("Comparison of single versus fractionated dose of stereotactic radiotherapy for salvaging local failures of nasopharyngeal carcinoma: a matched-cohort analysis", "Chua", 2009, doi="10.1186/1758-3284-1-13")),
+    + sp(PL("Comparison of single versus fractionated dose of stereotactic radiotherapy for salvaging local failures of nasopharyngeal carcinoma: a matched-cohort analysis", "Chua", 2009, pmid=19463191, doi="10.1186/1758-3284-1-13")),
     "Robotic SBRT 30 Gy in 5 consecutive days (24 patients) vs conformal RT median 57 Gy with or without brachytherapy (27): 2-year local control 82% vs 80%; grade 3 or higher late toxicity 21% vs 48% (p=0.04); fatal complications 12.5% vs 14.8%. " + C("21514737", 1),
     "Dizman 2014, 24 patients (7 with metastases), median 30 Gy in 5: locoregional control 64%, 38% and 21% at 1, 2 and 3 years; 3-year OS 31%. " + C("24870757", 1),
     "Uysal 2023, 10 patients, 25-50 Gy in 3-5: 3-year OS 57%, one grade 3 toxicity. " + C("36861705", 1),
@@ -490,7 +499,7 @@ RESID = E("Boost for residual disease in later series", "retrospective", [
     "Locally advanced with residual disease, 364 patients: boost of 6 Gy or more was linked to better OS only in stage IVA with detectable EBV DNA after RT (HR 0.344, 95% CI 0.122-0.967). " + C("42643794", 1),
     "Boost of 4-18 Gy (median 9) after induction and concurrent chemotherapy, 259 patients: 5-year locoregional relapse-free survival 79.5%, OS 86.3%. " + C("36345003", 1),
     "Stereotactic boost, 136 patients, median 19.5 Gy at 2-10 Gy per fraction, 24.5 days after RT: 5-year local control 92.5%, OS 76.2%; massive haemorrhage in 5 patients, temporal lobe necrosis in 6. Liu F, Xiao JP, Xu GZ, et al. Fractionated stereotactic radiotherapy for 136 patients with locally residual nasopharyngeal carcinoma. Radiat Oncol 2013;8:157."
-    + sp(PL("Fractionated stereotactic radiotherapy for 136 patients with locally residual nasopharyngeal carcinoma", "Liu", 2013, doi="10.1186/1748-717X-8-157")),
+    + sp(PL("Fractionated stereotactic radiotherapy for 136 patients with locally residual nasopharyngeal carcinoma", "Liu", 2013, pmid=23806065, doi="10.1186/1748-717X-8-157")),
     "Brachytherapy, 87 patients, 22.5-24 Gy in 3 weekly sessions: 5-year local control 85% vs 76.6% in a comparison group after external RT alone (p=0.15). " + C("10802367", 1),
     "3D image-guided brachytherapy after IMRT, 32 patients, median 16 Gy: 5-year local control 93.8%. " + C("23826875", 1),
     "Conformal RT vs brachytherapy, 117 patients: 5-year local control 88.93% vs 76.28% (p=0.07), and 84.01% vs 60.50% (p=0.03) for initial T3-4. " + C("15337552", 1),
