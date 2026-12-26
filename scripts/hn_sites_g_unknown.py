@@ -274,7 +274,7 @@ ROBOCUP = E("RoboCUP (France; NCT04767048)", "tonsillectomy with vs without bila
 
 # ================================================================= Staging
 
-TNM9 = E("TNM ninth edition (UICC 2026; AJCC version 9): what changes for T0 neck nodes", "changes from the eighth edition described above", [
+TNM9 = E("TNM ninth edition (UICC 2026; AJCC version 9): what changes for T0 neck nodes", "changes from the eighth edition described below", [
     ("Virus status still decides the table:", [
         "EBV-positive T0: staged as nasopharynx. Version 9 groups T1-2 N0-1 as stage I, T3 or N2 as II, T4 or N3 as III and M1 as IV; advanced radiological extranodal extension (into muscle, skin or neurovascular bundles) is now N3. EBV-positive unknown primary with N1 is therefore stage I (IB; II in the eighth edition).",
         "HPV-associated T0, clinical: cN1 ipsilateral nodes up to 6 cm, cN2 bilateral or contralateral up to 6 cm, cN3 over 6 cm; unequivocal imaging-detected extranodal extension raises the category by one. Stage I T0 N1, stage II T0 N2, stage III T0 N3, stage IV M1.",

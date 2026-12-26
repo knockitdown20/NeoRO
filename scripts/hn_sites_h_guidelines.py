@@ -121,7 +121,7 @@ EDITION = HTML("after:AJCC_8th_Edition",
         a(U_RCPATH, "RCPath, October 2025"), a(U_CAPL, "CAP larynx protocol 4.3")]) + "</p>")
 
 LFIX = HTML("after:AJCC_8th_Edition",
-    "<h4>AJCC 8th edition: points that differ from the text above</h4><ul>"
+    "<h4>AJCC 8th edition: points that differ from the text below</h4><ul>"
     "<li><b>pN2a</b> is a single <i>ipsilateral</i> node 3 cm or smaller with ENE, or a single ipsilateral node larger than 3 cm up to 6 cm without ENE. A contralateral node with ENE is not pN2a.</li>"
     "<li><b>pN3b</b> is a single ipsilateral node larger than 3 cm with ENE, or multiple ipsilateral, contralateral or bilateral nodes with ENE in any of them, or a <i>single contralateral node of any size with ENE</i>. Midline nodes count as ipsilateral.</li>"
     "<li><b>T categories</b> are not entirely unchanged from the 7th edition: for the subglottis, T3 now also includes invasion of the paraglottic space and/or the inner cortex of the thyroid cartilage (the 7th edition had cord fixation only), and T4a of the supraglottis and glottis is worded as invasion through the <i>outer</i> cortex of the thyroid cartilage.</li>"
@@ -193,7 +193,7 @@ G_LO_ASCO = G("after:Practice_Guidelines", "Guideline: ASCO larynx preservation 
     ("Function:", "baseline voice and swallowing assessment for every patient.", ""),
 ], "Forastiere AA, Ismaila N, Lewin JS, et al. J Clin Oncol 2018;36(11):1143-1169 "
    + PL("Use of Larynx-Preservation Strategies in the Treatment of Laryngeal Cancer: American Society of Clinical Oncology Clinical Practice Guideline Update", "Forastiere", 2018, pmid=29172863, doi="10.1200/JCO.2017.75.7385")
-   + ". Updates the 2006 guideline listed above; no newer ASCO version was found. The journal page could not be opened, so the strength of each recommendation is not given here. Read: " + a(pmu(29172863), "PubMed abstract") + "; " + a(U_MDC, "recommendation texts on MDCalc"))
+   + ". Updates the 2006 guideline listed below; no newer ASCO version was found. The journal page could not be opened, so the strength of each recommendation is not given here. Read: " + a(pmu(29172863), "PubMed abstract") + "; " + a(U_MDC, "recommendation texts on MDCalc"))
 
 G_LO_FR = G("after:Practice_Guidelines", "Guideline: French SFRO 2025 update - larynx RT (abstract)", [
     ("Early stage:", "surgery or RT, chosen individually to balance tumour control and laryngeal function; moderate hypofractionation is proven in early glottic cancer only, and there is no formal reason to leave standard fractionation elsewhere.", ""),
@@ -262,7 +262,7 @@ G_ELS = G("after:Specific_Situations", "Consensus: European Laryngological Socie
 
 # ================================================================== SUPRAGLOTTIS
 SU_ST = HTML("after:Staging",
-    "<p><b>Update:</b> the nodal list above is from the 7th edition. The AJCC 8th edition (since 2018, still in force for the larynx) adds extranodal extension: clinically overt ENE is cN3b, stage IVB, whatever the node size. T3 is worded as invasion of the inner cortex, and T4a as invasion through the outer cortex, of the thyroid cartilage. Details, and the UICC 9th edition, are on "
+    "<p><b>Update:</b> the nodal list below is from the 7th edition. The AJCC 8th edition (since 2018, still in force for the larynx) adds extranodal extension: clinically overt ENE is cN3b, stage IVB, whatever the node size. T3 is worded as invasion of the inner cortex, and T4a as invasion through the outer cortex, of the thyroid cartilage. Details, and the UICC 9th edition, are on "
     + hn("Larynx/Staging", "Larynx staging") + ".</p>"
     '<p class="src">Read at: ' + a(U_CAPL, "CAP larynx protocol 4.3 (AJCC 8)") + "; " + a(U_PDQ, "NCI PDQ laryngeal cancer") + "</p>")
 
@@ -379,7 +379,7 @@ OPV9 = HTML("after:Staging",
 
 OPNEG = HTML("after:Staging",
     "<h4>HPV-independent (p16-negative) oropharynx: AJCC 8th edition, still in force</h4>" + NODES8 +
-    "<p>T categories and stage groups are as in the 7th edition above (IVB is T4b or any N3). The UICC 9th edition keeps them and accepts unequivocal ENE on imaging for cN3; AJCC has no Version 9 for this group.</p>"
+    "<p>T categories and stage groups are as in the 7th edition below (IVB is T4b or any N3). The UICC 9th edition keeps them and accepts unequivocal ENE on imaging for cN3; AJCC has no Version 9 for this group.</p>"
     '<p class="src">Read at: ' + a(U_CAPH, "CAP protocol for HPV-independent oropharynx and hypopharynx (AJCC 8), April 2026") + "; " + a(U_AJCC26, "AJCC current staging systems 2026") + "; " + a(U_UICC, "Brierley 2026 (UICC)") + "; " + a(U_PDQ, "NCI PDQ (same clinical N categories)") + "</p>")
 
 ICONS = E("ICON-S (Europe and North America)", "derivation of the 8th edition clinical stage for HPV-positive oropharyngeal cancer", [
